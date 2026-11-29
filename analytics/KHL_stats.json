@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_kst": "2026-11-29 00:47",
+  "generated_kst": "2026-11-29 13:07",
   "league": "KHL",
   "season_start": "20260801",
-  "games": 336,
+  "games": 338,
   "last_game_date": "20261128",
   "points_rule": {
    "reg_win": 2,
@@ -11,14 +11,14 @@
    "ot_loss": 1
   },
   "league_avg": {
-   "avg_reg_total": 4.97,
-   "reg_draw_rate": 0.223,
+   "avg_reg_total": 4.96,
+   "reg_draw_rate": 0.222,
    "home_win_rate": 0.518,
    "home_reg_win_rate": 0.405,
    "over_rate_reg": {
-    "4.5": 0.56,
-    "5.5": 0.402,
-    "6.5": 0.223
+    "4.5": 0.559,
+    "5.5": 0.399,
+    "6.5": 0.222
    }
   },
   "notes": "reg_* = 정규시간(60분) 기준 (하키 언오버 사이트 정산 기준) / w = 정규승+연장승 / shot_share = 유효슈팅 점유율 / rank_pts = 전체 승점 순위"
@@ -388,6 +388,97 @@
    "last_was_b2b": false,
    "rank_pts": 4
   },
+  "Torpedo": {
+   "gp": 30,
+   "w": 18,
+   "reg_wins": 15,
+   "ot_wins": 3,
+   "otl": 3,
+   "l": 9,
+   "pts": 39,
+   "reg_w": 15,
+   "reg_d": 6,
+   "reg_l": 9,
+   "gf_pg": 2.6,
+   "ga_pg": 2.23,
+   "avg_reg_total": 4.63,
+   "sf_pg": 27.2,
+   "sa_pg": 24.6,
+   "shot_share": 0.525,
+   "sh_pct": 0.096,
+   "sv_pct": 0.917,
+   "pdo": 101.3,
+   "pp_pct": 0.173,
+   "pk_pct": 0.848,
+   "reg_draw_rate": 0.2,
+   "over_rate_reg": {
+    "4.5": 0.5,
+    "5.5": 0.367,
+    "6.5": 0.2
+   },
+   "home": {
+    "gp": 16,
+    "w": 9,
+    "reg_wins": 9,
+    "ot_wins": 0,
+    "otl": 2,
+    "l": 5,
+    "pts": 20,
+    "reg_w": 9,
+    "reg_d": 2,
+    "reg_l": 5,
+    "gf_pg": 2.62,
+    "ga_pg": 2.25,
+    "avg_reg_total": 4.75
+   },
+   "away": {
+    "gp": 14,
+    "w": 9,
+    "reg_wins": 6,
+    "ot_wins": 3,
+    "otl": 1,
+    "l": 4,
+    "pts": 19,
+    "reg_w": 6,
+    "reg_d": 4,
+    "reg_l": 4,
+    "gf_pg": 2.57,
+    "ga_pg": 2.21,
+    "avg_reg_total": 4.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "reg_wins": 6,
+    "ot_wins": 0,
+    "otl": 0,
+    "l": 4,
+    "pts": 12,
+    "reg_w": 6,
+    "reg_d": 0,
+    "reg_l": 4,
+    "gf_pg": 2.3,
+    "ga_pg": 2.5,
+    "avg_reg_total": 4.8
+   },
+   "last10_log": [
+    "20261101 vs Spartak 3-1 W",
+    "20261107 vs Dynamo Msk 4-3 W",
+    "20261109 @ Ak Bars 2-5 L",
+    "20261111 @ CSKA 1-5 L",
+    "20261113 vs Lada 3-1 W",
+    "20261115 vs Dinamo Mn 1-0 W",
+    "20261120 vs Lokomotiv 1-3 L",
+    "20261122 vs Avtomobilist 2-4 L",
+    "20261125 vs Sibir 5-3 W",
+    "20261128 @ Spartak 1-0 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20261128",
+   "days_since_last": 1,
+   "last_was_b2b": false,
+   "rank_pts": 5
+  },
   "Severstal": {
    "gp": 31,
    "w": 18,
@@ -476,97 +567,6 @@
    "streak": "L2",
    "last_game_date": "20261127",
    "days_since_last": 2,
-   "last_was_b2b": false,
-   "rank_pts": 5
-  },
-  "Torpedo": {
-   "gp": 29,
-   "w": 17,
-   "reg_wins": 14,
-   "ot_wins": 3,
-   "otl": 3,
-   "l": 9,
-   "pts": 37,
-   "reg_w": 14,
-   "reg_d": 6,
-   "reg_l": 9,
-   "gf_pg": 2.66,
-   "ga_pg": 2.31,
-   "avg_reg_total": 4.76,
-   "sf_pg": 27.6,
-   "sa_pg": 24.7,
-   "shot_share": 0.528,
-   "sh_pct": 0.096,
-   "sv_pct": 0.915,
-   "pdo": 101.1,
-   "pp_pct": 0.178,
-   "pk_pct": 0.844,
-   "reg_draw_rate": 0.207,
-   "over_rate_reg": {
-    "4.5": 0.517,
-    "5.5": 0.379,
-    "6.5": 0.207
-   },
-   "home": {
-    "gp": 16,
-    "w": 9,
-    "reg_wins": 9,
-    "ot_wins": 0,
-    "otl": 2,
-    "l": 5,
-    "pts": 20,
-    "reg_w": 9,
-    "reg_d": 2,
-    "reg_l": 5,
-    "gf_pg": 2.62,
-    "ga_pg": 2.25,
-    "avg_reg_total": 4.75
-   },
-   "away": {
-    "gp": 13,
-    "w": 8,
-    "reg_wins": 5,
-    "ot_wins": 3,
-    "otl": 1,
-    "l": 4,
-    "pts": 17,
-    "reg_w": 5,
-    "reg_d": 4,
-    "reg_l": 4,
-    "gf_pg": 2.69,
-    "ga_pg": 2.38,
-    "avg_reg_total": 4.77
-   },
-   "last10": {
-    "gp": 10,
-    "w": 5,
-    "reg_wins": 5,
-    "ot_wins": 0,
-    "otl": 1,
-    "l": 4,
-    "pts": 11,
-    "reg_w": 5,
-    "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 2.4,
-    "ga_pg": 2.8,
-    "avg_reg_total": 5.1
-   },
-   "last10_log": [
-    "20261029 @ Avtomobilist 2-3 OTL",
-    "20261101 vs Spartak 3-1 W",
-    "20261107 vs Dynamo Msk 4-3 W",
-    "20261109 @ Ak Bars 2-5 L",
-    "20261111 @ CSKA 1-5 L",
-    "20261113 vs Lada 3-1 W",
-    "20261115 vs Dinamo Mn 1-0 W",
-    "20261120 vs Lokomotiv 1-3 L",
-    "20261122 vs Avtomobilist 2-4 L",
-    "20261125 vs Sibir 5-3 W"
-   ],
-   "streak": "W1",
-   "last_game_date": "20261125",
-   "days_since_last": 4,
    "last_was_b2b": false,
    "rank_pts": 6
   },
@@ -753,47 +753,47 @@
    "rank_pts": 8
   },
   "Spartak": {
-   "gp": 31,
+   "gp": 32,
    "w": 15,
    "reg_wins": 14,
    "ot_wins": 1,
    "otl": 5,
-   "l": 11,
+   "l": 12,
    "pts": 35,
    "reg_w": 14,
    "reg_d": 6,
-   "reg_l": 11,
-   "gf_pg": 2.61,
-   "ga_pg": 2.42,
-   "avg_reg_total": 4.84,
-   "sf_pg": 30.2,
-   "sa_pg": 25.3,
-   "shot_share": 0.544,
-   "sh_pct": 0.086,
+   "reg_l": 12,
+   "gf_pg": 2.53,
+   "ga_pg": 2.38,
+   "avg_reg_total": 4.72,
+   "sf_pg": 30.0,
+   "sa_pg": 24.9,
+   "shot_share": 0.546,
+   "sh_pct": 0.084,
    "sv_pct": 0.925,
-   "pdo": 101.1,
-   "pp_pct": 0.252,
-   "pk_pct": 0.922,
-   "reg_draw_rate": 0.194,
+   "pdo": 100.9,
+   "pp_pct": 0.248,
+   "pk_pct": 0.924,
+   "reg_draw_rate": 0.188,
    "over_rate_reg": {
-    "4.5": 0.516,
-    "5.5": 0.419,
-    "6.5": 0.194
+    "4.5": 0.5,
+    "5.5": 0.406,
+    "6.5": 0.188
    },
    "home": {
-    "gp": 16,
+    "gp": 17,
     "w": 6,
     "reg_wins": 6,
     "ot_wins": 0,
     "otl": 3,
-    "l": 7,
+    "l": 8,
     "pts": 15,
     "reg_w": 6,
     "reg_d": 3,
-    "reg_l": 7,
-    "gf_pg": 2.69,
-    "ga_pg": 2.62,
-    "avg_reg_total": 5.12
+    "reg_l": 8,
+    "gf_pg": 2.53,
+    "ga_pg": 2.53,
+    "avg_reg_total": 4.88
    },
    "away": {
     "gp": 15,
@@ -821,12 +821,11 @@
     "reg_w": 2,
     "reg_d": 2,
     "reg_l": 6,
-    "gf_pg": 2.3,
-    "ga_pg": 3.6,
-    "avg_reg_total": 5.7
+    "gf_pg": 2.2,
+    "ga_pg": 3.4,
+    "avg_reg_total": 5.4
    },
    "last10_log": [
-    "20261101 @ Torpedo 1-3 L",
     "20261104 vs Lokomotiv 1-4 L",
     "20261106 vs Dinamo Mn 5-3 W",
     "20261109 @ SKA 1-7 L",
@@ -835,11 +834,12 @@
     "20261117 @ Avtomobilist 1-2 OTL",
     "20261119 @ Ak Bars 3-2 OTW",
     "20261121 @ Neftekhimik 1-3 L",
-    "20261126 vs CSKA 1-5 L"
+    "20261126 vs CSKA 1-5 L",
+    "20261128 vs Torpedo 0-1 L"
    ],
-   "streak": "L2",
-   "last_game_date": "20261126",
-   "days_since_last": 3,
+   "streak": "L3",
+   "last_game_date": "20261128",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 9
   },
@@ -1481,32 +1481,32 @@
    "rank_pts": 16
   },
   "Dragons": {
-   "gp": 28,
+   "gp": 29,
    "w": 14,
    "reg_wins": 11,
    "ot_wins": 3,
    "otl": 3,
-   "l": 11,
+   "l": 12,
    "pts": 31,
    "reg_w": 11,
    "reg_d": 6,
-   "reg_l": 11,
-   "gf_pg": 2.64,
-   "ga_pg": 2.82,
-   "avg_reg_total": 5.25,
-   "sf_pg": 26.8,
-   "sa_pg": 31.9,
-   "shot_share": 0.456,
-   "sh_pct": 0.099,
-   "sv_pct": 0.916,
-   "pdo": 101.5,
-   "pp_pct": 0.208,
-   "pk_pct": 0.804,
-   "reg_draw_rate": 0.214,
+   "reg_l": 12,
+   "gf_pg": 2.62,
+   "ga_pg": 2.83,
+   "avg_reg_total": 5.24,
+   "sf_pg": 27.1,
+   "sa_pg": 31.8,
+   "shot_share": 0.46,
+   "sh_pct": 0.097,
+   "sv_pct": 0.915,
+   "pdo": 101.2,
+   "pp_pct": 0.22,
+   "pk_pct": 0.787,
+   "reg_draw_rate": 0.207,
    "over_rate_reg": {
-    "4.5": 0.75,
-    "5.5": 0.357,
-    "6.5": 0.179
+    "4.5": 0.759,
+    "5.5": 0.345,
+    "6.5": 0.172
    },
    "home": {
     "gp": 14,
@@ -1524,19 +1524,19 @@
     "avg_reg_total": 4.93
    },
    "away": {
-    "gp": 14,
+    "gp": 15,
     "w": 8,
     "reg_wins": 5,
     "ot_wins": 3,
     "otl": 1,
-    "l": 5,
+    "l": 6,
     "pts": 17,
     "reg_w": 5,
     "reg_d": 4,
-    "reg_l": 5,
-    "gf_pg": 2.93,
+    "reg_l": 6,
+    "gf_pg": 2.87,
     "ga_pg": 2.93,
-    "avg_reg_total": 5.57
+    "avg_reg_total": 5.53
    },
    "last10": {
     "gp": 10,
@@ -1550,11 +1550,10 @@
     "reg_d": 1,
     "reg_l": 7,
     "gf_pg": 1.8,
-    "ga_pg": 3.5,
-    "avg_reg_total": 5.2
+    "ga_pg": 3.4,
+    "avg_reg_total": 5.1
    },
    "last10_log": [
-    "20261030 vs Barys 2-4 L",
     "20261101 vs Salavat Yulaev 3-2 W",
     "20261103 vs Severstal 3-1 W",
     "20261105 vs Dynamo Msk 2-3 L",
@@ -1563,11 +1562,12 @@
     "20261114 @ Lokomotiv 0-5 L",
     "20261118 vs Amur 2-3 OTL",
     "20261120 vs CSKA 0-5 L",
-    "20261122 vs Lada 2-3 L"
+    "20261122 vs Lada 2-3 L",
+    "20261128 @ HC Sochi 2-3 L"
    ],
-   "streak": "L7",
-   "last_game_date": "20261122",
-   "days_since_last": 7,
+   "streak": "L8",
+   "last_game_date": "20261128",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 17
   },
@@ -1844,6 +1844,97 @@
    "last_was_b2b": false,
    "rank_pts": 20
   },
+  "HC Sochi": {
+   "gp": 31,
+   "w": 9,
+   "reg_wins": 6,
+   "ot_wins": 3,
+   "otl": 2,
+   "l": 20,
+   "pts": 20,
+   "reg_w": 6,
+   "reg_d": 5,
+   "reg_l": 20,
+   "gf_pg": 1.81,
+   "ga_pg": 3.42,
+   "avg_reg_total": 5.06,
+   "sf_pg": 28.2,
+   "sa_pg": 32.6,
+   "shot_share": 0.463,
+   "sh_pct": 0.064,
+   "sv_pct": 0.912,
+   "pdo": 97.6,
+   "pp_pct": 0.225,
+   "pk_pct": 0.778,
+   "reg_draw_rate": 0.161,
+   "over_rate_reg": {
+    "4.5": 0.613,
+    "5.5": 0.419,
+    "6.5": 0.258
+   },
+   "home": {
+    "gp": 20,
+    "w": 6,
+    "reg_wins": 3,
+    "ot_wins": 3,
+    "otl": 2,
+    "l": 12,
+    "pts": 14,
+    "reg_w": 3,
+    "reg_d": 5,
+    "reg_l": 12,
+    "gf_pg": 1.95,
+    "ga_pg": 3.4,
+    "avg_reg_total": 5.1
+   },
+   "away": {
+    "gp": 11,
+    "w": 3,
+    "reg_wins": 3,
+    "ot_wins": 0,
+    "otl": 0,
+    "l": 8,
+    "pts": 6,
+    "reg_w": 3,
+    "reg_d": 0,
+    "reg_l": 8,
+    "gf_pg": 1.55,
+    "ga_pg": 3.45,
+    "avg_reg_total": 5.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 2,
+    "reg_wins": 1,
+    "ot_wins": 1,
+    "otl": 2,
+    "l": 6,
+    "pts": 6,
+    "reg_w": 1,
+    "reg_d": 3,
+    "reg_l": 6,
+    "gf_pg": 1.9,
+    "ga_pg": 3.3,
+    "avg_reg_total": 4.9
+   },
+   "last10_log": [
+    "20261103 vs Neftekhimik 1-2 L",
+    "20261105 vs Severstal 1-4 L",
+    "20261108 vs Dinamo Mn 3-2 OTW",
+    "20261111 vs Lada 3-4 OTL",
+    "20261114 vs Amur 0-2 L",
+    "20261116 @ Lokomotiv 0-3 L",
+    "20261118 @ Severstal 2-4 L",
+    "20261121 vs SKA 2-5 L",
+    "20261126 vs Neftekhimik 4-5 OTL",
+    "20261128 vs Dragons 3-2 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261128",
+   "days_since_last": 1,
+   "last_was_b2b": false,
+   "rank_pts": 21
+  },
   "Lada": {
    "gp": 31,
    "w": 7,
@@ -1932,97 +2023,6 @@
    "streak": "L2",
    "last_game_date": "20261127",
    "days_since_last": 2,
-   "last_was_b2b": false,
-   "rank_pts": 21
-  },
-  "HC Sochi": {
-   "gp": 30,
-   "w": 8,
-   "reg_wins": 5,
-   "ot_wins": 3,
-   "otl": 2,
-   "l": 20,
-   "pts": 18,
-   "reg_w": 5,
-   "reg_d": 5,
-   "reg_l": 20,
-   "gf_pg": 1.77,
-   "ga_pg": 3.47,
-   "avg_reg_total": 5.07,
-   "sf_pg": 28.2,
-   "sa_pg": 32.5,
-   "shot_share": 0.464,
-   "sh_pct": 0.063,
-   "sv_pct": 0.911,
-   "pdo": 97.4,
-   "pp_pct": 0.211,
-   "pk_pct": 0.789,
-   "reg_draw_rate": 0.167,
-   "over_rate_reg": {
-    "4.5": 0.6,
-    "5.5": 0.433,
-    "6.5": 0.267
-   },
-   "home": {
-    "gp": 19,
-    "w": 5,
-    "reg_wins": 2,
-    "ot_wins": 3,
-    "otl": 2,
-    "l": 12,
-    "pts": 12,
-    "reg_w": 2,
-    "reg_d": 5,
-    "reg_l": 12,
-    "gf_pg": 1.89,
-    "ga_pg": 3.47,
-    "avg_reg_total": 5.11
-   },
-   "away": {
-    "gp": 11,
-    "w": 3,
-    "reg_wins": 3,
-    "ot_wins": 0,
-    "otl": 0,
-    "l": 8,
-    "pts": 6,
-    "reg_w": 3,
-    "reg_d": 0,
-    "reg_l": 8,
-    "gf_pg": 1.55,
-    "ga_pg": 3.45,
-    "avg_reg_total": 5.0
-   },
-   "last10": {
-    "gp": 10,
-    "w": 2,
-    "reg_wins": 0,
-    "ot_wins": 2,
-    "otl": 2,
-    "l": 6,
-    "pts": 6,
-    "reg_w": 0,
-    "reg_d": 4,
-    "reg_l": 6,
-    "gf_pg": 1.8,
-    "ga_pg": 3.2,
-    "avg_reg_total": 4.6
-   },
-   "last10_log": [
-    "20261101 vs Avangard 2-1 OTW",
-    "20261103 vs Neftekhimik 1-2 L",
-    "20261105 vs Severstal 1-4 L",
-    "20261108 vs Dinamo Mn 3-2 OTW",
-    "20261111 vs Lada 3-4 OTL",
-    "20261114 vs Amur 0-2 L",
-    "20261116 @ Lokomotiv 0-3 L",
-    "20261118 @ Severstal 2-4 L",
-    "20261121 vs SKA 2-5 L",
-    "20261126 vs Neftekhimik 4-5 OTL"
-   ],
-   "streak": "L6",
-   "last_game_date": "20261126",
-   "days_since_last": 3,
    "last_was_b2b": false,
    "rank_pts": 22
   }
@@ -2749,15 +2749,15 @@
   "Dragons|17671": {
    "name": "Khomchenko Pavel",
    "team": "Dragons",
-   "starts": 10,
+   "starts": 11,
    "w": 6,
-   "gp_with_sv": 9,
-   "sv_pct": 0.929,
-   "gaa": 2.23,
+   "gp_with_sv": 10,
+   "sv_pct": 0.925,
+   "gaa": 2.51,
    "last5_starts": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.919,
-    "gaa": 2.46
+    "gp_with_sv": 5,
+    "sv_pct": 0.914,
+    "gaa": 3.03
    },
    "home": {
     "gp_with_sv": 7,
@@ -2765,17 +2765,17 @@
     "gaa": 2.02
    },
    "away": {
-    "gp_with_sv": 2,
-    "sv_pct": 0.922,
-    "gaa": 2.96
+    "gp_with_sv": 3,
+    "sv_pct": 0.914,
+    "gaa": 3.99
    },
-   "last_start_date": "20261122",
+   "last_start_date": "20261128",
    "log": [
-    "20261014 vs Traktor SV 미상 L",
     "20261016 vs Ak Bars 25/28 L",
     "20261025 @ Spartak 30/33 W",
     "20261103 vs Severstal 34/35 W",
-    "20261122 vs Lada 25/28 L"
+    "20261122 vs Lada 25/28 L",
+    "20261128 @ HC Sochi 25/28 L"
    ]
   },
   "Dragons|34581": {
@@ -2873,33 +2873,33 @@
   "HC Sochi|44735": {
    "name": "Andreyanov Pyotr",
    "team": "HC Sochi",
-   "starts": 16,
-   "w": 4,
-   "gp_with_sv": 12,
-   "sv_pct": 0.901,
-   "gaa": 3.2,
+   "starts": 17,
+   "w": 5,
+   "gp_with_sv": 13,
+   "sv_pct": 0.905,
+   "gaa": 3.11,
    "last5_starts": {
     "gp_with_sv": 4,
-    "sv_pct": 0.91,
-    "gaa": 3.07
+    "sv_pct": 0.917,
+    "gaa": 3.1
    },
    "home": {
-    "gp_with_sv": 6,
-    "sv_pct": 0.913,
-    "gaa": 2.82
+    "gp_with_sv": 7,
+    "sv_pct": 0.918,
+    "gaa": 2.71
    },
    "away": {
     "gp_with_sv": 6,
     "sv_pct": 0.888,
     "gaa": 3.59
    },
-   "last_start_date": "20261121",
+   "last_start_date": "20261128",
    "log": [
-    "20261022 vs Dinamo Mn 23/25 W",
     "20261025 @ Lada 30/33 W",
     "20261116 @ Lokomotiv 33/36 L",
     "20261118 @ Severstal 35/39 L",
-    "20261121 vs SKA SV 미상 L"
+    "20261121 vs SKA SV 미상 L",
+    "20261128 vs Dragons 34/36 W"
    ]
   },
   "HC Sochi|44291": {
@@ -3649,33 +3649,33 @@
   "Spartak|5179": {
    "name": "Zagidulin Artyom",
    "team": "Spartak",
-   "starts": 12,
+   "starts": 13,
    "w": 7,
-   "gp_with_sv": 11,
+   "gp_with_sv": 12,
    "sv_pct": 0.919,
-   "gaa": 1.97,
+   "gaa": 1.9,
    "last5_starts": {
     "gp_with_sv": 4,
-    "sv_pct": 0.892,
-    "gaa": 2.48
+    "sv_pct": 0.895,
+    "gaa": 2.5
    },
    "home": {
-    "gp_with_sv": 6,
-    "sv_pct": 0.902,
-    "gaa": 2.49
+    "gp_with_sv": 7,
+    "sv_pct": 0.904,
+    "gaa": 2.29
    },
    "away": {
     "gp_with_sv": 5,
     "sv_pct": 0.94,
     "gaa": 1.36
    },
-   "last_start_date": "20261119",
+   "last_start_date": "20261128",
    "log": [
-    "20261030 @ Severstal 11/12 W",
     "20261101 @ Torpedo SV 미상 L",
     "20261104 vs Lokomotiv 15/19 L",
     "20261106 vs Dinamo Mn 36/39 W",
-    "20261119 @ Ak Bars 21/23 W"
+    "20261119 @ Ak Bars 21/23 W",
+    "20261128 vs Torpedo 13/14 L"
    ]
   },
   "Spartak|44415": {
@@ -3709,15 +3709,15 @@
   "Torpedo|3281": {
    "name": "Kostin Denis",
    "team": "Torpedo",
-   "starts": 20,
-   "w": 12,
-   "gp_with_sv": 20,
-   "sv_pct": 0.917,
-   "gaa": 2.14,
+   "starts": 21,
+   "w": 13,
+   "gp_with_sv": 21,
+   "sv_pct": 0.92,
+   "gaa": 2.03,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.915,
-    "gaa": 2.22
+    "sv_pct": 0.919,
+    "gaa": 2.02
    },
    "home": {
     "gp_with_sv": 13,
@@ -3725,17 +3725,17 @@
     "gaa": 2.33
    },
    "away": {
-    "gp_with_sv": 7,
-    "sv_pct": 0.928,
-    "gaa": 1.8
+    "gp_with_sv": 8,
+    "sv_pct": 0.936,
+    "gaa": 1.58
    },
-   "last_start_date": "20261125",
+   "last_start_date": "20261128",
    "log": [
-    "20261113 vs Lada 27/28 W",
     "20261115 vs Dinamo Mn 27/27 W",
     "20261120 vs Lokomotiv 31/34 L",
     "20261122 vs Avtomobilist 16/20 L",
-    "20261125 vs Sibir 18/21 W"
+    "20261125 vs Sibir 18/21 W",
+    "20261128 @ Spartak 22/22 W"
    ]
   },
   "Torpedo|28785": {
@@ -4042,13 +4042,13 @@
     "pts": 7
    },
    {
-    "name": "Kraskovsky Pavel",
-    "g": 5,
+    "name": "Polyakov Matvei",
+    "g": 6,
     "a": 0,
-    "pts": 5
+    "pts": 6
    },
    {
-    "name": "Polyakov Matvei",
+    "name": "Kraskovsky Pavel",
     "g": 5,
     "a": 0,
     "pts": 5
@@ -4361,9 +4361,9 @@
   "Dragons": [
    {
     "name": "Jaskin Dmitrij",
-    "g": 12,
+    "g": 14,
     "a": 0,
-    "pts": 12
+    "pts": 14
    },
    {
     "name": "Murray Brett",
@@ -4589,15 +4589,15 @@
   "HC Sochi": [
    {
     "name": "Vengryzhanovsky Denis",
-    "g": 13,
+    "g": 14,
     "a": 0,
-    "pts": 13
+    "pts": 14
    },
    {
     "name": "Gizdatullin Artur",
-    "g": 7,
+    "g": 8,
     "a": 0,
-    "pts": 7
+    "pts": 8
    },
    {
     "name": "Guskov Matvei",
@@ -4618,7 +4618,7 @@
     "pts": 4
    },
    {
-    "name": "Khafizov Timur",
+    "name": "Lee Cameron",
     "g": 3,
     "a": 0,
     "pts": 3
@@ -6632,11 +6632,11 @@
    "20251128 HC Sochi 1-6 Traktor"
   ],
   "Spartak | Torpedo": [
-   "20251120 Spartak 3-4 Torpedo",
    "20260104 Spartak 7-6 Torpedo",
    "20260117 Torpedo 1-0 Spartak",
    "20260905 Torpedo 1-0 Spartak",
-   "20261101 Spartak 1-3 Torpedo"
+   "20261101 Spartak 1-3 Torpedo",
+   "20261128 Torpedo 1-0 Spartak"
   ],
   "Amur | Dragons": [
    "20250915 Dragons 4-5 Amur",
@@ -7463,11 +7463,11 @@
    "20261115 Dynamo Msk 3-1 Sibir"
   ],
   "Dragons | HC Sochi": [
-   "20260126 Dragons 6-2 HC Sochi",
    "20260129 HC Sochi 2-1 Dragons",
    "20260130 HC Sochi 2-5 Dragons",
    "20260928 HC Sochi 1-4 Dragons",
-   "20261019 Dragons 5-2 HC Sochi"
+   "20261019 Dragons 5-2 HC Sochi",
+   "20261128 Dragons 2-3 HC Sochi"
   ],
   "Avangard | Torpedo": [
    "20251116 Avangard 6-2 Torpedo",
