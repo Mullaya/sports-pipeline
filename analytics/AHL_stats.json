@@ -1,71 +1,71 @@
 {
  "meta": {
-  "generated_kst": "2026-11-28 14:08",
+  "generated_kst": "2026-11-29 13:08",
   "league": "AHL",
   "season_start": "20260801",
-  "games": 266,
-  "last_game_date": "20261125",
+  "games": 277,
+  "last_game_date": "20261127",
   "points_rule": {
    "reg_win": 2,
    "ot_win": 2,
    "ot_loss": 1
   },
   "league_avg": {
-   "avg_reg_total": 5.67,
+   "avg_reg_total": 5.65,
    "reg_draw_rate": 0.195,
-   "home_win_rate": 0.485,
-   "home_reg_win_rate": 0.398,
+   "home_win_rate": 0.48,
+   "home_reg_win_rate": 0.39,
    "over_rate_reg": {
-    "4.5": 0.68,
-    "5.5": 0.519,
-    "6.5": 0.353
+    "4.5": 0.671,
+    "5.5": 0.516,
+    "6.5": 0.354
    }
   },
   "notes": "reg_* = 정규시간(60분) 기준 (하키 언오버 사이트 정산 기준) / w = 정규승+연장승 / shot_share = 유효슈팅 점유율 / rank_pts = 전체 승점 순위"
  },
  "teams": {
   "Grand Rapids Griffins": {
-   "gp": 19,
+   "gp": 20,
    "w": 15,
    "reg_wins": 12,
    "ot_wins": 3,
    "otl": 2,
-   "l": 2,
+   "l": 3,
    "pts": 32,
    "reg_w": 12,
    "reg_d": 5,
-   "reg_l": 2,
-   "gf_pg": 3.74,
-   "ga_pg": 2.32,
-   "avg_reg_total": 5.79,
-   "sf_pg": 31.2,
-   "sa_pg": 29.6,
-   "shot_share": 0.513,
+   "reg_l": 3,
+   "gf_pg": 3.75,
+   "ga_pg": 2.5,
+   "avg_reg_total": 6.0,
+   "sf_pg": 31.4,
+   "sa_pg": 29.5,
+   "shot_share": 0.516,
    "sh_pct": 0.119,
-   "sv_pct": 0.931,
-   "pdo": 105.0,
-   "pp_pct": 0.205,
-   "pk_pct": 0.936,
-   "reg_draw_rate": 0.263,
+   "sv_pct": 0.925,
+   "pdo": 104.4,
+   "pp_pct": 0.2,
+   "pk_pct": 0.929,
+   "reg_draw_rate": 0.25,
    "over_rate_reg": {
-    "4.5": 0.684,
-    "5.5": 0.632,
-    "6.5": 0.316
+    "4.5": 0.7,
+    "5.5": 0.65,
+    "6.5": 0.35
    },
    "home": {
-    "gp": 9,
+    "gp": 10,
     "w": 8,
     "reg_wins": 8,
     "ot_wins": 0,
     "otl": 1,
-    "l": 0,
+    "l": 1,
     "pts": 17,
     "reg_w": 8,
     "reg_d": 1,
-    "reg_l": 0,
-    "gf_pg": 4.33,
-    "ga_pg": 2.11,
-    "avg_reg_total": 6.33
+    "reg_l": 1,
+    "gf_pg": 4.3,
+    "ga_pg": 2.5,
+    "avg_reg_total": 6.7
    },
    "away": {
     "gp": 10,
@@ -84,21 +84,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 8,
-    "reg_wins": 5,
+    "w": 7,
+    "reg_wins": 4,
     "ot_wins": 3,
     "otl": 1,
-    "l": 1,
-    "pts": 17,
-    "reg_w": 5,
+    "l": 2,
+    "pts": 15,
+    "reg_w": 4,
     "reg_d": 4,
-    "reg_l": 1,
+    "reg_l": 2,
     "gf_pg": 3.8,
-    "ga_pg": 2.6,
-    "avg_reg_total": 6.0
+    "ga_pg": 3.0,
+    "avg_reg_total": 6.4
    },
    "last10_log": [
-    "20261106 vs Milwaukee Admirals 4-2 W",
     "20261107 @ Rockford IceHogs 4-6 L",
     "20261111 vs Rockford IceHogs 6-3 W",
     "20261113 @ Iowa Wild 3-0 W",
@@ -107,41 +106,42 @@
     "20261120 @ Colorado Eagles 4-3 OTW",
     "20261121 @ Colorado Eagles 5-4 OTW",
     "20261124 @ Manitoba Moose 3-2 OTW",
-    "20261125 @ Manitoba Moose 2-3 OTL"
+    "20261125 @ Manitoba Moose 2-3 OTL",
+    "20261127 vs Iowa Wild 4-6 L"
    ],
-   "streak": "L1",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
-   "last_was_b2b": true,
+   "streak": "L2",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
    "rank_pts": 1
   },
   "Laval Rocket": {
-   "gp": 18,
-   "w": 12,
-   "reg_wins": 11,
+   "gp": 19,
+   "w": 13,
+   "reg_wins": 12,
    "ot_wins": 1,
    "otl": 2,
    "l": 4,
-   "pts": 26,
-   "reg_w": 11,
+   "pts": 28,
+   "reg_w": 12,
    "reg_d": 3,
    "reg_l": 4,
-   "gf_pg": 3.89,
-   "ga_pg": 2.44,
-   "avg_reg_total": 6.17,
-   "sf_pg": 28.5,
-   "sa_pg": 23.8,
-   "shot_share": 0.545,
-   "sh_pct": 0.134,
-   "sv_pct": 0.911,
-   "pdo": 104.5,
-   "pp_pct": 0.222,
-   "pk_pct": 0.908,
-   "reg_draw_rate": 0.167,
+   "gf_pg": 3.79,
+   "ga_pg": 2.37,
+   "avg_reg_total": 6.0,
+   "sf_pg": 28.4,
+   "sa_pg": 23.9,
+   "shot_share": 0.542,
+   "sh_pct": 0.131,
+   "sv_pct": 0.915,
+   "pdo": 104.6,
+   "pp_pct": 0.219,
+   "pk_pct": 0.903,
+   "reg_draw_rate": 0.158,
    "over_rate_reg": {
-    "4.5": 0.722,
-    "5.5": 0.667,
-    "6.5": 0.389
+    "4.5": 0.684,
+    "5.5": 0.632,
+    "6.5": 0.368
    },
    "home": {
     "gp": 8,
@@ -159,19 +159,19 @@
     "avg_reg_total": 5.88
    },
    "away": {
-    "gp": 10,
-    "w": 8,
-    "reg_wins": 7,
+    "gp": 11,
+    "w": 9,
+    "reg_wins": 8,
     "ot_wins": 1,
     "otl": 1,
     "l": 1,
-    "pts": 17,
-    "reg_w": 7,
+    "pts": 19,
+    "reg_w": 8,
     "reg_d": 2,
     "reg_l": 1,
-    "gf_pg": 4.3,
-    "ga_pg": 2.3,
-    "avg_reg_total": 6.4
+    "gf_pg": 4.09,
+    "ga_pg": 2.18,
+    "avg_reg_total": 6.09
    },
    "last10": {
     "gp": 10,
@@ -189,7 +189,6 @@
     "avg_reg_total": 6.4
    },
    "last10_log": [
-    "20261031 @ Calgary Wranglers 2-1 W",
     "20261104 vs Lehigh Valley Phantoms 4-5 OTL",
     "20261106 vs Cleveland Monsters 6-2 W",
     "20261107 vs Cleveland Monsters 4-2 W",
@@ -198,13 +197,287 @@
     "20261114 @ Rochester Americans 4-5 OTL",
     "20261118 @ Belleville Senators 8-4 W",
     "20261121 vs Calgary Wranglers 2-4 L",
-    "20261122 vs Calgary Wranglers 1-3 L"
+    "20261122 vs Calgary Wranglers 1-3 L",
+    "20261127 @ Utica Comets 2-1 W"
    ],
-   "streak": "L2",
-   "last_game_date": "20261122",
-   "days_since_last": 6,
-   "last_was_b2b": true,
+   "streak": "W1",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
    "rank_pts": 2
+  },
+  "Providence Bruins": {
+   "gp": 19,
+   "w": 13,
+   "reg_wins": 11,
+   "ot_wins": 2,
+   "otl": 0,
+   "l": 6,
+   "pts": 26,
+   "reg_w": 11,
+   "reg_d": 2,
+   "reg_l": 6,
+   "gf_pg": 3.84,
+   "ga_pg": 2.79,
+   "avg_reg_total": 6.53,
+   "sf_pg": 30.9,
+   "sa_pg": 28.6,
+   "shot_share": 0.519,
+   "sh_pct": 0.124,
+   "sv_pct": 0.908,
+   "pdo": 103.2,
+   "pp_pct": 0.156,
+   "pk_pct": 0.847,
+   "reg_draw_rate": 0.105,
+   "over_rate_reg": {
+    "4.5": 0.789,
+    "5.5": 0.737,
+    "6.5": 0.632
+   },
+   "home": {
+    "gp": 8,
+    "w": 6,
+    "reg_wins": 5,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 2,
+    "pts": 12,
+    "reg_w": 5,
+    "reg_d": 1,
+    "reg_l": 2,
+    "gf_pg": 3.25,
+    "ga_pg": 2.25,
+    "avg_reg_total": 5.38
+   },
+   "away": {
+    "gp": 11,
+    "w": 7,
+    "reg_wins": 6,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 4,
+    "pts": 14,
+    "reg_w": 6,
+    "reg_d": 1,
+    "reg_l": 4,
+    "gf_pg": 4.27,
+    "ga_pg": 3.18,
+    "avg_reg_total": 7.36
+   },
+   "last10": {
+    "gp": 10,
+    "w": 8,
+    "reg_wins": 7,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 2,
+    "pts": 16,
+    "reg_w": 7,
+    "reg_d": 1,
+    "reg_l": 2,
+    "gf_pg": 3.6,
+    "ga_pg": 2.7,
+    "avg_reg_total": 6.2
+   },
+   "last10_log": [
+    "20261106 @ Hamilton Hammers 5-4 W",
+    "20261107 @ Belleville Senators 2-5 L",
+    "20261110 @ Charlotte Checkers 2-4 L",
+    "20261111 @ Charlotte Checkers 4-2 W",
+    "20261113 vs Springfield Thunderbirds 3-2 OTW",
+    "20261115 vs Toronto Marlies 4-3 W",
+    "20261121 vs Charlotte Checkers 2-0 W",
+    "20261122 vs Milwaukee Admirals 4-1 W",
+    "20261125 @ Lehigh Valley Phantoms 5-3 W",
+    "20261127 @ Wilkes-Barre/Scranton 5-3 W"
+   ],
+   "streak": "W7",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 3
+  },
+  "Henderson Silver Knights": {
+   "gp": 17,
+   "w": 12,
+   "reg_wins": 8,
+   "ot_wins": 4,
+   "otl": 1,
+   "l": 4,
+   "pts": 25,
+   "reg_w": 8,
+   "reg_d": 5,
+   "reg_l": 4,
+   "gf_pg": 2.65,
+   "ga_pg": 1.76,
+   "avg_reg_total": 4.12,
+   "sf_pg": 26.1,
+   "sa_pg": 26.0,
+   "shot_share": 0.501,
+   "sh_pct": 0.102,
+   "sv_pct": 0.938,
+   "pdo": 104.0,
+   "pp_pct": 0.113,
+   "pk_pct": 0.915,
+   "reg_draw_rate": 0.294,
+   "over_rate_reg": {
+    "4.5": 0.529,
+    "5.5": 0.235,
+    "6.5": 0.118
+   },
+   "home": {
+    "gp": 11,
+    "w": 9,
+    "reg_wins": 6,
+    "ot_wins": 3,
+    "otl": 0,
+    "l": 2,
+    "pts": 18,
+    "reg_w": 6,
+    "reg_d": 3,
+    "reg_l": 2,
+    "gf_pg": 2.73,
+    "ga_pg": 1.45,
+    "avg_reg_total": 3.91
+   },
+   "away": {
+    "gp": 6,
+    "w": 3,
+    "reg_wins": 2,
+    "ot_wins": 1,
+    "otl": 1,
+    "l": 2,
+    "pts": 7,
+    "reg_w": 2,
+    "reg_d": 2,
+    "reg_l": 2,
+    "gf_pg": 2.5,
+    "ga_pg": 2.33,
+    "avg_reg_total": 4.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 8,
+    "reg_wins": 5,
+    "ot_wins": 3,
+    "otl": 1,
+    "l": 1,
+    "pts": 17,
+    "reg_w": 5,
+    "reg_d": 4,
+    "reg_l": 1,
+    "gf_pg": 2.8,
+    "ga_pg": 1.5,
+    "avg_reg_total": 3.9
+   },
+   "last10_log": [
+    "20261031 @ San Diego Gulls 3-2 OTW",
+    "20261106 vs San Diego Gulls 1-0 W",
+    "20261107 vs San Diego Gulls 2-1 OTW",
+    "20261112 vs Calgary Wranglers 2-3 L",
+    "20261114 vs Calgary Wranglers 3-2 W",
+    "20261118 vs San Jose Barracuda 5-2 W",
+    "20261121 @ Bakersfield Condors 5-1 W",
+    "20261122 @ Ontario Reign 1-2 OTL",
+    "20261125 vs Abbotsford Canucks 4-1 W",
+    "20261127 vs Abbotsford Canucks 2-1 OTW"
+   ],
+   "streak": "W2",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 4
+  },
+  "Coachella Valley Firebirds": {
+   "gp": 20,
+   "w": 11,
+   "reg_wins": 8,
+   "ot_wins": 3,
+   "otl": 3,
+   "l": 6,
+   "pts": 25,
+   "reg_w": 8,
+   "reg_d": 6,
+   "reg_l": 6,
+   "gf_pg": 3.05,
+   "ga_pg": 3.1,
+   "avg_reg_total": 5.85,
+   "sf_pg": 26.9,
+   "sa_pg": 31.9,
+   "shot_share": 0.458,
+   "sh_pct": 0.113,
+   "sv_pct": 0.908,
+   "pdo": 102.1,
+   "pp_pct": 0.091,
+   "pk_pct": 0.831,
+   "reg_draw_rate": 0.3,
+   "over_rate_reg": {
+    "4.5": 0.55,
+    "5.5": 0.45,
+    "6.5": 0.35
+   },
+   "home": {
+    "gp": 9,
+    "w": 6,
+    "reg_wins": 4,
+    "ot_wins": 2,
+    "otl": 1,
+    "l": 2,
+    "pts": 13,
+    "reg_w": 4,
+    "reg_d": 3,
+    "reg_l": 2,
+    "gf_pg": 2.78,
+    "ga_pg": 2.44,
+    "avg_reg_total": 4.89
+   },
+   "away": {
+    "gp": 11,
+    "w": 5,
+    "reg_wins": 4,
+    "ot_wins": 1,
+    "otl": 2,
+    "l": 4,
+    "pts": 12,
+    "reg_w": 4,
+    "reg_d": 3,
+    "reg_l": 4,
+    "gf_pg": 3.27,
+    "ga_pg": 3.64,
+    "avg_reg_total": 6.64
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "reg_wins": 4,
+    "ot_wins": 3,
+    "otl": 1,
+    "l": 2,
+    "pts": 15,
+    "reg_w": 4,
+    "reg_d": 4,
+    "reg_l": 2,
+    "gf_pg": 3.3,
+    "ga_pg": 2.6,
+    "avg_reg_total": 5.5
+   },
+   "last10_log": [
+    "20261106 @ Tucson Roadrunners 1-3 L",
+    "20261107 @ Tucson Roadrunners 2-3 OTL",
+    "20261112 vs San Jose Barracuda 2-1 W",
+    "20261115 vs Abbotsford Canucks 2-1 OTW",
+    "20261117 @ Calgary Wranglers 3-2 OTW",
+    "20261118 @ Calgary Wranglers 3-4 L",
+    "20261121 @ Ontario Reign 6-4 W",
+    "20261122 @ Bakersfield Condors 4-1 W",
+    "20261125 @ San Jose Barracuda 7-5 W",
+    "20261127 vs Bakersfield Condors 3-2 OTW"
+   ],
+   "streak": "W4",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 5
   },
   "Tucson Roadrunners": {
    "gp": 13,
@@ -293,67 +566,249 @@
    ],
    "streak": "W8",
    "last_game_date": "20261121",
-   "days_since_last": 7,
+   "days_since_last": 8,
    "last_was_b2b": true,
-   "rank_pts": 3
+   "rank_pts": 6
   },
-  "Providence Bruins": {
-   "gp": 18,
-   "w": 12,
-   "reg_wins": 10,
+  "Milwaukee Admirals": {
+   "gp": 19,
+   "w": 11,
+   "reg_wins": 9,
    "ot_wins": 2,
-   "otl": 0,
-   "l": 6,
-   "pts": 24,
-   "reg_w": 10,
-   "reg_d": 2,
-   "reg_l": 6,
-   "gf_pg": 3.78,
-   "ga_pg": 2.78,
-   "avg_reg_total": 6.44,
-   "sf_pg": 31.7,
-   "sa_pg": 28.5,
-   "shot_share": 0.526,
-   "sh_pct": 0.119,
-   "sv_pct": 0.908,
-   "pdo": 102.7,
-   "pp_pct": 0.14,
-   "pk_pct": 0.845,
-   "reg_draw_rate": 0.111,
+   "otl": 1,
+   "l": 7,
+   "pts": 23,
+   "reg_w": 9,
+   "reg_d": 3,
+   "reg_l": 7,
+   "gf_pg": 2.47,
+   "ga_pg": 2.37,
+   "avg_reg_total": 4.68,
+   "sf_pg": 26.9,
+   "sa_pg": 26.9,
+   "shot_share": 0.499,
+   "sh_pct": 0.091,
+   "sv_pct": 0.914,
+   "pdo": 100.5,
+   "pp_pct": 0.109,
+   "pk_pct": 0.9,
+   "reg_draw_rate": 0.158,
    "over_rate_reg": {
-    "4.5": 0.778,
-    "5.5": 0.722,
-    "6.5": 0.611
+    "4.5": 0.632,
+    "5.5": 0.263,
+    "6.5": 0.158
    },
    "home": {
     "gp": 8,
     "w": 6,
-    "reg_wins": 5,
-    "ot_wins": 1,
+    "reg_wins": 4,
+    "ot_wins": 2,
     "otl": 0,
     "l": 2,
     "pts": 12,
-    "reg_w": 5,
-    "reg_d": 1,
+    "reg_w": 4,
+    "reg_d": 2,
     "reg_l": 2,
-    "gf_pg": 3.25,
-    "ga_pg": 2.25,
-    "avg_reg_total": 5.38
+    "gf_pg": 2.5,
+    "ga_pg": 1.62,
+    "avg_reg_total": 3.88
    },
    "away": {
+    "gp": 11,
+    "w": 5,
+    "reg_wins": 5,
+    "ot_wins": 0,
+    "otl": 1,
+    "l": 5,
+    "pts": 11,
+    "reg_w": 5,
+    "reg_d": 1,
+    "reg_l": 5,
+    "gf_pg": 2.45,
+    "ga_pg": 2.91,
+    "avg_reg_total": 5.27
+   },
+   "last10": {
     "gp": 10,
+    "w": 5,
+    "reg_wins": 5,
+    "ot_wins": 0,
+    "otl": 1,
+    "l": 4,
+    "pts": 11,
+    "reg_w": 5,
+    "reg_d": 1,
+    "reg_l": 4,
+    "gf_pg": 2.4,
+    "ga_pg": 2.6,
+    "avg_reg_total": 4.9
+   },
+   "last10_log": [
+    "20261106 @ Grand Rapids Griffins 2-4 L",
+    "20261107 vs Iowa Wild 1-3 L",
+    "20261110 vs Iowa Wild 4-1 W",
+    "20261113 @ Rockford IceHogs 2-3 OTL",
+    "20261114 vs Chicago Wolves 3-2 W",
+    "20261118 @ Wilkes-Barre/Scranton 2-1 W",
+    "20261121 @ Hartford Wolf Pack 2-5 L",
+    "20261122 @ Providence Bruins 1-4 L",
+    "20261125 @ Rockford IceHogs 3-0 W",
+    "20261127 @ Chicago Wolves 4-3 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 7
+  },
+  "Charlotte Checkers": {
+   "gp": 20,
+   "w": 11,
+   "reg_wins": 9,
+   "ot_wins": 2,
+   "otl": 1,
+   "l": 8,
+   "pts": 23,
+   "reg_w": 9,
+   "reg_d": 3,
+   "reg_l": 8,
+   "gf_pg": 2.75,
+   "ga_pg": 2.8,
+   "avg_reg_total": 5.4,
+   "sf_pg": 28.8,
+   "sa_pg": 25.3,
+   "shot_share": 0.532,
+   "sh_pct": 0.096,
+   "sv_pct": 0.9,
+   "pdo": 99.6,
+   "pp_pct": 0.163,
+   "pk_pct": 0.869,
+   "reg_draw_rate": 0.15,
+   "over_rate_reg": {
+    "4.5": 0.65,
+    "5.5": 0.55,
+    "6.5": 0.3
+   },
+   "home": {
+    "gp": 9,
+    "w": 5,
+    "reg_wins": 5,
+    "ot_wins": 0,
+    "otl": 1,
+    "l": 3,
+    "pts": 11,
+    "reg_w": 5,
+    "reg_d": 1,
+    "reg_l": 3,
+    "gf_pg": 2.44,
+    "ga_pg": 2.44,
+    "avg_reg_total": 4.78
+   },
+   "away": {
+    "gp": 11,
+    "w": 6,
+    "reg_wins": 4,
+    "ot_wins": 2,
+    "otl": 0,
+    "l": 5,
+    "pts": 12,
+    "reg_w": 4,
+    "reg_d": 2,
+    "reg_l": 5,
+    "gf_pg": 3.0,
+    "ga_pg": 3.09,
+    "avg_reg_total": 5.91
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "reg_wins": 4,
+    "ot_wins": 0,
+    "otl": 1,
+    "l": 5,
+    "pts": 9,
+    "reg_w": 4,
+    "reg_d": 1,
+    "reg_l": 5,
+    "gf_pg": 2.4,
+    "ga_pg": 2.9,
+    "avg_reg_total": 5.2
+   },
+   "last10_log": [
+    "20261106 vs Wilkes-Barre/Scranton 3-4 OTL",
+    "20261107 vs Wilkes-Barre/Scranton 1-4 L",
+    "20261110 vs Providence Bruins 4-2 W",
+    "20261111 vs Providence Bruins 2-4 L",
+    "20261114 @ Lehigh Valley Phantoms 3-1 W",
+    "20261115 @ Hershey Bears 3-4 L",
+    "20261117 @ Hartford Wolf Pack 1-5 L",
+    "20261120 @ Springfield Thunderbirds 5-2 W",
+    "20261121 @ Providence Bruins 0-2 L",
+    "20261127 vs Hershey Bears 2-1 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 8
+  },
+  "Rochester Americans": {
+   "gp": 17,
+   "w": 11,
+   "reg_wins": 9,
+   "ot_wins": 2,
+   "otl": 0,
+   "l": 6,
+   "pts": 22,
+   "reg_w": 9,
+   "reg_d": 2,
+   "reg_l": 6,
+   "gf_pg": 3.59,
+   "ga_pg": 2.47,
+   "avg_reg_total": 5.94,
+   "sf_pg": 25.4,
+   "sa_pg": 25.9,
+   "shot_share": 0.495,
+   "sh_pct": 0.143,
+   "sv_pct": 0.91,
+   "pdo": 105.3,
+   "pp_pct": 0.192,
+   "pk_pct": 0.829,
+   "reg_draw_rate": 0.118,
+   "over_rate_reg": {
+    "4.5": 0.706,
+    "5.5": 0.471,
+    "6.5": 0.353
+   },
+   "home": {
+    "gp": 9,
     "w": 6,
     "reg_wins": 5,
     "ot_wins": 1,
     "otl": 0,
-    "l": 4,
+    "l": 3,
     "pts": 12,
     "reg_w": 5,
     "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 4.2,
-    "ga_pg": 3.2,
-    "avg_reg_total": 7.3
+    "reg_l": 3,
+    "gf_pg": 3.89,
+    "ga_pg": 2.56,
+    "avg_reg_total": 6.33
+   },
+   "away": {
+    "gp": 8,
+    "w": 5,
+    "reg_wins": 4,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 3,
+    "pts": 10,
+    "reg_w": 4,
+    "reg_d": 1,
+    "reg_l": 3,
+    "gf_pg": 3.25,
+    "ga_pg": 2.38,
+    "avg_reg_total": 5.5
    },
    "last10": {
     "gp": 10,
@@ -371,204 +826,22 @@
     "avg_reg_total": 6.2
    },
    "last10_log": [
-    "20261101 @ Lehigh Valley Phantoms 8-0 W",
-    "20261106 @ Hamilton Hammers 5-4 W",
-    "20261107 @ Belleville Senators 2-5 L",
-    "20261110 @ Charlotte Checkers 2-4 L",
-    "20261111 @ Charlotte Checkers 4-2 W",
-    "20261113 vs Springfield Thunderbirds 3-2 OTW",
-    "20261115 vs Toronto Marlies 4-3 W",
-    "20261121 vs Charlotte Checkers 2-0 W",
-    "20261122 vs Milwaukee Admirals 4-1 W",
-    "20261125 @ Lehigh Valley Phantoms 5-3 W"
+    "20261030 vs Lehigh Valley Phantoms 6-3 W",
+    "20261104 vs Cleveland Monsters 4-1 W",
+    "20261106 vs Hartford Wolf Pack 4-2 W",
+    "20261107 @ Utica Comets 1-4 L",
+    "20261113 vs Laval Rocket 1-3 L",
+    "20261114 vs Laval Rocket 5-4 OTW",
+    "20261118 @ Syracuse Crunch 2-1 W",
+    "20261120 @ Hershey Bears 5-4 W",
+    "20261121 @ Wilkes-Barre/Scranton 8-1 W",
+    "20261127 vs Syracuse Crunch 3-1 W"
    ],
-   "streak": "W6",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
+   "streak": "W5",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
    "last_was_b2b": false,
-   "rank_pts": 4
-  },
-  "Henderson Silver Knights": {
-   "gp": 16,
-   "w": 11,
-   "reg_wins": 8,
-   "ot_wins": 3,
-   "otl": 1,
-   "l": 4,
-   "pts": 23,
-   "reg_w": 8,
-   "reg_d": 4,
-   "reg_l": 4,
-   "gf_pg": 2.69,
-   "ga_pg": 1.81,
-   "avg_reg_total": 4.25,
-   "sf_pg": 26.0,
-   "sa_pg": 25.8,
-   "shot_share": 0.502,
-   "sh_pct": 0.103,
-   "sv_pct": 0.936,
-   "pdo": 103.9,
-   "pp_pct": 0.122,
-   "pk_pct": 0.921,
-   "reg_draw_rate": 0.25,
-   "over_rate_reg": {
-    "4.5": 0.562,
-    "5.5": 0.25,
-    "6.5": 0.125
-   },
-   "home": {
-    "gp": 10,
-    "w": 8,
-    "reg_wins": 6,
-    "ot_wins": 2,
-    "otl": 0,
-    "l": 2,
-    "pts": 16,
-    "reg_w": 6,
-    "reg_d": 2,
-    "reg_l": 2,
-    "gf_pg": 2.8,
-    "ga_pg": 1.5,
-    "avg_reg_total": 4.1
-   },
-   "away": {
-    "gp": 6,
-    "w": 3,
-    "reg_wins": 2,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 2,
-    "pts": 7,
-    "reg_w": 2,
-    "reg_d": 2,
-    "reg_l": 2,
-    "gf_pg": 2.5,
-    "ga_pg": 2.33,
-    "avg_reg_total": 4.5
-   },
-   "last10": {
-    "gp": 10,
-    "w": 7,
-    "reg_wins": 5,
-    "ot_wins": 2,
-    "otl": 1,
-    "l": 2,
-    "pts": 15,
-    "reg_w": 5,
-    "reg_d": 3,
-    "reg_l": 2,
-    "gf_pg": 2.7,
-    "ga_pg": 1.9,
-    "avg_reg_total": 4.3
-   },
-   "last10_log": [
-    "20261030 @ Coachella Valley Firebirds 1-5 L",
-    "20261031 @ San Diego Gulls 3-2 OTW",
-    "20261106 vs San Diego Gulls 1-0 W",
-    "20261107 vs San Diego Gulls 2-1 OTW",
-    "20261112 vs Calgary Wranglers 2-3 L",
-    "20261114 vs Calgary Wranglers 3-2 W",
-    "20261118 vs San Jose Barracuda 5-2 W",
-    "20261121 @ Bakersfield Condors 5-1 W",
-    "20261122 @ Ontario Reign 1-2 OTL",
-    "20261125 vs Abbotsford Canucks 4-1 W"
-   ],
-   "streak": "W1",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
-   "last_was_b2b": false,
-   "rank_pts": 5
-  },
-  "Coachella Valley Firebirds": {
-   "gp": 19,
-   "w": 10,
-   "reg_wins": 8,
-   "ot_wins": 2,
-   "otl": 3,
-   "l": 6,
-   "pts": 23,
-   "reg_w": 8,
-   "reg_d": 5,
-   "reg_l": 6,
-   "gf_pg": 3.05,
-   "ga_pg": 3.16,
-   "avg_reg_total": 5.95,
-   "sf_pg": 26.9,
-   "sa_pg": 31.9,
-   "shot_share": 0.458,
-   "sh_pct": 0.113,
-   "sv_pct": 0.906,
-   "pdo": 101.9,
-   "pp_pct": 0.092,
-   "pk_pct": 0.824,
-   "reg_draw_rate": 0.263,
-   "over_rate_reg": {
-    "4.5": 0.579,
-    "5.5": 0.474,
-    "6.5": 0.368
-   },
-   "home": {
-    "gp": 8,
-    "w": 5,
-    "reg_wins": 4,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 2,
-    "pts": 11,
-    "reg_w": 4,
-    "reg_d": 2,
-    "reg_l": 2,
-    "gf_pg": 2.75,
-    "ga_pg": 2.5,
-    "avg_reg_total": 5.0
-   },
-   "away": {
-    "gp": 11,
-    "w": 5,
-    "reg_wins": 4,
-    "ot_wins": 1,
-    "otl": 2,
-    "l": 4,
-    "pts": 12,
-    "reg_w": 4,
-    "reg_d": 3,
-    "reg_l": 4,
-    "gf_pg": 3.27,
-    "ga_pg": 3.64,
-    "avg_reg_total": 6.64
-   },
-   "last10": {
-    "gp": 10,
-    "w": 7,
-    "reg_wins": 5,
-    "ot_wins": 2,
-    "otl": 1,
-    "l": 2,
-    "pts": 15,
-    "reg_w": 5,
-    "reg_d": 3,
-    "reg_l": 2,
-    "gf_pg": 3.2,
-    "ga_pg": 2.5,
-    "avg_reg_total": 5.4
-   },
-   "last10_log": [
-    "20261104 vs Colorado Eagles 2-1 W",
-    "20261106 @ Tucson Roadrunners 1-3 L",
-    "20261107 @ Tucson Roadrunners 2-3 OTL",
-    "20261112 vs San Jose Barracuda 2-1 W",
-    "20261115 vs Abbotsford Canucks 2-1 OTW",
-    "20261117 @ Calgary Wranglers 3-2 OTW",
-    "20261118 @ Calgary Wranglers 3-4 L",
-    "20261121 @ Ontario Reign 6-4 W",
-    "20261122 @ Bakersfield Condors 4-1 W",
-    "20261125 @ San Jose Barracuda 7-5 W"
-   ],
-   "streak": "W3",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
-   "last_was_b2b": false,
-   "rank_pts": 6
+   "rank_pts": 9
   },
   "Toronto Marlies": {
    "gp": 17,
@@ -657,9 +930,191 @@
    ],
    "streak": "W2",
    "last_game_date": "20261125",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": false,
-   "rank_pts": 7
+   "rank_pts": 10
+  },
+  "Abbotsford Canucks": {
+   "gp": 19,
+   "w": 9,
+   "reg_wins": 8,
+   "ot_wins": 1,
+   "otl": 4,
+   "l": 6,
+   "pts": 22,
+   "reg_w": 8,
+   "reg_d": 5,
+   "reg_l": 6,
+   "gf_pg": 2.89,
+   "ga_pg": 3.05,
+   "avg_reg_total": 5.68,
+   "sf_pg": 29.0,
+   "sa_pg": 26.6,
+   "shot_share": 0.521,
+   "sh_pct": 0.1,
+   "sv_pct": 0.906,
+   "pdo": 100.6,
+   "pp_pct": 0.141,
+   "pk_pct": 0.866,
+   "reg_draw_rate": 0.263,
+   "over_rate_reg": {
+    "4.5": 0.737,
+    "5.5": 0.632,
+    "6.5": 0.368
+   },
+   "home": {
+    "gp": 10,
+    "w": 6,
+    "reg_wins": 5,
+    "ot_wins": 1,
+    "otl": 1,
+    "l": 3,
+    "pts": 13,
+    "reg_w": 5,
+    "reg_d": 2,
+    "reg_l": 3,
+    "gf_pg": 3.2,
+    "ga_pg": 3.1,
+    "avg_reg_total": 6.1
+   },
+   "away": {
+    "gp": 9,
+    "w": 3,
+    "reg_wins": 3,
+    "ot_wins": 0,
+    "otl": 3,
+    "l": 3,
+    "pts": 9,
+    "reg_w": 3,
+    "reg_d": 3,
+    "reg_l": 3,
+    "gf_pg": 2.56,
+    "ga_pg": 3.0,
+    "avg_reg_total": 5.22
+   },
+   "last10": {
+    "gp": 10,
+    "w": 1,
+    "reg_wins": 1,
+    "ot_wins": 0,
+    "otl": 3,
+    "l": 6,
+    "pts": 5,
+    "reg_w": 1,
+    "reg_d": 3,
+    "reg_l": 6,
+    "gf_pg": 1.7,
+    "ga_pg": 3.7,
+    "avg_reg_total": 5.1
+   },
+   "last10_log": [
+    "20261107 vs Ontario Reign 0-3 L",
+    "20261110 vs Colorado Eagles 3-4 OTL",
+    "20261111 vs Colorado Eagles 4-3 W",
+    "20261114 @ Ontario Reign 2-5 L",
+    "20261115 @ Coachella Valley Firebirds 1-2 OTL",
+    "20261118 @ Ontario Reign 1-4 L",
+    "20261120 vs Tucson Roadrunners 3-5 L",
+    "20261121 vs Tucson Roadrunners 1-5 L",
+    "20261125 @ Henderson Silver Knights 1-4 L",
+    "20261127 @ Henderson Silver Knights 1-2 OTL"
+   ],
+   "streak": "L7",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 11
+  },
+  "San Diego Gulls": {
+   "gp": 19,
+   "w": 9,
+   "reg_wins": 6,
+   "ot_wins": 3,
+   "otl": 3,
+   "l": 7,
+   "pts": 21,
+   "reg_w": 6,
+   "reg_d": 6,
+   "reg_l": 7,
+   "gf_pg": 2.79,
+   "ga_pg": 2.37,
+   "avg_reg_total": 4.84,
+   "sf_pg": 28.5,
+   "sa_pg": 26.6,
+   "shot_share": 0.517,
+   "sh_pct": 0.099,
+   "sv_pct": 0.911,
+   "pdo": 101.0,
+   "pp_pct": 0.103,
+   "pk_pct": 0.857,
+   "reg_draw_rate": 0.316,
+   "over_rate_reg": {
+    "4.5": 0.526,
+    "5.5": 0.263,
+    "6.5": 0.211
+   },
+   "home": {
+    "gp": 11,
+    "w": 6,
+    "reg_wins": 5,
+    "ot_wins": 1,
+    "otl": 2,
+    "l": 3,
+    "pts": 14,
+    "reg_w": 5,
+    "reg_d": 3,
+    "reg_l": 3,
+    "gf_pg": 3.27,
+    "ga_pg": 2.09,
+    "avg_reg_total": 5.09
+   },
+   "away": {
+    "gp": 8,
+    "w": 3,
+    "reg_wins": 1,
+    "ot_wins": 2,
+    "otl": 1,
+    "l": 4,
+    "pts": 7,
+    "reg_w": 1,
+    "reg_d": 3,
+    "reg_l": 4,
+    "gf_pg": 2.12,
+    "ga_pg": 2.75,
+    "avg_reg_total": 4.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "reg_wins": 4,
+    "ot_wins": 1,
+    "otl": 2,
+    "l": 3,
+    "pts": 12,
+    "reg_w": 4,
+    "reg_d": 3,
+    "reg_l": 3,
+    "gf_pg": 3.2,
+    "ga_pg": 2.2,
+    "avg_reg_total": 5.1
+   },
+   "last10_log": [
+    "20261106 @ Henderson Silver Knights 0-1 L",
+    "20261107 @ Henderson Silver Knights 1-2 OTL",
+    "20261111 vs San Jose Barracuda 4-1 W",
+    "20261113 @ Bakersfield Condors 3-2 OTW",
+    "20261114 @ San Jose Barracuda 4-5 L",
+    "20261118 vs Bakersfield Condors 7-1 W",
+    "20261120 vs Iowa Wild 4-1 W",
+    "20261121 vs Iowa Wild 3-4 OTL",
+    "20261124 vs Ontario Reign 3-4 L",
+    "20261127 @ Colorado Eagles 3-1 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 12
   },
   "Manitoba Moose": {
    "gp": 17,
@@ -748,9 +1203,9 @@
    ],
    "streak": "W1",
    "last_game_date": "20261125",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": true,
-   "rank_pts": 8
+   "rank_pts": 13
   },
   "Calgary Wranglers": {
    "gp": 19,
@@ -839,143 +1294,52 @@
    ],
    "streak": "W3",
    "last_game_date": "20261122",
-   "days_since_last": 6,
+   "days_since_last": 7,
    "last_was_b2b": true,
-   "rank_pts": 9
-  },
-  "Milwaukee Admirals": {
-   "gp": 18,
-   "w": 10,
-   "reg_wins": 8,
-   "ot_wins": 2,
-   "otl": 1,
-   "l": 7,
-   "pts": 21,
-   "reg_w": 8,
-   "reg_d": 3,
-   "reg_l": 7,
-   "gf_pg": 2.39,
-   "ga_pg": 2.33,
-   "avg_reg_total": 4.56,
-   "sf_pg": 27.0,
-   "sa_pg": 27.1,
-   "shot_share": 0.499,
-   "sh_pct": 0.087,
-   "sv_pct": 0.916,
-   "pdo": 100.3,
-   "pp_pct": 0.103,
-   "pk_pct": 0.897,
-   "reg_draw_rate": 0.167,
-   "over_rate_reg": {
-    "4.5": 0.611,
-    "5.5": 0.222,
-    "6.5": 0.111
-   },
-   "home": {
-    "gp": 8,
-    "w": 6,
-    "reg_wins": 4,
-    "ot_wins": 2,
-    "otl": 0,
-    "l": 2,
-    "pts": 12,
-    "reg_w": 4,
-    "reg_d": 2,
-    "reg_l": 2,
-    "gf_pg": 2.5,
-    "ga_pg": 1.62,
-    "avg_reg_total": 3.88
-   },
-   "away": {
-    "gp": 10,
-    "w": 4,
-    "reg_wins": 4,
-    "ot_wins": 0,
-    "otl": 1,
-    "l": 5,
-    "pts": 9,
-    "reg_w": 4,
-    "reg_d": 1,
-    "reg_l": 5,
-    "gf_pg": 2.3,
-    "ga_pg": 2.9,
-    "avg_reg_total": 5.1
-   },
-   "last10": {
-    "gp": 10,
-    "w": 5,
-    "reg_wins": 5,
-    "ot_wins": 0,
-    "otl": 1,
-    "l": 4,
-    "pts": 11,
-    "reg_w": 5,
-    "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 2.4,
-    "ga_pg": 2.4,
-    "avg_reg_total": 4.7
-   },
-   "last10_log": [
-    "20261031 @ Cleveland Monsters 4-1 W",
-    "20261106 @ Grand Rapids Griffins 2-4 L",
-    "20261107 vs Iowa Wild 1-3 L",
-    "20261110 vs Iowa Wild 4-1 W",
-    "20261113 @ Rockford IceHogs 2-3 OTL",
-    "20261114 vs Chicago Wolves 3-2 W",
-    "20261118 @ Wilkes-Barre/Scranton 2-1 W",
-    "20261121 @ Hartford Wolf Pack 2-5 L",
-    "20261122 @ Providence Bruins 1-4 L",
-    "20261125 @ Rockford IceHogs 3-0 W"
-   ],
-   "streak": "W1",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
-   "last_was_b2b": false,
-   "rank_pts": 10
+   "rank_pts": 14
   },
   "Hartford Wolf Pack": {
-   "gp": 20,
+   "gp": 21,
    "w": 10,
    "reg_wins": 8,
    "ot_wins": 2,
    "otl": 1,
-   "l": 9,
+   "l": 10,
    "pts": 21,
    "reg_w": 8,
    "reg_d": 3,
-   "reg_l": 9,
-   "gf_pg": 2.65,
-   "ga_pg": 2.65,
-   "avg_reg_total": 5.15,
-   "sf_pg": 25.1,
-   "sa_pg": 28.1,
-   "shot_share": 0.472,
-   "sh_pct": 0.106,
-   "sv_pct": 0.914,
-   "pdo": 102.0,
-   "pp_pct": 0.158,
-   "pk_pct": 0.833,
-   "reg_draw_rate": 0.15,
+   "reg_l": 10,
+   "gf_pg": 2.57,
+   "ga_pg": 2.76,
+   "avg_reg_total": 5.19,
+   "sf_pg": 25.2,
+   "sa_pg": 27.9,
+   "shot_share": 0.475,
+   "sh_pct": 0.102,
+   "sv_pct": 0.911,
+   "pdo": 101.3,
+   "pp_pct": 0.154,
+   "pk_pct": 0.828,
+   "reg_draw_rate": 0.143,
    "over_rate_reg": {
-    "4.5": 0.65,
-    "5.5": 0.45,
-    "6.5": 0.25
+    "4.5": 0.667,
+    "5.5": 0.476,
+    "6.5": 0.238
    },
    "home": {
-    "gp": 8,
+    "gp": 9,
     "w": 4,
     "reg_wins": 3,
     "ot_wins": 1,
     "otl": 0,
-    "l": 4,
+    "l": 5,
     "pts": 8,
     "reg_w": 3,
     "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 2.5,
-    "ga_pg": 2.88,
-    "avg_reg_total": 5.25
+    "reg_l": 5,
+    "gf_pg": 2.33,
+    "ga_pg": 3.11,
+    "avg_reg_total": 5.33
    },
    "away": {
     "gp": 12,
@@ -994,21 +1358,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 7,
-    "reg_wins": 5,
+    "w": 6,
+    "reg_wins": 4,
     "ot_wins": 2,
     "otl": 0,
-    "l": 3,
-    "pts": 14,
-    "reg_w": 5,
+    "l": 4,
+    "pts": 12,
+    "reg_w": 4,
     "reg_d": 2,
-    "reg_l": 3,
-    "gf_pg": 3.2,
-    "ga_pg": 2.2,
+    "reg_l": 4,
+    "gf_pg": 2.9,
+    "ga_pg": 2.5,
     "avg_reg_total": 5.2
    },
    "last10_log": [
-    "20261101 @ Springfield Thunderbirds 4-2 W",
     "20261104 @ Hershey Bears 1-4 L",
     "20261106 @ Rochester Americans 2-4 L",
     "20261107 @ Syracuse Crunch 3-2 OTW",
@@ -1017,329 +1380,57 @@
     "20261117 vs Charlotte Checkers 5-1 W",
     "20261121 vs Milwaukee Admirals 5-2 W",
     "20261122 vs Springfield Thunderbirds 1-2 L",
-    "20261125 @ Utica Comets 3-1 W"
-   ],
-   "streak": "W1",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
-   "last_was_b2b": false,
-   "rank_pts": 11
-  },
-  "Charlotte Checkers": {
-   "gp": 19,
-   "w": 10,
-   "reg_wins": 8,
-   "ot_wins": 2,
-   "otl": 1,
-   "l": 8,
-   "pts": 21,
-   "reg_w": 8,
-   "reg_d": 3,
-   "reg_l": 8,
-   "gf_pg": 2.79,
-   "ga_pg": 2.89,
-   "avg_reg_total": 5.53,
-   "sf_pg": 29.4,
-   "sa_pg": 25.3,
-   "shot_share": 0.538,
-   "sh_pct": 0.095,
-   "sv_pct": 0.897,
-   "pdo": 99.2,
-   "pp_pct": 0.162,
-   "pk_pct": 0.87,
-   "reg_draw_rate": 0.158,
-   "over_rate_reg": {
-    "4.5": 0.684,
-    "5.5": 0.579,
-    "6.5": 0.316
-   },
-   "home": {
-    "gp": 8,
-    "w": 4,
-    "reg_wins": 4,
-    "ot_wins": 0,
-    "otl": 1,
-    "l": 3,
-    "pts": 9,
-    "reg_w": 4,
-    "reg_d": 1,
-    "reg_l": 3,
-    "gf_pg": 2.5,
-    "ga_pg": 2.62,
-    "avg_reg_total": 5.0
-   },
-   "away": {
-    "gp": 11,
-    "w": 6,
-    "reg_wins": 4,
-    "ot_wins": 2,
-    "otl": 0,
-    "l": 5,
-    "pts": 12,
-    "reg_w": 4,
-    "reg_d": 2,
-    "reg_l": 5,
-    "gf_pg": 3.0,
-    "ga_pg": 3.09,
-    "avg_reg_total": 5.91
-   },
-   "last10": {
-    "gp": 10,
-    "w": 4,
-    "reg_wins": 3,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 5,
-    "pts": 9,
-    "reg_w": 3,
-    "reg_d": 2,
-    "reg_l": 5,
-    "gf_pg": 2.7,
-    "ga_pg": 3.2,
-    "avg_reg_total": 5.7
-   },
-   "last10_log": [
-    "20261101 @ Iowa Wild 5-4 OTW",
-    "20261106 vs Wilkes-Barre/Scranton 3-4 OTL",
-    "20261107 vs Wilkes-Barre/Scranton 1-4 L",
-    "20261110 vs Providence Bruins 4-2 W",
-    "20261111 vs Providence Bruins 2-4 L",
-    "20261114 @ Lehigh Valley Phantoms 3-1 W",
-    "20261115 @ Hershey Bears 3-4 L",
-    "20261117 @ Hartford Wolf Pack 1-5 L",
-    "20261120 @ Springfield Thunderbirds 5-2 W",
-    "20261121 @ Providence Bruins 0-2 L"
+    "20261125 @ Utica Comets 3-1 W",
+    "20261127 vs Springfield Thunderbirds 1-5 L"
    ],
    "streak": "L1",
-   "last_game_date": "20261121",
-   "days_since_last": 7,
-   "last_was_b2b": true,
-   "rank_pts": 12
-  },
-  "Abbotsford Canucks": {
-   "gp": 18,
-   "w": 9,
-   "reg_wins": 8,
-   "ot_wins": 1,
-   "otl": 3,
-   "l": 6,
-   "pts": 21,
-   "reg_w": 8,
-   "reg_d": 4,
-   "reg_l": 6,
-   "gf_pg": 3.0,
-   "ga_pg": 3.11,
-   "avg_reg_total": 5.89,
-   "sf_pg": 29.0,
-   "sa_pg": 26.6,
-   "shot_share": 0.521,
-   "sh_pct": 0.103,
-   "sv_pct": 0.902,
-   "pdo": 100.5,
-   "pp_pct": 0.14,
-   "pk_pct": 0.855,
-   "reg_draw_rate": 0.222,
-   "over_rate_reg": {
-    "4.5": 0.778,
-    "5.5": 0.667,
-    "6.5": 0.389
-   },
-   "home": {
-    "gp": 10,
-    "w": 6,
-    "reg_wins": 5,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 3,
-    "pts": 13,
-    "reg_w": 5,
-    "reg_d": 2,
-    "reg_l": 3,
-    "gf_pg": 3.2,
-    "ga_pg": 3.1,
-    "avg_reg_total": 6.1
-   },
-   "away": {
-    "gp": 8,
-    "w": 3,
-    "reg_wins": 3,
-    "ot_wins": 0,
-    "otl": 2,
-    "l": 3,
-    "pts": 8,
-    "reg_w": 3,
-    "reg_d": 2,
-    "reg_l": 3,
-    "gf_pg": 2.75,
-    "ga_pg": 3.12,
-    "avg_reg_total": 5.62
-   },
-   "last10": {
-    "gp": 10,
-    "w": 2,
-    "reg_wins": 2,
-    "ot_wins": 0,
-    "otl": 2,
-    "l": 6,
-    "pts": 6,
-    "reg_w": 2,
-    "reg_d": 2,
-    "reg_l": 6,
-    "gf_pg": 1.8,
-    "ga_pg": 3.6,
-    "avg_reg_total": 5.2
-   },
-   "last10_log": [
-    "20261106 vs Ontario Reign 2-1 W",
-    "20261107 vs Ontario Reign 0-3 L",
-    "20261110 vs Colorado Eagles 3-4 OTL",
-    "20261111 vs Colorado Eagles 4-3 W",
-    "20261114 @ Ontario Reign 2-5 L",
-    "20261115 @ Coachella Valley Firebirds 1-2 OTL",
-    "20261118 @ Ontario Reign 1-4 L",
-    "20261120 vs Tucson Roadrunners 3-5 L",
-    "20261121 vs Tucson Roadrunners 1-5 L",
-    "20261125 @ Henderson Silver Knights 1-4 L"
-   ],
-   "streak": "L6",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
+   "last_game_date": "20261127",
+   "days_since_last": 2,
    "last_was_b2b": false,
-   "rank_pts": 13
-  },
-  "Rochester Americans": {
-   "gp": 16,
-   "w": 10,
-   "reg_wins": 8,
-   "ot_wins": 2,
-   "otl": 0,
-   "l": 6,
-   "pts": 20,
-   "reg_w": 8,
-   "reg_d": 2,
-   "reg_l": 6,
-   "gf_pg": 3.62,
-   "ga_pg": 2.56,
-   "avg_reg_total": 6.06,
-   "sf_pg": 25.7,
-   "sa_pg": 26.1,
-   "shot_share": 0.495,
-   "sh_pct": 0.143,
-   "sv_pct": 0.907,
-   "pdo": 105.0,
-   "pp_pct": 0.2,
-   "pk_pct": 0.823,
-   "reg_draw_rate": 0.125,
-   "over_rate_reg": {
-    "4.5": 0.75,
-    "5.5": 0.5,
-    "6.5": 0.375
-   },
-   "home": {
-    "gp": 8,
-    "w": 5,
-    "reg_wins": 4,
-    "ot_wins": 1,
-    "otl": 0,
-    "l": 3,
-    "pts": 10,
-    "reg_w": 4,
-    "reg_d": 1,
-    "reg_l": 3,
-    "gf_pg": 4.0,
-    "ga_pg": 2.75,
-    "avg_reg_total": 6.62
-   },
-   "away": {
-    "gp": 8,
-    "w": 5,
-    "reg_wins": 4,
-    "ot_wins": 1,
-    "otl": 0,
-    "l": 3,
-    "pts": 10,
-    "reg_w": 4,
-    "reg_d": 1,
-    "reg_l": 3,
-    "gf_pg": 3.25,
-    "ga_pg": 2.38,
-    "avg_reg_total": 5.5
-   },
-   "last10": {
-    "gp": 10,
-    "w": 7,
-    "reg_wins": 6,
-    "ot_wins": 1,
-    "otl": 0,
-    "l": 3,
-    "pts": 14,
-    "reg_w": 6,
-    "reg_d": 1,
-    "reg_l": 3,
-    "gf_pg": 3.8,
-    "ga_pg": 2.6,
-    "avg_reg_total": 6.3
-   },
-   "last10_log": [
-    "20261028 vs Hershey Bears 2-3 L",
-    "20261030 vs Lehigh Valley Phantoms 6-3 W",
-    "20261104 vs Cleveland Monsters 4-1 W",
-    "20261106 vs Hartford Wolf Pack 4-2 W",
-    "20261107 @ Utica Comets 1-4 L",
-    "20261113 vs Laval Rocket 1-3 L",
-    "20261114 vs Laval Rocket 5-4 OTW",
-    "20261118 @ Syracuse Crunch 2-1 W",
-    "20261120 @ Hershey Bears 5-4 W",
-    "20261121 @ Wilkes-Barre/Scranton 8-1 W"
-   ],
-   "streak": "W4",
-   "last_game_date": "20261121",
-   "days_since_last": 7,
-   "last_was_b2b": true,
-   "rank_pts": 14
+   "rank_pts": 15
   },
   "Utica Comets": {
-   "gp": 15,
+   "gp": 16,
    "w": 10,
    "reg_wins": 9,
    "ot_wins": 1,
    "otl": 0,
-   "l": 5,
+   "l": 6,
    "pts": 20,
    "reg_w": 9,
    "reg_d": 1,
-   "reg_l": 5,
-   "gf_pg": 2.8,
-   "ga_pg": 2.53,
-   "avg_reg_total": 5.27,
-   "sf_pg": 27.6,
-   "sa_pg": 20.6,
-   "shot_share": 0.573,
-   "sh_pct": 0.096,
-   "sv_pct": 0.887,
+   "reg_l": 6,
+   "gf_pg": 2.69,
+   "ga_pg": 2.5,
+   "avg_reg_total": 5.12,
+   "sf_pg": 27.5,
+   "sa_pg": 21.0,
+   "shot_share": 0.567,
+   "sh_pct": 0.092,
+   "sv_pct": 0.891,
    "pdo": 98.3,
-   "pp_pct": 0.141,
-   "pk_pct": 0.879,
-   "reg_draw_rate": 0.067,
+   "pp_pct": 0.147,
+   "pk_pct": 0.875,
+   "reg_draw_rate": 0.062,
    "over_rate_reg": {
-    "4.5": 0.533,
-    "5.5": 0.4,
-    "6.5": 0.333
+    "4.5": 0.5,
+    "5.5": 0.375,
+    "6.5": 0.312
    },
    "home": {
-    "gp": 9,
+    "gp": 10,
     "w": 6,
     "reg_wins": 5,
     "ot_wins": 1,
     "otl": 0,
-    "l": 3,
+    "l": 4,
     "pts": 12,
     "reg_w": 5,
     "reg_d": 1,
-    "reg_l": 3,
-    "gf_pg": 2.44,
-    "ga_pg": 2.11,
-    "avg_reg_total": 4.44
+    "reg_l": 4,
+    "gf_pg": 2.3,
+    "ga_pg": 2.1,
+    "avg_reg_total": 4.3
    },
    "away": {
     "gp": 6,
@@ -1358,21 +1449,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 7,
-    "reg_wins": 6,
+    "w": 6,
+    "reg_wins": 5,
     "ot_wins": 1,
     "otl": 0,
-    "l": 3,
-    "pts": 14,
-    "reg_w": 6,
+    "l": 4,
+    "pts": 12,
+    "reg_w": 5,
     "reg_d": 1,
-    "reg_l": 3,
-    "gf_pg": 2.9,
-    "ga_pg": 2.3,
-    "avg_reg_total": 5.1
+    "reg_l": 4,
+    "gf_pg": 2.6,
+    "ga_pg": 2.2,
+    "avg_reg_total": 4.7
    },
    "last10_log": [
-    "20261030 vs Wilkes-Barre/Scranton 4-3 W",
     "20261101 vs Hamilton Hammers 3-2 OTW",
     "20261106 vs Syracuse Crunch 5-2 W",
     "20261107 vs Rochester Americans 4-1 W",
@@ -1381,56 +1471,57 @@
     "20261114 vs Syracuse Crunch 2-3 L",
     "20261121 @ Cleveland Monsters 2-1 W",
     "20261122 @ Cleveland Monsters 3-8 L",
-    "20261125 vs Hartford Wolf Pack 1-3 L"
+    "20261125 vs Hartford Wolf Pack 1-3 L",
+    "20261127 vs Laval Rocket 1-2 L"
    ],
-   "streak": "L2",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
+   "streak": "L3",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
    "last_was_b2b": false,
-   "rank_pts": 15
+   "rank_pts": 16
   },
   "Wilkes-Barre/Scranton": {
-   "gp": 18,
+   "gp": 19,
    "w": 9,
    "reg_wins": 8,
    "ot_wins": 1,
    "otl": 2,
-   "l": 7,
+   "l": 8,
    "pts": 20,
    "reg_w": 8,
    "reg_d": 3,
-   "reg_l": 7,
-   "gf_pg": 3.33,
-   "ga_pg": 3.22,
-   "avg_reg_total": 6.39,
-   "sf_pg": 29.3,
-   "sa_pg": 30.8,
-   "shot_share": 0.487,
-   "sh_pct": 0.114,
-   "sv_pct": 0.898,
-   "pdo": 101.2,
-   "pp_pct": 0.141,
-   "pk_pct": 0.822,
-   "reg_draw_rate": 0.167,
+   "reg_l": 8,
+   "gf_pg": 3.32,
+   "ga_pg": 3.32,
+   "avg_reg_total": 6.47,
+   "sf_pg": 29.4,
+   "sa_pg": 30.2,
+   "shot_share": 0.493,
+   "sh_pct": 0.113,
+   "sv_pct": 0.893,
+   "pdo": 100.6,
+   "pp_pct": 0.139,
+   "pk_pct": 0.808,
+   "reg_draw_rate": 0.158,
    "over_rate_reg": {
-    "4.5": 0.833,
-    "5.5": 0.667,
-    "6.5": 0.444
+    "4.5": 0.842,
+    "5.5": 0.684,
+    "6.5": 0.474
    },
    "home": {
-    "gp": 7,
+    "gp": 8,
     "w": 2,
     "reg_wins": 2,
     "ot_wins": 0,
     "otl": 1,
-    "l": 4,
+    "l": 5,
     "pts": 5,
     "reg_w": 2,
     "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 2.14,
-    "ga_pg": 4.0,
-    "avg_reg_total": 6.0
+    "reg_l": 5,
+    "gf_pg": 2.25,
+    "ga_pg": 4.12,
+    "avg_reg_total": 6.25
    },
    "away": {
     "gp": 11,
@@ -1449,21 +1540,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 4,
+    "w": 3,
     "reg_wins": 3,
-    "ot_wins": 1,
+    "ot_wins": 0,
     "otl": 2,
-    "l": 4,
-    "pts": 10,
+    "l": 5,
+    "pts": 8,
     "reg_w": 3,
-    "reg_d": 3,
-    "reg_l": 4,
-    "gf_pg": 2.5,
-    "ga_pg": 3.5,
-    "avg_reg_total": 5.7
+    "reg_d": 2,
+    "reg_l": 5,
+    "gf_pg": 2.4,
+    "ga_pg": 3.7,
+    "avg_reg_total": 5.9
    },
    "last10_log": [
-    "20261106 @ Charlotte Checkers 4-3 OTW",
     "20261107 @ Charlotte Checkers 4-1 W",
     "20261110 vs Utica Comets 0-4 L",
     "20261113 @ Hershey Bears 3-4 OTL",
@@ -1472,102 +1562,12 @@
     "20261118 vs Milwaukee Admirals 1-2 L",
     "20261120 @ Lehigh Valley Phantoms 4-2 W",
     "20261121 vs Rochester Americans 1-8 L",
-    "20261125 @ Hershey Bears 1-6 L"
+    "20261125 @ Hershey Bears 1-6 L",
+    "20261127 vs Providence Bruins 3-5 L"
    ],
-   "streak": "L2",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
-   "last_was_b2b": false,
-   "rank_pts": 16
-  },
-  "San Diego Gulls": {
-   "gp": 18,
-   "w": 8,
-   "reg_wins": 5,
-   "ot_wins": 3,
-   "otl": 3,
-   "l": 7,
-   "pts": 19,
-   "reg_w": 5,
-   "reg_d": 6,
-   "reg_l": 7,
-   "gf_pg": 2.78,
-   "ga_pg": 2.44,
-   "avg_reg_total": 4.89,
-   "sf_pg": 29.1,
-   "sa_pg": 26.5,
-   "shot_share": 0.523,
-   "sh_pct": 0.097,
-   "sv_pct": 0.908,
-   "pdo": 100.5,
-   "pp_pct": 0.105,
-   "pk_pct": 0.851,
-   "reg_draw_rate": 0.333,
-   "over_rate_reg": {
-    "4.5": 0.556,
-    "5.5": 0.278,
-    "6.5": 0.222
-   },
-   "home": {
-    "gp": 11,
-    "w": 6,
-    "reg_wins": 5,
-    "ot_wins": 1,
-    "otl": 2,
-    "l": 3,
-    "pts": 14,
-    "reg_w": 5,
-    "reg_d": 3,
-    "reg_l": 3,
-    "gf_pg": 3.27,
-    "ga_pg": 2.09,
-    "avg_reg_total": 5.09
-   },
-   "away": {
-    "gp": 7,
-    "w": 2,
-    "reg_wins": 0,
-    "ot_wins": 2,
-    "otl": 1,
-    "l": 4,
-    "pts": 5,
-    "reg_w": 0,
-    "reg_d": 3,
-    "reg_l": 4,
-    "gf_pg": 2.0,
-    "ga_pg": 3.0,
-    "avg_reg_total": 4.57
-   },
-   "last10": {
-    "gp": 10,
-    "w": 5,
-    "reg_wins": 3,
-    "ot_wins": 2,
-    "otl": 2,
-    "l": 3,
-    "pts": 12,
-    "reg_w": 3,
-    "reg_d": 4,
-    "reg_l": 3,
-    "gf_pg": 3.2,
-    "ga_pg": 2.3,
-    "avg_reg_total": 5.1
-   },
-   "last10_log": [
-    "20261101 vs Colorado Eagles 3-2 OTW",
-    "20261106 @ Henderson Silver Knights 0-1 L",
-    "20261107 @ Henderson Silver Knights 1-2 OTL",
-    "20261111 vs San Jose Barracuda 4-1 W",
-    "20261113 @ Bakersfield Condors 3-2 OTW",
-    "20261114 @ San Jose Barracuda 4-5 L",
-    "20261118 vs Bakersfield Condors 7-1 W",
-    "20261120 vs Iowa Wild 4-1 W",
-    "20261121 vs Iowa Wild 3-4 OTL",
-    "20261124 vs Ontario Reign 3-4 L"
-   ],
-   "streak": "L2",
-   "last_game_date": "20261124",
-   "days_since_last": 4,
+   "streak": "L3",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
    "last_was_b2b": false,
    "rank_pts": 17
   },
@@ -1658,37 +1658,37 @@
    ],
    "streak": "W2",
    "last_game_date": "20261124",
-   "days_since_last": 4,
+   "days_since_last": 5,
    "last_was_b2b": false,
    "rank_pts": 18
   },
   "Hershey Bears": {
-   "gp": 15,
+   "gp": 16,
    "w": 9,
    "reg_wins": 8,
    "ot_wins": 1,
    "otl": 0,
-   "l": 6,
+   "l": 7,
    "pts": 18,
    "reg_w": 8,
    "reg_d": 1,
-   "reg_l": 6,
-   "gf_pg": 3.4,
-   "ga_pg": 3.07,
-   "avg_reg_total": 6.4,
-   "sf_pg": 32.9,
-   "sa_pg": 24.7,
-   "shot_share": 0.571,
-   "sh_pct": 0.103,
-   "sv_pct": 0.89,
-   "pdo": 99.3,
-   "pp_pct": 0.152,
-   "pk_pct": 0.882,
-   "reg_draw_rate": 0.067,
+   "reg_l": 7,
+   "gf_pg": 3.25,
+   "ga_pg": 3.0,
+   "avg_reg_total": 6.19,
+   "sf_pg": 32.5,
+   "sa_pg": 24.2,
+   "shot_share": 0.573,
+   "sh_pct": 0.1,
+   "sv_pct": 0.889,
+   "pdo": 98.9,
+   "pp_pct": 0.151,
+   "pk_pct": 0.878,
+   "reg_draw_rate": 0.062,
    "over_rate_reg": {
-    "4.5": 0.933,
-    "5.5": 0.667,
-    "6.5": 0.533
+    "4.5": 0.875,
+    "5.5": 0.625,
+    "6.5": 0.5
    },
    "home": {
     "gp": 10,
@@ -1706,19 +1706,19 @@
     "avg_reg_total": 6.6
    },
    "away": {
-    "gp": 5,
+    "gp": 6,
     "w": 3,
     "reg_wins": 3,
     "ot_wins": 0,
     "otl": 0,
-    "l": 2,
+    "l": 3,
     "pts": 6,
     "reg_w": 3,
     "reg_d": 0,
-    "reg_l": 2,
-    "gf_pg": 3.4,
-    "ga_pg": 2.6,
-    "avg_reg_total": 6.0
+    "reg_l": 3,
+    "gf_pg": 3.0,
+    "ga_pg": 2.5,
+    "avg_reg_total": 5.5
    },
    "last10": {
     "gp": 10,
@@ -1731,12 +1731,11 @@
     "reg_w": 5,
     "reg_d": 1,
     "reg_l": 4,
-    "gf_pg": 3.4,
-    "ga_pg": 2.8,
-    "avg_reg_total": 6.1
+    "gf_pg": 3.5,
+    "ga_pg": 2.5,
+    "avg_reg_total": 5.9
    },
    "last10_log": [
-    "20261101 vs Wilkes-Barre/Scranton 0-5 L",
     "20261104 vs Hartford Wolf Pack 4-1 W",
     "20261106 @ Springfield Thunderbirds 2-4 L",
     "20261107 @ Springfield Thunderbirds 6-1 W",
@@ -1745,56 +1744,57 @@
     "20261115 vs Charlotte Checkers 4-3 W",
     "20261120 vs Rochester Americans 4-5 L",
     "20261121 @ Lehigh Valley Phantoms 3-1 W",
-    "20261125 vs Wilkes-Barre/Scranton 6-1 W"
+    "20261125 vs Wilkes-Barre/Scranton 6-1 W",
+    "20261127 @ Charlotte Checkers 1-2 L"
    ],
-   "streak": "W2",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
+   "streak": "L1",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
    "last_was_b2b": false,
    "rank_pts": 19
   },
   "Colorado Eagles": {
-   "gp": 19,
+   "gp": 20,
    "w": 7,
    "reg_wins": 4,
    "ot_wins": 3,
    "otl": 4,
-   "l": 8,
+   "l": 9,
    "pts": 18,
    "reg_w": 4,
    "reg_d": 7,
-   "reg_l": 8,
-   "gf_pg": 2.95,
-   "ga_pg": 3.11,
-   "avg_reg_total": 5.68,
+   "reg_l": 9,
+   "gf_pg": 2.85,
+   "ga_pg": 3.1,
+   "avg_reg_total": 5.6,
    "sf_pg": 27.6,
-   "sa_pg": 29.4,
-   "shot_share": 0.484,
-   "sh_pct": 0.107,
+   "sa_pg": 28.9,
+   "shot_share": 0.489,
+   "sh_pct": 0.103,
    "sv_pct": 0.906,
-   "pdo": 101.3,
-   "pp_pct": 0.095,
-   "pk_pct": 0.851,
-   "reg_draw_rate": 0.368,
+   "pdo": 100.9,
+   "pp_pct": 0.093,
+   "pk_pct": 0.853,
+   "reg_draw_rate": 0.35,
    "over_rate_reg": {
-    "4.5": 0.737,
-    "5.5": 0.579,
-    "6.5": 0.316
+    "4.5": 0.7,
+    "5.5": 0.55,
+    "6.5": 0.3
    },
    "home": {
-    "gp": 10,
+    "gp": 11,
     "w": 4,
     "reg_wins": 3,
     "ot_wins": 1,
     "otl": 2,
-    "l": 4,
+    "l": 5,
     "pts": 10,
     "reg_w": 3,
     "reg_d": 3,
-    "reg_l": 4,
-    "gf_pg": 3.2,
-    "ga_pg": 3.3,
-    "avg_reg_total": 6.2
+    "reg_l": 5,
+    "gf_pg": 3.0,
+    "ga_pg": 3.27,
+    "avg_reg_total": 6.0
    },
    "away": {
     "gp": 9,
@@ -1823,11 +1823,10 @@
     "reg_d": 4,
     "reg_l": 5,
     "gf_pg": 3.1,
-    "ga_pg": 3.5,
-    "avg_reg_total": 6.2
+    "ga_pg": 3.6,
+    "avg_reg_total": 6.3
    },
    "last10_log": [
-    "20261104 @ Coachella Valley Firebirds 1-2 L",
     "20261106 vs Calgary Wranglers 1-2 L",
     "20261107 vs Calgary Wranglers 6-4 W",
     "20261110 @ Abbotsford Canucks 4-3 OTW",
@@ -1836,12 +1835,13 @@
     "20261115 @ Ontario Reign 2-4 L",
     "20261117 @ Bakersfield Condors 4-3 OTW",
     "20261120 vs Grand Rapids Griffins 3-4 OTL",
-    "20261121 vs Grand Rapids Griffins 4-5 OTL"
+    "20261121 vs Grand Rapids Griffins 4-5 OTL",
+    "20261127 vs San Diego Gulls 1-3 L"
    ],
-   "streak": "L2",
-   "last_game_date": "20261121",
-   "days_since_last": 7,
-   "last_was_b2b": true,
+   "streak": "L3",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
    "rank_pts": 20
   },
   "Belleville Senators": {
@@ -1931,37 +1931,37 @@
    ],
    "streak": "L2",
    "last_game_date": "20261125",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": false,
    "rank_pts": 21
   },
   "Syracuse Crunch": {
-   "gp": 16,
+   "gp": 17,
    "w": 7,
    "reg_wins": 7,
    "ot_wins": 0,
    "otl": 3,
-   "l": 6,
+   "l": 7,
    "pts": 17,
    "reg_w": 7,
    "reg_d": 3,
-   "reg_l": 6,
-   "gf_pg": 2.88,
+   "reg_l": 7,
+   "gf_pg": 2.76,
    "ga_pg": 3.06,
-   "avg_reg_total": 5.75,
-   "sf_pg": 24.9,
-   "sa_pg": 24.7,
-   "shot_share": 0.502,
-   "sh_pct": 0.12,
-   "sv_pct": 0.884,
-   "pdo": 100.4,
-   "pp_pct": 0.102,
-   "pk_pct": 0.86,
-   "reg_draw_rate": 0.188,
+   "avg_reg_total": 5.65,
+   "sf_pg": 24.8,
+   "sa_pg": 24.6,
+   "shot_share": 0.503,
+   "sh_pct": 0.116,
+   "sv_pct": 0.885,
+   "pdo": 100.1,
+   "pp_pct": 0.099,
+   "pk_pct": 0.865,
+   "reg_draw_rate": 0.176,
    "over_rate_reg": {
-    "4.5": 0.75,
-    "5.5": 0.562,
-    "6.5": 0.312
+    "4.5": 0.706,
+    "5.5": 0.529,
+    "6.5": 0.294
    },
    "home": {
     "gp": 9,
@@ -1979,37 +1979,36 @@
     "avg_reg_total": 4.89
    },
    "away": {
-    "gp": 7,
+    "gp": 8,
     "w": 4,
     "reg_wins": 4,
     "ot_wins": 0,
     "otl": 0,
-    "l": 3,
+    "l": 4,
     "pts": 8,
     "reg_w": 4,
     "reg_d": 0,
-    "reg_l": 3,
-    "gf_pg": 3.14,
-    "ga_pg": 3.71,
-    "avg_reg_total": 6.86
+    "reg_l": 4,
+    "gf_pg": 2.88,
+    "ga_pg": 3.62,
+    "avg_reg_total": 6.5
    },
    "last10": {
     "gp": 10,
-    "w": 5,
-    "reg_wins": 5,
+    "w": 4,
+    "reg_wins": 4,
     "ot_wins": 0,
     "otl": 2,
-    "l": 3,
-    "pts": 12,
-    "reg_w": 5,
+    "l": 4,
+    "pts": 10,
+    "reg_w": 4,
     "reg_d": 2,
-    "reg_l": 3,
-    "gf_pg": 3.2,
-    "ga_pg": 2.6,
-    "avg_reg_total": 5.6
+    "reg_l": 4,
+    "gf_pg": 2.6,
+    "ga_pg": 2.7,
+    "avg_reg_total": 5.1
    },
    "last10_log": [
-    "20261024 @ Lehigh Valley Phantoms 7-2 W",
     "20261030 vs Hamilton Hammers 7-0 W",
     "20261106 @ Utica Comets 2-5 L",
     "20261107 vs Hartford Wolf Pack 2-3 OTL",
@@ -2018,56 +2017,57 @@
     "20261114 @ Utica Comets 3-2 W",
     "20261118 vs Rochester Americans 1-2 L",
     "20261121 vs Belleville Senators 4-2 W",
-    "20261125 @ Hamilton Hammers 4-2 W"
+    "20261125 @ Hamilton Hammers 4-2 W",
+    "20261127 @ Rochester Americans 1-3 L"
    ],
-   "streak": "W2",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
+   "streak": "L1",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
    "last_was_b2b": false,
    "rank_pts": 22
   },
   "Cleveland Monsters": {
-   "gp": 16,
+   "gp": 17,
    "w": 8,
    "reg_wins": 6,
    "ot_wins": 2,
    "otl": 0,
-   "l": 8,
+   "l": 9,
    "pts": 16,
    "reg_w": 6,
    "reg_d": 2,
-   "reg_l": 8,
-   "gf_pg": 3.19,
-   "ga_pg": 3.25,
-   "avg_reg_total": 6.31,
-   "sf_pg": 25.9,
-   "sa_pg": 27.9,
-   "shot_share": 0.481,
-   "sh_pct": 0.123,
-   "sv_pct": 0.889,
-   "pdo": 101.2,
-   "pp_pct": 0.149,
-   "pk_pct": 0.841,
-   "reg_draw_rate": 0.125,
+   "reg_l": 9,
+   "gf_pg": 3.12,
+   "ga_pg": 3.35,
+   "avg_reg_total": 6.35,
+   "sf_pg": 25.6,
+   "sa_pg": 27.8,
+   "shot_share": 0.48,
+   "sh_pct": 0.122,
+   "sv_pct": 0.886,
+   "pdo": 100.8,
+   "pp_pct": 0.142,
+   "pk_pct": 0.837,
+   "reg_draw_rate": 0.118,
    "over_rate_reg": {
-    "4.5": 0.75,
-    "5.5": 0.625,
-    "6.5": 0.5
+    "4.5": 0.765,
+    "5.5": 0.647,
+    "6.5": 0.529
    },
    "home": {
-    "gp": 7,
+    "gp": 8,
     "w": 4,
     "reg_wins": 4,
     "ot_wins": 0,
     "otl": 0,
-    "l": 3,
+    "l": 4,
     "pts": 8,
     "reg_w": 4,
     "reg_d": 0,
-    "reg_l": 3,
-    "gf_pg": 3.86,
-    "ga_pg": 3.0,
-    "avg_reg_total": 6.86
+    "reg_l": 4,
+    "gf_pg": 3.62,
+    "ga_pg": 3.25,
+    "avg_reg_total": 6.88
    },
    "away": {
     "gp": 9,
@@ -2086,21 +2086,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 4,
-    "reg_wins": 4,
+    "w": 3,
+    "reg_wins": 3,
     "ot_wins": 0,
     "otl": 0,
-    "l": 6,
-    "pts": 8,
-    "reg_w": 4,
+    "l": 7,
+    "pts": 6,
+    "reg_w": 3,
     "reg_d": 0,
-    "reg_l": 6,
-    "gf_pg": 2.9,
-    "ga_pg": 3.1,
+    "reg_l": 7,
+    "gf_pg": 2.6,
+    "ga_pg": 3.4,
     "avg_reg_total": 6.0
    },
    "last10_log": [
-    "20261030 vs Milwaukee Admirals 5-2 W",
     "20261031 vs Milwaukee Admirals 1-4 L",
     "20261104 @ Rochester Americans 1-4 L",
     "20261106 @ Laval Rocket 2-6 L",
@@ -2109,41 +2108,42 @@
     "20261115 @ Belleville Senators 1-3 L",
     "20261117 vs Hamilton Hammers 5-2 W",
     "20261121 vs Utica Comets 1-2 L",
-    "20261122 vs Utica Comets 8-3 W"
+    "20261122 vs Utica Comets 8-3 W",
+    "20261127 vs Hamilton Hammers 2-5 L"
    ],
-   "streak": "W1",
-   "last_game_date": "20261122",
-   "days_since_last": 6,
-   "last_was_b2b": true,
+   "streak": "L1",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
    "rank_pts": 23
   },
   "Iowa Wild": {
-   "gp": 18,
-   "w": 6,
-   "reg_wins": 4,
+   "gp": 19,
+   "w": 7,
+   "reg_wins": 5,
    "ot_wins": 2,
    "otl": 2,
    "l": 10,
-   "pts": 14,
-   "reg_w": 4,
+   "pts": 16,
+   "reg_w": 5,
    "reg_d": 4,
    "reg_l": 10,
-   "gf_pg": 2.22,
-   "ga_pg": 2.83,
-   "avg_reg_total": 4.83,
-   "sf_pg": 27.5,
-   "sa_pg": 26.7,
-   "shot_share": 0.508,
-   "sh_pct": 0.081,
-   "sv_pct": 0.903,
-   "pdo": 98.4,
-   "pp_pct": 0.062,
-   "pk_pct": 0.816,
-   "reg_draw_rate": 0.222,
+   "gf_pg": 2.42,
+   "ga_pg": 2.89,
+   "avg_reg_total": 5.11,
+   "sf_pg": 27.6,
+   "sa_pg": 27.2,
+   "shot_share": 0.504,
+   "sh_pct": 0.089,
+   "sv_pct": 0.902,
+   "pdo": 99.1,
+   "pp_pct": 0.069,
+   "pk_pct": 0.821,
+   "reg_draw_rate": 0.211,
    "over_rate_reg": {
-    "4.5": 0.611,
-    "5.5": 0.389,
-    "6.5": 0.278
+    "4.5": 0.632,
+    "5.5": 0.421,
+    "6.5": 0.316
    },
    "home": {
     "gp": 10,
@@ -2161,37 +2161,36 @@
     "avg_reg_total": 5.1
    },
    "away": {
-    "gp": 8,
-    "w": 4,
-    "reg_wins": 3,
+    "gp": 9,
+    "w": 5,
+    "reg_wins": 4,
     "ot_wins": 1,
     "otl": 1,
     "l": 3,
-    "pts": 9,
-    "reg_w": 3,
+    "pts": 11,
+    "reg_w": 4,
     "reg_d": 2,
     "reg_l": 3,
-    "gf_pg": 2.38,
-    "ga_pg": 2.38,
-    "avg_reg_total": 4.5
+    "gf_pg": 2.78,
+    "ga_pg": 2.56,
+    "avg_reg_total": 5.11
    },
    "last10": {
     "gp": 10,
-    "w": 4,
-    "reg_wins": 2,
+    "w": 5,
+    "reg_wins": 3,
     "ot_wins": 2,
     "otl": 1,
-    "l": 5,
-    "pts": 9,
-    "reg_w": 2,
+    "l": 4,
+    "pts": 11,
+    "reg_w": 3,
     "reg_d": 3,
-    "reg_l": 5,
-    "gf_pg": 2.5,
-    "ga_pg": 3.2,
-    "avg_reg_total": 5.4
+    "reg_l": 4,
+    "gf_pg": 2.8,
+    "ga_pg": 3.0,
+    "avg_reg_total": 5.5
    },
    "last10_log": [
-    "20261030 vs Charlotte Checkers 3-6 L",
     "20261101 vs Charlotte Checkers 4-5 OTL",
     "20261105 vs Rockford IceHogs 4-3 OTW",
     "20261107 @ Milwaukee Admirals 3-1 W",
@@ -2200,13 +2199,105 @@
     "20261113 vs Grand Rapids Griffins 0-3 L",
     "20261114 vs Grand Rapids Griffins 0-1 L",
     "20261120 @ San Diego Gulls 1-4 L",
-    "20261121 @ San Diego Gulls 4-3 OTW"
+    "20261121 @ San Diego Gulls 4-3 OTW",
+    "20261127 @ Grand Rapids Griffins 6-4 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 24
+  },
+  "Hamilton Hammers": {
+   "gp": 20,
+   "w": 6,
+   "reg_wins": 4,
+   "ot_wins": 2,
+   "otl": 2,
+   "l": 12,
+   "pts": 14,
+   "reg_w": 4,
+   "reg_d": 4,
+   "reg_l": 12,
+   "gf_pg": 2.45,
+   "ga_pg": 3.65,
+   "avg_reg_total": 5.9,
+   "sf_pg": 23.4,
+   "sa_pg": 28.4,
+   "shot_share": 0.452,
+   "sh_pct": 0.108,
+   "sv_pct": 0.898,
+   "pdo": 100.6,
+   "pp_pct": 0.14,
+   "pk_pct": 0.879,
+   "reg_draw_rate": 0.2,
+   "over_rate_reg": {
+    "4.5": 0.75,
+    "5.5": 0.6,
+    "6.5": 0.45
+   },
+   "home": {
+    "gp": 10,
+    "w": 2,
+    "reg_wins": 1,
+    "ot_wins": 1,
+    "otl": 1,
+    "l": 7,
+    "pts": 5,
+    "reg_w": 1,
+    "reg_d": 2,
+    "reg_l": 7,
+    "gf_pg": 2.8,
+    "ga_pg": 4.1,
+    "avg_reg_total": 6.7
+   },
+   "away": {
+    "gp": 10,
+    "w": 4,
+    "reg_wins": 3,
+    "ot_wins": 1,
+    "otl": 1,
+    "l": 5,
+    "pts": 9,
+    "reg_w": 3,
+    "reg_d": 2,
+    "reg_l": 5,
+    "gf_pg": 2.1,
+    "ga_pg": 3.2,
+    "avg_reg_total": 5.1
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "reg_wins": 3,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 6,
+    "pts": 8,
+    "reg_w": 3,
+    "reg_d": 1,
+    "reg_l": 6,
+    "gf_pg": 2.7,
+    "ga_pg": 3.2,
+    "avg_reg_total": 5.8
+   },
+   "last10_log": [
+    "20261104 vs Toronto Marlies 1-5 L",
+    "20261106 vs Providence Bruins 4-5 L",
+    "20261107 vs Lehigh Valley Phantoms 6-3 W",
+    "20261111 @ Hershey Bears 4-1 W",
+    "20261113 @ Lehigh Valley Phantoms 0-3 L",
+    "20261114 @ Wilkes-Barre/Scranton 3-2 OTW",
+    "20261117 @ Cleveland Monsters 2-5 L",
+    "20261120 vs Belleville Senators 0-2 L",
+    "20261125 vs Syracuse Crunch 2-4 L",
+    "20261127 @ Cleveland Monsters 5-2 W"
    ],
    "streak": "W1",
-   "last_game_date": "20261121",
-   "days_since_last": 7,
-   "last_was_b2b": true,
-   "rank_pts": 24
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 25
   },
   "Rockford IceHogs": {
    "gp": 18,
@@ -2295,52 +2386,143 @@
    ],
    "streak": "L4",
    "last_game_date": "20261125",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": false,
-   "rank_pts": 25
+   "rank_pts": 26
+  },
+  "Springfield Thunderbirds": {
+   "gp": 16,
+   "w": 4,
+   "reg_wins": 4,
+   "ot_wins": 0,
+   "otl": 5,
+   "l": 7,
+   "pts": 13,
+   "reg_w": 4,
+   "reg_d": 5,
+   "reg_l": 7,
+   "gf_pg": 2.5,
+   "ga_pg": 3.56,
+   "avg_reg_total": 5.75,
+   "sf_pg": 24.8,
+   "sa_pg": 30.2,
+   "shot_share": 0.45,
+   "sh_pct": 0.101,
+   "sv_pct": 0.903,
+   "pdo": 100.4,
+   "pp_pct": 0.108,
+   "pk_pct": 0.859,
+   "reg_draw_rate": 0.312,
+   "over_rate_reg": {
+    "4.5": 0.625,
+    "5.5": 0.562,
+    "6.5": 0.375
+   },
+   "home": {
+    "gp": 10,
+    "w": 1,
+    "reg_wins": 1,
+    "ot_wins": 0,
+    "otl": 3,
+    "l": 6,
+    "pts": 5,
+    "reg_w": 1,
+    "reg_d": 3,
+    "reg_l": 6,
+    "gf_pg": 2.5,
+    "ga_pg": 4.5,
+    "avg_reg_total": 6.7
+   },
+   "away": {
+    "gp": 6,
+    "w": 3,
+    "reg_wins": 3,
+    "ot_wins": 0,
+    "otl": 2,
+    "l": 1,
+    "pts": 8,
+    "reg_w": 3,
+    "reg_d": 2,
+    "reg_l": 1,
+    "gf_pg": 2.5,
+    "ga_pg": 2.0,
+    "avg_reg_total": 4.17
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "reg_wins": 3,
+    "ot_wins": 0,
+    "otl": 3,
+    "l": 4,
+    "pts": 9,
+    "reg_w": 3,
+    "reg_d": 3,
+    "reg_l": 4,
+    "gf_pg": 2.8,
+    "ga_pg": 3.7,
+    "avg_reg_total": 6.2
+   },
+   "last10_log": [
+    "20261030 vs Providence Bruins 6-7 OTL",
+    "20261101 vs Hartford Wolf Pack 2-4 L",
+    "20261106 vs Hershey Bears 4-2 W",
+    "20261107 vs Hershey Bears 1-6 L",
+    "20261110 vs Hartford Wolf Pack 2-5 L",
+    "20261113 @ Providence Bruins 2-3 OTL",
+    "20261114 @ Hartford Wolf Pack 2-3 OTL",
+    "20261120 vs Charlotte Checkers 2-5 L",
+    "20261122 @ Hartford Wolf Pack 2-1 W",
+    "20261127 @ Hartford Wolf Pack 5-1 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 27
   },
   "Chicago Wolves": {
-   "gp": 13,
+   "gp": 14,
    "w": 6,
    "reg_wins": 4,
    "ot_wins": 2,
    "otl": 1,
-   "l": 6,
+   "l": 7,
    "pts": 13,
    "reg_w": 4,
    "reg_d": 3,
-   "reg_l": 6,
-   "gf_pg": 2.38,
-   "ga_pg": 3.54,
-   "avg_reg_total": 5.69,
-   "sf_pg": 23.5,
-   "sa_pg": 28.5,
-   "shot_share": 0.453,
-   "sh_pct": 0.101,
-   "sv_pct": 0.879,
-   "pdo": 98.0,
-   "pp_pct": 0.143,
-   "pk_pct": 0.896,
-   "reg_draw_rate": 0.231,
+   "reg_l": 7,
+   "gf_pg": 2.43,
+   "ga_pg": 3.57,
+   "avg_reg_total": 5.79,
+   "sf_pg": 23.6,
+   "sa_pg": 28.2,
+   "shot_share": 0.456,
+   "sh_pct": 0.103,
+   "sv_pct": 0.876,
+   "pdo": 97.9,
+   "pp_pct": 0.136,
+   "pk_pct": 0.887,
+   "reg_draw_rate": 0.214,
    "over_rate_reg": {
-    "4.5": 0.769,
-    "5.5": 0.615,
-    "6.5": 0.308
+    "4.5": 0.786,
+    "5.5": 0.643,
+    "6.5": 0.357
    },
    "home": {
-    "gp": 7,
+    "gp": 8,
     "w": 4,
     "reg_wins": 3,
     "ot_wins": 1,
     "otl": 0,
-    "l": 3,
+    "l": 4,
     "pts": 8,
     "reg_w": 3,
     "reg_d": 1,
-    "reg_l": 3,
-    "gf_pg": 2.86,
-    "ga_pg": 3.57,
-    "avg_reg_total": 6.29
+    "reg_l": 4,
+    "gf_pg": 2.88,
+    "ga_pg": 3.62,
+    "avg_reg_total": 6.38
    },
    "away": {
     "gp": 6,
@@ -2359,21 +2541,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 5,
-    "reg_wins": 4,
+    "w": 4,
+    "reg_wins": 3,
     "ot_wins": 1,
     "otl": 1,
-    "l": 4,
-    "pts": 11,
-    "reg_w": 4,
+    "l": 5,
+    "pts": 9,
+    "reg_w": 3,
     "reg_d": 2,
-    "reg_l": 4,
+    "reg_l": 5,
     "gf_pg": 2.7,
-    "ga_pg": 3.4,
-    "avg_reg_total": 5.9
+    "ga_pg": 3.6,
+    "avg_reg_total": 6.1
    },
    "last10_log": [
-    "20261018 vs Iowa Wild 3-2 W",
     "20261024 vs Milwaukee Admirals 4-2 W",
     "20261025 @ Milwaukee Admirals 1-2 OTL",
     "20261027 vs Manitoba Moose 6-3 W",
@@ -2382,13 +2563,14 @@
     "20261115 vs Manitoba Moose 3-6 L",
     "20261117 @ Rockford IceHogs 4-2 W",
     "20261121 @ Toronto Marlies 2-1 OTW",
-    "20261122 @ Toronto Marlies 1-8 L"
+    "20261122 @ Toronto Marlies 1-8 L",
+    "20261127 vs Milwaukee Admirals 3-4 L"
    ],
-   "streak": "L1",
-   "last_game_date": "20261122",
-   "days_since_last": 6,
-   "last_was_b2b": true,
-   "rank_pts": 26
+   "streak": "L2",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
+   "last_was_b2b": false,
+   "rank_pts": 28
   },
   "Lehigh Valley Phantoms": {
    "gp": 18,
@@ -2477,9 +2659,9 @@
    ],
    "streak": "L5",
    "last_game_date": "20261125",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": false,
-   "rank_pts": 27
+   "rank_pts": 29
   },
   "San Jose Barracuda": {
    "gp": 16,
@@ -2568,128 +2750,37 @@
    ],
    "streak": "L2",
    "last_game_date": "20261125",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": false,
-   "rank_pts": 28
-  },
-  "Hamilton Hammers": {
-   "gp": 19,
-   "w": 5,
-   "reg_wins": 3,
-   "ot_wins": 2,
-   "otl": 2,
-   "l": 12,
-   "pts": 12,
-   "reg_w": 3,
-   "reg_d": 4,
-   "reg_l": 12,
-   "gf_pg": 2.32,
-   "ga_pg": 3.74,
-   "avg_reg_total": 5.84,
-   "sf_pg": 23.3,
-   "sa_pg": 28.8,
-   "shot_share": 0.448,
-   "sh_pct": 0.102,
-   "sv_pct": 0.898,
-   "pdo": 100.0,
-   "pp_pct": 0.136,
-   "pk_pct": 0.872,
-   "reg_draw_rate": 0.211,
-   "over_rate_reg": {
-    "4.5": 0.737,
-    "5.5": 0.579,
-    "6.5": 0.421
-   },
-   "home": {
-    "gp": 10,
-    "w": 2,
-    "reg_wins": 1,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 7,
-    "pts": 5,
-    "reg_w": 1,
-    "reg_d": 2,
-    "reg_l": 7,
-    "gf_pg": 2.8,
-    "ga_pg": 4.1,
-    "avg_reg_total": 6.7
-   },
-   "away": {
-    "gp": 9,
-    "w": 3,
-    "reg_wins": 2,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 5,
-    "pts": 7,
-    "reg_w": 2,
-    "reg_d": 2,
-    "reg_l": 5,
-    "gf_pg": 1.78,
-    "ga_pg": 3.33,
-    "avg_reg_total": 4.89
-   },
-   "last10": {
-    "gp": 10,
-    "w": 3,
-    "reg_wins": 2,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 6,
-    "pts": 7,
-    "reg_w": 2,
-    "reg_d": 2,
-    "reg_l": 6,
-    "gf_pg": 2.4,
-    "ga_pg": 3.3,
-    "avg_reg_total": 5.5
-   },
-   "last10_log": [
-    "20261101 @ Utica Comets 2-3 OTL",
-    "20261104 vs Toronto Marlies 1-5 L",
-    "20261106 vs Providence Bruins 4-5 L",
-    "20261107 vs Lehigh Valley Phantoms 6-3 W",
-    "20261111 @ Hershey Bears 4-1 W",
-    "20261113 @ Lehigh Valley Phantoms 0-3 L",
-    "20261114 @ Wilkes-Barre/Scranton 3-2 OTW",
-    "20261117 @ Cleveland Monsters 2-5 L",
-    "20261120 vs Belleville Senators 0-2 L",
-    "20261125 vs Syracuse Crunch 2-4 L"
-   ],
-   "streak": "L3",
-   "last_game_date": "20261125",
-   "days_since_last": 3,
-   "last_was_b2b": false,
-   "rank_pts": 29
+   "rank_pts": 30
   },
   "Bakersfield Condors": {
-   "gp": 16,
+   "gp": 17,
    "w": 4,
    "reg_wins": 4,
    "ot_wins": 0,
-   "otl": 3,
+   "otl": 4,
    "l": 9,
-   "pts": 11,
+   "pts": 12,
    "reg_w": 4,
-   "reg_d": 3,
+   "reg_d": 4,
    "reg_l": 9,
    "gf_pg": 2.12,
-   "ga_pg": 3.5,
-   "avg_reg_total": 5.44,
-   "sf_pg": 26.1,
-   "sa_pg": 30.6,
-   "shot_share": 0.461,
-   "sh_pct": 0.081,
-   "sv_pct": 0.907,
-   "pdo": 98.8,
-   "pp_pct": 0.123,
-   "pk_pct": 0.841,
-   "reg_draw_rate": 0.188,
+   "ga_pg": 3.47,
+   "avg_reg_total": 5.35,
+   "sf_pg": 26.5,
+   "sa_pg": 30.4,
+   "shot_share": 0.466,
+   "sh_pct": 0.08,
+   "sv_pct": 0.906,
+   "pdo": 98.6,
+   "pp_pct": 0.116,
+   "pk_pct": 0.843,
+   "reg_draw_rate": 0.235,
    "over_rate_reg": {
-    "4.5": 0.75,
-    "5.5": 0.5,
-    "6.5": 0.25
+    "4.5": 0.706,
+    "5.5": 0.471,
+    "6.5": 0.235
    },
    "home": {
     "gp": 8,
@@ -2707,19 +2798,19 @@
     "avg_reg_total": 5.88
    },
    "away": {
-    "gp": 8,
+    "gp": 9,
     "w": 3,
     "reg_wins": 3,
     "ot_wins": 0,
-    "otl": 1,
+    "otl": 2,
     "l": 4,
-    "pts": 7,
+    "pts": 8,
     "reg_w": 3,
-    "reg_d": 1,
+    "reg_d": 2,
     "reg_l": 4,
-    "gf_pg": 2.12,
+    "gf_pg": 2.11,
     "ga_pg": 3.0,
-    "avg_reg_total": 5.0
+    "avg_reg_total": 4.89
    },
    "last10": {
     "gp": 10,
@@ -2737,7 +2828,6 @@
     "avg_reg_total": 5.2
    },
    "last10_log": [
-    "20261101 @ San Jose Barracuda 2-3 OTL",
     "20261106 @ San Jose Barracuda 3-2 W",
     "20261107 @ San Jose Barracuda 0-1 L",
     "20261110 vs Calgary Wranglers 2-4 L",
@@ -2746,102 +2836,12 @@
     "20261117 vs Colorado Eagles 3-4 OTL",
     "20261118 @ San Diego Gulls 1-7 L",
     "20261121 vs Henderson Silver Knights 1-5 L",
-    "20261122 vs Coachella Valley Firebirds 1-4 L"
+    "20261122 vs Coachella Valley Firebirds 1-4 L",
+    "20261127 @ Coachella Valley Firebirds 2-3 OTL"
    ],
-   "streak": "L4",
-   "last_game_date": "20261122",
-   "days_since_last": 6,
-   "last_was_b2b": true,
-   "rank_pts": 30
-  },
-  "Springfield Thunderbirds": {
-   "gp": 15,
-   "w": 3,
-   "reg_wins": 3,
-   "ot_wins": 0,
-   "otl": 5,
-   "l": 7,
-   "pts": 11,
-   "reg_w": 3,
-   "reg_d": 5,
-   "reg_l": 7,
-   "gf_pg": 2.33,
-   "ga_pg": 3.73,
-   "avg_reg_total": 5.73,
-   "sf_pg": 24.7,
-   "sa_pg": 30.3,
-   "shot_share": 0.449,
-   "sh_pct": 0.094,
-   "sv_pct": 0.899,
-   "pdo": 99.3,
-   "pp_pct": 0.1,
-   "pk_pct": 0.854,
-   "reg_draw_rate": 0.333,
-   "over_rate_reg": {
-    "4.5": 0.6,
-    "5.5": 0.533,
-    "6.5": 0.4
-   },
-   "home": {
-    "gp": 10,
-    "w": 1,
-    "reg_wins": 1,
-    "ot_wins": 0,
-    "otl": 3,
-    "l": 6,
-    "pts": 5,
-    "reg_w": 1,
-    "reg_d": 3,
-    "reg_l": 6,
-    "gf_pg": 2.5,
-    "ga_pg": 4.5,
-    "avg_reg_total": 6.7
-   },
-   "away": {
-    "gp": 5,
-    "w": 2,
-    "reg_wins": 2,
-    "ot_wins": 0,
-    "otl": 2,
-    "l": 1,
-    "pts": 6,
-    "reg_w": 2,
-    "reg_d": 2,
-    "reg_l": 1,
-    "gf_pg": 2.0,
-    "ga_pg": 2.2,
-    "avg_reg_total": 3.8
-   },
-   "last10": {
-    "gp": 10,
-    "w": 3,
-    "reg_wins": 3,
-    "ot_wins": 0,
-    "otl": 3,
-    "l": 4,
-    "pts": 9,
-    "reg_w": 3,
-    "reg_d": 3,
-    "reg_l": 4,
-    "gf_pg": 2.5,
-    "ga_pg": 3.7,
-    "avg_reg_total": 5.9
-   },
-   "last10_log": [
-    "20261024 @ Charlotte Checkers 2-1 W",
-    "20261030 vs Providence Bruins 6-7 OTL",
-    "20261101 vs Hartford Wolf Pack 2-4 L",
-    "20261106 vs Hershey Bears 4-2 W",
-    "20261107 vs Hershey Bears 1-6 L",
-    "20261110 vs Hartford Wolf Pack 2-5 L",
-    "20261113 @ Providence Bruins 2-3 OTL",
-    "20261114 @ Hartford Wolf Pack 2-3 OTL",
-    "20261120 vs Charlotte Checkers 2-5 L",
-    "20261122 @ Hartford Wolf Pack 2-1 W"
-   ],
-   "streak": "W1",
-   "last_game_date": "20261122",
-   "days_since_last": 6,
+   "streak": "L5",
+   "last_game_date": "20261127",
+   "days_since_last": 2,
    "last_was_b2b": false,
    "rank_pts": 31
   }
@@ -2850,15 +2850,15 @@
   "Abbotsford Canucks|ahl:9983": {
    "name": "N. Tolopilo",
    "team": "Abbotsford Canucks",
-   "starts": 11,
+   "starts": 12,
    "w": 7,
-   "gp_with_sv": 11,
-   "sv_pct": 0.898,
-   "gaa": 2.6,
+   "gp_with_sv": 12,
+   "sv_pct": 0.904,
+   "gaa": 2.46,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.875,
-    "gaa": 3.16
+    "sv_pct": 0.879,
+    "gaa": 3.1
    },
    "home": {
     "gp_with_sv": 6,
@@ -2866,17 +2866,17 @@
     "gaa": 2.15
    },
    "away": {
-    "gp_with_sv": 5,
-    "sv_pct": 0.896,
-    "gaa": 3.15
+    "gp_with_sv": 6,
+    "sv_pct": 0.906,
+    "gaa": 2.76
    },
-   "last_start_date": "20261125",
+   "last_start_date": "20261127",
    "log": [
-    "20261106 vs Ontario Reign 21/22 W",
     "20261110 vs Colorado Eagles 24/27 L",
     "20261111 vs Colorado Eagles 12/15 W",
     "20261114 @ Ontario Reign 25/30 L",
-    "20261125 @ Henderson Silver Knights 30/34 L"
+    "20261125 @ Henderson Silver Knights 30/34 L",
+    "20261127 @ Henderson Silver Knights 25/26 L"
    ]
   },
   "Abbotsford Canucks|ahl:10454": {
@@ -2911,6 +2911,38 @@
     "20261121 vs Tucson Roadrunners 32/37 L"
    ]
   },
+  "Bakersfield Condors|ahl:6948": {
+   "name": "M. Tomkins",
+   "team": "Bakersfield Condors",
+   "starts": 5,
+   "w": 0,
+   "gp_with_sv": 5,
+   "sv_pct": 0.908,
+   "gaa": 2.8,
+   "last5_starts": {
+    "gp_with_sv": 5,
+    "sv_pct": 0.908,
+    "gaa": 2.8
+   },
+   "home": {
+    "gp_with_sv": 3,
+    "sv_pct": 0.909,
+    "gaa": 3.0
+   },
+   "away": {
+    "gp_with_sv": 2,
+    "sv_pct": 0.906,
+    "gaa": 2.5
+   },
+   "last_start_date": "20261127",
+   "log": [
+    "20261009 @ Calgary Wranglers 24/26 L",
+    "20261017 vs Calgary Wranglers 20/24 L",
+    "20261113 vs San Diego Gulls 36/38 L",
+    "20261122 vs Coachella Valley Firebirds 34/37 L",
+    "20261127 @ Coachella Valley Firebirds 24/27 L"
+   ]
+  },
   "Bakersfield Condors|ahl:10872": {
    "name": "S. Jonsson",
    "team": "Bakersfield Condors",
@@ -2941,37 +2973,6 @@
     "20261110 vs Calgary Wranglers 41/44 L",
     "20261114 vs Colorado Eagles 23/26 W",
     "20261121 vs Henderson Silver Knights 26/30 L"
-   ]
-  },
-  "Bakersfield Condors|ahl:6948": {
-   "name": "M. Tomkins",
-   "team": "Bakersfield Condors",
-   "starts": 4,
-   "w": 0,
-   "gp_with_sv": 4,
-   "sv_pct": 0.912,
-   "gaa": 2.78,
-   "last5_starts": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.912,
-    "gaa": 2.78
-   },
-   "home": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.909,
-    "gaa": 3.0
-   },
-   "away": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.923,
-    "gaa": 2.09
-   },
-   "last_start_date": "20261122",
-   "log": [
-    "20261009 @ Calgary Wranglers 24/26 L",
-    "20261017 vs Calgary Wranglers 20/24 L",
-    "20261113 vs San Diego Gulls 36/38 L",
-    "20261122 vs Coachella Valley Firebirds 34/37 L"
    ]
   },
   "Bakersfield Condors|ahl:10873": {
@@ -3256,33 +3257,33 @@
   "Charlotte Checkers|ahl:10088": {
    "name": "C. Black",
    "team": "Charlotte Checkers",
-   "starts": 6,
-   "w": 3,
-   "gp_with_sv": 6,
-   "sv_pct": 0.917,
-   "gaa": 2.49,
+   "starts": 7,
+   "w": 4,
+   "gp_with_sv": 7,
+   "sv_pct": 0.922,
+   "gaa": 2.28,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.926,
-    "gaa": 2.19
+    "sv_pct": 0.928,
+    "gaa": 1.99
    },
    "home": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.914,
-    "gaa": 2.62
+    "gp_with_sv": 4,
+    "sv_pct": 0.924,
+    "gaa": 2.22
    },
    "away": {
     "gp_with_sv": 3,
     "sv_pct": 0.92,
     "gaa": 2.36
    },
-   "last_start_date": "20261121",
+   "last_start_date": "20261127",
    "log": [
-    "20261017 vs Hartford Wolf Pack 33/35 W",
     "20261106 vs Wilkes-Barre/Scranton 27/31 L",
     "20261110 vs Providence Bruins 25/27 W",
     "20261114 @ Lehigh Valley Phantoms 25/26 W",
-    "20261121 @ Providence Bruins 27/29 L"
+    "20261121 @ Providence Bruins 27/29 L",
+    "20261127 vs Hershey Bears 25/26 W"
    ]
   },
   "Charlotte Checkers|ahl:11057": {
@@ -3311,6 +3312,38 @@
    "last_start_date": "20261027",
    "log": [
     "20261027 @ Colorado Eagles 22/25 W"
+   ]
+  },
+  "Chicago Wolves|ahl:7595": {
+   "name": "C. Primeau",
+   "team": "Chicago Wolves",
+   "starts": 6,
+   "w": 4,
+   "gp_with_sv": 6,
+   "sv_pct": 0.893,
+   "gaa": 2.78,
+   "last5_starts": {
+    "gp_with_sv": 5,
+    "sv_pct": 0.913,
+    "gaa": 2.15
+   },
+   "home": {
+    "gp_with_sv": 5,
+    "sv_pct": 0.881,
+    "gaa": 3.18
+   },
+   "away": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.958,
+    "gaa": 0.92
+   },
+   "last_start_date": "20261127",
+   "log": [
+    "20261017 vs Iowa Wild 20/21 W",
+    "20261024 vs Milwaukee Admirals 31/33 W",
+    "20261027 vs Manitoba Moose 20/23 W",
+    "20261121 @ Toronto Marlies 23/24 W",
+    "20261127 vs Milwaukee Admirals 21/25 L"
    ]
   },
   "Chicago Wolves|ahl:7751": {
@@ -3345,38 +3378,6 @@
     "20261122 @ Toronto Marlies 9/16 L"
    ]
   },
-  "Chicago Wolves|ahl:7595": {
-   "name": "C. Primeau",
-   "team": "Chicago Wolves",
-   "starts": 5,
-   "w": 4,
-   "gp_with_sv": 5,
-   "sv_pct": 0.903,
-   "gaa": 2.52,
-   "last5_starts": {
-    "gp_with_sv": 5,
-    "sv_pct": 0.903,
-    "gaa": 2.52
-   },
-   "home": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.891,
-    "gaa": 2.95
-   },
-   "away": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.958,
-    "gaa": 0.92
-   },
-   "last_start_date": "20261121",
-   "log": [
-    "20261010 vs Manitoba Moose 27/33 L",
-    "20261017 vs Iowa Wild 20/21 W",
-    "20261024 vs Milwaukee Admirals 31/33 W",
-    "20261027 vs Manitoba Moose 20/23 W",
-    "20261121 @ Toronto Marlies 23/24 W"
-   ]
-  },
   "Chicago Wolves|ahl:11215": {
    "name": "Y. Velmakin",
    "team": "Chicago Wolves",
@@ -3408,33 +3409,33 @@
   "Cleveland Monsters|ahl:5658": {
    "name": "P. Copley",
    "team": "Cleveland Monsters",
-   "starts": 8,
+   "starts": 9,
    "w": 3,
-   "gp_with_sv": 8,
-   "sv_pct": 0.884,
-   "gaa": 3.25,
+   "gp_with_sv": 9,
+   "sv_pct": 0.879,
+   "gaa": 3.34,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.881,
-    "gaa": 3.66
+    "sv_pct": 0.876,
+    "gaa": 3.67
    },
    "home": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.909,
-    "gaa": 2.37
+    "gp_with_sv": 4,
+    "sv_pct": 0.891,
+    "gaa": 2.8
    },
    "away": {
     "gp_with_sv": 5,
     "sv_pct": 0.871,
     "gaa": 3.77
    },
-   "last_start_date": "20261121",
+   "last_start_date": "20261127",
    "log": [
-    "20261024 @ Grand Rapids Griffins 26/30 L",
     "20261031 vs Milwaukee Admirals 26/29 L",
     "20261106 @ Laval Rocket 36/42 L",
     "20261115 @ Belleville Senators 19/22 L",
-    "20261121 vs Utica Comets 26/28 L"
+    "20261121 vs Utica Comets 26/28 L",
+    "20261127 vs Hamilton Hammers 20/24 L"
    ]
   },
   "Cleveland Monsters|ahl:10610": {
@@ -3504,33 +3505,33 @@
   "Coachella Valley Firebirds|ahl:10126": {
    "name": "V. Östman",
    "team": "Coachella Valley Firebirds",
-   "starts": 7,
-   "w": 3,
-   "gp_with_sv": 7,
-   "sv_pct": 0.904,
-   "gaa": 3.41,
+   "starts": 8,
+   "w": 4,
+   "gp_with_sv": 8,
+   "sv_pct": 0.908,
+   "gaa": 3.21,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.92,
-    "gaa": 2.75
+    "sv_pct": 0.938,
+    "gaa": 2.14
    },
    "home": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.931,
-    "gaa": 2.41
+    "gp_with_sv": 5,
+    "sv_pct": 0.932,
+    "gaa": 2.31
    },
    "away": {
     "gp_with_sv": 3,
     "sv_pct": 0.862,
     "gaa": 5.02
    },
-   "last_start_date": "20261121",
+   "last_start_date": "20261127",
    "log": [
-    "20261028 vs Tucson Roadrunners 25/30 L",
     "20261107 @ Tucson Roadrunners 31/34 L",
     "20261112 vs San Jose Barracuda 35/36 W",
     "20261115 vs Abbotsford Canucks 39/40 W",
-    "20261121 @ Ontario Reign 30/34 W"
+    "20261121 @ Ontario Reign 30/34 W",
+    "20261127 vs Bakersfield Condors 30/32 W"
    ]
   },
   "Colorado Eagles|ahl:11118": {
@@ -3568,33 +3569,33 @@
   "Colorado Eagles|ahl:7730": {
    "name": "T. Miner",
    "team": "Colorado Eagles",
-   "starts": 7,
+   "starts": 8,
    "w": 2,
-   "gp_with_sv": 7,
+   "gp_with_sv": 8,
    "sv_pct": 0.9,
-   "gaa": 3.16,
+   "gaa": 3.02,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.887,
-    "gaa": 3.6
+    "sv_pct": 0.882,
+    "gaa": 3.62
    },
    "home": {
-    "gp_with_sv": 4,
+    "gp_with_sv": 5,
     "sv_pct": 0.906,
-    "gaa": 3.24
+    "gaa": 3.01
    },
    "away": {
     "gp_with_sv": 3,
     "sv_pct": 0.889,
     "gaa": 3.04
    },
-   "last_start_date": "20261121",
+   "last_start_date": "20261127",
    "log": [
-    "20261104 @ Coachella Valley Firebirds 26/28 L",
     "20261107 vs Calgary Wranglers 33/37 W",
     "20261111 @ Abbotsford Canucks 24/28 L",
     "20261115 @ Ontario Reign 22/25 L",
-    "20261121 vs Grand Rapids Griffins 36/41 L"
+    "20261121 vs Grand Rapids Griffins 36/41 L",
+    "20261127 vs San Diego Gulls 19/21 L"
    ]
   },
   "Colorado Eagles|ahl:11256": {
@@ -3623,6 +3624,38 @@
    "last_start_date": "20261017",
    "log": [
     "20261017 @ Milwaukee Admirals 20/22 L"
+   ]
+  },
+  "Grand Rapids Griffins|ahl:10748": {
+   "name": "M. Postava",
+   "team": "Grand Rapids Griffins",
+   "starts": 8,
+   "w": 7,
+   "gp_with_sv": 8,
+   "sv_pct": 0.937,
+   "gaa": 1.76,
+   "last5_starts": {
+    "gp_with_sv": 5,
+    "sv_pct": 0.917,
+    "gaa": 2.21
+   },
+   "home": {
+    "gp_with_sv": 5,
+    "sv_pct": 0.923,
+    "gaa": 2.21
+   },
+   "away": {
+    "gp_with_sv": 3,
+    "sv_pct": 0.962,
+    "gaa": 1.0
+   },
+   "last_start_date": "20261127",
+   "log": [
+    "20261101 @ Chicago Wolves 25/26 W",
+    "20261111 vs Rockford IceHogs 25/28 W",
+    "20261114 @ Iowa Wild 24/24 W",
+    "20261124 @ Manitoba Moose 26/28 W",
+    "20261127 vs Iowa Wild 22/27 L"
    ]
   },
   "Grand Rapids Griffins|ahl:11026": {
@@ -3657,38 +3690,6 @@
     "20261125 @ Manitoba Moose 40/42 L"
    ]
   },
-  "Grand Rapids Griffins|ahl:10748": {
-   "name": "M. Postava",
-   "team": "Grand Rapids Griffins",
-   "starts": 7,
-   "w": 7,
-   "gp_with_sv": 7,
-   "sv_pct": 0.954,
-   "gaa": 1.29,
-   "last5_starts": {
-    "gp_with_sv": 5,
-    "sv_pct": 0.948,
-    "gaa": 1.4
-   },
-   "home": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.948,
-    "gaa": 1.5
-   },
-   "away": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.962,
-    "gaa": 1.0
-   },
-   "last_start_date": "20261124",
-   "log": [
-    "20261018 vs Rockford IceHogs 27/28 W",
-    "20261101 @ Chicago Wolves 25/26 W",
-    "20261111 vs Rockford IceHogs 25/28 W",
-    "20261114 @ Iowa Wild 24/24 W",
-    "20261124 @ Manitoba Moose 26/28 W"
-   ]
-  },
   "Grand Rapids Griffins|ahl:10038": {
    "name": "C. Gylander",
    "team": "Grand Rapids Griffins",
@@ -3721,15 +3722,15 @@
   "Hamilton Hammers|ahl:5862": {
    "name": "V. Vaněček",
    "team": "Hamilton Hammers",
-   "starts": 9,
-   "w": 2,
-   "gp_with_sv": 9,
-   "sv_pct": 0.887,
-   "gaa": 3.85,
+   "starts": 10,
+   "w": 3,
+   "gp_with_sv": 10,
+   "sv_pct": 0.888,
+   "gaa": 3.64,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.894,
-    "gaa": 3.67
+    "sv_pct": 0.899,
+    "gaa": 3.44
    },
    "home": {
     "gp_with_sv": 4,
@@ -3737,17 +3738,17 @@
     "gaa": 4.76
    },
    "away": {
-    "gp_with_sv": 5,
-    "sv_pct": 0.892,
-    "gaa": 3.24
+    "gp_with_sv": 6,
+    "sv_pct": 0.894,
+    "gaa": 3.02
    },
-   "last_start_date": "20261114",
+   "last_start_date": "20261127",
    "log": [
-    "20261023 @ Laval Rocket 20/23 L",
     "20261030 @ Syracuse Crunch 13/19 L",
     "20261106 vs Providence Bruins 46/51 L",
     "20261111 @ Hershey Bears 34/35 W",
-    "20261114 @ Wilkes-Barre/Scranton 31/33 W"
+    "20261114 @ Wilkes-Barre/Scranton 31/33 W",
+    "20261127 @ Cleveland Monsters 19/21 W"
    ]
   },
   "Hamilton Hammers|ahl:11011": {
@@ -3785,33 +3786,33 @@
   "Hartford Wolf Pack|ahl:10570": {
    "name": "C. Tung",
    "team": "Hartford Wolf Pack",
-   "starts": 9,
+   "starts": 10,
    "w": 4,
-   "gp_with_sv": 9,
-   "sv_pct": 0.928,
-   "gaa": 2.11,
+   "gp_with_sv": 10,
+   "sv_pct": 0.92,
+   "gaa": 2.31,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.928,
-    "gaa": 1.97
+    "sv_pct": 0.917,
+    "gaa": 2.17
    },
    "home": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.913,
-    "gaa": 2.72
+    "gp_with_sv": 5,
+    "sv_pct": 0.901,
+    "gaa": 3.0
    },
    "away": {
     "gp_with_sv": 5,
     "sv_pct": 0.941,
     "gaa": 1.61
    },
-   "last_start_date": "20261122",
+   "last_start_date": "20261127",
    "log": [
-    "20261024 @ Wilkes-Barre/Scranton 27/30 L",
     "20261030 @ Belleville Senators 19/20 W",
     "20261107 @ Syracuse Crunch 24/26 W",
     "20261114 vs Springfield Thunderbirds 31/33 W",
-    "20261122 vs Springfield Thunderbirds 27/29 L"
+    "20261122 vs Springfield Thunderbirds 27/29 L",
+    "20261127 vs Springfield Thunderbirds 20/24 L"
    ]
   },
   "Hartford Wolf Pack|ahl:5490": {
@@ -3994,33 +3995,33 @@
   "Henderson Silver Knights|ahl:10578": {
    "name": "C. Whitehead",
    "team": "Henderson Silver Knights",
-   "starts": 5,
-   "w": 5,
-   "gp_with_sv": 5,
-   "sv_pct": 0.952,
-   "gaa": 1.39,
+   "starts": 6,
+   "w": 6,
+   "gp_with_sv": 6,
+   "sv_pct": 0.954,
+   "gaa": 1.31,
    "last5_starts": {
     "gp_with_sv": 5,
     "sv_pct": 0.952,
-    "gaa": 1.39
+    "gaa": 1.37
    },
    "home": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.958,
-    "gaa": 1.31
+    "gp_with_sv": 4,
+    "sv_pct": 0.96,
+    "gaa": 1.21
    },
    "away": {
     "gp_with_sv": 2,
     "sv_pct": 0.94,
     "gaa": 1.5
    },
-   "last_start_date": "20261121",
+   "last_start_date": "20261127",
    "log": [
-    "20261023 vs Tucson Roadrunners 29/30 W",
     "20261031 @ San Diego Gulls 34/36 W",
     "20261107 vs San Diego Gulls 26/27 W",
     "20261114 vs Calgary Wranglers 37/39 W",
-    "20261121 @ Bakersfield Condors 13/14 W"
+    "20261121 @ Bakersfield Condors 13/14 W",
+    "20261127 vs Abbotsford Canucks 28/29 W"
    ]
   },
   "Henderson Silver Knights|ahl:11159": {
@@ -4088,15 +4089,15 @@
   "Hershey Bears|ahl:9709": {
    "name": "M. Gibson",
    "team": "Hershey Bears",
-   "starts": 5,
+   "starts": 6,
    "w": 2,
-   "gp_with_sv": 5,
-   "sv_pct": 0.856,
-   "gaa": 3.21,
+   "gp_with_sv": 6,
+   "sv_pct": 0.858,
+   "gaa": 3.03,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.856,
-    "gaa": 3.21
+    "sv_pct": 0.871,
+    "gaa": 2.42
    },
    "home": {
     "gp_with_sv": 4,
@@ -4104,17 +4105,17 @@
     "gaa": 3.77
    },
    "away": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.952,
-    "gaa": 1.0
+    "gp_with_sv": 2,
+    "sv_pct": 0.919,
+    "gaa": 1.53
    },
-   "last_start_date": "20261111",
+   "last_start_date": "20261127",
    "log": [
-    "20261018 vs Providence Bruins 28/34 L",
     "20261101 vs Wilkes-Barre/Scranton 11/16 L",
     "20261104 vs Hartford Wolf Pack 14/15 W",
     "20261107 @ Springfield Thunderbirds 20/21 W",
-    "20261111 vs Hamilton Hammers 22/25 L"
+    "20261111 vs Hamilton Hammers 22/25 L",
+    "20261127 @ Charlotte Checkers 14/16 L"
    ]
   },
   "Hershey Bears|ahl:9103": {
@@ -4148,15 +4149,15 @@
   "Iowa Wild|ahl:10305": {
    "name": "W. Rousseau",
    "team": "Iowa Wild",
-   "starts": 8,
-   "w": 3,
-   "gp_with_sv": 8,
-   "sv_pct": 0.897,
-   "gaa": 2.76,
+   "starts": 9,
+   "w": 4,
+   "gp_with_sv": 9,
+   "sv_pct": 0.895,
+   "gaa": 2.9,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.884,
-    "gaa": 3.4
+    "sv_pct": 0.891,
+    "gaa": 3.37
    },
    "home": {
     "gp_with_sv": 5,
@@ -4164,17 +4165,17 @@
     "gaa": 3.4
    },
    "away": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.93,
-    "gaa": 1.69
+    "gp_with_sv": 4,
+    "sv_pct": 0.915,
+    "gaa": 2.27
    },
-   "last_start_date": "20261113",
+   "last_start_date": "20261127",
    "log": [
-    "20261023 vs Manitoba Moose 22/26 L",
     "20261030 vs Charlotte Checkers 25/30 L",
     "20261105 vs Rockford IceHogs 34/37 W",
     "20261108 @ Rockford IceHogs 19/21 W",
-    "20261113 vs Grand Rapids Griffins 30/33 L"
+    "20261113 vs Grand Rapids Griffins 30/33 L",
+    "20261127 @ Grand Rapids Griffins 31/35 W"
    ]
   },
   "Iowa Wild|ahl:10944": {
@@ -4272,15 +4273,15 @@
   "Laval Rocket|ahl:7784": {
    "name": "K. Mandolese",
    "team": "Laval Rocket",
-   "starts": 6,
-   "w": 5,
-   "gp_with_sv": 6,
-   "sv_pct": 0.921,
-   "gaa": 1.83,
+   "starts": 7,
+   "w": 6,
+   "gp_with_sv": 7,
+   "sv_pct": 0.928,
+   "gaa": 1.71,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.904,
-    "gaa": 2.19
+    "sv_pct": 0.917,
+    "gaa": 2.0
    },
    "home": {
     "gp_with_sv": 3,
@@ -4288,17 +4289,17 @@
     "gaa": 2.98
    },
    "away": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.968,
-    "gaa": 0.67
+    "gp_with_sv": 4,
+    "sv_pct": 0.966,
+    "gaa": 0.75
    },
-   "last_start_date": "20261113",
+   "last_start_date": "20261127",
    "log": [
-    "20261023 vs Hamilton Hammers 20/22 W",
     "20261031 @ Calgary Wranglers 10/11 W",
     "20261104 vs Lehigh Valley Phantoms 23/28 L",
     "20261107 vs Cleveland Monsters 26/28 W",
-    "20261113 @ Rochester Americans 25/26 W"
+    "20261113 @ Rochester Americans 25/26 W",
+    "20261127 @ Utica Comets 26/27 W"
    ]
   },
   "Lehigh Valley Phantoms|ahl:10092": {
@@ -4464,15 +4465,15 @@
   "Milwaukee Admirals|ahl:10589": {
    "name": "I. Posch",
    "team": "Milwaukee Admirals",
-   "starts": 7,
-   "w": 2,
-   "gp_with_sv": 7,
-   "sv_pct": 0.898,
-   "gaa": 2.61,
+   "starts": 8,
+   "w": 3,
+   "gp_with_sv": 8,
+   "sv_pct": 0.896,
+   "gaa": 2.66,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.893,
-    "gaa": 2.66
+    "sv_pct": 0.902,
+    "gaa": 2.43
    },
    "home": {
     "gp_with_sv": 3,
@@ -4480,17 +4481,17 @@
     "gaa": 2.72
    },
    "away": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.897,
-    "gaa": 2.54
+    "gp_with_sv": 5,
+    "sv_pct": 0.893,
+    "gaa": 2.63
    },
-   "last_start_date": "20261122",
+   "last_start_date": "20261127",
    "log": [
-    "20261024 @ Chicago Wolves 20/24 L",
     "20261031 @ Cleveland Monsters 19/20 W",
     "20261107 vs Iowa Wild 21/24 L",
     "20261113 @ Rockford IceHogs 22/25 L",
-    "20261122 @ Providence Bruins 26/28 L"
+    "20261122 @ Providence Bruins 26/28 L",
+    "20261127 @ Chicago Wolves 22/25 W"
    ]
   },
   "Ontario Reign|ahl:10204": {
@@ -4621,15 +4622,15 @@
   "Providence Bruins|ahl:10871": {
    "name": "S. Zajíček",
    "team": "Providence Bruins",
-   "starts": 8,
-   "w": 5,
-   "gp_with_sv": 8,
-   "sv_pct": 0.88,
-   "gaa": 3.18,
+   "starts": 9,
+   "w": 6,
+   "gp_with_sv": 9,
+   "sv_pct": 0.883,
+   "gaa": 3.16,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.872,
-    "gaa": 3.46
+    "sv_pct": 0.896,
+    "gaa": 2.85
    },
    "home": {
     "gp_with_sv": 3,
@@ -4637,49 +4638,49 @@
     "gaa": 2.01
    },
    "away": {
-    "gp_with_sv": 5,
-    "sv_pct": 0.848,
-    "gaa": 3.91
+    "gp_with_sv": 6,
+    "sv_pct": 0.859,
+    "gaa": 3.75
    },
-   "last_start_date": "20261122",
+   "last_start_date": "20261127",
    "log": [
-    "20261030 @ Springfield Thunderbirds 24/30 W",
     "20261106 @ Hamilton Hammers 24/28 W",
     "20261110 @ Charlotte Checkers 20/23 L",
     "20261115 vs Toronto Marlies 23/26 W",
-    "20261122 vs Milwaukee Admirals 25/26 W"
+    "20261122 vs Milwaukee Admirals 25/26 W",
+    "20261127 @ Wilkes-Barre/Scranton 28/31 W"
    ]
   },
   "Rochester Americans|ahl:7692": {
    "name": "M. Villalta",
    "team": "Rochester Americans",
-   "starts": 11,
-   "w": 6,
-   "gp_with_sv": 11,
-   "sv_pct": 0.904,
-   "gaa": 2.39,
+   "starts": 12,
+   "w": 7,
+   "gp_with_sv": 12,
+   "sv_pct": 0.908,
+   "gaa": 2.27,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.904,
-    "gaa": 2.61
+    "sv_pct": 0.92,
+    "gaa": 2.21
    },
    "home": {
-    "gp_with_sv": 7,
-    "sv_pct": 0.897,
-    "gaa": 2.61
+    "gp_with_sv": 8,
+    "sv_pct": 0.904,
+    "gaa": 2.4
    },
    "away": {
     "gp_with_sv": 4,
     "sv_pct": 0.918,
     "gaa": 2.01
    },
-   "last_start_date": "20261114",
+   "last_start_date": "20261127",
    "log": [
-    "20261030 vs Lehigh Valley Phantoms 19/22 W",
     "20261104 vs Cleveland Monsters 23/24 W",
     "20261107 @ Utica Comets 24/27 L",
     "20261113 vs Laval Rocket 29/31 L",
-    "20261114 vs Laval Rocket 28/32 W"
+    "20261114 vs Laval Rocket 28/32 W",
+    "20261127 vs Syracuse Crunch 22/23 W"
    ]
   },
   "Rochester Americans|ahl:9391": {
@@ -4836,15 +4837,15 @@
   "San Diego Gulls|ahl:10498": {
    "name": "D. Clara",
    "team": "San Diego Gulls",
-   "starts": 8,
-   "w": 4,
-   "gp_with_sv": 8,
-   "sv_pct": 0.918,
-   "gaa": 2.11,
+   "starts": 9,
+   "w": 5,
+   "gp_with_sv": 9,
+   "sv_pct": 0.923,
+   "gaa": 1.99,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.891,
-    "gaa": 2.39
+    "sv_pct": 0.9,
+    "gaa": 2.37
    },
    "home": {
     "gp_with_sv": 5,
@@ -4852,17 +4853,17 @@
     "gaa": 2.41
    },
    "away": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.937,
-    "gaa": 1.63
+    "gp_with_sv": 4,
+    "sv_pct": 0.944,
+    "gaa": 1.48
    },
-   "last_start_date": "20261124",
+   "last_start_date": "20261127",
    "log": [
-    "20261106 @ Henderson Silver Knights 17/18 L",
     "20261111 vs San Jose Barracuda 19/20 W",
     "20261113 @ Bakersfield Condors 29/31 W",
     "20261121 vs Iowa Wild 16/20 L",
-    "20261124 vs Ontario Reign 17/21 L"
+    "20261124 vs Ontario Reign 17/21 L",
+    "20261127 @ Colorado Eagles 27/28 W"
    ]
   },
   "San Diego Gulls|ahl:4961": {
@@ -5019,6 +5020,38 @@
     "20261112 @ Coachella Valley Firebirds 18/20 L"
    ]
   },
+  "Springfield Thunderbirds|ahl:8722": {
+   "name": "W. Cranley",
+   "team": "Springfield Thunderbirds",
+   "starts": 8,
+   "w": 3,
+   "gp_with_sv": 8,
+   "sv_pct": 0.916,
+   "gaa": 2.59,
+   "last5_starts": {
+    "gp_with_sv": 5,
+    "sv_pct": 0.898,
+    "gaa": 3.19
+   },
+   "home": {
+    "gp_with_sv": 4,
+    "sv_pct": 0.887,
+    "gaa": 3.98
+   },
+   "away": {
+    "gp_with_sv": 4,
+    "sv_pct": 0.953,
+    "gaa": 1.23
+   },
+   "last_start_date": "20261127",
+   "log": [
+    "20261030 vs Providence Bruins 34/41 L",
+    "20261107 vs Hershey Bears 32/37 L",
+    "20261114 @ Hartford Wolf Pack 21/23 L",
+    "20261122 @ Hartford Wolf Pack 26/27 W",
+    "20261127 @ Hartford Wolf Pack 28/29 W"
+   ]
+  },
   "Springfield Thunderbirds|ahl:9802": {
    "name": "G. Romanov",
    "team": "Springfield Thunderbirds",
@@ -5049,38 +5082,6 @@
     "20261106 vs Hershey Bears 24/26 W",
     "20261110 vs Hartford Wolf Pack 27/31 L",
     "20261113 @ Providence Bruins 23/25 L"
-   ]
-  },
-  "Springfield Thunderbirds|ahl:8722": {
-   "name": "W. Cranley",
-   "team": "Springfield Thunderbirds",
-   "starts": 7,
-   "w": 2,
-   "gp_with_sv": 7,
-   "sv_pct": 0.909,
-   "gaa": 2.82,
-   "last5_starts": {
-    "gp_with_sv": 5,
-    "sv_pct": 0.897,
-    "gaa": 3.19
-   },
-   "home": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.887,
-    "gaa": 3.98
-   },
-   "away": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.949,
-    "gaa": 1.3
-   },
-   "last_start_date": "20261122",
-   "log": [
-    "20261024 @ Charlotte Checkers 27/28 W",
-    "20261030 vs Providence Bruins 34/41 L",
-    "20261107 vs Hershey Bears 32/37 L",
-    "20261114 @ Hartford Wolf Pack 21/23 L",
-    "20261122 @ Hartford Wolf Pack 26/27 W"
    ]
   },
   "Syracuse Crunch|ahl:7785": {
@@ -5118,15 +5119,15 @@
   "Syracuse Crunch|ahl:8484": {
    "name": "O. Rodrigue",
    "team": "Syracuse Crunch",
-   "starts": 6,
+   "starts": 7,
    "w": 3,
-   "gp_with_sv": 6,
-   "sv_pct": 0.881,
-   "gaa": 3.32,
+   "gp_with_sv": 7,
+   "sv_pct": 0.884,
+   "gaa": 3.13,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.908,
-    "gaa": 2.57
+    "sv_pct": 0.907,
+    "gaa": 2.38
    },
    "home": {
     "gp_with_sv": 2,
@@ -5134,17 +5135,17 @@
     "gaa": 2.9
    },
    "away": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.88,
-    "gaa": 3.55
+    "gp_with_sv": 5,
+    "sv_pct": 0.884,
+    "gaa": 3.23
    },
-   "last_start_date": "20261114",
+   "last_start_date": "20261127",
    "log": [
-    "20261018 @ Hamilton Hammers 30/33 W",
     "20261024 @ Lehigh Valley Phantoms 21/23 W",
     "20261107 vs Hartford Wolf Pack 22/25 L",
     "20261113 vs Toronto Marlies 24/27 L",
-    "20261114 @ Utica Comets 31/33 W"
+    "20261114 @ Utica Comets 31/33 W",
+    "20261127 @ Rochester Americans 19/21 L"
    ]
   },
   "Toronto Marlies|ahl:10304": {
@@ -5310,65 +5311,65 @@
   "Utica Comets|ahl:10818": {
    "name": "J. Málek",
    "team": "Utica Comets",
-   "starts": 6,
+   "starts": 7,
    "w": 4,
-   "gp_with_sv": 6,
-   "sv_pct": 0.86,
-   "gaa": 2.48,
+   "gp_with_sv": 7,
+   "sv_pct": 0.873,
+   "gaa": 2.42,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.831,
-    "gaa": 2.77
+    "sv_pct": 0.86,
+    "gaa": 2.57
    },
    "home": {
-    "gp_with_sv": 5,
-    "sv_pct": 0.921,
-    "gaa": 1.39
+    "gp_with_sv": 6,
+    "sv_pct": 0.922,
+    "gaa": 1.5
    },
    "away": {
     "gp_with_sv": 1,
     "sv_pct": 0.556,
     "gaa": 8.0
    },
-   "last_start_date": "20261122",
+   "last_start_date": "20261127",
    "log": [
-    "20261017 vs Laval Rocket 14/17 L",
     "20261101 vs Hamilton Hammers 9/11 W",
     "20261107 vs Rochester Americans 17/18 W",
     "20261111 vs Belleville Senators 19/19 W",
-    "20261122 @ Cleveland Monsters 10/18 L"
+    "20261122 @ Cleveland Monsters 10/18 L",
+    "20261127 vs Laval Rocket 25/27 L"
    ]
   },
   "Wilkes-Barre/Scranton|ahl:9126": {
    "name": "J. Blomqvist",
    "team": "Wilkes-Barre/Scranton",
-   "starts": 8,
+   "starts": 9,
    "w": 2,
-   "gp_with_sv": 8,
-   "sv_pct": 0.876,
-   "gaa": 3.31,
+   "gp_with_sv": 9,
+   "sv_pct": 0.868,
+   "gaa": 3.39,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.879,
+    "sv_pct": 0.872,
     "gaa": 3.26
    },
    "home": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.853,
-    "gaa": 4.45
+    "gp_with_sv": 5,
+    "sv_pct": 0.841,
+    "gaa": 4.36
    },
    "away": {
     "gp_with_sv": 4,
     "sv_pct": 0.903,
     "gaa": 2.27
    },
-   "last_start_date": "20261121",
+   "last_start_date": "20261127",
    "log": [
-    "20261030 @ Utica Comets 20/24 L",
     "20261107 @ Charlotte Checkers 17/18 W",
     "20261110 vs Utica Comets 32/35 L",
     "20261114 vs Hamilton Hammers 28/31 L",
-    "20261121 vs Rochester Americans 12/16 L"
+    "20261121 vs Rochester Americans 12/16 L",
+    "20261127 vs Providence Bruins 13/17 L"
    ]
   },
   "Wilkes-Barre/Scranton|ahl:9373": {
@@ -5415,32 +5416,32 @@
    {
     "name": "Shine D.",
     "g": 7,
-    "a": 14,
-    "pts": 21
+    "a": 15,
+    "pts": 22
    },
    {
     "name": "Bear C.",
     "g": 6,
-    "a": 14,
-    "pts": 20
+    "a": 15,
+    "pts": 21
    },
    {
     "name": "Kiiskinen J.",
-    "g": 7,
+    "g": 8,
     "a": 11,
-    "pts": 18
+    "pts": 19
+   },
+   {
+    "name": "Bryson J.",
+    "g": 1,
+    "a": 12,
+    "pts": 13
    },
    {
     "name": "Sandin-Pellikka A.",
     "g": 3,
     "a": 9,
     "pts": 12
-   },
-   {
-    "name": "Becher O.",
-    "g": 3,
-    "a": 8,
-    "pts": 11
    }
   ],
   "Manitoba Moose": [
@@ -5484,15 +5485,15 @@
   "Hamilton Hammers": [
    {
     "name": "Engvall P.",
-    "g": 7,
+    "g": 8,
     "a": 8,
-    "pts": 15
+    "pts": 16
    },
    {
     "name": "Foudy L.",
-    "g": 5,
+    "g": 7,
     "a": 7,
-    "pts": 12
+    "pts": 14
    },
    {
     "name": "Luff M.",
@@ -5515,8 +5516,8 @@
    {
     "name": "Thiesing C.",
     "g": 3,
-    "a": 4,
-    "pts": 7
+    "a": 5,
+    "pts": 8
    }
   ],
   "Toronto Marlies": [
@@ -5559,15 +5560,15 @@
   ],
   "Hartford Wolf Pack": [
    {
+    "name": "Dowling J.",
+    "g": 5,
+    "a": 12,
+    "pts": 17
+   },
+   {
     "name": "Greentree L.",
     "g": 9,
     "a": 7,
-    "pts": 16
-   },
-   {
-    "name": "Dowling J.",
-    "g": 5,
-    "a": 11,
     "pts": 16
    },
    {
@@ -5578,9 +5579,9 @@
    },
    {
     "name": "Del Gaizo M.",
-    "g": 3,
+    "g": 4,
     "a": 10,
-    "pts": 13
+    "pts": 14
    },
    {
     "name": "Parssinen J.",
@@ -5599,14 +5600,14 @@
    {
     "name": "Peca M.",
     "g": 6,
-    "a": 15,
-    "pts": 21
+    "a": 16,
+    "pts": 22
    },
    {
     "name": "Polin J.",
-    "g": 11,
+    "g": 12,
     "a": 7,
-    "pts": 18
+    "pts": 19
    },
    {
     "name": "Sheary C.",
@@ -5712,9 +5713,9 @@
   "Iowa Wild": [
    {
     "name": "Gambrell D.",
-    "g": 4,
-    "a": 10,
-    "pts": 14
+    "g": 5,
+    "a": 11,
+    "pts": 16
    },
    {
     "name": "Kirkland J.",
@@ -5789,8 +5790,8 @@
    {
     "name": "Marjala V.",
     "g": 1,
-    "a": 11,
-    "pts": 12
+    "a": 12,
+    "pts": 13
    },
    {
     "name": "Griffith S.",
@@ -5801,8 +5802,8 @@
    {
     "name": "Hutson Q.",
     "g": 5,
-    "a": 4,
-    "pts": 9
+    "a": 5,
+    "pts": 10
    },
    {
     "name": "Raty Aku",
@@ -5831,6 +5832,12 @@
     "pts": 13
    },
    {
+    "name": "Mynio S.",
+    "g": 1,
+    "a": 11,
+    "pts": 12
+   },
+   {
     "name": "Patterson R.",
     "g": 6,
     "a": 5,
@@ -5849,16 +5856,10 @@
     "pts": 11
    },
    {
-    "name": "Mynio S.",
-    "g": 1,
-    "a": 10,
-    "pts": 11
-   },
-   {
     "name": "Berard B.",
-    "g": 3,
+    "g": 4,
     "a": 6,
-    "pts": 9
+    "pts": 10
    }
   ],
   "Colorado Eagles": [
@@ -5931,9 +5932,9 @@
     "pts": 9
    },
    {
-    "name": "Traff H.",
-    "g": 4,
-    "a": 4,
+    "name": "Carpenter R.",
+    "g": 5,
+    "a": 3,
     "pts": 8
    }
   ],
@@ -5946,9 +5947,9 @@
    },
    {
     "name": "Firkus J.",
-    "g": 5,
+    "g": 6,
     "a": 9,
-    "pts": 14
+    "pts": 15
    },
    {
     "name": "Avon J.",
@@ -5959,8 +5960,8 @@
    {
     "name": "Jugnauth T.",
     "g": 0,
-    "a": 11,
-    "pts": 11
+    "a": 12,
+    "pts": 12
    },
    {
     "name": "Nelson T.",
@@ -6059,6 +6060,12 @@
     "pts": 17
    },
    {
+    "name": "Ilyin M.",
+    "g": 4,
+    "a": 11,
+    "pts": 15
+   },
+   {
     "name": "Hayes A.",
     "g": 8,
     "a": 6,
@@ -6071,21 +6078,15 @@
     "pts": 13
    },
    {
-    "name": "Ilyin M.",
-    "g": 3,
-    "a": 10,
-    "pts": 13
-   },
-   {
     "name": "McGroarty R.",
     "g": 6,
     "a": 6,
     "pts": 12
    },
    {
-    "name": "Livanavage J.",
-    "g": 3,
-    "a": 8,
+    "name": "Broz T.",
+    "g": 4,
+    "a": 7,
     "pts": 11
    }
   ],
@@ -6093,14 +6094,14 @@
    {
     "name": "Hameenaho L.",
     "g": 6,
-    "a": 4,
-    "pts": 10
+    "a": 5,
+    "pts": 11
    },
    {
     "name": "Steeves B.",
-    "g": 3,
+    "g": 4,
     "a": 7,
-    "pts": 10
+    "pts": 11
    },
    {
     "name": "Parent X.",
@@ -6149,31 +6150,37 @@
    {
     "name": "Walsh R.",
     "g": 4,
-    "a": 13,
-    "pts": 17
+    "a": 14,
+    "pts": 18
+   },
+   {
+    "name": "McKown H.",
+    "g": 5,
+    "a": 7,
+    "pts": 12
    },
    {
     "name": "Belzile A.",
     "g": 4,
     "a": 8,
     "pts": 12
-   },
-   {
-    "name": "Mesar F.",
-    "g": 6,
-    "a": 5,
-    "pts": 11
    }
   ],
   "Springfield Thunderbirds": [
    {
     "name": "Tynan T.J.",
-    "g": 2,
+    "g": 3,
     "a": 7,
-    "pts": 9
+    "pts": 10
    },
    {
     "name": "Carbonneau J.",
+    "g": 3,
+    "a": 4,
+    "pts": 7
+   },
+   {
+    "name": "Robertsson S.",
     "g": 3,
     "a": 4,
     "pts": 7
@@ -6185,60 +6192,54 @@
     "pts": 6
    },
    {
-    "name": "Stancl J.",
-    "g": 2,
-    "a": 4,
-    "pts": 6
-   },
-   {
     "name": "Sundqvist O.",
     "g": 3,
-    "a": 2,
-    "pts": 5
+    "a": 3,
+    "pts": 6
    },
    {
     "name": "Buchinger M.",
     "g": 2,
-    "a": 3,
-    "pts": 5
+    "a": 4,
+    "pts": 6
    }
   ],
   "Milwaukee Admirals": [
    {
     "name": "O'Hara C.",
-    "g": 7,
+    "g": 9,
     "a": 7,
-    "pts": 14
+    "pts": 16
    },
    {
     "name": "Kemell J.",
-    "g": 7,
+    "g": 8,
     "a": 7,
-    "pts": 14
+    "pts": 15
    },
    {
     "name": "Jost T.",
     "g": 6,
-    "a": 4,
-    "pts": 10
+    "a": 7,
+    "pts": 13
    },
    {
     "name": "Fink A.",
     "g": 2,
+    "a": 9,
+    "pts": 11
+   },
+   {
+    "name": "Ufko R.",
+    "g": 1,
     "a": 7,
-    "pts": 9
+    "pts": 8
    },
    {
     "name": "Nilsson F.",
     "g": 3,
     "a": 4,
     "pts": 7
-   },
-   {
-    "name": "Bradley C.",
-    "g": 6,
-    "a": 0,
-    "pts": 6
    }
   ],
   "Belleville Senators": [
@@ -6320,21 +6321,21 @@
   "Cleveland Monsters": [
    {
     "name": "Pinelli L.",
-    "g": 8,
+    "g": 9,
     "a": 8,
-    "pts": 16
+    "pts": 17
    },
    {
     "name": "Malatesta J.",
-    "g": 6,
+    "g": 7,
     "a": 7,
-    "pts": 13
+    "pts": 14
    },
    {
     "name": "Sillinger O.",
     "g": 4,
-    "a": 8,
-    "pts": 12
+    "a": 9,
+    "pts": 13
    },
    {
     "name": "Pyyhtia M.",
@@ -6358,9 +6359,9 @@
   "Charlotte Checkers": [
    {
     "name": "Devine J.",
-    "g": 9,
+    "g": 10,
     "a": 6,
-    "pts": 15
+    "pts": 16
    },
    {
     "name": "Sawchyn G.",
@@ -6371,7 +6372,13 @@
    {
     "name": "Lafferty S.",
     "g": 6,
-    "a": 6,
+    "a": 7,
+    "pts": 13
+   },
+   {
+    "name": "Mastrosimone R.",
+    "g": 3,
+    "a": 9,
     "pts": 12
    },
    {
@@ -6379,12 +6386,6 @@
     "g": 2,
     "a": 10,
     "pts": 12
-   },
-   {
-    "name": "Mastrosimone R.",
-    "g": 3,
-    "a": 8,
-    "pts": 11
    },
    {
     "name": "Beecher J.",
@@ -6395,60 +6396,60 @@
   ],
   "Providence Bruins": [
    {
+    "name": "Reichel L.",
+    "g": 5,
+    "a": 14,
+    "pts": 19
+   },
+   {
+    "name": "Duran R.",
+    "g": 4,
+    "a": 13,
+    "pts": 17
+   },
+   {
+    "name": "Gallagher T.",
+    "g": 3,
+    "a": 14,
+    "pts": 17
+   },
+   {
     "name": "Eyssimont M.",
     "g": 13,
     "a": 3,
     "pts": 16
    },
    {
-    "name": "Reichel L.",
-    "g": 4,
-    "a": 12,
-    "pts": 16
-   },
-   {
-    "name": "Duran R.",
-    "g": 4,
-    "a": 12,
-    "pts": 16
-   },
-   {
-    "name": "Gallagher T.",
-    "g": 3,
-    "a": 13,
-    "pts": 16
-   },
-   {
-    "name": "Locmelis D.",
-    "g": 6,
-    "a": 9,
-    "pts": 15
-   },
-   {
     "name": "Steeves A.",
     "g": 6,
-    "a": 8,
-    "pts": 14
+    "a": 10,
+    "pts": 16
+   },
+   {
+    "name": "Gaunce B.",
+    "g": 10,
+    "a": 5,
+    "pts": 15
    }
   ],
   "Chicago Wolves": [
    {
     "name": "Nadeau B.",
-    "g": 6,
-    "a": 7,
-    "pts": 13
+    "g": 7,
+    "a": 8,
+    "pts": 15
    },
    {
     "name": "Ryabkin I.",
     "g": 3,
-    "a": 6,
-    "pts": 9
+    "a": 7,
+    "pts": 10
    },
    {
     "name": "Joseph P.",
     "g": 2,
-    "a": 6,
-    "pts": 8
+    "a": 7,
+    "pts": 9
    },
    {
     "name": "Sorum F. U.",
@@ -6457,16 +6458,16 @@
     "pts": 8
    },
    {
-    "name": "Sardarian S.",
-    "g": 1,
-    "a": 5,
+    "name": "Slavin J.",
+    "g": 2,
+    "a": 4,
     "pts": 6
    },
    {
-    "name": "Slavin J.",
+    "name": "Cerrato C.",
     "g": 2,
-    "a": 3,
-    "pts": 5
+    "a": 4,
+    "pts": 6
    }
   ],
   "Ontario Reign": [
@@ -6527,16 +6528,16 @@
     "pts": 12
    },
    {
+    "name": "Uchacz K.",
+    "g": 6,
+    "a": 2,
+    "pts": 8
+   },
+   {
     "name": "Heinola V.",
     "g": 0,
     "a": 8,
     "pts": 8
-   },
-   {
-    "name": "Uchacz K.",
-    "g": 5,
-    "a": 2,
-    "pts": 7
    },
    {
     "name": "McLain M.",
@@ -6549,8 +6550,8 @@
    {
     "name": "Brodzinski J.",
     "g": 9,
-    "a": 7,
-    "pts": 16
+    "a": 8,
+    "pts": 17
    },
    {
     "name": "Smallman S.",
@@ -6566,20 +6567,20 @@
    },
    {
     "name": "MacDonald J.",
-    "g": 1,
+    "g": 2,
     "a": 11,
+    "pts": 13
+   },
+   {
+    "name": "Cristall A.",
+    "g": 2,
+    "a": 10,
     "pts": 12
    },
    {
     "name": "Dunne J.",
     "g": 6,
     "a": 5,
-    "pts": 11
-   },
-   {
-    "name": "Cristall A.",
-    "g": 2,
-    "a": 9,
     "pts": 11
    }
   ]
@@ -6607,7 +6608,8 @@
    "20261009 Syracuse Crunch 1-7 Rochester Americans",
    "20261017 Rochester Americans 2-4 Syracuse Crunch",
    "20261023 Rochester Americans 3-2 Syracuse Crunch (OT)",
-   "20261118 Rochester Americans 2-1 Syracuse Crunch"
+   "20261118 Rochester Americans 2-1 Syracuse Crunch",
+   "20261127 Syracuse Crunch 1-3 Rochester Americans"
   ],
   "Iowa Wild | Rockford IceHogs": [
    "20261009 Rockford IceHogs 2-1 Iowa Wild",
@@ -6681,7 +6683,8 @@
    "20261011 Laval Rocket 5-2 Hartford Wolf Pack"
   ],
   "Providence Bruins | Wilkes-Barre/Scranton": [
-   "20261011 Wilkes-Barre/Scranton 6-2 Providence Bruins"
+   "20261011 Wilkes-Barre/Scranton 6-2 Providence Bruins",
+   "20261127 Providence Bruins 5-3 Wilkes-Barre/Scranton"
   ],
   "Charlotte Checkers | Springfield Thunderbirds": [
    "20261011 Charlotte Checkers 2-1 Springfield Thunderbirds (SO)",
@@ -6755,7 +6758,8 @@
    "20261018 Providence Bruins 6-1 Hershey Bears"
   ],
   "Laval Rocket | Utica Comets": [
-   "20261017 Laval Rocket 4-0 Utica Comets"
+   "20261017 Laval Rocket 4-0 Utica Comets",
+   "20261127 Laval Rocket 2-1 Utica Comets"
   ],
   "Chicago Wolves | Iowa Wild": [
    "20261017 Iowa Wild 1-2 Chicago Wolves (OT)",
@@ -6844,7 +6848,8 @@
   "Chicago Wolves | Milwaukee Admirals": [
    "20261024 Milwaukee Admirals 2-4 Chicago Wolves",
    "20261025 Chicago Wolves 1-2 Milwaukee Admirals (SO)",
-   "20261114 Chicago Wolves 2-3 Milwaukee Admirals"
+   "20261114 Chicago Wolves 2-3 Milwaukee Admirals",
+   "20261127 Milwaukee Admirals 4-3 Chicago Wolves"
   ],
   "San Diego Gulls | San Jose Barracuda": [
    "20261024 San Jose Barracuda 1-4 San Diego Gulls",
@@ -6932,7 +6937,8 @@
    "20261101 Hartford Wolf Pack 4-2 Springfield Thunderbirds",
    "20261110 Hartford Wolf Pack 5-2 Springfield Thunderbirds",
    "20261114 Springfield Thunderbirds 2-3 Hartford Wolf Pack (SO)",
-   "20261122 Springfield Thunderbirds 2-1 Hartford Wolf Pack"
+   "20261122 Springfield Thunderbirds 2-1 Hartford Wolf Pack",
+   "20261127 Springfield Thunderbirds 5-1 Hartford Wolf Pack"
   ],
   "Hershey Bears | Wilkes-Barre/Scranton": [
    "20261101 Wilkes-Barre/Scranton 5-0 Hershey Bears",
@@ -6945,7 +6951,8 @@
    "20261107 Bakersfield Condors 0-1 San Jose Barracuda"
   ],
   "Colorado Eagles | San Diego Gulls": [
-   "20261101 Colorado Eagles 2-3 San Diego Gulls (SO)"
+   "20261101 Colorado Eagles 2-3 San Diego Gulls (SO)",
+   "20261127 San Diego Gulls 3-1 Colorado Eagles"
   ],
   "Hartford Wolf Pack | Hershey Bears": [
    "20261104 Hartford Wolf Pack 1-4 Hershey Bears"
@@ -7024,7 +7031,8 @@
   ],
   "Grand Rapids Griffins | Iowa Wild": [
    "20261113 Grand Rapids Griffins 3-0 Iowa Wild",
-   "20261114 Grand Rapids Griffins 1-0 Iowa Wild"
+   "20261114 Grand Rapids Griffins 1-0 Iowa Wild",
+   "20261127 Iowa Wild 6-4 Grand Rapids Griffins"
   ],
   "Milwaukee Admirals | Rockford IceHogs": [
    "20261113 Milwaukee Admirals 2-3 Rockford IceHogs (OT)",
@@ -7045,7 +7053,8 @@
    "20261114 Charlotte Checkers 3-1 Lehigh Valley Phantoms"
   ],
   "Charlotte Checkers | Hershey Bears": [
-   "20261115 Charlotte Checkers 3-4 Hershey Bears"
+   "20261115 Charlotte Checkers 3-4 Hershey Bears",
+   "20261127 Hershey Bears 1-2 Charlotte Checkers"
   ],
   "Providence Bruins | Toronto Marlies": [
    "20261115 Toronto Marlies 3-4 Providence Bruins"
@@ -7058,7 +7067,8 @@
    "20261115 Colorado Eagles 2-4 Ontario Reign"
   ],
   "Cleveland Monsters | Hamilton Hammers": [
-   "20261117 Hamilton Hammers 2-5 Cleveland Monsters"
+   "20261117 Hamilton Hammers 2-5 Cleveland Monsters",
+   "20261127 Hamilton Hammers 5-2 Cleveland Monsters"
   ],
   "Calgary Wranglers | Coachella Valley Firebirds": [
    "20261117 Coachella Valley Firebirds 3-2 Calgary Wranglers (OT)",
@@ -7112,13 +7122,15 @@
    "20261122 Milwaukee Admirals 1-4 Providence Bruins"
   ],
   "Bakersfield Condors | Coachella Valley Firebirds": [
-   "20261122 Coachella Valley Firebirds 4-1 Bakersfield Condors"
+   "20261122 Coachella Valley Firebirds 4-1 Bakersfield Condors",
+   "20261127 Bakersfield Condors 2-3 Coachella Valley Firebirds (OT)"
   ],
   "Hartford Wolf Pack | Utica Comets": [
    "20261125 Hartford Wolf Pack 3-1 Utica Comets"
   ],
   "Abbotsford Canucks | Henderson Silver Knights": [
-   "20261125 Abbotsford Canucks 1-4 Henderson Silver Knights"
+   "20261125 Abbotsford Canucks 1-4 Henderson Silver Knights",
+   "20261127 Abbotsford Canucks 1-2 Henderson Silver Knights (SO)"
   ]
  }
 }
