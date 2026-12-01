@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-01 04:34",
+  "generated_kst": "2026-12-01 21:27",
   "league": "LALIGA",
   "season_start": "20260701",
-  "games": 138,
-  "last_game_date": "20261129",
+  "games": 139,
+  "last_game_date": "20261130",
   "league_avg": {
-   "games": 138,
-   "home_win": 0.413,
-   "draw": 0.246,
-   "away_win": 0.341,
-   "goals_pg": 2.96,
-   "home_gf_pg": 1.58,
-   "away_gf_pg": 1.38,
+   "games": 139,
+   "home_win": 0.41,
+   "draw": 0.252,
+   "away_win": 0.338,
+   "goals_pg": 2.94,
+   "home_gf_pg": 1.57,
+   "away_gf_pg": 1.37,
    "over": {
-    "1.5": 0.761,
-    "2.5": 0.565,
-    "3.5": 0.333
+    "1.5": 0.755,
+    "2.5": 0.561,
+    "3.5": 0.331
    },
-   "btts": 0.58
+   "btts": 0.576
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -1163,6 +1163,120 @@
    "rank": 10,
    "points": 18
   },
+  "Espanyol": {
+   "season": {
+    "gp": 14,
+    "w": 4,
+    "d": 4,
+    "l": 6,
+    "gf_pg": 1.0,
+    "ga_pg": 1.0,
+    "total_pg": 2.0,
+    "over": {
+     "1.5": 0.643,
+     "2.5": 0.429,
+     "3.5": 0.071
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.214,
+    "ppg": 1.14,
+    "xg_pg": 0.98,
+    "xga_pg": 1.22,
+    "xg_n": 14,
+    "g_minus_xg": 0.02,
+    "ga_minus_xga": -0.22,
+    "sot_pg": 3.4,
+    "sota_pg": 4.9
+   },
+   "home": {
+    "gp": 7,
+    "w": 1,
+    "d": 3,
+    "l": 3,
+    "gf_pg": 0.86,
+    "ga_pg": 1.0,
+    "total_pg": 1.86,
+    "over": {
+     "1.5": 0.571,
+     "2.5": 0.429,
+     "3.5": 0.143
+    },
+    "btts": 0.429,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.429,
+    "ppg": 0.86,
+    "xg_pg": 1.08,
+    "xga_pg": 1.03,
+    "xg_n": 7,
+    "g_minus_xg": -0.22,
+    "ga_minus_xga": -0.03,
+    "sot_pg": 3.6,
+    "sota_pg": 3.9
+   },
+   "away": {
+    "gp": 7,
+    "w": 3,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.14,
+    "ga_pg": 1.0,
+    "total_pg": 2.14,
+    "over": {
+     "1.5": 0.714,
+     "2.5": 0.429,
+     "3.5": 0.0
+    },
+    "btts": 0.571,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.0,
+    "ppg": 1.43,
+    "xg_pg": 0.89,
+    "xga_pg": 1.41,
+    "xg_n": 7,
+    "g_minus_xg": 0.26,
+    "ga_minus_xga": -0.41,
+    "sot_pg": 3.1,
+    "sota_pg": 6.0
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 0.5,
+    "ga_pg": 0.5,
+    "total_pg": 1.0,
+    "over": {
+     "1.5": 0.167,
+     "2.5": 0.167,
+     "3.5": 0.0
+    },
+    "btts": 0.167,
+    "clean_sheet": 0.667,
+    "failed_to_score": 0.5,
+    "ppg": 1.33,
+    "xg_pg": 0.65,
+    "xga_pg": 1.11,
+    "xg_n": 6,
+    "g_minus_xg": -0.15,
+    "ga_minus_xga": -0.62,
+    "sot_pg": 2.7,
+    "sota_pg": 4.8
+   },
+   "last6_log": [
+    "20261017 H Atl. Madrid 0-1 (xG 0.51-1.47)",
+    "20261024 A Racing Santander 1-2 (xG 0.51-2.27)",
+    "20261030 A Villarreal 1-0 (xG 0.21-0.88)",
+    "20261107 H Dep. A Coruna 0-0 (xG 0.69-0.23)",
+    "20261120 A Ath Bilbao 1-0 (xG 0.54-1.45)",
+    "20261130 H Getafe 0-0 (xG 1.46-0.39)"
+   ],
+   "last_game_date": "20261130",
+   "rest_days": 0,
+   "rank": 11,
+   "points": 16
+  },
   "Osasuna": {
    "season": {
     "gp": 14,
@@ -1274,122 +1388,8 @@
    ],
    "last_game_date": "20261129",
    "rest_days": 1,
-   "rank": 11,
-   "points": 16
-  },
-  "Espanyol": {
-   "season": {
-    "gp": 13,
-    "w": 4,
-    "d": 3,
-    "l": 6,
-    "gf_pg": 1.08,
-    "ga_pg": 1.08,
-    "total_pg": 2.15,
-    "over": {
-     "1.5": 0.692,
-     "2.5": 0.462,
-     "3.5": 0.077
-    },
-    "btts": 0.538,
-    "clean_sheet": 0.385,
-    "failed_to_score": 0.154,
-    "ppg": 1.15,
-    "xg_pg": 0.94,
-    "xga_pg": 1.28,
-    "xg_n": 13,
-    "g_minus_xg": 0.13,
-    "ga_minus_xga": -0.21,
-    "sot_pg": 3.4,
-    "sota_pg": 5.1
-   },
-   "home": {
-    "gp": 6,
-    "w": 1,
-    "d": 2,
-    "l": 3,
-    "gf_pg": 1.0,
-    "ga_pg": 1.17,
-    "total_pg": 2.17,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.5,
-     "3.5": 0.167
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 0.83,
-    "xg_pg": 1.01,
-    "xga_pg": 1.14,
-    "xg_n": 6,
-    "g_minus_xg": -0.01,
-    "ga_minus_xga": 0.03,
-    "sot_pg": 3.7,
-    "sota_pg": 4.0
-   },
-   "away": {
-    "gp": 7,
-    "w": 3,
-    "d": 1,
-    "l": 3,
-    "gf_pg": 1.14,
-    "ga_pg": 1.0,
-    "total_pg": 2.14,
-    "over": {
-     "1.5": 0.714,
-     "2.5": 0.429,
-     "3.5": 0.0
-    },
-    "btts": 0.571,
-    "clean_sheet": 0.429,
-    "failed_to_score": 0.0,
-    "ppg": 1.43,
-    "xg_pg": 0.89,
-    "xga_pg": 1.41,
-    "xg_n": 7,
-    "g_minus_xg": 0.26,
-    "ga_minus_xga": -0.41,
-    "sot_pg": 3.1,
-    "sota_pg": 6.0
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 0.67,
-    "ga_pg": 0.67,
-    "total_pg": 1.33,
-    "over": {
-     "1.5": 0.333,
-     "2.5": 0.167,
-     "3.5": 0.0
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.333,
-    "ppg": 1.33,
-    "xg_pg": 0.59,
-    "xga_pg": 1.17,
-    "xg_n": 6,
-    "g_minus_xg": 0.08,
-    "ga_minus_xga": -0.5,
-    "sot_pg": 2.8,
-    "sota_pg": 5.5
-   },
-   "last6_log": [
-    "20261009 A Malaga 1-1 (xG 1.08-0.69)",
-    "20261017 H Atl. Madrid 0-1 (xG 0.51-1.47)",
-    "20261024 A Racing Santander 1-2 (xG 0.51-2.27)",
-    "20261030 A Villarreal 1-0 (xG 0.21-0.88)",
-    "20261107 H Dep. A Coruna 0-0 (xG 0.69-0.23)",
-    "20261120 A Ath Bilbao 1-0 (xG 0.54-1.45)"
-   ],
-   "last_game_date": "20261120",
-   "rest_days": 10,
    "rank": 12,
-   "points": 15
+   "points": 16
   },
   "Dep. A Coruna": {
    "season": {
@@ -1847,6 +1847,120 @@
    "rank": 16,
    "points": 13
   },
+  "Getafe": {
+   "season": {
+    "gp": 14,
+    "w": 3,
+    "d": 4,
+    "l": 7,
+    "gf_pg": 0.57,
+    "ga_pg": 1.5,
+    "total_pg": 2.07,
+    "over": {
+     "1.5": 0.643,
+     "2.5": 0.357,
+     "3.5": 0.143
+    },
+    "btts": 0.286,
+    "clean_sheet": 0.214,
+    "failed_to_score": 0.571,
+    "ppg": 0.93,
+    "xg_pg": 0.65,
+    "xga_pg": 1.63,
+    "xg_n": 14,
+    "g_minus_xg": -0.08,
+    "ga_minus_xga": -0.13,
+    "sot_pg": 2.5,
+    "sota_pg": 5.1
+   },
+   "home": {
+    "gp": 7,
+    "w": 3,
+    "d": 3,
+    "l": 1,
+    "gf_pg": 1.14,
+    "ga_pg": 1.0,
+    "total_pg": 2.14,
+    "over": {
+     "1.5": 0.714,
+     "2.5": 0.286,
+     "3.5": 0.143
+    },
+    "btts": 0.571,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.143,
+    "ppg": 1.71,
+    "xg_pg": 0.9,
+    "xga_pg": 1.55,
+    "xg_n": 7,
+    "g_minus_xg": 0.25,
+    "ga_minus_xga": -0.55,
+    "sot_pg": 3.4,
+    "sota_pg": 4.6
+   },
+   "away": {
+    "gp": 7,
+    "w": 0,
+    "d": 1,
+    "l": 6,
+    "gf_pg": 0.0,
+    "ga_pg": 2.0,
+    "total_pg": 2.0,
+    "over": {
+     "1.5": 0.571,
+     "2.5": 0.429,
+     "3.5": 0.143
+    },
+    "btts": 0.0,
+    "clean_sheet": 0.143,
+    "failed_to_score": 1.0,
+    "ppg": 0.14,
+    "xg_pg": 0.4,
+    "xga_pg": 1.7,
+    "xg_n": 7,
+    "g_minus_xg": -0.4,
+    "ga_minus_xga": 0.3,
+    "sot_pg": 1.6,
+    "sota_pg": 5.7
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 0.67,
+    "ga_pg": 1.83,
+    "total_pg": 2.5,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.5,
+     "3.5": 0.333
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.667,
+    "ppg": 0.83,
+    "xg_pg": 0.68,
+    "xga_pg": 1.94,
+    "xg_n": 6,
+    "g_minus_xg": -0.01,
+    "ga_minus_xga": -0.1,
+    "sot_pg": 2.5,
+    "sota_pg": 5.5
+   },
+   "last6_log": [
+    "20261019 H Rayo Vallecano 1-1 (xG 0.57-2.24)",
+    "20261025 A Ath Bilbao 0-4 (xG 0.43-0.72)",
+    "20261101 H Sevilla 3-1 (xG 1.58-0.77)",
+    "20261108 A Villarreal 0-2 (xG 0.62-2.3)",
+    "20261122 H Atl. Madrid 0-3 (xG 0.5-4.14)",
+    "20261130 A Espanyol 0-0 (xG 0.39-1.46)"
+   ],
+   "last_game_date": "20261130",
+   "rest_days": 0,
+   "rank": 17,
+   "points": 13
+  },
   "Levante": {
    "season": {
     "gp": 14,
@@ -1958,120 +2072,6 @@
    ],
    "last_game_date": "20261127",
    "rest_days": 3,
-   "rank": 17,
-   "points": 12
-  },
-  "Getafe": {
-   "season": {
-    "gp": 13,
-    "w": 3,
-    "d": 3,
-    "l": 7,
-    "gf_pg": 0.62,
-    "ga_pg": 1.62,
-    "total_pg": 2.23,
-    "over": {
-     "1.5": 0.692,
-     "2.5": 0.385,
-     "3.5": 0.154
-    },
-    "btts": 0.308,
-    "clean_sheet": 0.154,
-    "failed_to_score": 0.538,
-    "ppg": 0.92,
-    "xg_pg": 0.67,
-    "xga_pg": 1.64,
-    "xg_n": 13,
-    "g_minus_xg": -0.05,
-    "ga_minus_xga": -0.02,
-    "sot_pg": 2.5,
-    "sota_pg": 5.3
-   },
-   "home": {
-    "gp": 7,
-    "w": 3,
-    "d": 3,
-    "l": 1,
-    "gf_pg": 1.14,
-    "ga_pg": 1.0,
-    "total_pg": 2.14,
-    "over": {
-     "1.5": 0.714,
-     "2.5": 0.286,
-     "3.5": 0.143
-    },
-    "btts": 0.571,
-    "clean_sheet": 0.286,
-    "failed_to_score": 0.143,
-    "ppg": 1.71,
-    "xg_pg": 0.9,
-    "xga_pg": 1.55,
-    "xg_n": 7,
-    "g_minus_xg": 0.25,
-    "ga_minus_xga": -0.55,
-    "sot_pg": 3.4,
-    "sota_pg": 4.6
-   },
-   "away": {
-    "gp": 6,
-    "w": 0,
-    "d": 0,
-    "l": 6,
-    "gf_pg": 0.0,
-    "ga_pg": 2.33,
-    "total_pg": 2.33,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.5,
-     "3.5": 0.167
-    },
-    "btts": 0.0,
-    "clean_sheet": 0.0,
-    "failed_to_score": 1.0,
-    "ppg": 0.0,
-    "xg_pg": 0.4,
-    "xga_pg": 1.74,
-    "xg_n": 6,
-    "g_minus_xg": -0.4,
-    "ga_minus_xga": 0.59,
-    "sot_pg": 1.3,
-    "sota_pg": 6.2
-   },
-   "last6": {
-    "gp": 6,
-    "w": 1,
-    "d": 1,
-    "l": 4,
-    "gf_pg": 0.67,
-    "ga_pg": 2.33,
-    "total_pg": 3.0,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.667,
-     "3.5": 0.333
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.667,
-    "ppg": 0.67,
-    "xg_pg": 0.64,
-    "xga_pg": 2.02,
-    "xg_n": 6,
-    "g_minus_xg": 0.03,
-    "ga_minus_xga": 0.32,
-    "sot_pg": 2.2,
-    "sota_pg": 6.3
-   },
-   "last6_log": [
-    "20261010 A Barcelona 0-3 (xG 0.14-1.94)",
-    "20261019 H Rayo Vallecano 1-1 (xG 0.57-2.24)",
-    "20261025 A Ath Bilbao 0-4 (xG 0.43-0.72)",
-    "20261101 H Sevilla 3-1 (xG 1.58-0.77)",
-    "20261108 A Villarreal 0-2 (xG 0.62-2.3)",
-    "20261122 H Atl. Madrid 0-3 (xG 0.5-4.14)"
-   ],
-   "last_game_date": "20261122",
-   "rest_days": 8,
    "rank": 18,
    "points": 12
   },
@@ -3110,7 +3110,8 @@
    "20241209 Getafe 1-0 Espanyol",
    "20250418 Espanyol 1-0 Getafe",
    "20251213 Getafe 0-1 Espanyol",
-   "20260321 Espanyol 1-2 Getafe"
+   "20260321 Espanyol 1-2 Getafe",
+   "20261130 Espanyol 0-0 Getafe"
   ],
   "Espanyol vs Osasuna": [
    "20241214 Espanyol 0-0 Osasuna",
