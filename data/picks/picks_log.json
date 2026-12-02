@@ -1,5 +1,5 @@
 {
- "schema": "id/date(US 현지 경기일)/league/away/home/market(ML·ML3W·HDP·TOTAL·F5_TOTAL)/side/line/stars/units/stage/note/result/actual",
+ "schema": "id/date(US·현지 경기일 YYYYMMDD — KST 아님)/league/away/home/market(ML·ML3W·HDP·TOTAL·F5_TOTAL)/side/line/stars/units/stage/note/result/actual/close_line·clv(NBA, 채점 시 자동)",
  "picks": [
   {
    "id": "20261026-MLB-01",
@@ -175,7 +175,9 @@
    "stage": "초도",
    "note": "최종 목록 제외(경기 시작)",
    "result": "LOSS",
-   "actual": "WSH 103 @ CHA 110"
+   "actual": "WSH 103 @ CHA 110",
+   "close_line": 2.5,
+   "clv": 0.5
   },
   {
    "id": "20261026-NBA-02",
@@ -191,7 +193,9 @@
    "stage": "초도",
    "note": "",
    "result": "WIN",
-   "actual": "WSH 103 @ CHA 110 합계 213"
+   "actual": "WSH 103 @ CHA 110 합계 213",
+   "close_line": 225.5,
+   "clv": 2.0
   },
   {
    "id": "20261026-NBA-03",
@@ -207,7 +211,9 @@
    "stage": "초도",
    "note": "MIN 백투백",
    "result": "WIN",
-   "actual": "MIN 125 @ CLE 127"
+   "actual": "MIN 125 @ CLE 127",
+   "close_line": 3.5,
+   "clv": 0.0
   },
   {
    "id": "20261026-NBA-04",
@@ -223,7 +229,9 @@
    "stage": "초도",
    "note": "",
    "result": "LOSS",
-   "actual": "MIN 125 @ CLE 127 합계 252"
+   "actual": "MIN 125 @ CLE 127 합계 252",
+   "close_line": 234.5,
+   "clv": -1.0
   },
   {
    "id": "20261026-NBA-05",
@@ -239,7 +247,9 @@
    "stage": "초도",
    "note": "",
    "result": "WIN",
-   "actual": "DAL 113 @ MIA 109 합계 222"
+   "actual": "DAL 113 @ MIA 109 합계 222",
+   "close_line": 240.5,
+   "clv": 1.0
   },
   {
    "id": "20261026-NBA-06",
@@ -255,7 +265,9 @@
    "stage": "초도",
    "note": "",
    "result": "LOSS",
-   "actual": "CHI 99 @ BOS 134"
+   "actual": "CHI 99 @ BOS 134",
+   "close_line": 14.5,
+   "clv": 0.0
   },
   {
    "id": "20261026-NBA-07",
@@ -271,7 +283,9 @@
    "stage": "최종",
    "note": "",
    "result": "LOSS",
-   "actual": "IND 102 @ MIL 110 합계 212"
+   "actual": "IND 102 @ MIL 110 합계 212",
+   "close_line": 239.5,
+   "clv": 0.0
   },
   {
    "id": "20261026-NBA-08",
@@ -287,7 +301,9 @@
    "stage": "최종",
    "note": "IND 백투백",
    "result": "WIN",
-   "actual": "IND 102 @ MIL 110"
+   "actual": "IND 102 @ MIL 110",
+   "close_line": 3.5,
+   "clv": 1.0
   },
   {
    "id": "20261026-NBA-09",
@@ -303,7 +319,9 @@
    "stage": "최종",
    "note": "OKC 3명 결장+백투백",
    "result": "LOSS",
-   "actual": "PHX 114 @ OKC 125"
+   "actual": "PHX 114 @ OKC 125",
+   "close_line": 8.5,
+   "clv": 0.0
   },
   {
    "id": "20261026-NBA-10",
@@ -319,7 +337,9 @@
    "stage": "최종",
    "note": "",
    "result": "WIN",
-   "actual": "ATL 110 @ HOU 120"
+   "actual": "ATL 110 @ HOU 120",
+   "close_line": -4.5,
+   "clv": 0.0
   },
   {
    "id": "20261026-NBA-11",
@@ -335,7 +355,9 @@
    "stage": "최종",
    "note": "양팀 백투백",
    "result": "WIN",
-   "actual": "MEM 110 @ UTAH 105"
+   "actual": "MEM 110 @ UTAH 105",
+   "close_line": -1.5,
+   "clv": 3.0
   },
   {
    "id": "20261026-NBA-12",
@@ -351,7 +373,9 @@
    "stage": "최종",
    "note": "",
    "result": "WIN",
-   "actual": "MEM 110 @ UTAH 105 합계 215"
+   "actual": "MEM 110 @ UTAH 105 합계 215",
+   "close_line": 237.5,
+   "clv": -1.0
   },
   {
    "id": "20261026-NBA-13",
@@ -367,7 +391,9 @@
    "stage": "최종",
    "note": "",
    "result": "LOSS",
-   "actual": "GS 134 @ DEN 114"
+   "actual": "GS 134 @ DEN 114",
+   "close_line": -6.5,
+   "clv": -1.0
   },
   {
    "id": "20261027-KBL-01",
@@ -863,7 +889,9 @@
    "stage": "2차",
    "note": "기대 합계 ~230. BOS 백투백 경고(사이드 근거로 미사용). BOS -12.5는 패스",
    "result": "WIN",
-   "actual": "BKN 124 @ BOS 125 합계 249"
+   "actual": "BKN 124 @ BOS 125 합계 249",
+   "close_line": 223.5,
+   "clv": 1.0
   },
   {
    "id": "20261027-NBA-06",
@@ -879,7 +907,9 @@
    "stage": "2차",
    "note": "기대 합계 ~229, SA 3경기 전부 언더. SA -18.5/SAC +18.5 패스(규칙)",
    "result": "LOSS",
-   "actual": "SAC 103 @ SA 130 합계 233"
+   "actual": "SAC 103 @ SA 130 합계 233",
+   "close_line": 232.5,
+   "clv": 0.0
   },
   {
    "id": "20261027-NBA-07",
@@ -895,7 +925,9 @@
    "stage": "2차",
    "note": "NY 3경기 전부 언더(평균 209.7), DET 듀렌 결장. 기대 ~217. NY -4는 패스",
    "result": "WIN",
-   "actual": "DET 97 @ NY 111 합계 208"
+   "actual": "DET 97 @ NY 111 합계 208",
+   "close_line": 220.5,
+   "clv": -1.5
   },
   {
    "id": "20261027-NBA-08",
@@ -911,7 +943,9 @@
    "stage": "2차",
    "note": "ML과 동일 방향. 라인무브 상충→단폴",
    "result": "LOSS",
-   "actual": "POR 136 @ LAL 129"
+   "actual": "POR 136 @ LAL 129",
+   "close_line": -1.5,
+   "clv": -0.5
   },
   {
    "id": "20261027-NHL-06",
@@ -1183,7 +1217,9 @@
    "stage": "2차",
    "note": "PHI DRtg 99.7, 언더 3/4. IND 할리버튼·넴하드 Q, 주박·셰퍼드·맥코넬 OUT. 기대 ~226 | 2차: 할리버튼·주박 4경기 모두 출전→신규 결장 확정, 허프 선발 C",
    "result": "WIN",
-   "actual": "PHI 114 @ IND 109 합계 223"
+   "actual": "PHI 114 @ IND 109 합계 223",
+   "close_line": 234.5,
+   "clv": 0.0
   },
   {
    "id": "20261028-NBA-X06",
@@ -1199,7 +1235,9 @@
    "stage": "2차",
    "note": "CHA 화이트·G.윌리엄스·크니플 OUT. CHA 3승은 BKN·MIA·WSH 상대(할인). DET 백투백·듀렌 OUT 경고 | 2차: CHA 3명은 개막부터 결장(이미 폼 반영, 이중반영 정정) → 패스급 하향",
    "result": "WIN",
-   "actual": "CHA 89 @ DET 97"
+   "actual": "CHA 89 @ DET 97",
+   "close_line": -7.5,
+   "clv": 0.0
   },
   {
    "id": "20261028-NBA-X07",
@@ -1215,7 +1253,9 @@
    "stage": "2차",
    "note": "CLE ATS 0-3, 톰린 OUT. 라인 WSH 쪽 이동 | 2차: WSH 디반사 시즌 첫 출전(신규 합류), 섐페니 신규 결장. CLE 톰린은 개막부터 결장→변화 없음",
    "result": "LOSS",
-   "actual": "WSH 111 @ CLE 121"
+   "actual": "WSH 111 @ CLE 121",
+   "close_line": 9.5,
+   "clv": 0.0
   },
   {
    "id": "20261028-NBA-X08",
@@ -1231,7 +1271,9 @@
    "stage": "2차",
    "note": "MIA 0-4 ATS 0-4 DRtg 114.9. ATL CHA전 47점차 할인해도 우위. 라인 상충→단폴 | 2차: 양팀 신규 결장 없음(게예 개막부터 결장, MIA 주전 4경기 동일)",
    "result": "LOSS",
-   "actual": "MIA 129 @ ATL 117"
+   "actual": "MIA 129 @ ATL 117",
+   "close_line": -2.5,
+   "clv": 1.0
   },
   {
    "id": "20261028-NBA-X09",
@@ -1247,7 +1289,9 @@
    "stage": "2차",
    "note": "기대 ~230, MIA 언더 3/4. 동일경기 ATL과 조합 금지 | 2차: 신규 변수 없음",
    "result": "LOSS",
-   "actual": "MIA 129 @ ATL 117 합계 246"
+   "actual": "MIA 129 @ ATL 117 합계 246",
+   "close_line": 243.5,
+   "clv": -2.0
   },
   {
    "id": "20261028-NBA-X10",
@@ -1263,7 +1307,9 @@
    "stage": "초도",
    "note": "NY 백투백, NY 언더 4/4, NY PF 104",
    "result": "LOSS",
-   "actual": "NY 133 @ CHI 127 합계 260"
+   "actual": "NY 133 @ CHI 127 합계 260",
+   "close_line": 233.5,
+   "clv": -1.0
   },
   {
    "id": "20261028-NBA-X11",
@@ -1279,7 +1325,9 @@
    "stage": "초도",
    "note": "에드워즈 OUT(신규) 반영, MIN DRtg 98.6 최상위 수비 감점 축소. GS 포르징기스·무디·버틀러 OUT",
    "result": "LOSS",
-   "actual": "GS 119 @ MIN 114"
+   "actual": "GS 119 @ MIN 114",
+   "close_line": -3.5,
+   "clv": 0.0
   },
   {
    "id": "20261028-NBA-X12",
@@ -1295,7 +1343,9 @@
    "stage": "초도",
    "note": "HOU 센군·애덤스 OUT(신규 결장). +8.5 과대. 라인 상충→단폴",
    "result": "LOSS",
-   "actual": "HOU 132 @ MIL 100"
+   "actual": "HOU 132 @ MIL 100",
+   "close_line": 8.5,
+   "clv": 0.0
   },
   {
    "id": "20261028-NBA-X13",
@@ -1311,7 +1361,9 @@
    "stage": "초도",
    "note": "DEN DRtg 118.2, 스트로더·존스 OUT. NO 3패 평균 3.3점차",
    "result": "LOSS",
-   "actual": "DEN 104 @ NO 91"
+   "actual": "DEN 104 @ NO 91",
+   "close_line": 4.5,
+   "clv": 0.0
   },
   {
    "id": "20261028-NBA-X14",
@@ -1327,7 +1379,9 @@
    "stage": "초도",
    "note": "SA 백투백, SA 언더 3/4. UTAH +14는 실점 하위권 플핸 규칙으로 패스",
    "result": "WIN",
-   "actual": "SA 117 @ UTAH 111 합계 228"
+   "actual": "SA 117 @ UTAH 111 합계 228",
+   "close_line": 232.5,
+   "clv": 1.0
   },
   {
    "id": "20261028-NBA-X15",
@@ -1343,7 +1397,9 @@
    "stage": "초도",
    "note": "OKC DRtg 98 최상위 수비→홀름그렌·카루소 결장 감점 축소. DAL 라이블리 OUT·어빙 Q. 라인 상충→단폴",
    "result": "LOSS",
-   "actual": "OKC 96 @ DAL 120"
+   "actual": "OKC 96 @ DAL 120",
+   "close_line": -4.5,
+   "clv": -1.0
   },
   {
    "id": "20261028-NBA-X16",
@@ -1359,7 +1415,9 @@
    "stage": "초도",
    "note": "양팀 언더 3/4, 양팀 주축 결장. 동일경기 OKC와 조합 금지",
    "result": "WIN",
-   "actual": "OKC 96 @ DAL 120 합계 216"
+   "actual": "OKC 96 @ DAL 120 합계 216",
+   "close_line": 227.5,
+   "clv": 0.5
   },
   {
    "id": "20261028-NBA-X17",
@@ -1375,7 +1433,9 @@
    "stage": "초도",
    "note": "LAL 백투백(POR전 패). LAL ORtg 123.6은 GS·LAC·UTAH·POR 상대 할인. 언오버 패스(백투백 근거)",
    "result": "LOSS",
-   "actual": "LAL 103 @ LAC 87"
+   "actual": "LAL 103 @ LAC 87",
+   "close_line": -1.5,
+   "clv": 0.5
   },
   {
    "id": "20261028-NBA-X18",
@@ -1391,7 +1451,9 @@
    "stage": "2차",
    "note": "IND 할리버튼·주박 신규 결장, PHI 엠비드·르브론·맥시 풀전력. 동일경기 언더와 조합 금지",
    "result": "LOSS",
-   "actual": "PHI 114 @ IND 109"
+   "actual": "PHI 114 @ IND 109",
+   "close_line": -7.5,
+   "clv": 0.0
   },
   {
    "id": "20261029-KHL-T1",
@@ -1679,7 +1741,9 @@
    "stage": "초도",
    "note": "양팀 백투백. ATL 3연패·홈 0-2, 공격리바 허용 약점 vs CLE 빅맨(앨런·모블리). 국내 ATL-1 → CLE+1",
    "result": "LOSS",
-   "actual": "CLE 111 @ ATL 114"
+   "actual": "CLE 111 @ ATL 114",
+   "close_line": 1.5,
+   "clv": -0.5
   },
   {
    "id": "20261029-NBA-02",
@@ -1695,7 +1759,9 @@
    "stage": "초도",
    "note": "양팀 B2B 2일차, 애틀랜타 홈 맞대결 언더 5-1. 약신호",
    "result": "WIN",
-   "actual": "CLE 111 @ ATL 114 합계 225"
+   "actual": "CLE 111 @ ATL 114 합계 225",
+   "close_line": 237.5,
+   "clv": 0.0
   },
   {
    "id": "20261029-NBA-03",
@@ -1711,7 +1777,9 @@
    "stage": "초도",
    "note": "SAC NetRtg 최하위·빅맨 3명 결장(머레이·레이노·카드웰) vs 자이언 페인트. NO 홈 B2B(이동 無) 경고. 푸울 DTD",
    "result": "WIN",
-   "actual": "SAC 120 @ NO 132"
+   "actual": "SAC 120 @ NO 132",
+   "close_line": -6.5,
+   "clv": 0.5
   },
   {
    "id": "20261029-NBA-04",
@@ -1727,7 +1795,9 @@
    "stage": "초도",
    "note": "MEM 2일 휴식·DefRtg 105대, POR 3점 슈팅 회귀 예상. 티켓 85% POR인데 라인 고정",
    "result": "WIN",
-   "actual": "MEM 124 @ POR 103"
+   "actual": "MEM 124 @ POR 103",
+   "close_line": 7.5,
+   "clv": 0.0
   },
   {
    "id": "20261029-NBA-05",
@@ -1743,7 +1813,9 @@
    "stage": "초도",
    "note": "투영 231~232, 국내 라인이 해외(234)보다 낮아 엣지 얇음. 약신호",
    "result": "WIN",
-   "actual": "MEM 124 @ POR 103 합계 227"
+   "actual": "MEM 124 @ POR 103 합계 227",
+   "close_line": 233.5,
+   "clv": -1.0
   },
   {
    "id": "20261029-NHL-01",
@@ -2559,7 +2631,9 @@
    "stage": "2차",
    "note": "NOP Net -2.0 vs ATL +4.4, 기대 마진 ATL 3~4점 → +5 커버. 양팀 1일 휴식. 머리(NOP) 직전 결장(신규)·출전 여부 미확인",
    "result": "WIN",
-   "actual": "병수 보고"
+   "actual": "병수 보고",
+   "close_line": 5.5,
+   "clv": -0.5
   },
   {
    "id": "20261031-NBA-2C02",
@@ -2575,7 +2649,9 @@
    "stage": "2차",
    "note": "페이스 106.8 기준 기대합 ~237. 양팀 오버 4/5·4/6이 반대 근거",
    "result": "WIN",
-   "actual": "ATL 99 @ NO 121 합계 220"
+   "actual": "ATL 99 @ NO 121 합계 220",
+   "close_line": 239.5,
+   "clv": 1.0
   },
   {
    "id": "20261031-NBA-2C03",
@@ -2607,7 +2683,9 @@
    "stage": "2차",
    "note": "MEM 5-0·ATS 5/5·Net +11.7(DefRtg 103.4), SAC 0-5·DRtg 120.1·Net -15.7, K.머리 3경기째 결장(반영됨). 라인업 미확정 ★★★ 캡",
    "result": "WIN",
-   "actual": "병수 보고"
+   "actual": "병수 보고",
+   "close_line": -7.5,
+   "clv": -1.0
   },
   {
    "id": "20261031-NBA-2C05",
@@ -2655,7 +2733,9 @@
    "stage": "2차",
    "note": "MIN B2B(10/30 LAC)·에드워즈 2경기째 결장이나 결장 중 1-1(LAC 127-101), 리그 최상위 수비(DRtg 100.8) → 결장 감점 축소 규칙. -12.5는 과도",
    "result": "WIN",
-   "actual": "MIN 111 @ SA 121"
+   "actual": "MIN 111 @ SA 121",
+   "close_line": 12.5,
+   "clv": 0.0
   },
   {
    "id": "20261031-NBA-2C08",
@@ -2671,7 +2751,9 @@
    "stage": "2차",
    "note": "MIN DRtg 100.8·SA 105.2, SA 오버 1/5, MIN B2B+에드워즈 결장 → 기대합 ~221. 피로 근거 사이드와 같은 방향(언더) / 실베팅 기준점 229로 변경(229점 적특)",
    "result": "LOSS",
-   "actual": "SA-MIN 합계 232 (병수 보고)"
+   "actual": "SA-MIN 합계 232 (병수 보고)",
+   "close_line": 230.5,
+   "clv": -1.5
   },
   {
    "id": "20261031-NBA-2C09",
@@ -2703,7 +2785,9 @@
    "stage": "2차",
    "note": "HOU B2B(10/30 @DAL 패)·셴군 2경기째 결장 vs OKC 휴식이나 홀름그렌·J.윌리엄스 2경기째·월리스 결장. 저신뢰. 토탈 219.5는 패스(피로 근거 → 오버 금지, 기대합 ~220)",
    "result": "LOSS",
-   "actual": "OKC 98 @ HOU 119"
+   "actual": "OKC 98 @ HOU 119",
+   "close_line": 2.5,
+   "clv": 0.0
   },
   {
    "id": "20261101-KBL-01",
@@ -2863,7 +2947,9 @@
    "stage": "초도",
    "note": "GS 커리(휴식)·그린(허리) 동시 결장, 커리 결장 10/24 @PHX 패. LAC 4연패·ORtg 102.9이나 DRtg 109.2. 해외 GS 1.75↑ 시장도 LAC 방향",
    "result": "LOSS",
-   "actual": "LAC 112 @ GS 124 (수동, 파이프라인 누락)"
+   "actual": "LAC 112 @ GS 124 (수동, 파이프라인 누락)",
+   "close_line": 1.5,
+   "clv": 0.5
   },
   {
    "id": "20261101-NBA-1C02",
@@ -2879,7 +2965,9 @@
    "stage": "초도",
    "note": "LAC 득점 105.4·언더 3/5, GS 커리·그린 결장으로 공격 하락 → 기대합 ~214. 사이드(LAC+2)와 동일 조합 금지",
    "result": "LOSS",
-   "actual": "LAC 112 @ GS 124 합계 236 (수동, 파이프라인 누락)"
+   "actual": "LAC 112 @ GS 124 합계 236 (수동, 파이프라인 누락)",
+   "close_line": 220.5,
+   "clv": 0.0
   },
   {
    "id": "20261101-NBA-1C03",
@@ -2895,7 +2983,9 @@
    "stage": "초도",
    "note": "TOR 레너드 4경기째 결장(결장 중 1-2, 득실 0), 10/30 홈경기 후 대륙횡단 원정. LAL 돈치치 정상(10/30 37점), Net +5.1. 해외 TOR 2.25↓ 시장 상충 → 단폴만. 토탈 224.5 패스(기대합 ~225)",
    "result": "WIN",
-   "actual": "TOR 125 @ LAL 131 (수동, 파이프라인 누락)"
+   "actual": "TOR 125 @ LAL 131 (수동, 파이프라인 누락)",
+   "close_line": -3.5,
+   "clv": 1.0
   },
   {
    "id": "20261101-NHL-2C04",
@@ -3119,7 +3209,9 @@
    "stage": "2차",
    "note": "초도 ★★★ → 라인업 확인 후 ★★ (CLE 홈 마진 4/2/10 소폭). 기대마진 ~+7",
    "result": "LOSS",
-   "actual": "OKC 117 @ CLE 112 (수동, 스크린샷)"
+   "actual": "OKC 117 @ CLE 112 (수동, 스크린샷)",
+   "close_line": -4.5,
+   "clv": 0.5
   },
   {
    "id": "20261102-NBA-1C02",
@@ -3135,7 +3227,9 @@
    "stage": "초도",
    "note": "OKC 결장 후 96·98점, 언더 1-5. 기대합 ~224",
    "result": "WIN",
-   "actual": "합계 229 (수동, 스크린샷)"
+   "actual": "합계 229 (수동, 스크린샷)",
+   "close_line": 229.5,
+   "clv": 0.0
   },
   {
    "id": "20261102-NBA-1C03",
@@ -3151,7 +3245,9 @@
    "stage": "초도",
    "note": "NY ATS 1-5·OffRtg 105.9. BKN 백투백. 해외 BKN 배당 상승(시장 상충) → 단폴만",
    "result": "WIN",
-   "actual": "BKN 90 @ NY 103"
+   "actual": "BKN 90 @ NY 103",
+   "close_line": 14.5,
+   "clv": 0.0
   },
   {
    "id": "20261102-NBA-1C04",
@@ -3167,7 +3263,9 @@
    "stage": "초도",
    "note": "ORL 백투백+반케로·석스 결장, 홈 0-3. 해외 WSH 배당 상승(시장 상충) → 단폴만",
    "result": "WIN",
-   "actual": "WSH 103 @ ORL 94"
+   "actual": "WSH 103 @ ORL 94",
+   "close_line": 2.5,
+   "clv": 0.5
   },
   {
    "id": "20261102-NBA-1C05",
@@ -3183,7 +3281,9 @@
    "stage": "초도",
    "note": "PHI 언더 5-2·Pace 102.4. CHI +10은 실점 하위권 규칙으로 패스",
    "result": "WIN",
-   "actual": "CHI 107 @ PHI 126 합계 233"
+   "actual": "CHI 107 @ PHI 126 합계 233",
+   "close_line": 240.5,
+   "clv": -2.0
   },
   {
    "id": "20261102-NBA-1C06",
@@ -3199,7 +3299,9 @@
    "stage": "초도",
    "note": "SAC 0-6 DefRtg 121.1, 라빈 GTD. 어빙 GTD 리스크. 해외 DAL 배당 상승",
    "result": "LOSS",
-   "actual": "SAC 115 @ DAL 100"
+   "actual": "SAC 115 @ DAL 100",
+   "close_line": -7.5,
+   "clv": -1.0
   },
   {
    "id": "20261102-NBA-1C07",
@@ -3215,7 +3317,9 @@
    "stage": "초도",
    "note": "기대마진 ~+8.8. 연승 평균회귀 경계",
    "result": "LOSS",
-   "actual": "NO 135 @ MEM 134 (OT) (수동, 스크린샷)"
+   "actual": "NO 135 @ MEM 134 (OT) (수동, 스크린샷)",
+   "close_line": -5.5,
+   "clv": 0.0
   },
   {
    "id": "20261102-NBA-1C08",
@@ -3247,7 +3351,9 @@
    "stage": "2차",
    "note": "초도 216 ★★ → 215.5 하락(시장 상충)+HOU 승 피로근거와 충돌로 ★. 양팀 경기 평균합 ~228",
    "result": "LOSS",
-   "actual": "합계 202 (수동, 스크린샷)"
+   "actual": "합계 202 (수동, 스크린샷)",
+   "close_line": 215.5,
+   "clv": 0.0
   },
   {
    "id": "20261102-NBA-1C10",
@@ -3263,7 +3369,9 @@
    "stage": "초도",
    "note": "POR Net +11.0, 모란트 결장 신규(1경기). 약한 lean",
    "result": "WIN",
-   "actual": "POR 118 @ DEN 110"
+   "actual": "POR 118 @ DEN 110",
+   "close_line": 4.5,
+   "clv": -1.5
   },
   {
    "id": "20261102-NBA-1C11",
@@ -3295,7 +3403,9 @@
    "stage": "초도",
    "note": "기대마진 ~+6.8. 백투백 경고",
    "result": "WIN",
-   "actual": "MIA 117 @ LAL 138 (수동, 스크린샷)"
+   "actual": "MIA 117 @ LAL 138 (수동, 스크린샷)",
+   "close_line": -1.5,
+   "clv": -0.5
   },
   {
    "id": "20261102-NHL-1C13",
@@ -3791,7 +3901,9 @@
    "stage": "2차(라인업 확정)",
    "note": "DET 넷+11.6 vs PHI +5.6, 모델 DET -5.4 / 2차: PHI 엠비드·맥시·르브론·브라운 풀전력(풀전력 4경기 넷+8.9) → 모델 DET -2.5 근처, 엣지 소멸 ★ 하향",
    "result": "LOSS",
-   "actual": "PHI 112 @ DET 106"
+   "actual": "PHI 112 @ DET 106",
+   "close_line": -2.5,
+   "clv": 0.0
   },
   {
    "id": "20261104-NBA-02",
@@ -3807,7 +3919,9 @@
    "stage": "2차(라인업 확정)",
    "note": "모델 223, WSH 오버 1/7 / 2차: ATL 잘렌 존슨 2경기 연속 결장(신규), WSH 영·사르·데이비스·디반사 풀 선발 → 유지",
    "result": "WIN",
-   "actual": "ATL 120 @ WSH 105 합계 225"
+   "actual": "ATL 120 @ WSH 105 합계 225",
+   "close_line": 229.5,
+   "clv": 3.5
   },
   {
    "id": "20261104-NBA-03",
@@ -3823,7 +3937,9 @@
    "stage": "초도(해제모드)",
    "note": "IND 5연패·할리버튼/주박 결장, 모델 MEM -10.7",
    "result": "LOSS",
-   "actual": "IND 107 @ MEM 103"
+   "actual": "IND 107 @ MEM 103",
+   "close_line": -5.5,
+   "clv": -1.0
   },
   {
    "id": "20261104-NBA-04",
@@ -3839,7 +3955,9 @@
    "stage": "초도(해제모드)",
    "note": "UTA 5연패 ATS 1-6, JJJ 결장. 머피/풀 GTD",
    "result": "WIN",
-   "actual": "UTAH 113 @ NO 120"
+   "actual": "UTAH 113 @ NO 120",
+   "close_line": -5.5,
+   "clv": 0.0
   },
   {
    "id": "20261104-NBA-05",
@@ -3855,7 +3973,9 @@
    "stage": "초도(해제모드)",
    "note": "모델 226, NY 오버 1/7",
    "result": "LOSS",
-   "actual": "CHI 105 @ NY 135 합계 240"
+   "actual": "CHI 105 @ NY 135 합계 240",
+   "close_line": 233.5,
+   "clv": 0.0
   },
   {
    "id": "20261104-NBA-06",
@@ -3871,7 +3991,9 @@
    "stage": "2차(라인업 확정)",
    "note": "모델 214 — 같은 경기 DET 핸디와 조합 금지 / 2차: DET 두렌 결장 5경기 합계 평균 202, 유지",
    "result": "WIN",
-   "actual": "PHI 112 @ DET 106 합계 218"
+   "actual": "PHI 112 @ DET 106 합계 218",
+   "close_line": 219.5,
+   "clv": -1.0
   },
   {
    "id": "20261104-NBA-07",
@@ -3887,7 +4009,9 @@
    "stage": "초도(해제모드)",
    "note": "PHX DefRtg 121.7·ATS 0-5, 모란트 결장 반영 후에도 우위",
    "result": "WIN",
-   "actual": "POR 132 @ PHX 119"
+   "actual": "POR 132 @ PHX 119",
+   "close_line": -2.5,
+   "clv": -0.5
   },
   {
    "id": "20261104-NBA-08",
@@ -3903,7 +4027,9 @@
    "stage": "초도(해제모드)",
    "note": "모델 LAC -1.5, 야니스 GTD",
    "result": "WIN",
-   "actual": "MIA 117 @ LAC 116"
+   "actual": "MIA 117 @ LAC 116",
+   "close_line": 6.5,
+   "clv": -1.5
   },
   {
    "id": "20261104-NBA-09",
@@ -3919,7 +4045,9 @@
    "stage": "초도(해제모드)",
    "note": "모델 DEN +2.6, 카와이 결장 할인",
    "result": "LOSS",
-   "actual": "TOR 109 @ DEN 128"
+   "actual": "TOR 109 @ DEN 128",
+   "close_line": 4.5,
+   "clv": 0.0
   },
   {
    "id": "20261104-NBA-10",
@@ -3935,7 +4063,9 @@
    "stage": "초도(해제모드)",
    "note": "모델 SA -7",
    "result": "WIN",
-   "actual": "DAL 111 @ SA 112"
+   "actual": "DAL 111 @ SA 112",
+   "close_line": 12.5,
+   "clv": -1.0
   },
   {
    "id": "20261104-NBA-11",
@@ -3951,7 +4081,9 @@
    "stage": "초도(해제모드)",
    "note": "모델 229.7, MIL 실점 118.5 / 테이텀 GTD",
    "result": "LOSS",
-   "actual": "MIL 102 @ BOS 109 합계 211"
+   "actual": "MIL 102 @ BOS 109 합계 211",
+   "close_line": 222.5,
+   "clv": -1.5
   },
   {
    "id": "20261104-NHL-12",
@@ -4431,7 +4563,9 @@
    "stage": "2차(라인업 확정)",
    "note": "모델 WSH -2.8 + ATL 잘렌 존슨 신규 결장, WSH 풀 선발. 같은 경기 언더와 조합 금지",
    "result": "LOSS",
-   "actual": "ATL 120 @ WSH 105"
+   "actual": "ATL 120 @ WSH 105",
+   "close_line": 1.5,
+   "clv": 0.5
   },
   {
    "id": "20261104-NHL-20",
@@ -4623,7 +4757,9 @@
    "stage": "2차(부상리포트 확인)",
    "note": "모델 GS -9~10. GS L5 5-0 Net +11.5·ATS 6/8·홈 DRtg 107.8, MIA 백투백(11/4 LAC)·서부원정 3연전. 피로 근거 → 언오버 패스. 리스크: 호포드·산토스 DTD, 포르징기스 이탈 / 2차: 커리·그린·렌데보그 출전 확정, 산토스 OUT / 실제 라인 -3.5 / 실배팅: PHX오버222.5+GS-3.5 2폴더",
    "result": "WIN",
-   "actual": "MIA 100 @ GS 120"
+   "actual": "MIA 100 @ GS 120",
+   "close_line": -3.5,
+   "clv": 0.0
   },
   {
    "id": "20261105-NBA-02",
@@ -4639,7 +4775,9 @@
    "stage": "초도(해제모드)",
    "note": "모델 ~230+. PHX DRtg 121.8·O/U 5-1, 최근 클로징 토탈 227.5대. 반케로·석스 장기결장은 최근 폼 반영. 사이드는 패스(PHX B2B ↔ 오버 근거 충돌 회피) / 라인 221.5→222.5 상향(시장 오버 방향 동조) / 실배팅: PHX오버222.5+GS-3.5 2폴더",
    "result": "LOSS",
-   "actual": "ORL 104 @ PHX 117 합계 221"
+   "actual": "ORL 104 @ PHX 117 합계 221",
+   "close_line": 222.5,
+   "clv": 0.0
   },
   {
    "id": "20261105-NHL-09",
@@ -4895,7 +5033,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "BOS ATS 3-5로 커버력 약함. 프리처드 Q",
    "result": "WIN",
-   "actual": "BOS 119 @ CHA 80"
+   "actual": "BOS 119 @ CHA 80",
+   "close_line": -10.5,
+   "clv": 1.5
   },
   {
    "id": "20261106-NBA-B03",
@@ -4911,7 +5051,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "시장 210.5보다 낮은 기준. 단 두 팀 O/U 2-6·3-6 언더 추세 / 사이드와 같은 조합 금지",
    "result": "LOSS",
-   "actual": "BOS 119 @ CHA 80 합계 199"
+   "actual": "BOS 119 @ CHA 80 합계 199",
+   "close_line": 209.5,
+   "clv": 2.0
   },
   {
    "id": "20261106-NBA-B04",
@@ -4943,7 +5085,9 @@
    "stage": "2차(라인업 확정)",
    "note": "국내 -8 vs 해외 -6.5 → 기준점 불리. AD 발목 Q(11/4 26점 후 신규) / 2차: AD 결장 확정(시즌 8경기 전 출전, 평균 ~23점 → 신규 결장) → WSH +8 철회, ATL -8 ★2로 전환",
    "result": "LOSS",
-   "actual": "WSH 132 @ ATL 139"
+   "actual": "WSH 132 @ ATL 139",
+   "close_line": -8.5,
+   "clv": 0.5
   },
   {
    "id": "20261106-NBA-B06",
@@ -4959,7 +5103,9 @@
    "stage": "2차(라인업 확정)",
    "note": "WSH O/U 1-7·L5 합계 208, ATL L5 언더 4/5, 맞대결 225 / 2차: AD 결장으로 WSH 득점 추가 하락 → ★3 유지(강화)",
    "result": "LOSS",
-   "actual": "WSH 132 @ ATL 139 합계 271"
+   "actual": "WSH 132 @ ATL 139 합계 271",
+   "close_line": 228.5,
+   "clv": 0.0
   },
   {
    "id": "20261106-NBA-B07",
@@ -4991,7 +5137,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "PHI ATS 6-3 vs CLE ATS 2-6. 앨런·프록터·왓슨 Q / 언오버는 시장(231.5)-통계(~222) 상충으로 패스",
    "result": "LOSS",
-   "actual": "PHI 95 @ CLE 119"
+   "actual": "PHI 95 @ CLE 119",
+   "close_line": -2.5,
+   "clv": 0.0
   },
   {
    "id": "20261106-NBA-B09",
@@ -5023,7 +5171,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "MEM 2연패는 1·4점차 석패. 스튜어트·피펜 OUT. SGA 단독 의존",
    "result": "LOSS",
-   "actual": "OKC 128 @ MEM 97"
+   "actual": "OKC 128 @ MEM 97",
+   "close_line": 4.5,
+   "clv": -0.5
   },
   {
    "id": "20261106-NBA-B11",
@@ -5055,7 +5205,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "NO 4연승·ATS 6-2로 하향. 언오버는 예상 ~232로 패스",
    "result": "WIN",
-   "actual": "MIN 115 @ NO 109"
+   "actual": "MIN 115 @ NO 109",
+   "close_line": -3.5,
+   "clv": 0.0
   },
   {
    "id": "20261106-NBA-B13",
@@ -5087,7 +5239,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "반스 출전 시 ★3. 해외 -6.5~-7.5 대비 유리한 기준",
    "result": "WIN",
-   "actual": "TOR 121 @ MIL 107"
+   "actual": "TOR 121 @ MIL 107",
+   "close_line": -3.5,
+   "clv": -1.0
   },
   {
    "id": "20261106-NBA-B15",
@@ -5103,7 +5257,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "TOR L5 전부 오버(평균 239.8), TOR L4 DRtg 125, MIL 실점 26위·3PA 1위",
    "result": "LOSS",
-   "actual": "TOR 121 @ MIL 107 합계 228"
+   "actual": "TOR 121 @ MIL 107 합계 228",
+   "close_line": 228.5,
+   "clv": -1.5
   },
   {
    "id": "20261106-NBA-B16",
@@ -5135,7 +5291,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "효율 기준 POR 근소 우위. 사이드와 오버 같은 조합 금지",
    "result": "LOSS",
-   "actual": "POR 118 @ LAL 124"
+   "actual": "POR 118 @ LAL 124",
+   "close_line": 3.5,
+   "clv": -0.5
   },
   {
    "id": "20261106-NBA-B18",
@@ -5151,7 +5309,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "효율 예상 ~241, LAL 수비 21위, 맞대결 265",
    "result": "WIN",
-   "actual": "POR 118 @ LAL 124 합계 242"
+   "actual": "POR 118 @ LAL 124 합계 242",
+   "close_line": 231.5,
+   "clv": 0.0
   },
   {
    "id": "20261106-NBA-B19",
@@ -5183,7 +5343,9 @@
    "stage": "초도(해제모드·파이프라인 재계산)",
    "note": "SA O/U 2-6, 예상 ~228",
    "result": "LOSS",
-   "actual": "SA 124 @ SAC 109 합계 233"
+   "actual": "SA 124 @ SAC 109 합계 233",
+   "close_line": 231.5,
+   "clv": 0.0
   },
   {
    "id": "20261106-NHL-H01",
@@ -6975,7 +7137,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "BKN B2B(11/7 ATL 원정). Net DAL +1.2 vs BKN -5.7. 리스크: BKN ATS 6-3",
    "result": "WIN",
-   "actual": "BKN 93 @ DAL 130"
+   "actual": "BKN 93 @ DAL 130",
+   "close_line": -7.5,
+   "clv": 0.0
   },
   {
    "id": "20261108-NBA-03",
@@ -6991,7 +7155,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "BOS O/U 2-7, Pace 100.5, 11/4 맞대결 총점 211",
    "result": "WIN",
-   "actual": "BOS 117 @ MIL 97 합계 214"
+   "actual": "BOS 117 @ MIL 97 합계 214",
+   "close_line": 222.5,
+   "clv": -1.0
   },
   {
    "id": "20261108-NBA-04",
@@ -7135,7 +7301,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "LAL 백투백(11/8 DET 원정)+돈치치 2경기 연속 결장. 리스크: LAL 돈치치 없이 2-0(DET 원정승), ATL 홈 Net -1.1. 언오버 패스(스플릿 평균 233, 라인과 3점 이내)",
    "result": "LOSS",
-   "actual": "LAL 124 @ ATL 114"
+   "actual": "LAL 124 @ ATL 114",
+   "close_line": -2.5,
+   "clv": 0.5
   },
   {
    "id": "20261109-NBA-02",
@@ -7151,7 +7319,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "CHA Net -14.1·5연패, 밀러·슈뢰더·크뉘펠 결장. 리스크: CLE ATS 3-7·원정 1-3, 앨런 Q·메릴 결장. 언오버 패스(스플릿과 결장 방향 상충)",
    "result": "LOSS",
-   "actual": "CLE 112 @ CHA 124"
+   "actual": "CLE 112 @ CHA 124",
+   "close_line": -8.5,
+   "clv": 0.0
   },
   {
    "id": "20261109-NBA-03",
@@ -7167,7 +7337,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "DET 백투백(11/8 LAL), 예상 마진 ~10으로 라인과 근접. 리스크: DET DRtg 2위, 데이비스 DTD. 언오버 패스",
    "result": "LOSS",
-   "actual": "WSH 111 @ DET 122"
+   "actual": "WSH 111 @ DET 122",
+   "close_line": 9.5,
+   "clv": 1.0
   },
   {
    "id": "20261109-NBA-04",
@@ -7183,7 +7355,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "DAL 홈 Net +7.7, IND 3-7·할리버튼 결장. 예상 마진 ~8. 리스크: DAL 백투백(11/8 BKN), 라이블리 결장. 언오버 패스",
    "result": "LOSS",
-   "actual": "IND 122 @ DAL 125"
+   "actual": "IND 122 @ DAL 125",
+   "close_line": -4.5,
+   "clv": 0.5
   },
   {
    "id": "20261109-NBA-05",
@@ -7199,7 +7373,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "HOU Net +9.0(4위)·홈 +11.1, DEN Net +2.1. 리스크: 덴버 주축 다수 DTD 표기, HOU 아담스·카펠라 결장. 동일경기 언더와 조합 금지",
    "result": "WIN",
-   "actual": "DEN 100 @ HOU 110"
+   "actual": "DEN 100 @ HOU 110",
+   "close_line": -4.5,
+   "clv": 0.0
   },
   {
    "id": "20261109-NBA-06",
@@ -7215,7 +7391,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "HOU 홈 합계 222.2·DEN 원정 209.5 → 평균 215.9(라인 -7.6). HOU DRtg 8위",
    "result": "WIN",
-   "actual": "DEN 100 @ HOU 110 합계 210"
+   "actual": "DEN 100 @ HOU 110 합계 210",
+   "close_line": 224.5,
+   "clv": -1.0
   },
   {
    "id": "20261109-NBA-07",
@@ -7231,7 +7409,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "SAS Net +10(3위)·원정 4-0 Net +14.2, PHX Net -6.1. 예상 마진 ~13. 연승팀 원정핸디 규칙 해당 없음(PHX 홈 Net +1.0, 휴식 동일). 리스크: SAS ATS 4-6",
    "result": "WIN",
-   "actual": "SA 122 @ PHX 96"
+   "actual": "SA 122 @ PHX 96",
+   "close_line": -9.5,
+   "clv": 1.0
   },
   {
    "id": "20261109-NBA-08",
@@ -7247,7 +7427,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "스플릿 평균 231.9(+5.9). 리스크: SAS DRtg 4위. SAS 핸디와 조합 금지",
    "result": "LOSS",
-   "actual": "SA 122 @ PHX 96 합계 218"
+   "actual": "SA 122 @ PHX 96 합계 218",
+   "close_line": 225.5,
+   "clv": -0.5
   },
   {
    "id": "20261109-NBA-09",
@@ -7263,7 +7445,9 @@
    "stage": "실배팅(해제모드·배당제외)",
    "note": "GSW 홈 합계 226·NOP 원정 261.5 → 평균 243.8(+14). NOP 페이스 107.1(1위권). 리스크: NOP 백투백, GSW 버틀러·포르징기스·무디 결장. 사이드 패스",
    "result": "LOSS",
-   "actual": "NO 87 @ GS 138 합계 225"
+   "actual": "NO 87 @ GS 138 합계 225",
+   "close_line": 228.5,
+   "clv": -1.0
   },
   {
    "id": "20261109-NHL-10",
@@ -7551,7 +7735,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "Net NYK +5.7(홈 +8.3) vs MIL -12.8(L5 0-5, Net -15.7). 원시 예상마진 ~21이나 표본 회귀 시 ~12~15. 리스크: NYK ATS 3-6, 대량 리드 후 가비지타임. 허로 Q·하트 Q. 언오버 패스(스플릿 평균 219.8)",
    "result": "WIN",
-   "actual": "MIL 85 @ NY 117"
+   "actual": "MIL 85 @ NY 117",
+   "close_line": -14.5,
+   "clv": -1.0
   },
   {
    "id": "20261110-NBA-02",
@@ -7567,7 +7753,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "BOS Net +10.7(2위)·원정 +9.6, PHI Net +3.0(9-2는 접전승 다수). 예상마진 BOS ~5. 휴식 동일. 리스크: PHI 홈 4-1. 동일경기 언더와 조합 금지",
    "result": "WIN",
-   "actual": "BOS 123 @ PHI 101"
+   "actual": "BOS 123 @ PHI 101",
+   "close_line": -1.5,
+   "clv": 0.0
   },
   {
    "id": "20261110-NBA-03",
@@ -7583,7 +7771,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "PHI 홈 합계 217.2·BOS 원정 210.8 → 214.0(-3.5). 두 팀 DRtg 5·7위. 리스크: 라인과 차 작음 | 상대보정 상향 ★1→★2: 합계 211.8(-5.7)",
    "result": "LOSS",
-   "actual": "BOS 123 @ PHI 101 합계 224"
+   "actual": "BOS 123 @ PHI 101 합계 224",
+   "close_line": 216.5,
+   "clv": 1.0
   },
   {
    "id": "20261110-NBA-04",
@@ -7599,7 +7789,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "PHX 홈 합계 231.8·LAC 원정 228.8 → 230.3(+6.3). PHX DRtg 27위·LAC 22위, 페이스 101·103. 리스크: PHX 백투백(11/9 SAS전). 사이드 패스(데이터 예상마진 PHX ~2, 라인 -4.5와 엣지 작음) | 상대보정 확인: 합계 233.3(+9.3)으로 오히려 강화, ★2 유지",
    "result": "WIN",
-   "actual": "LAC 110 @ PHX 133 합계 243"
+   "actual": "LAC 110 @ PHX 133 합계 243",
+   "close_line": 224.5,
+   "clv": 0.5
   },
   {
    "id": "20261110-NBA-06",
@@ -7615,7 +7807,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "SAC 홈 합계 231.4·ORL 원정 228.4 → 229.9(+6.9). DRtg SAC 29위·ORL 24위. 리스크: 사보니스 Q, ORL 홈경기는 저득점(216.8) | 상대보정 하향 ★2→★1: SAC 홈 상대 평균 ORtg 114.3(1·2위 공격팀 포함), ORL ORtg 27위. 보정 합계 228.1(+5.1). 비슷한 수준 공격팀(MIA)과 홈경기 합 222 | 2차: ORL 다실바 신규결장으로 ORL 득점 소폭 하향, ★1 유지",
    "result": "LOSS",
-   "actual": "ORL 107 @ SAC 100 합계 207"
+   "actual": "ORL 107 @ SAC 100 합계 207",
+   "close_line": 222.5,
+   "clv": -0.5
   },
   {
    "id": "20261110-NBA-07",
@@ -7631,7 +7825,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "데이터 예상마진 ORL ~1.4(라인 -5.5). 리스크: 사보니스 Q, SAC 홈 0-5, 라인무브 ORL 쪽(통계와 상충→단폴). 오버와 조합 금지 | 2차 ★1→★2(단폴만): 사보니스 선발 출전 확정, ORL 다실바(직전 3경기 30~39분·평균 15.1점) 신규 결장. 데이터 엣지 ~4점",
    "result": "LOSS",
-   "actual": "ORL 107 @ SAC 100"
+   "actual": "ORL 107 @ SAC 100",
+   "close_line": 5.5,
+   "clv": 0.0
   },
   {
    "id": "20261110-NBA-08",
@@ -7647,7 +7843,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "POR 홈 220.7·OKC 원정 221.4 → 221.1(-4.4), OKC DRtg 1위. 리스크: POR 홈 표본 3경기, 시즌 평균 기준 224.8로 엣지 없음. 사이드 패스(예상마진 ~0, 라인 OKC -2) | 상대보정 패스로 하향: 합계 222.9(-2.6), 3점 이내",
    "result": "LOSS",
-   "actual": "OKC 103 @ POR 123 합계 226"
+   "actual": "OKC 103 @ POR 123 합계 226",
+   "close_line": 226.5,
+   "clv": -1.0
   },
   {
    "id": "20261110-NHL-09",
@@ -8111,7 +8309,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "상대보정 합계 221.5(-6.0). 사이드 패스(보정 마진 IND 4.5, 라인 -3)",
    "result": "WIN",
-   "actual": "WSH 101 @ IND 114 합계 215"
+   "actual": "WSH 101 @ IND 114 합계 215",
+   "close_line": 227.5,
+   "clv": 0.0
   },
   {
    "id": "20261111-US-02",
@@ -8127,7 +8327,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 마진 9.9, NYK B2B 감안 ~7. NYK L5 +16.4, CLE ATS 3-8. 리스크: NYK 백투백",
    "result": "LOSS",
-   "actual": "CLE 115 @ NY 107"
+   "actual": "CLE 115 @ NY 107",
+   "close_line": -4.5,
+   "clv": 1.0
   },
   {
    "id": "20261111-US-03",
@@ -8143,7 +8345,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 합계 217.8(-4.7). NYK 핸디와 조합 금지",
    "result": "WIN",
-   "actual": "CLE 115 @ NY 107 합계 222"
+   "actual": "CLE 115 @ NY 107 합계 222",
+   "close_line": 220.5,
+   "clv": 2.0
   },
   {
    "id": "20261111-US-04",
@@ -8159,7 +8363,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 합계 223.1(+7.6). 사이드 패스(보정 BOS 5.6, B2B 감안 ~3, 라인 -2.5). 리스크: BOS 백투백·수비 상위",
    "result": "LOSS",
-   "actual": "BOS 98 @ TOR 93 합계 191"
+   "actual": "BOS 98 @ TOR 93 합계 191",
+   "close_line": 215.5,
+   "clv": 0.0
   },
   {
    "id": "20261111-US-05",
@@ -8175,7 +8381,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 마진 7.4(+3.4). 리스크: NOP L5 -13.0. 언오버 패스(보정 235.5, 라인 238.5)",
    "result": "LOSS",
-   "actual": "BKN 145 @ NO 111"
+   "actual": "BKN 145 @ NO 111",
+   "close_line": -2.5,
+   "clv": -1.5
   },
   {
    "id": "20261111-US-06",
@@ -8191,7 +8399,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 마진 25.9(+10.4). SAS 9연승·Net 2위, CHI 7연패·Net 30위. 리스크: 대량 리드 후 가비지타임. 언오버 패스(사용자 입력 338.5는 238.5로 보고, 보정 241.2로 +2.7)",
    "result": "LOSS",
-   "actual": "SA 124 @ CHI 119"
+   "actual": "SA 124 @ CHI 119",
+   "close_line": -15.5,
+   "clv": 0.0
   },
   {
    "id": "20261111-US-07",
@@ -8207,7 +8417,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 마진 19.5(+6.5). LAL 6연승·ATS 9-3, MIL 1-10·B2B. 리스크: 가비지타임 | 라인 -13→-14.5 변경, 엣지 +5.0으로 ★2 유지",
    "result": "LOSS",
-   "actual": "LAL 123 @ MIL 112"
+   "actual": "LAL 123 @ MIL 112",
+   "close_line": -14.5,
+   "clv": 0.0
   },
   {
    "id": "20261111-US-08",
@@ -8223,7 +8435,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 합계 237.4(+6.9). LAL 핸디와 조합 금지, MIL B2B 리스크",
    "result": "WIN",
-   "actual": "LAL 123 @ MIL 112 합계 235"
+   "actual": "LAL 123 @ MIL 112 합계 235",
+   "close_line": 230.5,
+   "clv": 0.0
   },
   {
    "id": "20261111-US-09",
@@ -8239,7 +8453,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 마진 MEM +9.1로 시장(DEN -3.5)과 정반대 → 덴버 주축 복귀 등 정보 가능성, 단폴만. 언오버 패스",
    "result": "LOSS",
-   "actual": "DEN 123 @ MEM 118"
+   "actual": "DEN 123 @ MEM 118",
+   "close_line": 3.5,
+   "clv": 0.0
   },
   {
    "id": "20261111-US-10",
@@ -8255,7 +8471,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 합계 219.2(+3.2). 양팀 B2B. 사이드 패스",
    "result": "WIN",
-   "actual": "ORL 123 @ UTAH 108 합계 231"
+   "actual": "ORL 123 @ UTAH 108 합계 231",
+   "close_line": 215.5,
+   "clv": -0.5
   },
   {
    "id": "20261111-US-11",
@@ -8271,7 +8489,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 마진 HOU 3.1(라인 -6.5, +3.4). 양팀 Net +9.1 vs +9.0 동급, GSW 8연승·L5 +18.6, 해외 배당 GSW 쪽 이동",
    "result": "LOSS",
-   "actual": "GS 108 @ HOU 115"
+   "actual": "GS 108 @ HOU 115",
+   "close_line": 6.5,
+   "clv": 0.0
   },
   {
    "id": "20261111-US-12",
@@ -8287,7 +8507,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 합계 226.7(+6.2). GSW 핸디와 조합 금지",
    "result": "WIN",
-   "actual": "GS 108 @ HOU 115 합계 223"
+   "actual": "GS 108 @ HOU 115 합계 223",
+   "close_line": 219.5,
+   "clv": -1.0
   },
   {
    "id": "20261111-US-13",
@@ -8303,7 +8525,9 @@
    "stage": "초도(해제모드·배당제외, 결장 재확인 전)",
    "note": "보정 마진 POR 4.5(라인 OKC -1). 양팀 B2B(전날 같은 매치업). 언오버 패스",
    "result": "WIN",
-   "actual": "OKC 108 @ POR 118"
+   "actual": "OKC 108 @ POR 118",
+   "close_line": -2.5,
+   "clv": 3.5
   },
   {
    "id": "20261111-US-14",
@@ -9183,7 +9407,9 @@
    "stage": "2차(라인업 확인)",
    "note": "proj 212.6, NYK pace 98.2 | 2차: 라인업 확정, 닉스 풀전력(하트 선발)·인디 핼리버튼 장기결장(기반영) → 유지 | 실배팅 단폴 218.5 비중30 (라이브)",
    "result": "WIN",
-   "actual": "NY 104 @ IND 106 합계 210 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "NY 104 @ IND 106 합계 210 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 218.5,
+   "clv": 0.0
   },
   {
    "id": "20261114-US-02",
@@ -9199,7 +9425,9 @@
    "stage": "2차(라인업 확인)",
    "note": "proj NYK+6.2 | 2차: 변동 없음 유지",
    "result": "WIN",
-   "actual": "NY 104 @ IND 106 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "NY 104 @ IND 106 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 7.5,
+   "clv": 1.0
   },
   {
    "id": "20261114-US-03",
@@ -9215,7 +9443,9 @@
    "stage": "2차(라인업 확인)",
    "note": "proj ORL+12.0, MIL 1-11 L5 0-5 | 2차: 올랜도 다 실바 복귀 선발(+), 반케로 장기결장 기반영, 밀워키 변동 없음 → 유지",
    "result": "LOSS",
-   "actual": "MIL 99 @ ORL 107 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "MIL 99 @ ORL 107 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": -9.5,
+   "clv": 0.0
   },
   {
    "id": "20261114-US-04",
@@ -9231,7 +9461,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj CLE+3.4, MIA ATS 2-9 (긴 원정 후 첫 홈)",
    "result": "LOSS",
-   "actual": "CLE 121 @ MIA 133 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "CLE 121 @ MIA 133 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 2.5,
+   "clv": 0.0
   },
   {
    "id": "20261114-US-05",
@@ -9247,7 +9479,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj 239.8",
    "result": "WIN",
-   "actual": "CLE 121 @ MIA 133 합계 254 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "CLE 121 @ MIA 133 합계 254 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 234.5,
+   "clv": -1.0
   },
   {
    "id": "20261114-US-06",
@@ -9263,7 +9497,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj ATL+15.1, CHI DRtg 30위 1-9, Powell 결장 | 실배팅 단폴 -5.5 비중40 (라이브)",
    "result": "LOSS",
-   "actual": "ATL 117 @ CHI 125 (OT) (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "ATL 117 @ CHI 125 (OT) (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": -6.5,
+   "clv": 1.0
   },
   {
    "id": "20261114-US-07",
@@ -9279,7 +9515,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj 249.9",
    "result": "LOSS",
-   "actual": "ATL 117 @ CHI 125 (OT) 합계 242 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "ATL 117 @ CHI 125 (OT) 합계 242 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 246.5,
+   "clv": 1.0
   },
   {
    "id": "20261114-US-08",
@@ -9295,7 +9533,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj MEM+10.6, NOP 최근 -34·-51 대패, Murphy 결장 | 실배팅 단폴 -4.5 비중30 (라이브)",
    "result": "WIN",
-   "actual": "MEM 142 @ NO 111 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "MEM 142 @ NO 111 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": -3.5,
+   "clv": -1.0
   },
   {
    "id": "20261114-US-09",
@@ -9311,7 +9551,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj 244.3",
    "result": "WIN",
-   "actual": "MEM 142 @ NO 111 합계 253 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "MEM 142 @ NO 111 합계 253 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 235.5,
+   "clv": -0.5
   },
   {
    "id": "20261114-US-10",
@@ -9327,7 +9569,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj HOU+23.3, Markkanen 결장. 큰 핸디 가비지타임 리스크",
    "result": "LOSS",
-   "actual": "UTAH 118 @ HOU 125 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "UTAH 118 @ HOU 125 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": -15.5,
+   "clv": 0.5
   },
   {
    "id": "20261114-US-11",
@@ -9343,7 +9587,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj 231.2, 커리 결장 반영 시 ~225",
    "result": "LOSS",
-   "actual": "GS 85 @ SA 123 합계 208 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "GS 85 @ SA 123 합계 208 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 217.5,
+   "clv": -0.5
   },
   {
    "id": "20261114-US-12",
@@ -9359,7 +9605,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj POR+17.0, 라인 낮음→결장 확인 필요",
    "result": "WIN",
-   "actual": "POR 120 @ SAC 107 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "POR 120 @ SAC 107 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": -10.5,
+   "clv": 0.5
   },
   {
    "id": "20261114-US-13",
@@ -9375,7 +9623,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj 234.3, 라인 이상하게 낮음→결장 확인 필요",
    "result": "WIN",
-   "actual": "POR 120 @ SAC 107 합계 227 (US 20261113 경기, 픽 date KST 표기)"
+   "actual": "POR 120 @ SAC 107 합계 227 (US 20261113 경기, 픽 date KST 표기)",
+   "close_line": 229.5,
+   "clv": 11.0
   },
   {
    "id": "20261114-US-14",
@@ -10287,7 +10537,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj MIN+30.6, CHI 백투백, MIN ATS 11-1",
    "result": "LOSS",
-   "actual": "CHI 117 @ MIN 106 (MIN -11)"
+   "actual": "CHI 117 @ MIN 106 (MIN -11)",
+   "close_line": -16.5,
+   "clv": 1.5
   },
   {
    "id": "20261115-US-02",
@@ -10303,7 +10555,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj MEM+16.3, 단 MEM 백투백",
    "result": "WIN",
-   "actual": "BKN 110 @ MEM 129 (MEM +19)"
+   "actual": "BKN 110 @ MEM 129 (MEM +19)",
+   "close_line": -4.5,
+   "clv": 1.0
   },
   {
    "id": "20261115-US-03",
@@ -10319,7 +10573,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj DET+7.9, MIA 백투백",
    "result": "LOSS",
-   "actual": "DET 117 @ MIA 137 (DET -20)"
+   "actual": "DET 117 @ MIA 137 (DET -20)",
+   "close_line": -4.5,
+   "clv": -0.5
   },
   {
    "id": "20261115-US-04",
@@ -10335,7 +10591,9 @@
    "stage": "초도(해제모드·배당제외)",
    "note": "proj 243.0, NOP 최근3경기 실점 138·145·142",
    "result": "LOSS",
-   "actual": "DEN 116 @ NO 108 합계 224"
+   "actual": "DEN 116 @ NO 108 합계 224",
+   "close_line": 235.5,
+   "clv": 0.5
   },
   {
    "id": "20261115-US-05",
@@ -11535,7 +11793,9 @@
    "stage": "초도(해제모드·배당제외, 체크용 미배팅)",
    "note": "MIN DRtg 102.1·넷 +10.9, ATS 12-2(마감 대비 +8.5), 홈 마진 +13.4. 에드워즈 장기결장 반영된 상태",
    "result": "LOSS",
-   "actual": "POR 105 @ MIN 106"
+   "actual": "POR 105 @ MIN 106",
+   "close_line": -4.5,
+   "clv": 0.0
   },
   {
    "id": "20261118-US-08",
@@ -11599,7 +11859,9 @@
    "stage": "초도(해제모드·배당제외, 체크용 미배팅)",
    "note": "LAL 넷 +7.7·8연승·휴식 3일, CHA 원정 마진 -6.7·마감 대비 -7.7. 리브스(발뒤꿈치) 직전 결장 — 출전 시 ★★",
    "result": "LOSS",
-   "actual": "CHA 114 @ LAL 118"
+   "actual": "CHA 114 @ LAL 118",
+   "close_line": -6.5,
+   "clv": -0.5
   },
   {
    "id": "20261118-KRJP-01",
@@ -13384,7 +13646,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) HOU 넷레이팅 +8.7 vs DEN +0.9, HOU 원정 +7.5",
    "result": "LOSS",
-   "actual": "Houston Rockets 124 @ Denver Nuggets 133"
+   "actual": "Houston Rockets 124 @ Denver Nuggets 133",
+   "close_line": -1.5,
+   "clv": 3.0
   },
   {
    "id": "20261121-US-02",
@@ -13401,7 +13665,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) OKC 홈 5-1 +12.0, NOP 원정 1-4 -14.6, 넷 차 11.4+홈 / 라인업(시작 후): OKC 핵심(SGA·McCain·Mitchell·Hartenstein) 정상, Holmgren·J.Williams·Caruso는 장기 결장(반영됨) / NOP Murphy·Murray 결장 지속 / 복기: OKC 최근 5경기 1-4 하락세를 순위에 덜 반영",
    "result": "LOSS",
-   "actual": "New Orleans Pelicans 120 @ Oklahoma City Thunder 126"
+   "actual": "New Orleans Pelicans 120 @ Oklahoma City Thunder 126",
+   "close_line": -11.5,
+   "clv": 0.0
   },
   {
    "id": "20261121-US-03",
@@ -13418,7 +13684,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) 양팀 평균 총점 221~222, 스플릿 기대 226.8, 라인 낮음 / 라인업(시작 후): DET Cunningham 복귀·Robinson 결장 지속, TOR Barrett 결장·Barnes 복귀 → 큰 변화 없음, TOR 최근 5경기 총점 3번 216.5 미만은 리스크",
    "result": "LOSS",
-   "actual": "Toronto Raptors 105 @ Detroit Pistons 102 합계 207"
+   "actual": "Toronto Raptors 105 @ Detroit Pistons 102 합계 207",
+   "close_line": 215.5,
+   "clv": -1.0
   },
   {
    "id": "20261121-US-04",
@@ -13486,7 +13754,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) CHI 총점 239 페이스 106 / WAS 원정 221.8 → 기대 232",
    "result": "WIN",
-   "actual": "Washington Wizards 98 @ Chicago Bulls 94 합계 192"
+   "actual": "Washington Wizards 98 @ Chicago Bulls 94 합계 192",
+   "close_line": 237.5,
+   "clv": 2.0
   },
   {
    "id": "20261121-US-08",
@@ -13520,7 +13790,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) 넷 차 12.2, CHA 3연패·원정 1-6 / ATL 홈 3-3 약점 / 라인업: CHA Allen·Schroder·Knueppel 결장, ATL McCollum 결장 — 직전 경기부터 이어진 결장이라 반영 완료, ★ 유지",
    "result": "WIN",
-   "actual": "Charlotte Hornets 97 @ Atlanta Hawks 111"
+   "actual": "Charlotte Hornets 97 @ Atlanta Hawks 111",
+   "close_line": -7.5,
+   "clv": 0.5
   },
   {
    "id": "20261121-US-10",
@@ -13537,7 +13809,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) CLE 홈 6-3 +4.6, 넷 차 5.1+홈 / 라인업: CLE Mobley(16.9) 결장 지속, IND Nembhard(16.6) 복귀 → 핸디 근거 약화(시작 직전 확인)",
    "result": "WIN",
-   "actual": "Indiana Pacers 119 @ Cleveland Cavaliers 128"
+   "actual": "Indiana Pacers 119 @ Cleveland Cavaliers 128",
+   "close_line": -6.5,
+   "clv": 0.5
   },
   {
    "id": "20261121-US-11",
@@ -13588,7 +13862,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) 넷 차 -0.8 → CHI 홈 이점 포함 ~1점",
    "result": "WIN",
-   "actual": "Washington Wizards 98 @ Chicago Bulls 94"
+   "actual": "Washington Wizards 98 @ Chicago Bulls 94",
+   "close_line": 2.5,
+   "clv": 0.0
   },
   {
    "id": "20261121-US-14",
@@ -13605,7 +13881,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) 넷 차 5.4-홈 → ~3.4, 스플릿 2.2 / 라인업: UTA JJJ·Markkanen·Nurkic 장기 결장(반영됨), PHX 주전 정상 / UTA 최근 2연승(LAC·LAL 원정)",
    "result": "LOSS",
-   "actual": "Phoenix Suns 111 @ Utah Jazz 101"
+   "actual": "Phoenix Suns 111 @ Utah Jazz 101",
+   "close_line": 4.5,
+   "clv": 0.0
   },
   {
    "id": "20261121-US-15",
@@ -13690,7 +13968,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) DEN 홈 232.2·HOU 원정 230.8",
    "result": "WIN",
-   "actual": "Houston Rockets 124 @ Denver Nuggets 133 합계 257"
+   "actual": "Houston Rockets 124 @ Denver Nuggets 133 합계 257",
+   "close_line": 227.5,
+   "clv": 2.0
   },
   {
    "id": "20261121-US-20",
@@ -13707,7 +13987,9 @@
    "stage": "REG",
    "note": "검증용(미배팅) SAC 1-13·7연패 원정 -16.0 / 큰 핸디 가비지타임 리스크",
    "result": "LOSS",
-   "actual": "Sacramento Kings 104 @ Los Angeles Lakers 106"
+   "actual": "Sacramento Kings 104 @ Los Angeles Lakers 106",
+   "close_line": -14.5,
+   "clv": 0.0
   },
   {
    "id": "20261121-US-21",
@@ -15424,7 +15706,9 @@
    "stage": "초도(해제모드·배당제외, 라인업 미확인)",
    "note": "예상 +12.2(축소 +10.3). 타운스·아누노비 복귀 조건",
    "result": "LOSS",
-   "actual": "Indiana Pacers 106 @ New York Knicks 113 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "Indiana Pacers 106 @ New York Knicks 113 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": -6.5,
+   "clv": -2.0
   },
   {
    "id": "20261123-US-02",
@@ -15440,7 +15724,9 @@
    "stage": "2차 패스",
    "note": "예상 덴버 +6.5(축소 +8.3) | 2차 패스: 시카고 클랙스턴·파웰·윌슨 결장, 덴버 주전 전원 출전",
    "result": "WIN",
-   "actual": "Denver Nuggets 151 @ Chicago Bulls 145 (OT) (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "Denver Nuggets 151 @ Chicago Bulls 145 (OT) (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": 9.5,
+   "clv": 0.5
   },
   {
    "id": "20261123-US-03",
@@ -15456,7 +15742,9 @@
    "stage": "초도(해제모드·배당제외, 라인업 미확인)",
    "note": "예상 +4.2(축소 +2.6), 유타 3-14",
    "result": "WIN",
-   "actual": "Dallas Mavericks 116 @ Utah Jazz 114 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "Dallas Mavericks 116 @ Utah Jazz 114 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": -2.5,
+   "clv": 1.5
   },
   {
    "id": "20261123-US-04",
@@ -15472,7 +15760,9 @@
    "stage": "초도(해제모드·배당제외, 라인업 미확인)",
    "note": "예상 올랜도 +0.4(축소 +2.7), 올랜도 ATS 6-9",
    "result": "WIN",
-   "actual": "Orlando Magic 96 @ Washington Wizards 116 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "Orlando Magic 96 @ Washington Wizards 116 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": 4.5,
+   "clv": 0.5
   },
   {
    "id": "20261123-HK-01",
@@ -15680,7 +15970,9 @@
    "stage": "초도(해제모드·배당제외, 라인업·골리 미확인)",
    "note": "예상 필리 +0.2(축소 +1.9)",
    "result": "WIN",
-   "actual": "Portland Trail Blazers 128 @ Philadelphia 76ers 111 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "Portland Trail Blazers 128 @ Philadelphia 76ers 111 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": -1.5,
+   "clv": 5.0
   },
   {
    "id": "20261124-US-02",
@@ -15696,7 +15988,9 @@
    "stage": "초도(해제모드·배당제외, 라인업·골리 미확인)",
    "note": "예상 +20.8(축소 +16.4), -10 이상 ★ 상한",
    "result": "WIN",
-   "actual": "Brooklyn Nets 116 @ Minnesota Timberwolves 142 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "Brooklyn Nets 116 @ Minnesota Timberwolves 142 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": -10.5,
+   "clv": -1.5
   },
   {
    "id": "20261124-US-03",
@@ -15712,7 +16006,9 @@
    "stage": "초도(해제모드·배당제외, 라인업·골리 미확인)",
    "note": "예상 +15.3(축소 +12.9), -10 이상 ★ 상한",
    "result": "LOSS",
-   "actual": "Milwaukee Bucks 116 @ Toronto Raptors 111 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "Milwaukee Bucks 116 @ Toronto Raptors 111 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": -10.5,
+   "clv": 0.0
   },
   {
    "id": "20261124-US-04",
@@ -15728,7 +16024,9 @@
    "stage": "초도(해제모드·배당제외, 라인업·골리 미확인)",
    "note": "예상 +17.0(축소 +14.8), -10 이상 ★ 상한",
    "result": "LOSS",
-   "actual": "LA Clippers 104 @ Houston Rockets 116 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "LA Clippers 104 @ Houston Rockets 116 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": -13.5,
+   "clv": 1.0
   },
   {
    "id": "20261124-US-05",
@@ -15744,7 +16042,9 @@
    "stage": "초도(해제모드·배당제외, 라인업·골리 미확인)",
    "note": "예상 246.5(축소 243.5)",
    "result": "LOSS",
-   "actual": "CLE 108 @ CHI 122 합계 230 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "CLE 108 @ CHI 122 합계 230 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": 240.5,
+   "clv": 0.0
   },
   {
    "id": "20261124-US-06",
@@ -15760,7 +16060,9 @@
    "stage": "초도(해제모드·배당제외, 라인업·골리 미확인)",
    "note": "예상 238.8(축소 235.9)",
    "result": "WIN",
-   "actual": "PHX 123 @ NOP 119 합계 242 (OT 포함) (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "PHX 123 @ NOP 119 합계 242 (OT 포함) (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": 232.5,
+   "clv": -0.5
   },
   {
    "id": "20261124-US-07",
@@ -15776,7 +16078,9 @@
    "stage": "초도(해제모드·배당제외, 라인업·골리 미확인)",
    "note": "예상 230.9(축소 228.2)",
    "result": "LOSS",
-   "actual": "LAC 104 @ HOU 116 합계 220 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)"
+   "actual": "LAC 104 @ HOU 116 합계 220 (수동, 픽 날짜 KST·결과는 전일 US/현지 파일)",
+   "close_line": 222.5,
+   "clv": -3.0
   },
   {
    "id": "20261124-US-08",
@@ -16080,7 +16384,9 @@
    "side": "Under",
    "line": 218.5,
    "stars": 1,
-   "note": "모델 합 212.3, BOS 원정 합 204.3·페이스 98.6 최저"
+   "note": "모델 합 212.3, BOS 원정 합 204.3·페이스 98.6 최저",
+   "close_line": 218.5,
+   "clv": 0.0
   },
   {
    "date": "20261125",
@@ -16800,7 +17106,9 @@
    "side": "Golden State Warriors",
    "line": -7.5,
    "stars": 1,
-   "note": "모델 +14.6, GSW 홈 7-1 Net+13.4, SAC Net 최하위 / 커리 출전 확인 필요"
+   "note": "모델 +14.6, GSW 홈 7-1 Net+13.4, SAC Net 최하위 / 커리 출전 확인 필요",
+   "close_line": -8.5,
+   "clv": 1.0
   },
   {
    "date": "20261126",
@@ -16816,7 +17124,9 @@
    "side": "Over",
    "line": 215,
    "stars": 1,
-   "note": "모델 222.7"
+   "note": "모델 222.7",
+   "close_line": 216.5,
+   "clv": 1.5
   },
   {
    "date": "20261126",
@@ -16832,7 +17142,9 @@
    "side": "Over",
    "line": 219,
    "stars": 1,
-   "note": "모델 224.8, CHI 페이스 106.7 경기 평균 240"
+   "note": "모델 224.8, CHI 페이스 106.7 경기 평균 240",
+   "close_line": 217.5,
+   "clv": -1.5
   },
   {
    "date": "20261126",
@@ -16848,7 +17160,9 @@
    "side": "Over",
    "line": 227.5,
    "stars": 1,
-   "note": "모델 233.2, 핸디는 모델 괴리 10+ 패스"
+   "note": "모델 233.2, 핸디는 모델 괴리 10+ 패스",
+   "close_line": 227.5,
+   "clv": 0.0
   },
   {
    "date": "20261126",
@@ -16864,7 +17178,9 @@
    "side": "Minnesota Timberwolves",
    "line": 1.5,
    "stars": 1,
-   "note": "소액: 모델 MIN +4.4 vs OKC 홈 6-1 상충"
+   "note": "소액: 모델 MIN +4.4 vs OKC 홈 6-1 상충",
+   "close_line": 2.5,
+   "clv": -1.0
   },
   {
    "date": "20261126",
@@ -17696,7 +18012,9 @@
    "stage": "lineup",
    "note": "투영 +19.6→축소 +14.8, MIL 2-17",
    "result": "WIN",
-   "actual": "MIL 98 @ DET 113 (수동, 날짜 불일치→20261127 파일)"
+   "actual": "MIL 98 @ DET 113 (수동, 날짜 불일치→20261127 파일)",
+   "close_line": -9.5,
+   "clv": -0.5
   },
   {
    "id": "20261128-US-03",
@@ -17712,7 +18030,9 @@
    "stage": "lineup",
    "note": "투영 226.3→축소 222.2, BKN DRtg 27위. 배럿 결장",
    "result": "WIN",
-   "actual": "BKN 100 @ TOR 124 합계 224 (수동, 날짜 불일치→20261127 파일)"
+   "actual": "BKN 100 @ TOR 124 합계 224 (수동, 날짜 불일치→20261127 파일)",
+   "close_line": 218.5,
+   "clv": 0.5
   },
   {
    "id": "20261128-US-04",
@@ -17760,7 +18080,9 @@
    "stage": "lineup",
    "note": "투영 219.0→축소 222",
    "result": "WIN",
-   "actual": "ATL 87 @ BOS 86 합계 173 (수동, 날짜 불일치→20261127 파일)"
+   "actual": "ATL 87 @ BOS 86 합계 173 (수동, 날짜 불일치→20261127 파일)",
+   "close_line": 224.5,
+   "clv": 0.5
   },
   {
    "id": "20261128-LMP-01",
@@ -18736,7 +19058,9 @@
    "stage": "pregame",
    "note": "투영 WAS +2.5, ORL 결장 정보 미확인 | 골리/결장 미확인(대부분 백투백) | 명단: WAS 앤서니 데이비스 결장, ORL 블랙 결장 → ~57%",
    "result": "LOSS",
-   "actual": "Orlando Magic 116 @ Washington Wizards 91 (수동, 날짜 불일치→20261128 파일)"
+   "actual": "Orlando Magic 116 @ Washington Wizards 91 (수동, 날짜 불일치→20261128 파일)",
+   "close_line": 6.5,
+   "clv": -1.0
   },
   {
    "id": "20261129-AM-11",
@@ -18752,7 +19076,9 @@
    "stage": "pregame",
    "note": "투영 CHA +1.9, 샬럿 L5 0-5. BKN 백투백 | 골리/결장 미확인(대부분 백투백)",
    "result": "WIN",
-   "actual": "Brooklyn Nets 118 @ Charlotte Hornets 116 (수동, 날짜 불일치→20261128 파일)"
+   "actual": "Brooklyn Nets 118 @ Charlotte Hornets 116 (수동, 날짜 불일치→20261128 파일)",
+   "close_line": 6.5,
+   "clv": 0.5
   },
   {
    "id": "20261129-AM-12",
@@ -18768,7 +19094,9 @@
    "stage": "pregame",
    "note": "투영 239.7→축소 235.6, CHI 페이스 105.9 | 골리/결장 미확인(대부분 백투백)",
    "result": "LOSS",
-   "actual": "Indiana Pacers 107 @ Chicago Bulls 108 합계 215 (수동, 날짜 불일치→20261128 파일)"
+   "actual": "Indiana Pacers 107 @ Chicago Bulls 108 합계 215 (수동, 날짜 불일치→20261128 파일)",
+   "close_line": 230.5,
+   "clv": -1.0
   },
   {
    "id": "20261129-AM-13",
@@ -19680,7 +20008,9 @@
    "stage": "pregame",
    "note": "투영 -19.7→축소 -14.6",
    "result": "WIN",
-   "actual": "Minnesota Timberwolves 116 @ Sacramento Kings 98 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "Minnesota Timberwolves 116 @ Sacramento Kings 98 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": -9.5,
+   "clv": 0.0
   },
   {
    "id": "20261130-AM-02",
@@ -19696,7 +20026,9 @@
    "stage": "pregame",
    "note": "투영 +12.2→축소 +8.1, 케이드 최근2 결장 리스크",
    "result": "LOSS",
-   "actual": "Orlando Magic 108 @ Detroit Pistons 101 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "Orlando Magic 108 @ Detroit Pistons 101 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": -3.5,
+   "clv": -0.5
   },
   {
    "id": "20261130-AM-03",
@@ -19712,7 +20044,9 @@
    "stage": "pregame",
    "note": "투영 212.9→축소 209.2",
    "result": "WIN",
-   "actual": "Orlando Magic 108 @ Detroit Pistons 101 합계 209 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "Orlando Magic 108 @ Detroit Pistons 101 합계 209 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": 206.5,
+   "clv": 1.0
   },
   {
    "id": "20261130-AM-04",
@@ -19744,7 +20078,9 @@
    "stage": "pregame",
    "note": "투영 +9.2→축소 +6.1, LAC L5 0-5",
    "result": "LOSS",
-   "actual": "LA Clippers 103 @ Golden State Warriors 105 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "LA Clippers 103 @ Golden State Warriors 105 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": -3.5,
+   "clv": 0.5
   },
   {
    "id": "20261130-AM-06",
@@ -19760,7 +20096,9 @@
    "stage": "pregame",
    "note": "투영 236.1→축소 232.8",
    "result": "LOSS",
-   "actual": "New Orleans Pelicans 109 @ Portland Trail Blazers 112 합계 221 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "New Orleans Pelicans 109 @ Portland Trail Blazers 112 합계 221 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": 228.5,
+   "clv": -1.0
   },
   {
    "id": "20261130-AM-07",
@@ -19776,7 +20114,9 @@
    "stage": "pregame",
    "note": "투영 +18→축소 +14.75",
    "result": "LOSS",
-   "actual": "New Orleans Pelicans 109 @ Portland Trail Blazers 112 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "New Orleans Pelicans 109 @ Portland Trail Blazers 112 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": -12.5,
+   "clv": 1.0
   },
   {
    "id": "20261130-AM-08",
@@ -19792,7 +20132,9 @@
    "stage": "pregame",
    "note": "투영 +3.0→축소 +0.25, 배럿 결장",
    "result": "WIN",
-   "actual": "Denver Nuggets 105 @ Toronto Raptors 118 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "Denver Nuggets 105 @ Toronto Raptors 118 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": 2.5,
+   "clv": 0.0
   },
   {
    "id": "20261130-AM-09",
@@ -19808,7 +20150,9 @@
    "stage": "pregame",
    "note": "투영 214.1→축소 216.3",
    "result": "LOSS",
-   "actual": "Atlanta Hawks 132 @ New York Knicks 108 합계 240 (수동, 날짜 불일치→20261129 파일)"
+   "actual": "Atlanta Hawks 132 @ New York Knicks 108 합계 240 (수동, 날짜 불일치→20261129 파일)",
+   "close_line": 217.5,
+   "clv": 1.0
   },
   {
    "id": "20261130-AM-10",
@@ -19920,7 +20264,9 @@
    "stage": "lineup",
    "note": "투영 -18.8→축소 -13.9",
    "result": "LOSS",
-   "actual": "San Antonio Spurs 125 @ Milwaukee Bucks 132 (수동, 날짜 불일치→20261130 파일)"
+   "actual": "San Antonio Spurs 125 @ Milwaukee Bucks 132 (수동, 날짜 불일치→20261130 파일)",
+   "close_line": -8.5,
+   "clv": -0.5
   },
   {
    "id": "20261201-AM-05",
@@ -19936,7 +20282,9 @@
    "stage": "lineup",
    "note": "투영 230.7→축소 225.9",
    "result": "LOSS",
-   "actual": "Los Angeles Lakers 105 @ Houston Rockets 110 합계 215 (수동, 날짜 불일치→20261130 파일)"
+   "actual": "Los Angeles Lakers 105 @ Houston Rockets 110 합계 215 (수동, 날짜 불일치→20261130 파일)",
+   "close_line": 220.5,
+   "clv": -0.5
   },
   {
    "id": "20261201-AM-06",
@@ -19952,7 +20300,9 @@
    "stage": "lineup",
    "note": "투영 212.9→축소 216.2",
    "result": "LOSS",
-   "actual": "Boston Celtics 125 @ Dallas Mavericks 101 합계 226 (수동, 날짜 불일치→20261130 파일)"
+   "actual": "Boston Celtics 125 @ Dallas Mavericks 101 합계 226 (수동, 날짜 불일치→20261130 파일)",
+   "close_line": 218.5,
+   "clv": 1.0
   },
   {
    "id": "20261201-AM-07",
@@ -19968,7 +20318,9 @@
    "stage": "lineup",
    "note": "투영 +8→축소 +5, 케이드 결장 리스크",
    "result": "WIN",
-   "actual": "Denver Nuggets 99 @ Detroit Pistons 112 (수동, 날짜 불일치→20261130 파일)"
+   "actual": "Denver Nuggets 99 @ Detroit Pistons 112 (수동, 날짜 불일치→20261130 파일)",
+   "close_line": -4.5,
+   "clv": 2.5
   },
   {
    "id": "20261201-AM-08",
@@ -19984,7 +20336,9 @@
    "stage": "lineup",
    "note": "투영 0→축소 -1.75, CHA L5 0-5",
    "result": "LOSS",
-   "actual": "Washington Wizards 103 @ Charlotte Hornets 115 (수동, 날짜 불일치→20261130 파일)"
+   "actual": "Washington Wizards 103 @ Charlotte Hornets 115 (수동, 날짜 불일치→20261130 파일)",
+   "close_line": 3.5,
+   "clv": 0.0
   },
   {
    "id": "20261201-AM-09",
@@ -20000,7 +20354,9 @@
    "stage": "lineup",
    "note": "투영 -3.3→축소 -0.4, BOS L5 1-5",
    "result": "LOSS",
-   "actual": "Boston Celtics 125 @ Dallas Mavericks 101 (수동, 날짜 불일치→20261130 파일)"
+   "actual": "Boston Celtics 125 @ Dallas Mavericks 101 (수동, 날짜 불일치→20261130 파일)",
+   "close_line": 2.5,
+   "clv": 0.0
   },
   {
    "id": "20261201-NFL-01",

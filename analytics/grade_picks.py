@@ -13,11 +13,16 @@
 - 정산 기준: NHL·유럽 하키는 정규시간(ML3W·TOTAL·HDP 모두), MLB·NBA·KBL·BLG는 연장 포함.
 - ML3W(하키 3way 승): 정규시간 무승부면 LOSS.
 - F5_TOTAL: MLB 1~5회 합계(inning_scores). line이 없으면 채점하지 않는다.
+- AH는 HDP, OU는 TOTAL과 같은 방식으로 채점. side는 팀명 또는 "home"/"away"(ML·HDP), "OVER"/"UNDER"(대소문자 무시).
+- date는 현지(US) 경기일(YYYYMMDD)이 원칙. "2026-12-01" 형식도 허용하고, 그 날짜 파일에서 경기를 못 찾으면
+  하루 전 파일(KST로 기록된 북미 경기)에서 다시 찾은 뒤 [경고 날짜]를 출력한다.
+- NBA는 파이프라인 마감 라인(closing_line)으로 close_line·clv를 채운다(clv > 0 = 마감보다 유리한 숫자).
 """
 import json
 import os
 import sys
 import unicodedata
+from datetime import datetime, timedelta
 from collections import defaultdict
 
 LOG = sys.argv[1] if len(sys.argv) > 1 else "data/picks/picks_log.json"
@@ -119,17 +124,71 @@ def scores(league, g):
     return g["away_abbrev"], g["home_abbrev"], g["away_score"], g["home_score"]
 
 
+def _match(league, g, which, name):
+    """파이프라인 약어 외에 풀네임(home_team, 예: "Cleveland Cavaliers")도 허용 — NBA 픽은 풀네임으로 기록됨."""
+    a, h, _, _ = scores(league, g)
+    if same_team(league, a if which == "away" else h, name):
+        return True
+    if league in ("NBA", "NHL"):
+        full = g.get(f"{which}_team") or ""
+        return bool(name) and (full == name or (len(full) > 3 and full in name))
+    return False
+
+
 def find_game(league, games, away, home):
     away, home = canon(league, away), canon(league, home)
     for g in games:
         if g.get("home_score") is None:
             continue
-        a, h, _, _ = scores(league, g)
-        if same_team(league, a, away) and same_team(league, h, home):
+        if _match(league, g, "away", away) and _match(league, g, "home", home):
             return g, False
-        if same_team(league, a, home) and same_team(league, h, away):
+        if _match(league, g, "away", home) and _match(league, g, "home", away):
             return g, True
     return None, False
+
+
+def norm_date(d):
+    return str(d).replace("-", "")
+
+
+def prev_date(d):
+    return (datetime.strptime(d, "%Y%m%d") - timedelta(days=1)).strftime("%Y%m%d")
+
+
+def kst_date_ok(g, d):
+    """하루 전 파일에서 찾은 경기가 정말 KST로 d일에 열린 경기인지(start_utc 있을 때만 검사)."""
+    st = g.get("start_utc")
+    if not st:
+        return True
+    try:
+        t = datetime.strptime(st[:16], "%Y-%m-%dT%H:%M") + timedelta(hours=9)
+    except ValueError:
+        return True
+    return t.strftime("%Y%m%d") == d
+
+
+def is_home_side(league, side, g):
+    """side가 "home"/"away"면 그대로, 팀명(약어·풀네임)이면 원정팀과 같은지로 판정."""
+    s = str(side).lower()
+    if s in ("home", "away"):
+        return s == "home"
+    return not _match(league, g, "away", side)
+
+
+def clv_info(p, g):
+    """NBA 마감 라인 대비 CLV. HDP/AH: 받은 점수 - 마감 점수, TOTAL/OU: 오버면 마감-픽, 언더면 픽-마감."""
+    cl = g.get("closing_line") or {}
+    line = p.get("line")
+    if line is None:
+        return None, None
+    m = p["market"]
+    if m in ("HDP", "AH") and cl.get("home_spread") is not None:
+        close = cl["home_spread"] if is_home_side(p["league"], p["side"], g) else -cl["home_spread"]
+        return close, round(line - close, 2)
+    if m in ("TOTAL", "OU") and cl.get("total") is not None:
+        close = cl["total"]
+        return close, round((close - line) if str(p["side"]).upper() == "OVER" else (line - close), 2)
+    return None, None
 
 
 def total_result(tot, line, side):
@@ -145,18 +204,18 @@ def grade(p, g):
     actual = f"{a} {sa} @ {h} {sh}" + (" (reg)" if league in REG_TIME else "")
     m, line = p["market"], p.get("line")
     side = canon(league, p["side"])
+    home = is_home_side(league, side, g)
     if m in ("ML", "ML3W"):
         if sa == sh:
             return "LOSS", actual  # NHL 정규시간 무승부
-        winner = a if sa > sh else h
-        return ("WIN" if same_team(league, winner, side) else "LOSS"), actual
-    if m == "HDP":
-        mine, opp = (sa, sh) if same_team(league, side, a) else (sh, sa)
+        return ("WIN" if (sh > sa) == home else "LOSS"), actual
+    if m in ("HDP", "AH"):
+        mine, opp = (sh, sa) if home else (sa, sh)
         diff = mine + line - opp
         return ("WIN" if diff > 0 else "PUSH" if diff == 0 else "LOSS"), actual
-    if m == "TOTAL":
+    if m in ("TOTAL", "OU"):
         tot = sa + sh
-        return total_result(tot, line, side), f"{actual} 합계 {tot}"
+        return total_result(tot, line, str(side).upper()), f"{actual} 합계 {tot}"
     if m == "F5_TOTAL" and league == "MLB":
         inn = [i for i in g.get("inning_scores", []) if i["inning"] <= 5]
         if len(inn) < 5:
@@ -178,23 +237,51 @@ def main():
         if p["league"] not in DAILY or (p["market"] == "F5_TOTAL" and p["league"] != "MLB"):
             manual.append(p)
             continue
-        if p["market"] in ("TOTAL", "F5_TOTAL", "HDP") and p.get("line") is None:
+        if p["market"] in ("TOTAL", "F5_TOTAL", "HDP", "AH", "OU") and p.get("line") is None:
             print(f"[경고] line 없음 — 채점 불가: {p['id']}")
             continue
-        games = load_games(p["league"], p["date"])
-        if games is None:
-            continue
-        g, swapped = find_game(p["league"], games, p["away"], p["home"])
+        d = norm_date(p["date"])
+        games = load_games(p["league"], d)
+        g, swapped = find_game(p["league"], games, p["away"], p["home"]) if games else (None, False)
         if g is None:
-            print(f"[경고] 경기 없음: {p['id']} {p['away']} @ {p['home']}")
+            # KST로 기록된 북미 경기 → 하루 전 현지 경기일 파일에서 재시도
+            games2 = load_games(p["league"], prev_date(d))
+            if games2:
+                g, swapped = find_game(p["league"], games2, p["away"], p["home"])
+                if g is not None and not kst_date_ok(g, d):
+                    g = None  # 전날 같은 대진(시리즈 연전)일 수 있음 — KST 날짜가 안 맞으면 채택 안 함
+                if g is not None:
+                    print(f"[경고 날짜] {p['id']} date {p['date']} → {prev_date(d)} 파일에서 찾음 (date는 현지 경기일로 기록)")
+        if g is None:
+            if games is not None:
+                print(f"[경고] 경기 없음: {p['id']} {p['away']} @ {p['home']}")
             continue
         if swapped:
             print(f"[경고] 홈/원정 뒤바뀜: {p['id']} — 기록 기준으로 채점")
         res, actual = grade(p, g)
         if res:
             p["result"], p["actual"] = res, actual
+            if p["league"] == "NBA":
+                close, clv = clv_info(p, g)
+                if close is not None:
+                    p["close_line"], p["clv"] = close, clv
             newly += 1
             print(f"채점 {p['id']} {p['market']} {p['side']} {p.get('line')} → {res} ({actual})")
+
+    # NBA 이미 채점된 픽도 마감 라인이 비어 있으면 채움(CLV 추적)
+    for p in picks:
+        if p["league"] != "NBA" or "close_line" in p or p.get("line") is None \
+                or p.get("result") not in ("WIN", "LOSS", "PUSH") or p["market"] not in ("HDP", "AH", "TOTAL", "OU"):
+            continue
+        d = norm_date(p["date"])
+        for dd in (d, prev_date(d)):
+            games = load_games("NBA", dd)
+            g = find_game("NBA", games, p["away"], p["home"])[0] if games else None
+            if g is not None:
+                close, clv = clv_info(p, g)
+                if close is not None:
+                    p["close_line"], p["clv"] = close, clv
+                break
 
     for par in log.get("parlays", []):
         if par.get("result"):
@@ -206,7 +293,7 @@ def main():
             par["result"] = "WIN"
 
     with open(LOG, "w", encoding="utf-8") as f:
-        json.dump(log, f, ensure_ascii=False, indent=2)
+        json.dump(log, f, ensure_ascii=False, indent=1)
     print(f"\n신규 채점 {newly}건")
 
     # 요약 (철회·미채점·PUSH 제외)
@@ -223,9 +310,22 @@ def main():
                        ("마켓별", lambda p: p["market"]), ("날짜별", lambda p: p["date"]),
                        # 픽 순위(같은 날 묶음 안에서 매긴 확신 순서) 복기 — 상위권이 실제로 더 맞는지
                        ("순위대별", lambda p: None if not p.get("rank") else
-                        ("1~3위" if p["rank"] <= 3 else "4~6위" if p["rank"] <= 6 else "7위~"))]:
+                        ("1~3위" if p["rank"] <= 3 else "4~6위" if p["rank"] <= 6 else "7위~")),
+                       # 마감 라인 대비 CLV(NBA) — 마감보다 나쁜 숫자로 잡은 픽이 실제로 더 새는지
+                       ("CLV별(NBA)", lambda p: None if p.get("clv") is None else
+                        ("CLV+" if p["clv"] > 0 else "CLV0" if p["clv"] == 0 else "CLV-"))]:
         print(f"[{title}]")
         summarize(key)
+    # 같은 경기 복수 픽(결과 연동) 경고 — 미채점 픽 기준
+    games_open = defaultdict(list)
+    for p in picks:
+        if not p.get("result"):
+            games_open[(norm_date(p["date"]), p["league"], p["home"], p["away"])].append(p)
+    dup = {k: v for k, v in games_open.items() if len(v) > 1}
+    if dup:
+        print(f"[경고 같은 경기 복수 픽 {len(dup)}경기] 결과가 연동되면 1개만 남길 것")
+        for (d, lg, h, a), ps in dup.items():
+            print(f"  {d} {lg} {a} @ {h}: " + ", ".join(f"{q['id']} {q['market']} {q['side']} {q.get('line')}" for q in ps))
     if manual:
         print(f"[수동 채점 필요 {len(manual)}건] result/actual 직접 입력")
         for p in manual:
