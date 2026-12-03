@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-03 16:49",
+  "generated_kst": "2026-12-04 07:30",
   "league": "EPL",
   "season_start": "20260701",
-  "games": 129,
-  "last_game_date": "20261202",
+  "games": 130,
+  "last_game_date": "20261203",
   "league_avg": {
-   "games": 129,
-   "home_win": 0.434,
-   "draw": 0.279,
-   "away_win": 0.287,
-   "goals_pg": 2.76,
-   "home_gf_pg": 1.57,
+   "games": 130,
+   "home_win": 0.431,
+   "draw": 0.285,
+   "away_win": 0.285,
+   "goals_pg": 2.75,
+   "home_gf_pg": 1.56,
    "away_gf_pg": 1.19,
    "over": {
-    "1.5": 0.783,
-    "2.5": 0.488,
-    "3.5": 0.318
+    "1.5": 0.785,
+    "2.5": 0.485,
+    "3.5": 0.315
    },
-   "btts": 0.504
+   "btts": 0.508
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -133,7 +133,7 @@
     "20261202 A Brentford 1-1 (xG 2.9-1.41)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 1,
    "points": 30
   },
@@ -247,7 +247,7 @@
     "20261202 H Leeds 2-0 (xG 1.03-0.49)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 2,
    "points": 26
   },
@@ -361,7 +361,7 @@
     "20261202 H Sunderland 2-1 (xG 2.68-0.72)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 3,
    "points": 25
   },
@@ -475,7 +475,7 @@
     "20261202 A Bournemouth 0-0 (xG 1.2-1.46)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 4,
    "points": 23
   },
@@ -589,7 +589,7 @@
     "20261202 H Brighton 0-0 (xG 1.46-1.2)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 5,
    "points": 22
   },
@@ -703,7 +703,7 @@
     "20261202 H Arsenal 1-1 (xG 1.41-2.9)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 6,
    "points": 21
   },
@@ -817,9 +817,123 @@
     "20261202 A Manchester City 0-2 (xG 0.49-1.03)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 7,
    "points": 20
+  },
+  "Tottenham": {
+   "season": {
+    "gp": 13,
+    "w": 5,
+    "d": 4,
+    "l": 4,
+    "gf_pg": 1.15,
+    "ga_pg": 0.92,
+    "total_pg": 2.08,
+    "over": {
+     "1.5": 0.769,
+     "2.5": 0.231,
+     "3.5": 0.154
+    },
+    "btts": 0.308,
+    "clean_sheet": 0.462,
+    "failed_to_score": 0.385,
+    "ppg": 1.46,
+    "xg_pg": 1.27,
+    "xga_pg": 1.07,
+    "xg_n": 13,
+    "g_minus_xg": -0.12,
+    "ga_minus_xga": -0.15,
+    "sot_pg": 4.5,
+    "sota_pg": 3.3
+   },
+   "home": {
+    "gp": 7,
+    "w": 3,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 1.43,
+    "ga_pg": 1.0,
+    "total_pg": 2.43,
+    "over": {
+     "1.5": 0.857,
+     "2.5": 0.286,
+     "3.5": 0.286
+    },
+    "btts": 0.429,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.286,
+    "ppg": 1.57,
+    "xg_pg": 1.49,
+    "xga_pg": 0.75,
+    "xg_n": 7,
+    "g_minus_xg": -0.07,
+    "ga_minus_xga": 0.25,
+    "sot_pg": 5.6,
+    "sota_pg": 2.9
+   },
+   "away": {
+    "gp": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 0.83,
+    "ga_pg": 0.83,
+    "total_pg": 1.67,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.167,
+     "3.5": 0.0
+    },
+    "btts": 0.167,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.5,
+    "ppg": 1.33,
+    "xg_pg": 1.02,
+    "xga_pg": 1.46,
+    "xg_n": 6,
+    "g_minus_xg": -0.18,
+    "ga_minus_xga": -0.62,
+    "sot_pg": 3.2,
+    "sota_pg": 3.8
+   },
+   "last6": {
+    "gp": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 1.5,
+    "ga_pg": 0.33,
+    "total_pg": 1.83,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.0,
+     "3.5": 0.0
+    },
+    "btts": 0.167,
+    "clean_sheet": 0.667,
+    "failed_to_score": 0.167,
+    "ppg": 2.17,
+    "xg_pg": 1.57,
+    "xga_pg": 0.77,
+    "xg_n": 6,
+    "g_minus_xg": -0.07,
+    "ga_minus_xga": -0.43,
+    "sot_pg": 5.2,
+    "sota_pg": 2.8
+   },
+   "last6_log": [
+    "20261024 A Chelsea 2-0 (xG 0.74-0.47)",
+    "20261031 H Crystal Palace 2-0 (xG 3.47-0.15)",
+    "20261107 A Leeds 0-1 (xG 0.72-1.96)",
+    "20261121 H Ipswich 2-0 (xG 2.66-0.47)",
+    "20261129 A Sunderland 2-0 (xG 1.39-0.71)",
+    "20261203 H Fulham 1-1 (xG 0.44-0.83)"
+   ],
+   "last_game_date": "20261203",
+   "rest_days": 0,
+   "rank": 8,
+   "points": 19
   },
   "Chelsea": {
    "season": {
@@ -931,8 +1045,8 @@
     "20261202 H Crystal Palace 2-1 (xG 1.83-1.18)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
-   "rank": 8,
+   "rest_days": 1,
+   "rank": 9,
    "points": 19
   },
   "Newcastle": {
@@ -1045,123 +1159,9 @@
     "20261202 H Manchester Utd 2-1 (xG 1.97-1.4)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
-   "rank": 9,
-   "points": 19
-  },
-  "Tottenham": {
-   "season": {
-    "gp": 12,
-    "w": 5,
-    "d": 3,
-    "l": 4,
-    "gf_pg": 1.17,
-    "ga_pg": 0.92,
-    "total_pg": 2.08,
-    "over": {
-     "1.5": 0.75,
-     "2.5": 0.25,
-     "3.5": 0.167
-    },
-    "btts": 0.25,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.417,
-    "ppg": 1.5,
-    "xg_pg": 1.34,
-    "xga_pg": 1.09,
-    "xg_n": 12,
-    "g_minus_xg": -0.18,
-    "ga_minus_xga": -0.18,
-    "sot_pg": 4.8,
-    "sota_pg": 3.2
-   },
-   "home": {
-    "gp": 6,
-    "w": 3,
-    "d": 1,
-    "l": 2,
-    "gf_pg": 1.5,
-    "ga_pg": 1.0,
-    "total_pg": 2.5,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.333,
-     "3.5": 0.333
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.333,
-    "ppg": 1.67,
-    "xg_pg": 1.67,
-    "xga_pg": 0.73,
-    "xg_n": 6,
-    "g_minus_xg": -0.17,
-    "ga_minus_xga": 0.27,
-    "sot_pg": 6.3,
-    "sota_pg": 2.7
-   },
-   "away": {
-    "gp": 6,
-    "w": 2,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 0.83,
-    "ga_pg": 0.83,
-    "total_pg": 1.67,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.167,
-     "3.5": 0.0
-    },
-    "btts": 0.167,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.5,
-    "ppg": 1.33,
-    "xg_pg": 1.02,
-    "xga_pg": 1.46,
-    "xg_n": 6,
-    "g_minus_xg": -0.18,
-    "ga_minus_xga": -0.62,
-    "sot_pg": 3.2,
-    "sota_pg": 3.8
-   },
-   "last6": {
-    "gp": 6,
-    "w": 5,
-    "d": 0,
-    "l": 1,
-    "gf_pg": 1.83,
-    "ga_pg": 0.33,
-    "total_pg": 2.17,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.167,
-     "3.5": 0.167
-    },
-    "btts": 0.167,
-    "clean_sheet": 0.667,
-    "failed_to_score": 0.167,
-    "ppg": 2.5,
-    "xg_pg": 1.64,
-    "xga_pg": 0.75,
-    "xg_n": 6,
-    "g_minus_xg": 0.19,
-    "ga_minus_xga": -0.42,
-    "sot_pg": 5.8,
-    "sota_pg": 2.3
-   },
-   "last6_log": [
-    "20261019 H Coventry 3-1 (xG 0.86-0.77)",
-    "20261024 A Chelsea 2-0 (xG 0.74-0.47)",
-    "20261031 H Crystal Palace 2-0 (xG 3.47-0.15)",
-    "20261107 A Leeds 0-1 (xG 0.72-1.96)",
-    "20261121 H Ipswich 2-0 (xG 2.66-0.47)",
-    "20261129 A Sunderland 2-0 (xG 1.39-0.71)"
-   ],
-   "last_game_date": "20261129",
-   "rest_days": 3,
+   "rest_days": 1,
    "rank": 10,
-   "points": 18
+   "points": 19
   },
   "Hull": {
    "season": {
@@ -1273,7 +1273,7 @@
     "20261202 H Nottingham 1-1 (xG 1.96-1.09)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 11,
    "points": 18
   },
@@ -1387,7 +1387,7 @@
     "20261202 H Everton 2-1 (xG 1.77-2.18)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 12,
    "points": 18
   },
@@ -1501,7 +1501,7 @@
     "20261202 A Aston Villa 1-2 (xG 2.18-1.77)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 13,
    "points": 17
   },
@@ -1615,7 +1615,7 @@
     "20261201 H Ipswich 2-0 (xG 2.13-1.09)"
    ],
    "last_game_date": "20261201",
-   "rest_days": 1,
+   "rest_days": 2,
    "rank": 14,
    "points": 15
   },
@@ -1729,9 +1729,123 @@
     "20261202 A Hull 1-1 (xG 1.09-1.96)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 15,
    "points": 13
+  },
+  "Fulham": {
+   "season": {
+    "gp": 13,
+    "w": 2,
+    "d": 6,
+    "l": 5,
+    "gf_pg": 1.0,
+    "ga_pg": 1.23,
+    "total_pg": 2.23,
+    "over": {
+     "1.5": 0.692,
+     "2.5": 0.308,
+     "3.5": 0.154
+    },
+    "btts": 0.692,
+    "clean_sheet": 0.231,
+    "failed_to_score": 0.154,
+    "ppg": 0.92,
+    "xg_pg": 1.35,
+    "xga_pg": 1.39,
+    "xg_n": 13,
+    "g_minus_xg": -0.35,
+    "ga_minus_xga": -0.16,
+    "sot_pg": 4.4,
+    "sota_pg": 3.8
+   },
+   "home": {
+    "gp": 6,
+    "w": 1,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 1.33,
+    "ga_pg": 1.67,
+    "total_pg": 3.0,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.5,
+     "3.5": 0.333
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.0,
+    "ppg": 0.83,
+    "xg_pg": 1.63,
+    "xga_pg": 1.49,
+    "xg_n": 6,
+    "g_minus_xg": -0.29,
+    "ga_minus_xga": 0.17,
+    "sot_pg": 5.3,
+    "sota_pg": 4.7
+   },
+   "away": {
+    "gp": 7,
+    "w": 1,
+    "d": 4,
+    "l": 2,
+    "gf_pg": 0.71,
+    "ga_pg": 0.86,
+    "total_pg": 1.57,
+    "over": {
+     "1.5": 0.571,
+     "2.5": 0.143,
+     "3.5": 0.0
+    },
+    "btts": 0.571,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.286,
+    "ppg": 1.0,
+    "xg_pg": 1.12,
+    "xga_pg": 1.3,
+    "xg_n": 7,
+    "g_minus_xg": -0.4,
+    "ga_minus_xga": -0.44,
+    "sot_pg": 3.6,
+    "sota_pg": 3.0
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 4,
+    "l": 1,
+    "gf_pg": 1.0,
+    "ga_pg": 1.0,
+    "total_pg": 2.0,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.167,
+     "3.5": 0.0
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.0,
+    "ppg": 1.17,
+    "xg_pg": 1.11,
+    "xga_pg": 1.27,
+    "xg_n": 6,
+    "g_minus_xg": -0.11,
+    "ga_minus_xga": -0.27,
+    "sot_pg": 4.0,
+    "sota_pg": 3.3
+   },
+   "last6_log": [
+    "20261024 A Coventry 1-0 (xG 0.55-0.51)",
+    "20261031 A Aston Villa 1-1 (xG 2.24-1.83)",
+    "20261107 H Newcastle 1-1 (xG 0.7-1.13)",
+    "20261121 A Manchester City 1-1 (xG 0.75-1.87)",
+    "20261129 H Bournemouth 1-2 (xG 1.6-1.86)",
+    "20261203 A Tottenham 1-1 (xG 0.83-0.44)"
+   ],
+   "last_game_date": "20261203",
+   "rest_days": 0,
+   "rank": 16,
+   "points": 12
   },
   "Ipswich": {
    "season": {
@@ -1843,123 +1957,9 @@
     "20261201 A Coventry 0-2 (xG 1.09-2.13)"
    ],
    "last_game_date": "20261201",
-   "rest_days": 1,
-   "rank": 16,
-   "points": 12
-  },
-  "Fulham": {
-   "season": {
-    "gp": 12,
-    "w": 2,
-    "d": 5,
-    "l": 5,
-    "gf_pg": 1.0,
-    "ga_pg": 1.25,
-    "total_pg": 2.25,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.333,
-     "3.5": 0.167
-    },
-    "btts": 0.667,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.167,
-    "ppg": 0.92,
-    "xg_pg": 1.4,
-    "xga_pg": 1.47,
-    "xg_n": 12,
-    "g_minus_xg": -0.4,
-    "ga_minus_xga": -0.22,
-    "sot_pg": 4.4,
-    "sota_pg": 4.0
-   },
-   "home": {
-    "gp": 6,
-    "w": 1,
-    "d": 2,
-    "l": 3,
-    "gf_pg": 1.33,
-    "ga_pg": 1.67,
-    "total_pg": 3.0,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.5,
-     "3.5": 0.333
-    },
-    "btts": 0.833,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.0,
-    "ppg": 0.83,
-    "xg_pg": 1.63,
-    "xga_pg": 1.49,
-    "xg_n": 6,
-    "g_minus_xg": -0.29,
-    "ga_minus_xga": 0.17,
-    "sot_pg": 5.3,
-    "sota_pg": 4.7
-   },
-   "away": {
-    "gp": 6,
-    "w": 1,
-    "d": 3,
-    "l": 2,
-    "gf_pg": 0.67,
-    "ga_pg": 0.83,
-    "total_pg": 1.5,
-    "over": {
-     "1.5": 0.5,
-     "2.5": 0.167,
-     "3.5": 0.0
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 1.0,
-    "xg_pg": 1.16,
-    "xga_pg": 1.44,
-    "xg_n": 6,
-    "g_minus_xg": -0.5,
-    "ga_minus_xga": -0.61,
-    "sot_pg": 3.5,
-    "sota_pg": 3.3
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 3,
-    "l": 1,
-    "gf_pg": 1.0,
-    "ga_pg": 0.83,
-    "total_pg": 1.83,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.167,
-     "3.5": 0.0
-    },
-    "btts": 0.667,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.0,
-    "ppg": 1.5,
-    "xg_pg": 1.2,
-    "xga_pg": 1.23,
-    "xg_n": 6,
-    "g_minus_xg": -0.2,
-    "ga_minus_xga": -0.39,
-    "sot_pg": 4.3,
-    "sota_pg": 3.2
-   },
-   "last6_log": [
-    "20261017 H Hull 1-0 (xG 1.38-0.16)",
-    "20261024 A Coventry 1-0 (xG 0.55-0.51)",
-    "20261031 A Aston Villa 1-1 (xG 2.24-1.83)",
-    "20261107 H Newcastle 1-1 (xG 0.7-1.13)",
-    "20261121 A Manchester City 1-1 (xG 0.75-1.87)",
-    "20261129 H Bournemouth 1-2 (xG 1.6-1.86)"
-   ],
-   "last_game_date": "20261129",
-   "rest_days": 3,
+   "rest_days": 2,
    "rank": 17,
-   "points": 11
+   "points": 12
   },
   "Sunderland": {
    "season": {
@@ -2071,7 +2071,7 @@
     "20261202 A Liverpool 1-2 (xG 0.72-2.68)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 18,
    "points": 9
   },
@@ -2185,7 +2185,7 @@
     "20261202 A Newcastle 1-2 (xG 1.4-1.97)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 19,
    "points": 8
   },
@@ -2299,7 +2299,7 @@
     "20261202 A Chelsea 1-2 (xG 1.18-1.83)"
    ],
    "last_game_date": "20261202",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 20,
    "points": 7
   }
@@ -2690,12 +2690,12 @@
    "20260906 Arsenal 2-1 Chelsea"
   ],
   "Fulham vs Tottenham": [
-   "20231023 Tottenham 2-0 Fulham",
    "20240316 Fulham 3-0 Tottenham",
    "20241201 Tottenham 1-1 Fulham",
    "20250316 Fulham 2-0 Tottenham",
    "20251129 Tottenham 1-2 Fulham",
-   "20260301 Fulham 2-1 Tottenham"
+   "20260301 Fulham 2-1 Tottenham",
+   "20261203 Tottenham 1-1 Fulham"
   ],
   "Crystal Palace vs Tottenham": [
    "20240302 Tottenham 3-1 Crystal Palace",
