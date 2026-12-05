@@ -1,28 +1,28 @@
 {
  "meta": {
-  "generated_kst": "2026-12-05 13:52",
+  "generated_kst": "2026-12-06 00:51",
   "season_start": "20261020",
-  "games": 319,
-  "last_game_date": "20261203",
+  "games": 321,
+  "last_game_date": "20261204",
   "league_avg": {
-   "games": 319,
+   "games": 321,
    "home_win_pct": 0.517,
    "avg_total": 225.5,
    "avg_reg_total": 224.4,
    "ot_rate": 0.044,
    "over_rate_reg": {
-    "215.5": 0.665,
+    "215.5": 0.664,
     "220.5": 0.567,
     "225.5": 0.455,
-    "230.5": 0.351,
-    "235.5": 0.279,
-    "240.5": 0.207,
-    "245.5": 0.141
+    "230.5": 0.352,
+    "235.5": 0.28,
+    "240.5": 0.209,
+    "245.5": 0.143
    },
    "market": {
-    "games_with_line": 319,
-    "home_cover_pct": 0.47,
-    "fav_cover_pct": 0.486,
+    "games_with_line": 321,
+    "home_cover_pct": 0.474,
+    "fav_cover_pct": 0.483,
     "over_close_pct": 0.461
    }
   },
@@ -51,201 +51,41 @@
   "notes": "reg_* = 4쿼터까지(연장 제외) / pace = 40분당 포제션 / ortg·drtg = 100포제션당 득·실점 / 컵대회·올스타 제외 / last_rest_days 0 = 연전 / market = 마감 배당(DraftKings) 기준 ATS·언오버, 연장 포함 최종 스코어"
  },
  "teams": {
-  "Philadelphia 76ers": {
-   "gp": 23,
-   "w": 18,
-   "l": 5,
-   "win_pct": 0.783,
-   "pf_pg": 113.6,
-   "pa_pg": 111.5,
-   "margin_pg": 2.1,
-   "avg_reg_total": 225.0,
-   "pace": 100.8,
-   "ortg": 112.7,
-   "drtg": 110.6,
-   "net_rtg": 2.1,
-   "efg": 0.532,
-   "opp_efg": 0.537,
-   "tov_pct": 0.12,
-   "opp_tov_pct": 0.139,
-   "oreb_pct": 0.232,
-   "dreb_pct": 0.746,
-   "ft_rate": 0.227,
-   "opp_ft_rate": 0.197,
-   "fg3a_rate": 0.388,
-   "fg3_pct": 0.346,
-   "opp_fg3_pct": 0.346,
-   "reg_pf_pg": 113.6,
-   "reg_pa_pg": 111.5,
-   "ot_rate": 0.0,
-   "over_rate_reg": {
-    "215.5": 0.652,
-    "220.5": 0.565,
-    "225.5": 0.391,
-    "230.5": 0.391,
-    "235.5": 0.304,
-    "240.5": 0.217,
-    "245.5": 0.174
-   },
-   "home": {
-    "gp": 13,
-    "w": 10,
-    "l": 3,
-    "win_pct": 0.769,
-    "pf_pg": 114.5,
-    "pa_pg": 111.4,
-    "margin_pg": 3.2,
-    "avg_reg_total": 225.9
-   },
-   "away": {
-    "gp": 10,
-    "w": 8,
-    "l": 2,
-    "win_pct": 0.8,
-    "pf_pg": 112.3,
-    "pa_pg": 111.6,
-    "margin_pg": 0.7,
-    "avg_reg_total": 223.9
-   },
-   "last10": {
-    "gp": 10,
-    "w": 8,
-    "l": 2,
-    "win_pct": 0.8,
-    "pf_pg": 116.7,
-    "pa_pg": 114.2,
-    "margin_pg": 2.5,
-    "avg_reg_total": 230.9,
-    "pace": 99.3,
-    "ortg": 117.5,
-    "drtg": 115.0,
-    "net_rtg": 2.5
-   },
-   "last10_log": [
-    "20261115 vs IND 131-124 W",
-    "20261116 @ BKN 135-123 W",
-    "20261118 @ ORL 121-116 W",
-    "20261121 vs MIL 132-129 W",
-    "20261123 vs POR 111-128 L",
-    "20261125 vs MIA 111-104 W",
-    "20261127 @ IND 111-87 W",
-    "20261128 @ HOU 93-131 L",
-    "20261201 vs MEM 103-97 W",
-    "20261202 vs DEN 119-103 W"
-   ],
-   "streak": "W2",
-   "last_game_date": "20261202",
-   "last_rest_days": 0,
-   "b2b": {
-    "gp": 5,
-    "w": 3,
-    "l": 2,
-    "win_pct": 0.6,
-    "pf_pg": 109.8,
-    "pa_pg": 113.4,
-    "margin_pg": -3.6,
-    "avg_reg_total": 223.2
-   },
-   "market": {
-    "ats": {
-     "n": 23,
-     "w": 13,
-     "l": 10,
-     "p": 0,
-     "cover_pct": 0.565
-    },
-    "ats_fav": {
-     "n": 13,
-     "w": 7,
-     "l": 6,
-     "p": 0,
-     "cover_pct": 0.538
-    },
-    "ats_dog": {
-     "n": 10,
-     "w": 6,
-     "l": 4,
-     "p": 0,
-     "cover_pct": 0.6
-    },
-    "ats_home": {
-     "n": 13,
-     "w": 7,
-     "l": 6,
-     "p": 0,
-     "cover_pct": 0.538
-    },
-    "ats_away": {
-     "n": 10,
-     "w": 6,
-     "l": 4,
-     "p": 0,
-     "cover_pct": 0.6
-    },
-    "ats_b2b": {
-     "n": 5,
-     "w": 3,
-     "l": 2,
-     "p": 0,
-     "cover_pct": 0.6
-    },
-    "ats_last10": {
-     "n": 10,
-     "w": 6,
-     "l": 4,
-     "p": 0,
-     "cover_pct": 0.6
-    },
-    "margin_vs_spread": 0.2,
-    "ou_close": {
-     "n": 23,
-     "over": 11,
-     "under": 12,
-     "push": 0,
-     "over_pct": 0.478
-    },
-    "ou_close_last10": {
-     "over": 6,
-     "n": 10
-    },
-    "total_vs_close": -3.3
-   }
-  },
   "San Antonio Spurs": {
-   "gp": 23,
-   "w": 18,
+   "gp": 24,
+   "w": 19,
    "l": 5,
-   "win_pct": 0.783,
-   "pf_pg": 117.3,
-   "pa_pg": 106.8,
-   "margin_pg": 10.5,
-   "avg_reg_total": 223.3,
-   "pace": 100.9,
-   "ortg": 115.7,
-   "drtg": 105.3,
-   "net_rtg": 10.4,
-   "efg": 0.539,
+   "win_pct": 0.792,
+   "pf_pg": 117.8,
+   "pa_pg": 107.4,
+   "margin_pg": 10.4,
+   "avg_reg_total": 224.5,
+   "pace": 101.0,
+   "ortg": 116.2,
+   "drtg": 106.0,
+   "net_rtg": 10.2,
+   "efg": 0.542,
    "opp_efg": 0.514,
-   "tov_pct": 0.129,
-   "opp_tov_pct": 0.143,
-   "oreb_pct": 0.28,
-   "dreb_pct": 0.757,
-   "ft_rate": 0.223,
-   "opp_ft_rate": 0.167,
+   "tov_pct": 0.127,
+   "opp_tov_pct": 0.141,
+   "oreb_pct": 0.276,
+   "dreb_pct": 0.754,
+   "ft_rate": 0.224,
+   "opp_ft_rate": 0.169,
    "fg3a_rate": 0.416,
    "fg3_pct": 0.343,
-   "opp_fg3_pct": 0.366,
-   "reg_pf_pg": 116.8,
-   "reg_pa_pg": 106.5,
-   "ot_rate": 0.043,
+   "opp_fg3_pct": 0.363,
+   "reg_pf_pg": 117.3,
+   "reg_pa_pg": 107.2,
+   "ot_rate": 0.042,
    "over_rate_reg": {
-    "215.5": 0.739,
-    "220.5": 0.609,
-    "225.5": 0.522,
-    "230.5": 0.304,
-    "235.5": 0.13,
-    "240.5": 0.087,
-    "245.5": 0.043
+    "215.5": 0.75,
+    "220.5": 0.625,
+    "225.5": 0.542,
+    "230.5": 0.333,
+    "235.5": 0.167,
+    "240.5": 0.125,
+    "245.5": 0.083
    },
    "home": {
     "gp": 13,
@@ -258,31 +98,30 @@
     "avg_reg_total": 219.2
    },
    "away": {
-    "gp": 10,
-    "w": 8,
+    "gp": 11,
+    "w": 9,
     "l": 2,
-    "win_pct": 0.8,
-    "pf_pg": 120.3,
-    "pa_pg": 110.1,
-    "margin_pg": 10.2,
-    "avg_reg_total": 228.6
+    "win_pct": 0.818,
+    "pf_pg": 121.1,
+    "pa_pg": 111.2,
+    "margin_pg": 9.9,
+    "avg_reg_total": 230.6
    },
    "last10": {
     "gp": 10,
     "w": 7,
     "l": 3,
     "win_pct": 0.7,
-    "pf_pg": 114.5,
-    "pa_pg": 107.5,
-    "margin_pg": 7.0,
-    "avg_reg_total": 222.0,
-    "pace": 100.3,
-    "ortg": 114.2,
-    "drtg": 107.2,
-    "net_rtg": 7.0
+    "pf_pg": 116.4,
+    "pa_pg": 109.5,
+    "margin_pg": 6.9,
+    "avg_reg_total": 225.9,
+    "pace": 100.8,
+    "ortg": 115.5,
+    "drtg": 108.6,
+    "net_rtg": 6.8
    },
    "last10_log": [
-    "20261115 @ UTAH 110-102 W",
     "20261117 vs DET 93-105 L",
     "20261119 vs LAC 124-112 W",
     "20261121 vs NO 114-91 W",
@@ -291,10 +130,11 @@
     "20261127 vs LAL 99-96 W",
     "20261129 vs BOS 126-105 W",
     "20261130 @ MIL 125-132 L",
-    "20261202 vs TOR 120-109 W"
+    "20261202 vs TOR 120-109 W",
+    "20261204 @ DAL 129-122 W"
    ],
-   "streak": "W1",
-   "last_game_date": "20261202",
+   "streak": "W2",
+   "last_game_date": "20261204",
    "last_rest_days": 1,
    "b2b": {
     "gp": 4,
@@ -308,18 +148,18 @@
    },
    "market": {
     "ats": {
+     "n": 24,
+     "w": 9,
+     "l": 15,
+     "p": 0,
+     "cover_pct": 0.375
+    },
+    "ats_fav": {
      "n": 23,
      "w": 9,
      "l": 14,
      "p": 0,
      "cover_pct": 0.391
-    },
-    "ats_fav": {
-     "n": 22,
-     "w": 9,
-     "l": 13,
-     "p": 0,
-     "cover_pct": 0.409
     },
     "ats_dog": {
      "n": 1,
@@ -336,11 +176,11 @@
      "cover_pct": 0.385
     },
     "ats_away": {
-     "n": 10,
+     "n": 11,
      "w": 4,
-     "l": 6,
+     "l": 7,
      "p": 0,
-     "cover_pct": 0.4
+     "cover_pct": 0.364
     },
     "ats_b2b": {
      "n": 4,
@@ -356,19 +196,19 @@
      "p": 0,
      "cover_pct": 0.3
     },
-    "margin_vs_spread": -0.7,
+    "margin_vs_spread": -0.8,
     "ou_close": {
-     "n": 23,
-     "over": 10,
+     "n": 24,
+     "over": 11,
      "under": 13,
      "push": 0,
-     "over_pct": 0.435
+     "over_pct": 0.458
     },
     "ou_close_last10": {
-     "over": 6,
+     "over": 7,
      "n": 10
     },
-    "total_vs_close": -2.1
+    "total_vs_close": -0.9
    }
   },
   "Los Angeles Lakers": {
@@ -689,6 +529,166 @@
      "n": 10
     },
     "total_vs_close": 3.2
+   }
+  },
+  "Philadelphia 76ers": {
+   "gp": 24,
+   "w": 18,
+   "l": 6,
+   "win_pct": 0.75,
+   "pf_pg": 112.9,
+   "pa_pg": 111.3,
+   "margin_pg": 1.6,
+   "avg_reg_total": 224.2,
+   "pace": 100.6,
+   "ortg": 112.3,
+   "drtg": 110.7,
+   "net_rtg": 1.6,
+   "efg": 0.528,
+   "opp_efg": 0.539,
+   "tov_pct": 0.119,
+   "opp_tov_pct": 0.14,
+   "oreb_pct": 0.228,
+   "dreb_pct": 0.744,
+   "ft_rate": 0.229,
+   "opp_ft_rate": 0.196,
+   "fg3a_rate": 0.388,
+   "fg3_pct": 0.344,
+   "opp_fg3_pct": 0.344,
+   "reg_pf_pg": 112.9,
+   "reg_pa_pg": 111.3,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "215.5": 0.625,
+    "220.5": 0.542,
+    "225.5": 0.375,
+    "230.5": 0.375,
+    "235.5": 0.292,
+    "240.5": 0.208,
+    "245.5": 0.167
+   },
+   "home": {
+    "gp": 13,
+    "w": 10,
+    "l": 3,
+    "win_pct": 0.769,
+    "pf_pg": 114.5,
+    "pa_pg": 111.4,
+    "margin_pg": 3.2,
+    "avg_reg_total": 225.9
+   },
+   "away": {
+    "gp": 11,
+    "w": 8,
+    "l": 3,
+    "win_pct": 0.727,
+    "pf_pg": 111.0,
+    "pa_pg": 111.2,
+    "margin_pg": -0.2,
+    "avg_reg_total": 222.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 113.4,
+    "pa_pg": 112.5,
+    "margin_pg": 0.9,
+    "avg_reg_total": 225.9,
+    "pace": 98.6,
+    "ortg": 115.0,
+    "drtg": 114.1,
+    "net_rtg": 0.9
+   },
+   "last10_log": [
+    "20261116 @ BKN 135-123 W",
+    "20261118 @ ORL 121-116 W",
+    "20261121 vs MIL 132-129 W",
+    "20261123 vs POR 111-128 L",
+    "20261125 vs MIA 111-104 W",
+    "20261127 @ IND 111-87 W",
+    "20261128 @ HOU 93-131 L",
+    "20261201 vs MEM 103-97 W",
+    "20261202 vs DEN 119-103 W",
+    "20261204 @ ATL 98-107 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20261204",
+   "last_rest_days": 1,
+   "b2b": {
+    "gp": 5,
+    "w": 3,
+    "l": 2,
+    "win_pct": 0.6,
+    "pf_pg": 109.8,
+    "pa_pg": 113.4,
+    "margin_pg": -3.6,
+    "avg_reg_total": 223.2
+   },
+   "market": {
+    "ats": {
+     "n": 24,
+     "w": 13,
+     "l": 11,
+     "p": 0,
+     "cover_pct": 0.542
+    },
+    "ats_fav": {
+     "n": 14,
+     "w": 7,
+     "l": 7,
+     "p": 0,
+     "cover_pct": 0.5
+    },
+    "ats_dog": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "p": 0,
+     "cover_pct": 0.6
+    },
+    "ats_home": {
+     "n": 13,
+     "w": 7,
+     "l": 6,
+     "p": 0,
+     "cover_pct": 0.538
+    },
+    "ats_away": {
+     "n": 11,
+     "w": 6,
+     "l": 5,
+     "p": 0,
+     "cover_pct": 0.545
+    },
+    "ats_b2b": {
+     "n": 5,
+     "w": 3,
+     "l": 2,
+     "p": 0,
+     "cover_pct": 0.6
+    },
+    "ats_last10": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "p": 0,
+     "cover_pct": 0.6
+    },
+    "margin_vs_spread": -0.2,
+    "ou_close": {
+     "n": 24,
+     "over": 11,
+     "under": 13,
+     "push": 0,
+     "over_pct": 0.458
+    },
+    "ou_close_last10": {
+     "over": 5,
+     "n": 10
+    },
+    "total_vs_close": -4.0
    }
   },
   "Minnesota Timberwolves": {
@@ -1171,6 +1171,166 @@
     "total_vs_close": -2.6
    }
   },
+  "Atlanta Hawks": {
+   "gp": 21,
+   "w": 14,
+   "l": 7,
+   "win_pct": 0.667,
+   "pf_pg": 115.7,
+   "pa_pg": 111.9,
+   "margin_pg": 3.8,
+   "avg_reg_total": 226.5,
+   "pace": 103.7,
+   "ortg": 110.9,
+   "drtg": 107.3,
+   "net_rtg": 3.6,
+   "efg": 0.53,
+   "opp_efg": 0.537,
+   "tov_pct": 0.143,
+   "opp_tov_pct": 0.173,
+   "oreb_pct": 0.291,
+   "dreb_pct": 0.737,
+   "ft_rate": 0.17,
+   "opp_ft_rate": 0.211,
+   "fg3a_rate": 0.449,
+   "fg3_pct": 0.338,
+   "opp_fg3_pct": 0.332,
+   "reg_pf_pg": 115.3,
+   "reg_pa_pg": 111.2,
+   "ot_rate": 0.048,
+   "over_rate_reg": {
+    "215.5": 0.714,
+    "220.5": 0.571,
+    "225.5": 0.476,
+    "230.5": 0.381,
+    "235.5": 0.333,
+    "240.5": 0.238,
+    "245.5": 0.19
+   },
+   "home": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 116.6,
+    "pa_pg": 115.7,
+    "margin_pg": 0.9,
+    "avg_reg_total": 232.3
+   },
+   "away": {
+    "gp": 11,
+    "w": 8,
+    "l": 3,
+    "win_pct": 0.727,
+    "pf_pg": 114.8,
+    "pa_pg": 108.5,
+    "margin_pg": 6.4,
+    "avg_reg_total": 221.3
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 112.4,
+    "pa_pg": 108.0,
+    "margin_pg": 4.4,
+    "avg_reg_total": 218.2,
+    "pace": 101.6,
+    "ortg": 109.4,
+    "drtg": 105.1,
+    "net_rtg": 4.3
+   },
+   "last10_log": [
+    "20261109 vs LAL 114-124 L",
+    "20261113 @ CHI 117-125 L (OT)",
+    "20261115 @ MIL 113-106 W",
+    "20261118 @ OKC 117-112 W",
+    "20261120 vs CHA 111-97 W",
+    "20261122 vs DET 107-97 W",
+    "20261127 @ BOS 87-86 W",
+    "20261129 @ NY 132-108 W",
+    "20261202 vs IND 119-127 L",
+    "20261204 vs PHI 107-98 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261204",
+   "last_rest_days": 1,
+   "b2b": {
+    "gp": 3,
+    "w": 2,
+    "l": 1,
+    "win_pct": 0.667,
+    "pf_pg": 117.3,
+    "pa_pg": 117.7,
+    "margin_pg": -0.3,
+    "avg_reg_total": 235.0
+   },
+   "market": {
+    "ats": {
+     "n": 21,
+     "w": 10,
+     "l": 11,
+     "p": 0,
+     "cover_pct": 0.476
+    },
+    "ats_fav": {
+     "n": 13,
+     "w": 4,
+     "l": 9,
+     "p": 0,
+     "cover_pct": 0.308
+    },
+    "ats_dog": {
+     "n": 8,
+     "w": 6,
+     "l": 2,
+     "p": 0,
+     "cover_pct": 0.75
+    },
+    "ats_home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "p": 0,
+     "cover_pct": 0.4
+    },
+    "ats_away": {
+     "n": 11,
+     "w": 6,
+     "l": 5,
+     "p": 0,
+     "cover_pct": 0.545
+    },
+    "ats_b2b": {
+     "n": 3,
+     "w": 1,
+     "l": 2,
+     "p": 0,
+     "cover_pct": 0.333
+    },
+    "ats_last10": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "p": 0,
+     "cover_pct": 0.6
+    },
+    "margin_vs_spread": 2.1,
+    "ou_close": {
+     "n": 21,
+     "over": 10,
+     "under": 11,
+     "push": 0,
+     "over_pct": 0.476
+    },
+    "ou_close_last10": {
+     "over": 4,
+     "n": 10
+    },
+    "total_vs_close": -2.5
+   }
+  },
   "Memphis Grizzlies": {
    "gp": 23,
    "w": 15,
@@ -1329,166 +1489,6 @@
      "n": 10
     },
     "total_vs_close": -3.2
-   }
-  },
-  "Atlanta Hawks": {
-   "gp": 20,
-   "w": 13,
-   "l": 7,
-   "win_pct": 0.65,
-   "pf_pg": 116.1,
-   "pa_pg": 112.6,
-   "margin_pg": 3.5,
-   "avg_reg_total": 227.6,
-   "pace": 104.1,
-   "ortg": 110.9,
-   "drtg": 107.6,
-   "net_rtg": 3.3,
-   "efg": 0.528,
-   "opp_efg": 0.542,
-   "tov_pct": 0.143,
-   "opp_tov_pct": 0.176,
-   "oreb_pct": 0.291,
-   "dreb_pct": 0.731,
-   "ft_rate": 0.169,
-   "opp_ft_rate": 0.209,
-   "fg3a_rate": 0.453,
-   "fg3_pct": 0.34,
-   "opp_fg3_pct": 0.333,
-   "reg_pf_pg": 115.8,
-   "reg_pa_pg": 111.8,
-   "ot_rate": 0.05,
-   "over_rate_reg": {
-    "215.5": 0.75,
-    "220.5": 0.6,
-    "225.5": 0.5,
-    "230.5": 0.4,
-    "235.5": 0.35,
-    "240.5": 0.25,
-    "245.5": 0.2
-   },
-   "home": {
-    "gp": 9,
-    "w": 5,
-    "l": 4,
-    "win_pct": 0.556,
-    "pf_pg": 117.7,
-    "pa_pg": 117.7,
-    "margin_pg": 0.0,
-    "avg_reg_total": 235.3
-   },
-   "away": {
-    "gp": 11,
-    "w": 8,
-    "l": 3,
-    "win_pct": 0.727,
-    "pf_pg": 114.8,
-    "pa_pg": 108.5,
-    "margin_pg": 6.4,
-    "avg_reg_total": 221.3
-   },
-   "last10": {
-    "gp": 10,
-    "w": 7,
-    "l": 3,
-    "win_pct": 0.7,
-    "pf_pg": 114.1,
-    "pa_pg": 110.3,
-    "margin_pg": 3.8,
-    "avg_reg_total": 222.2,
-    "pace": 103.1,
-    "ortg": 109.5,
-    "drtg": 105.9,
-    "net_rtg": 3.6
-   },
-   "last10_log": [
-    "20261107 vs BKN 124-121 W",
-    "20261109 vs LAL 114-124 L",
-    "20261113 @ CHI 117-125 L (OT)",
-    "20261115 @ MIL 113-106 W",
-    "20261118 @ OKC 117-112 W",
-    "20261120 vs CHA 111-97 W",
-    "20261122 vs DET 107-97 W",
-    "20261127 @ BOS 87-86 W",
-    "20261129 @ NY 132-108 W",
-    "20261202 vs IND 119-127 L"
-   ],
-   "streak": "L1",
-   "last_game_date": "20261202",
-   "last_rest_days": 2,
-   "b2b": {
-    "gp": 3,
-    "w": 2,
-    "l": 1,
-    "win_pct": 0.667,
-    "pf_pg": 117.3,
-    "pa_pg": 117.7,
-    "margin_pg": -0.3,
-    "avg_reg_total": 235.0
-   },
-   "market": {
-    "ats": {
-     "n": 20,
-     "w": 9,
-     "l": 11,
-     "p": 0,
-     "cover_pct": 0.45
-    },
-    "ats_fav": {
-     "n": 13,
-     "w": 4,
-     "l": 9,
-     "p": 0,
-     "cover_pct": 0.308
-    },
-    "ats_dog": {
-     "n": 7,
-     "w": 5,
-     "l": 2,
-     "p": 0,
-     "cover_pct": 0.714
-    },
-    "ats_home": {
-     "n": 9,
-     "w": 3,
-     "l": 6,
-     "p": 0,
-     "cover_pct": 0.333
-    },
-    "ats_away": {
-     "n": 11,
-     "w": 6,
-     "l": 5,
-     "p": 0,
-     "cover_pct": 0.545
-    },
-    "ats_b2b": {
-     "n": 3,
-     "w": 1,
-     "l": 2,
-     "p": 0,
-     "cover_pct": 0.333
-    },
-    "ats_last10": {
-     "n": 10,
-     "w": 5,
-     "l": 5,
-     "p": 0,
-     "cover_pct": 0.5
-    },
-    "margin_vs_spread": 1.6,
-    "ou_close": {
-     "n": 20,
-     "over": 10,
-     "under": 10,
-     "push": 0,
-     "over_pct": 0.5
-    },
-    "ou_close_last10": {
-     "over": 5,
-     "n": 10
-    },
-    "total_vs_close": -1.6
    }
   },
   "Miami Heat": {
@@ -1971,166 +1971,6 @@
     "total_vs_close": -7.2
    }
   },
-  "Dallas Mavericks": {
-   "gp": 21,
-   "w": 12,
-   "l": 9,
-   "win_pct": 0.571,
-   "pf_pg": 111.5,
-   "pa_pg": 112.0,
-   "margin_pg": -0.5,
-   "avg_reg_total": 223.4,
-   "pace": 101.5,
-   "ortg": 109.8,
-   "drtg": 110.3,
-   "net_rtg": -0.5,
-   "efg": 0.531,
-   "opp_efg": 0.541,
-   "tov_pct": 0.154,
-   "opp_tov_pct": 0.163,
-   "oreb_pct": 0.281,
-   "dreb_pct": 0.704,
-   "ft_rate": 0.205,
-   "opp_ft_rate": 0.193,
-   "fg3a_rate": 0.419,
-   "fg3_pct": 0.336,
-   "opp_fg3_pct": 0.347,
-   "reg_pf_pg": 111.5,
-   "reg_pa_pg": 112.0,
-   "ot_rate": 0.0,
-   "over_rate_reg": {
-    "215.5": 0.762,
-    "220.5": 0.714,
-    "225.5": 0.429,
-    "230.5": 0.143,
-    "235.5": 0.143,
-    "240.5": 0.095,
-    "245.5": 0.048
-   },
-   "home": {
-    "gp": 11,
-    "w": 7,
-    "l": 4,
-    "win_pct": 0.636,
-    "pf_pg": 112.0,
-    "pa_pg": 107.5,
-    "margin_pg": 4.5,
-    "avg_reg_total": 219.5
-   },
-   "away": {
-    "gp": 10,
-    "w": 5,
-    "l": 5,
-    "win_pct": 0.5,
-    "pf_pg": 110.9,
-    "pa_pg": 116.9,
-    "margin_pg": -6.0,
-    "avg_reg_total": 227.8
-   },
-   "last10": {
-    "gp": 10,
-    "w": 5,
-    "l": 5,
-    "win_pct": 0.5,
-    "pf_pg": 107.7,
-    "pa_pg": 113.8,
-    "margin_pg": -6.1,
-    "avg_reg_total": 221.5,
-    "pace": 100.7,
-    "ortg": 106.9,
-    "drtg": 113.0,
-    "net_rtg": -6.1
-   },
-   "last10_log": [
-    "20261112 @ MIN 94-133 L",
-    "20261114 @ CLE 117-127 L",
-    "20261115 @ BOS 94-131 L",
-    "20261118 vs GS 116-94 W",
-    "20261121 vs LAC 110-100 W",
-    "20261122 @ UTAH 116-114 W",
-    "20261124 @ DEN 120-101 W",
-    "20261127 @ PHX 113-109 W",
-    "20261130 vs BOS 101-125 L",
-    "20261202 vs ORL 96-104 L"
-   ],
-   "streak": "L2",
-   "last_game_date": "20261202",
-   "last_rest_days": 1,
-   "b2b": {
-    "gp": 4,
-    "w": 2,
-    "l": 2,
-    "win_pct": 0.5,
-    "pf_pg": 110.2,
-    "pa_pg": 122.2,
-    "margin_pg": -12.0,
-    "avg_reg_total": 232.5
-   },
-   "market": {
-    "ats": {
-     "n": 21,
-     "w": 11,
-     "l": 10,
-     "p": 0,
-     "cover_pct": 0.524
-    },
-    "ats_fav": {
-     "n": 9,
-     "w": 4,
-     "l": 5,
-     "p": 0,
-     "cover_pct": 0.444
-    },
-    "ats_dog": {
-     "n": 12,
-     "w": 7,
-     "l": 5,
-     "p": 0,
-     "cover_pct": 0.583
-    },
-    "ats_home": {
-     "n": 11,
-     "w": 6,
-     "l": 5,
-     "p": 0,
-     "cover_pct": 0.545
-    },
-    "ats_away": {
-     "n": 10,
-     "w": 5,
-     "l": 5,
-     "p": 0,
-     "cover_pct": 0.5
-    },
-    "ats_b2b": {
-     "n": 4,
-     "w": 0,
-     "l": 4,
-     "p": 0,
-     "cover_pct": 0.0
-    },
-    "ats_last10": {
-     "n": 10,
-     "w": 4,
-     "l": 6,
-     "p": 0,
-     "cover_pct": 0.4
-    },
-    "margin_vs_spread": 1.8,
-    "ou_close": {
-     "n": 21,
-     "over": 8,
-     "under": 13,
-     "push": 0,
-     "over_pct": 0.381
-    },
-    "ou_close_last10": {
-     "over": 5,
-     "n": 10
-    },
-    "total_vs_close": -4.1
-   }
-  },
   "Golden State Warriors": {
    "gp": 20,
    "w": 11,
@@ -2449,6 +2289,166 @@
      "n": 10
     },
     "total_vs_close": -1.6
+   }
+  },
+  "Dallas Mavericks": {
+   "gp": 22,
+   "w": 12,
+   "l": 10,
+   "win_pct": 0.545,
+   "pf_pg": 112.0,
+   "pa_pg": 112.7,
+   "margin_pg": -0.8,
+   "avg_reg_total": 224.7,
+   "pace": 101.5,
+   "ortg": 110.3,
+   "drtg": 111.0,
+   "net_rtg": -0.8,
+   "efg": 0.531,
+   "opp_efg": 0.543,
+   "tov_pct": 0.151,
+   "opp_tov_pct": 0.159,
+   "oreb_pct": 0.283,
+   "dreb_pct": 0.709,
+   "ft_rate": 0.205,
+   "opp_ft_rate": 0.196,
+   "fg3a_rate": 0.42,
+   "fg3_pct": 0.334,
+   "opp_fg3_pct": 0.347,
+   "reg_pf_pg": 112.0,
+   "reg_pa_pg": 112.7,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "215.5": 0.773,
+    "220.5": 0.727,
+    "225.5": 0.455,
+    "230.5": 0.182,
+    "235.5": 0.182,
+    "240.5": 0.136,
+    "245.5": 0.091
+   },
+   "home": {
+    "gp": 12,
+    "w": 7,
+    "l": 5,
+    "win_pct": 0.583,
+    "pf_pg": 112.8,
+    "pa_pg": 109.2,
+    "margin_pg": 3.6,
+    "avg_reg_total": 222.1
+   },
+   "away": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 110.9,
+    "pa_pg": 116.9,
+    "margin_pg": -6.0,
+    "avg_reg_total": 227.8
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 110.5,
+    "pa_pg": 113.4,
+    "margin_pg": -2.9,
+    "avg_reg_total": 223.9,
+    "pace": 100.2,
+    "ortg": 110.2,
+    "drtg": 113.1,
+    "net_rtg": -2.9
+   },
+   "last10_log": [
+    "20261114 @ CLE 117-127 L",
+    "20261115 @ BOS 94-131 L",
+    "20261118 vs GS 116-94 W",
+    "20261121 vs LAC 110-100 W",
+    "20261122 @ UTAH 116-114 W",
+    "20261124 @ DEN 120-101 W",
+    "20261127 @ PHX 113-109 W",
+    "20261130 vs BOS 101-125 L",
+    "20261202 vs ORL 96-104 L",
+    "20261204 vs SA 122-129 L"
+   ],
+   "streak": "L3",
+   "last_game_date": "20261204",
+   "last_rest_days": 1,
+   "b2b": {
+    "gp": 4,
+    "w": 2,
+    "l": 2,
+    "win_pct": 0.5,
+    "pf_pg": 110.2,
+    "pa_pg": 122.2,
+    "margin_pg": -12.0,
+    "avg_reg_total": 232.5
+   },
+   "market": {
+    "ats": {
+     "n": 22,
+     "w": 12,
+     "l": 10,
+     "p": 0,
+     "cover_pct": 0.545
+    },
+    "ats_fav": {
+     "n": 9,
+     "w": 4,
+     "l": 5,
+     "p": 0,
+     "cover_pct": 0.444
+    },
+    "ats_dog": {
+     "n": 13,
+     "w": 8,
+     "l": 5,
+     "p": 0,
+     "cover_pct": 0.615
+    },
+    "ats_home": {
+     "n": 12,
+     "w": 7,
+     "l": 5,
+     "p": 0,
+     "cover_pct": 0.583
+    },
+    "ats_away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "p": 0,
+     "cover_pct": 0.5
+    },
+    "ats_b2b": {
+     "n": 4,
+     "w": 0,
+     "l": 4,
+     "p": 0,
+     "cover_pct": 0.0
+    },
+    "ats_last10": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "p": 0,
+     "cover_pct": 0.5
+    },
+    "margin_vs_spread": 1.8,
+    "ou_close": {
+     "n": 22,
+     "over": 9,
+     "under": 13,
+     "push": 0,
+     "over_pct": 0.409
+    },
+    "ou_close_last10": {
+     "over": 5,
+     "n": 10
+    },
+    "total_vs_close": -2.7
    }
   },
   "Oklahoma City Thunder": {
@@ -9938,54 +9938,67 @@
    {
     "name": "Tyrese Maxey",
     "pos": "G",
-    "gp": 22,
-    "starts": 22,
-    "last_played": "20261202",
+    "gp": 23,
+    "starts": 23,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 35.3,
-    "pts_pg": 25.1,
+    "min_pg": 35.5,
+    "pts_pg": 24.7,
     "reb_pg": 3.4,
     "ast_pg": 5.7,
-    "fg3m_pg": 2.3
+    "fg3m_pg": 2.2
    },
    {
     "name": "VJ Edgecombe",
     "pos": "G",
-    "gp": 22,
-    "starts": 22,
-    "last_played": "20261202",
+    "gp": 23,
+    "starts": 23,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 34.0,
+    "min_pg": 34.1,
     "pts_pg": 14.1,
     "reb_pg": 6.0,
-    "ast_pg": 4.6,
+    "ast_pg": 4.7,
     "fg3m_pg": 1.7
    },
    {
     "name": "LeBron James",
     "pos": "F",
-    "gp": 17,
-    "starts": 17,
-    "last_played": "20261201",
-    "missed_last_game": true,
-    "min_pg": 32.6,
-    "pts_pg": 17.5,
-    "reb_pg": 6.9,
-    "ast_pg": 6.8,
-    "fg3m_pg": 1.4
+    "gp": 18,
+    "starts": 18,
+    "last_played": "20261204",
+    "missed_last_game": false,
+    "min_pg": 32.8,
+    "pts_pg": 18.1,
+    "reb_pg": 6.8,
+    "ast_pg": 6.7,
+    "fg3m_pg": 1.6
    },
    {
     "name": "Kentavious Caldwell-Pope",
     "pos": "G",
-    "gp": 23,
+    "gp": 24,
     "starts": 5,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
     "min_pg": 24.0,
-    "pts_pg": 6.3,
-    "reb_pg": 2.7,
-    "ast_pg": 1.6,
+    "pts_pg": 6.2,
+    "reb_pg": 2.6,
+    "ast_pg": 1.5,
     "fg3m_pg": 1.4
+   },
+   {
+    "name": "Joel Embiid",
+    "pos": "C",
+    "gp": 17,
+    "starts": 17,
+    "last_played": "20261204",
+    "missed_last_game": false,
+    "min_pg": 32.1,
+    "pts_pg": 19.9,
+    "reb_pg": 9.1,
+    "ast_pg": 4.6,
+    "fg3m_pg": 0.5
    },
    {
     "name": "Jaylen Brown",
@@ -10001,122 +10014,109 @@
     "fg3m_pg": 1.8
    },
    {
-    "name": "Joel Embiid",
-    "pos": "C",
-    "gp": 16,
-    "starts": 16,
-    "last_played": "20261201",
-    "missed_last_game": true,
-    "min_pg": 31.9,
-    "pts_pg": 19.6,
-    "reb_pg": 9.2,
-    "ast_pg": 4.3,
-    "fg3m_pg": 0.4
-   },
-   {
     "name": "Anfernee Simons",
     "pos": "G",
-    "gp": 23,
+    "gp": 24,
     "starts": 1,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 22.0,
-    "pts_pg": 10.4,
-    "reb_pg": 1.6,
+    "min_pg": 21.9,
+    "pts_pg": 10.0,
+    "reb_pg": 1.5,
     "ast_pg": 1.2,
-    "fg3m_pg": 2.3
+    "fg3m_pg": 2.2
    }
   ],
   "San Antonio Spurs": [
    {
     "name": "Stephon Castle",
     "pos": "G",
-    "gp": 22,
-    "starts": 22,
-    "last_played": "20261130",
-    "missed_last_game": true,
-    "min_pg": 30.7,
-    "pts_pg": 17.6,
-    "reb_pg": 5.5,
-    "ast_pg": 6.6,
+    "gp": 23,
+    "starts": 23,
+    "last_played": "20261204",
+    "missed_last_game": false,
+    "min_pg": 30.8,
+    "pts_pg": 17.5,
+    "reb_pg": 5.7,
+    "ast_pg": 6.5,
     "fg3m_pg": 2.5
    },
    {
     "name": "Victor Wembanyama",
     "pos": "F",
-    "gp": 21,
-    "starts": 21,
-    "last_played": "20261202",
+    "gp": 22,
+    "starts": 22,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 31.0,
-    "pts_pg": 31.0,
-    "reb_pg": 12.5,
-    "ast_pg": 3.2,
+    "min_pg": 31.2,
+    "pts_pg": 31.4,
+    "reb_pg": 12.2,
+    "ast_pg": 3.1,
     "fg3m_pg": 2.1
    },
    {
     "name": "Devin Vassell",
     "pos": "G",
-    "gp": 21,
-    "starts": 21,
-    "last_played": "20261202",
+    "gp": 22,
+    "starts": 22,
+    "last_played": "20261204",
     "missed_last_game": false,
     "min_pg": 31.0,
-    "pts_pg": 11.9,
-    "reb_pg": 3.9,
-    "ast_pg": 3.1,
+    "pts_pg": 11.7,
+    "reb_pg": 3.8,
+    "ast_pg": 3.0,
     "fg3m_pg": 1.8
    },
    {
     "name": "Julian Champagnie",
     "pos": "F",
-    "gp": 23,
+    "gp": 24,
     "starts": 11,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 27.7,
-    "pts_pg": 11.2,
-    "reb_pg": 4.6,
+    "min_pg": 27.4,
+    "pts_pg": 11.0,
+    "reb_pg": 4.5,
     "ast_pg": 1.7,
     "fg3m_pg": 2.8
    },
    {
     "name": "De'Aaron Fox",
     "pos": "G",
-    "gp": 20,
-    "starts": 20,
-    "last_played": "20261202",
+    "gp": 21,
+    "starts": 21,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 29.4,
-    "pts_pg": 12.4,
-    "reb_pg": 3.8,
-    "ast_pg": 5.3,
+    "min_pg": 29.7,
+    "pts_pg": 12.7,
+    "reb_pg": 4.0,
+    "ast_pg": 5.7,
     "fg3m_pg": 0.8
    },
    {
     "name": "Dylan Harper",
     "pos": "G",
-    "gp": 18,
-    "starts": 16,
-    "last_played": "20261202",
+    "gp": 19,
+    "starts": 17,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 31.0,
-    "pts_pg": 19.0,
-    "reb_pg": 5.2,
+    "min_pg": 31.3,
+    "pts_pg": 19.6,
+    "reb_pg": 5.1,
     "ast_pg": 4.4,
-    "fg3m_pg": 1.1
+    "fg3m_pg": 1.2
    },
    {
     "name": "Keldon Johnson",
     "pos": "F",
-    "gp": 23,
+    "gp": 24,
     "starts": 0,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 23.7,
+    "min_pg": 23.6,
     "pts_pg": 8.4,
     "reb_pg": 5.3,
-    "ast_pg": 2.3,
+    "ast_pg": 2.2,
     "fg3m_pg": 0.5
    }
   ],
@@ -10310,51 +10310,51 @@
    {
     "name": "Dyson Daniels",
     "pos": "G",
-    "gp": 20,
-    "starts": 20,
-    "last_played": "20261202",
+    "gp": 21,
+    "starts": 21,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 32.0,
-    "pts_pg": 9.8,
-    "reb_pg": 7.9,
-    "ast_pg": 5.8,
+    "min_pg": 32.3,
+    "pts_pg": 10.2,
+    "reb_pg": 8.0,
+    "ast_pg": 5.7,
     "fg3m_pg": 0.4
    },
    {
     "name": "Nickeil Alexander-Walker",
     "pos": "G",
-    "gp": 20,
-    "starts": 20,
-    "last_played": "20261202",
+    "gp": 21,
+    "starts": 21,
+    "last_played": "20261204",
     "missed_last_game": false,
     "min_pg": 31.4,
     "pts_pg": 20.5,
     "reb_pg": 3.4,
-    "ast_pg": 2.9,
+    "ast_pg": 2.8,
     "fg3m_pg": 3.3
    },
    {
     "name": "Onyeka Okongwu",
     "pos": "F",
-    "gp": 20,
-    "starts": 20,
-    "last_played": "20261202",
+    "gp": 21,
+    "starts": 21,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 30.8,
-    "pts_pg": 13.7,
-    "reb_pg": 8.0,
+    "min_pg": 30.7,
+    "pts_pg": 13.5,
+    "reb_pg": 7.8,
     "ast_pg": 2.4,
-    "fg3m_pg": 1.7
+    "fg3m_pg": 1.6
    },
    {
     "name": "Jalen Johnson",
     "pos": "F",
-    "gp": 17,
-    "starts": 17,
-    "last_played": "20261202",
+    "gp": 18,
+    "starts": 18,
+    "last_played": "20261204",
     "missed_last_game": false,
     "min_pg": 33.9,
-    "pts_pg": 20.2,
+    "pts_pg": 20.4,
     "reb_pg": 9.4,
     "ast_pg": 6.6,
     "fg3m_pg": 0.9
@@ -10362,41 +10362,41 @@
    {
     "name": "Aaron Wiggins",
     "pos": "G",
-    "gp": 20,
+    "gp": 21,
     "starts": 2,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 25.5,
-    "pts_pg": 13.9,
-    "reb_pg": 3.4,
+    "min_pg": 25.8,
+    "pts_pg": 14.1,
+    "reb_pg": 3.5,
     "ast_pg": 2.4,
     "fg3m_pg": 2.8
    },
    {
     "name": "Luguentz Dort",
     "pos": "G",
-    "gp": 20,
+    "gp": 21,
     "starts": 3,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 25.1,
-    "pts_pg": 9.8,
-    "reb_pg": 3.1,
-    "ast_pg": 1.4,
+    "min_pg": 24.1,
+    "pts_pg": 9.5,
+    "reb_pg": 3.0,
+    "ast_pg": 1.3,
     "fg3m_pg": 1.6
    },
    {
-    "name": "CJ McCollum",
+    "name": "Kingston Flemings",
     "pos": "G",
-    "gp": 14,
-    "starts": 9,
-    "last_played": "20261115",
-    "missed_last_game": true,
-    "min_pg": 26.4,
-    "pts_pg": 14.5,
-    "reb_pg": 3.1,
-    "ast_pg": 3.9,
-    "fg3m_pg": 1.8
+    "gp": 17,
+    "starts": 10,
+    "last_played": "20261204",
+    "missed_last_game": false,
+    "min_pg": 23.3,
+    "pts_pg": 7.3,
+    "reb_pg": 3.0,
+    "ast_pg": 4.5,
+    "fg3m_pg": 0.6
    }
   ],
   "Washington Wizards": [
@@ -11612,91 +11612,91 @@
    {
     "name": "Cooper Flagg",
     "pos": "F",
-    "gp": 20,
-    "starts": 20,
-    "last_played": "20261202",
+    "gp": 21,
+    "starts": 21,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 34.0,
-    "pts_pg": 24.6,
+    "min_pg": 34.3,
+    "pts_pg": 25.2,
     "reb_pg": 6.5,
-    "ast_pg": 6.8,
+    "ast_pg": 6.9,
     "fg3m_pg": 1.6
    },
    {
     "name": "P.J. Washington",
     "pos": "F",
-    "gp": 19,
-    "starts": 17,
-    "last_played": "20261202",
+    "gp": 20,
+    "starts": 18,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 30.5,
-    "pts_pg": 13.7,
-    "reb_pg": 6.7,
+    "min_pg": 30.9,
+    "pts_pg": 13.9,
+    "reb_pg": 6.8,
     "ast_pg": 1.2,
     "fg3m_pg": 2.2
    },
    {
     "name": "Kyrie Irving",
     "pos": "G",
-    "gp": 17,
-    "starts": 17,
-    "last_played": "20261202",
+    "gp": 18,
+    "starts": 18,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 31.2,
-    "pts_pg": 20.5,
+    "min_pg": 31.1,
+    "pts_pg": 20.3,
     "reb_pg": 3.7,
-    "ast_pg": 4.8,
-    "fg3m_pg": 2.9
+    "ast_pg": 4.9,
+    "fg3m_pg": 2.8
    },
    {
     "name": "Zaccharie Risacher",
     "pos": "F",
-    "gp": 21,
-    "starts": 8,
-    "last_played": "20261202",
+    "gp": 22,
+    "starts": 9,
+    "last_played": "20261204",
     "missed_last_game": false,
     "min_pg": 24.1,
-    "pts_pg": 8.7,
+    "pts_pg": 8.6,
     "reb_pg": 4.8,
-    "ast_pg": 1.1,
-    "fg3m_pg": 1.0
+    "ast_pg": 1.2,
+    "fg3m_pg": 0.9
    },
    {
     "name": "Daniel Gafford",
     "pos": "F",
-    "gp": 21,
-    "starts": 21,
-    "last_played": "20261202",
+    "gp": 22,
+    "starts": 22,
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 22.7,
-    "pts_pg": 8.4,
-    "reb_pg": 5.4,
-    "ast_pg": 2.0,
-    "fg3m_pg": 0.1
+    "min_pg": 23.2,
+    "pts_pg": 9.5,
+    "reb_pg": 5.7,
+    "ast_pg": 2.1,
+    "fg3m_pg": 0.2
    },
    {
     "name": "Naji Marshall",
     "pos": "F",
-    "gp": 18,
+    "gp": 19,
     "starts": 2,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 24.0,
-    "pts_pg": 10.6,
-    "reb_pg": 2.6,
-    "ast_pg": 3.5,
+    "min_pg": 23.0,
+    "pts_pg": 10.0,
+    "reb_pg": 2.5,
+    "ast_pg": 3.3,
     "fg3m_pg": 0.9
    },
    {
     "name": "Morez Johnson Jr.",
     "pos": "F",
-    "gp": 20,
+    "gp": 21,
     "starts": 0,
-    "last_played": "20261202",
+    "last_played": "20261204",
     "missed_last_game": false,
-    "min_pg": 18.0,
-    "pts_pg": 6.6,
-    "reb_pg": 4.8,
+    "min_pg": 17.8,
+    "pts_pg": 6.5,
+    "reb_pg": 4.7,
     "ast_pg": 1.5,
     "fg3m_pg": 0.2
    }
@@ -12538,11 +12538,11 @@
    "20261124 BOS 131-116 WSH"
   ],
   "Dallas Mavericks vs San Antonio Spurs": [
-   "20260205 SA 135-123 DAL",
    "20260207 DAL 125-138 SA",
    "20260410 DAL 120-139 SA",
    "20261024 SA 122-106 DAL",
-   "20261104 DAL 111-112 SA"
+   "20261104 DAL 111-112 SA",
+   "20261204 SA 129-122 DAL"
   ],
   "Denver Nuggets vs Oklahoma City Thunder": [
    "20260201 OKC 121-111 DEN",
@@ -15211,11 +15211,11 @@
    "20260309 NY 118-126 LAC"
   ],
   "Atlanta Hawks vs Philadelphia 76ers": [
-   "20250411 ATL 124-110 PHI",
    "20251130 ATL 142-134 PHI (OT)",
    "20251214 PHI 117-120 ATL",
    "20260219 ATL 117-107 PHI",
-   "20260307 PHI 116-125 ATL"
+   "20260307 PHI 116-125 ATL",
+   "20261204 PHI 98-107 ATL"
   ],
   "Boston Celtics vs Utah Jazz": [
    "20250310 UTAH 108-114 BOS",
