@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-05 13:52",
+  "generated_kst": "2026-12-06 13:29",
   "league": "SERIEA",
   "season_start": "20260701",
-  "games": 131,
-  "last_game_date": "20261204",
+  "games": 134,
+  "last_game_date": "20261205",
   "league_avg": {
-   "games": 131,
-   "home_win": 0.481,
-   "draw": 0.176,
-   "away_win": 0.344,
-   "goals_pg": 3.07,
-   "home_gf_pg": 1.66,
-   "away_gf_pg": 1.4,
+   "games": 134,
+   "home_win": 0.478,
+   "draw": 0.179,
+   "away_win": 0.343,
+   "goals_pg": 3.08,
+   "home_gf_pg": 1.67,
+   "away_gf_pg": 1.41,
    "over": {
-    "1.5": 0.832,
-    "2.5": 0.595,
+    "1.5": 0.828,
+    "2.5": 0.59,
     "3.5": 0.313
    },
-   "btts": 0.534
+   "btts": 0.53
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -133,7 +133,7 @@
     "20261128 A Torino 2-1 (xG 2.43-1.1)"
    ],
    "last_game_date": "20261128",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 1,
    "points": 35
   },
@@ -247,35 +247,35 @@
     "20261204 A Bologna 0-1 (xG 2.88-0.98)"
    ],
    "last_game_date": "20261204",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 2,
    "points": 33
   },
   "Inter": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 10,
-    "d": 2,
+    "d": 3,
     "l": 1,
-    "gf_pg": 2.77,
-    "ga_pg": 1.31,
-    "total_pg": 4.08,
+    "gf_pg": 2.86,
+    "ga_pg": 1.5,
+    "total_pg": 4.36,
     "over": {
-     "1.5": 0.923,
-     "2.5": 0.769,
-     "3.5": 0.615
+     "1.5": 0.929,
+     "2.5": 0.786,
+     "3.5": 0.643
     },
-    "btts": 0.615,
-    "clean_sheet": 0.385,
+    "btts": 0.643,
+    "clean_sheet": 0.357,
     "failed_to_score": 0.0,
-    "ppg": 2.46,
-    "xg_pg": 2.68,
-    "xga_pg": 1.13,
-    "xg_n": 13,
-    "g_minus_xg": 0.09,
-    "ga_minus_xga": 0.18,
-    "sot_pg": 6.6,
-    "sota_pg": 3.8
+    "ppg": 2.36,
+    "xg_pg": 2.66,
+    "xga_pg": 1.22,
+    "xg_n": 14,
+    "g_minus_xg": 0.19,
+    "ga_minus_xga": 0.28,
+    "sot_pg": 6.9,
+    "sota_pg": 4.1
    },
    "home": {
     "gp": 7,
@@ -303,67 +303,67 @@
     "sota_pg": 3.3
    },
    "away": {
+    "gp": 7,
+    "w": 3,
+    "d": 3,
+    "l": 1,
+    "gf_pg": 2.43,
+    "ga_pg": 2.0,
+    "total_pg": 4.43,
+    "over": {
+     "1.5": 0.857,
+     "2.5": 0.714,
+     "3.5": 0.714
+    },
+    "btts": 0.714,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.0,
+    "ppg": 1.71,
+    "xg_pg": 2.8,
+    "xga_pg": 1.53,
+    "xg_n": 7,
+    "g_minus_xg": -0.37,
+    "ga_minus_xga": 0.47,
+    "sot_pg": 6.7,
+    "sota_pg": 5.0
+   },
+   "last6": {
     "gp": 6,
     "w": 3,
     "d": 2,
     "l": 1,
-    "gf_pg": 2.17,
-    "ga_pg": 1.67,
-    "total_pg": 3.83,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.667,
-     "3.5": 0.667
-    },
-    "btts": 0.667,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.0,
-    "ppg": 1.83,
-    "xg_pg": 2.85,
-    "xga_pg": 1.38,
-    "xg_n": 6,
-    "g_minus_xg": -0.68,
-    "ga_minus_xga": 0.29,
-    "sot_pg": 6.0,
-    "sota_pg": 4.3
-   },
-   "last6": {
-    "gp": 6,
-    "w": 4,
-    "d": 1,
-    "l": 1,
-    "gf_pg": 2.5,
-    "ga_pg": 1.33,
-    "total_pg": 3.83,
+    "gf_pg": 2.83,
+    "ga_pg": 1.83,
+    "total_pg": 4.67,
     "over": {
      "1.5": 1.0,
      "2.5": 0.667,
-     "3.5": 0.5
+     "3.5": 0.667
     },
     "btts": 0.5,
     "clean_sheet": 0.5,
     "failed_to_score": 0.0,
-    "ppg": 2.17,
-    "xg_pg": 2.45,
-    "xga_pg": 1.08,
+    "ppg": 1.83,
+    "xg_pg": 2.35,
+    "xga_pg": 1.44,
     "xg_n": 6,
-    "g_minus_xg": 0.05,
-    "ga_minus_xga": 0.25,
+    "g_minus_xg": 0.49,
+    "ga_minus_xga": 0.39,
     "sot_pg": 5.8,
-    "sota_pg": 4.0
+    "sota_pg": 5.2
    },
    "last6_log": [
-    "20261025 H Fiorentina 2-1 (xG 3.15-0.23)",
     "20261028 A Venezia 2-0 (xG 2.33-1.59)",
     "20261031 A AC Milan 1-3 (xG 1.68-0.62)",
     "20261108 H Como 2-0 (xG 1.82-0.21)",
     "20261122 A Atalanta 4-4 (xG 3.38-2.92)",
-    "20261128 H Genoa 4-0 (xG 2.35-0.9)"
+    "20261128 H Genoa 4-0 (xG 2.35-0.9)",
+    "20261205 A Frosinone 4-4 (xG 2.51-2.41)"
    ],
-   "last_game_date": "20261128",
-   "rest_days": 6,
+   "last_game_date": "20261205",
+   "rest_days": 0,
    "rank": 3,
-   "points": 32
+   "points": 33
   },
   "AC Milan": {
    "season": {
@@ -475,35 +475,35 @@
     "20261130 A Cagliari 1-0 (xG 1.18-0.69)"
    ],
    "last_game_date": "20261130",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 4,
    "points": 30
   },
   "Como": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 9,
     "d": 2,
-    "l": 2,
-    "gf_pg": 1.77,
-    "ga_pg": 0.77,
-    "total_pg": 2.54,
+    "l": 3,
+    "gf_pg": 1.64,
+    "ga_pg": 0.86,
+    "total_pg": 2.5,
     "over": {
-     "1.5": 0.846,
-     "2.5": 0.462,
-     "3.5": 0.231
+     "1.5": 0.857,
+     "2.5": 0.429,
+     "3.5": 0.214
     },
-    "btts": 0.462,
-    "clean_sheet": 0.385,
-    "failed_to_score": 0.231,
-    "ppg": 2.23,
-    "xg_pg": 1.59,
-    "xga_pg": 1.18,
-    "xg_n": 13,
-    "g_minus_xg": 0.18,
-    "ga_minus_xga": -0.41,
-    "sot_pg": 6.0,
-    "sota_pg": 2.9
+    "btts": 0.429,
+    "clean_sheet": 0.357,
+    "failed_to_score": 0.286,
+    "ppg": 2.07,
+    "xg_pg": 1.54,
+    "xga_pg": 1.21,
+    "xg_n": 14,
+    "g_minus_xg": 0.1,
+    "ga_minus_xga": -0.35,
+    "sot_pg": 5.8,
+    "sota_pg": 3.0
    },
    "home": {
     "gp": 6,
@@ -531,37 +531,37 @@
     "sota_pg": 1.5
    },
    "away": {
-    "gp": 7,
+    "gp": 8,
     "w": 4,
     "d": 1,
-    "l": 2,
-    "gf_pg": 1.86,
-    "ga_pg": 1.29,
-    "total_pg": 3.14,
+    "l": 3,
+    "gf_pg": 1.62,
+    "ga_pg": 1.38,
+    "total_pg": 3.0,
     "over": {
      "1.5": 1.0,
-     "2.5": 0.571,
-     "3.5": 0.429
+     "2.5": 0.5,
+     "3.5": 0.375
     },
-    "btts": 0.714,
+    "btts": 0.625,
     "clean_sheet": 0.0,
-    "failed_to_score": 0.286,
-    "ppg": 1.86,
-    "xg_pg": 1.5,
-    "xga_pg": 1.65,
-    "xg_n": 7,
-    "g_minus_xg": 0.35,
-    "ga_minus_xga": -0.36,
-    "sot_pg": 6.1,
+    "failed_to_score": 0.375,
+    "ppg": 1.62,
+    "xg_pg": 1.43,
+    "xga_pg": 1.63,
+    "xg_n": 8,
+    "g_minus_xg": 0.19,
+    "ga_minus_xga": -0.26,
+    "sot_pg": 5.8,
     "sota_pg": 4.1
    },
    "last6": {
     "gp": 6,
-    "w": 5,
+    "w": 4,
     "d": 0,
-    "l": 1,
-    "gf_pg": 1.83,
-    "ga_pg": 0.5,
+    "l": 2,
+    "gf_pg": 1.5,
+    "ga_pg": 0.83,
     "total_pg": 2.33,
     "over": {
      "1.5": 0.833,
@@ -569,80 +569,80 @@
      "3.5": 0.167
     },
     "btts": 0.167,
-    "clean_sheet": 0.667,
-    "failed_to_score": 0.167,
-    "ppg": 2.5,
-    "xg_pg": 1.39,
-    "xga_pg": 0.76,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.333,
+    "ppg": 2.0,
+    "xg_pg": 1.19,
+    "xga_pg": 0.96,
     "xg_n": 6,
-    "g_minus_xg": 0.45,
-    "ga_minus_xga": -0.26,
-    "sot_pg": 5.0,
-    "sota_pg": 2.0
+    "g_minus_xg": 0.31,
+    "ga_minus_xga": -0.12,
+    "sot_pg": 4.5,
+    "sota_pg": 2.7
    },
    "last6_log": [
-    "20261024 H Sassuolo 2-0 (xG 2.07-0.32)",
     "20261027 A Torino 3-1 (xG 2.26-1.13)",
     "20261101 H Venezia 1-0 (xG 1.63-0.16)",
     "20261108 A Inter 0-2 (xG 0.21-1.82)",
     "20261121 H Cagliari 2-0 (xG 0.81-0.66)",
-    "20261129 H Juventus 3-0 (xG 1.33-0.47)"
+    "20261129 H Juventus 3-0 (xG 1.33-0.47)",
+    "20261205 A Monza 0-2 (xG 0.92-1.51)"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 5,
+   "last_game_date": "20261205",
+   "rest_days": 0,
    "rank": 5,
    "points": 29
   },
   "Frosinone": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 7,
-    "d": 2,
+    "d": 3,
     "l": 4,
-    "gf_pg": 2.15,
-    "ga_pg": 1.54,
-    "total_pg": 3.69,
-    "over": {
-     "1.5": 0.846,
-     "2.5": 0.615,
-     "3.5": 0.385
-    },
-    "btts": 0.462,
-    "clean_sheet": 0.308,
-    "failed_to_score": 0.231,
-    "ppg": 1.77,
-    "xg_pg": 1.79,
-    "xga_pg": 1.93,
-    "xg_n": 13,
-    "g_minus_xg": 0.36,
-    "ga_minus_xga": -0.4,
-    "sot_pg": 6.8,
-    "sota_pg": 5.7
-   },
-   "home": {
-    "gp": 7,
-    "w": 6,
-    "d": 0,
-    "l": 1,
-    "gf_pg": 2.71,
-    "ga_pg": 0.86,
-    "total_pg": 3.57,
+    "gf_pg": 2.29,
+    "ga_pg": 1.71,
+    "total_pg": 4.0,
     "over": {
      "1.5": 0.857,
-     "2.5": 0.571,
+     "2.5": 0.643,
      "3.5": 0.429
     },
-    "btts": 0.429,
-    "clean_sheet": 0.429,
-    "failed_to_score": 0.143,
-    "ppg": 2.57,
-    "xg_pg": 2.02,
-    "xga_pg": 1.57,
-    "xg_n": 7,
-    "g_minus_xg": 0.7,
-    "ga_minus_xga": -0.72,
-    "sot_pg": 7.6,
-    "sota_pg": 5.1
+    "btts": 0.5,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.214,
+    "ppg": 1.71,
+    "xg_pg": 1.83,
+    "xga_pg": 1.98,
+    "xg_n": 14,
+    "g_minus_xg": 0.45,
+    "ga_minus_xga": -0.26,
+    "sot_pg": 6.9,
+    "sota_pg": 6.1
+   },
+   "home": {
+    "gp": 8,
+    "w": 6,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 2.88,
+    "ga_pg": 1.25,
+    "total_pg": 4.12,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.625,
+     "3.5": 0.5
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.375,
+    "failed_to_score": 0.125,
+    "ppg": 2.38,
+    "xg_pg": 2.07,
+    "xga_pg": 1.69,
+    "xg_n": 8,
+    "g_minus_xg": 0.81,
+    "ga_minus_xga": -0.44,
+    "sot_pg": 7.8,
+    "sota_pg": 5.9
    },
    "away": {
     "gp": 6,
@@ -686,26 +686,26 @@
     "clean_sheet": 0.333,
     "failed_to_score": 0.167,
     "ppg": 1.67,
-    "xg_pg": 2.03,
-    "xga_pg": 1.65,
+    "xg_pg": 2.1,
+    "xga_pg": 1.42,
     "xg_n": 6,
-    "g_minus_xg": 0.47,
-    "ga_minus_xga": 0.19,
-    "sot_pg": 8.2,
-    "sota_pg": 5.7
+    "g_minus_xg": 0.4,
+    "ga_minus_xga": 0.42,
+    "sot_pg": 8.0,
+    "sota_pg": 6.0
    },
    "last6_log": [
-    "20261025 A Atalanta 4-4 (xG 1.95-3.88)",
     "20261029 H Lecce 5-1 (xG 3.36-1.4)",
     "20261101 H Torino 2-0 (xG 1.73-0.51)",
     "20261107 A Cagliari 0-1 (xG 2.11-0.97)",
     "20261122 A AC Milan 1-5 (xG 1.03-2.51)",
-    "20261128 H Parma 3-0 (xG 1.99-0.61)"
+    "20261128 H Parma 3-0 (xG 1.99-0.61)",
+    "20261205 H Inter 4-4 (xG 2.41-2.51)"
    ],
-   "last_game_date": "20261128",
-   "rest_days": 6,
+   "last_game_date": "20261205",
+   "rest_days": 0,
    "rank": 6,
-   "points": 23
+   "points": 24
   },
   "Bologna": {
    "season": {
@@ -817,7 +817,7 @@
     "20261204 H AS Roma 1-0 (xG 0.98-2.88)"
    ],
    "last_game_date": "20261204",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 7,
    "points": 22
   },
@@ -931,60 +931,60 @@
     "20261129 A Como 0-3 (xG 0.47-1.33)"
    ],
    "last_game_date": "20261129",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 8,
    "points": 21
   },
   "Napoli": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 5,
     "d": 4,
-    "l": 4,
-    "gf_pg": 1.46,
-    "ga_pg": 1.08,
-    "total_pg": 2.54,
+    "l": 5,
+    "gf_pg": 1.36,
+    "ga_pg": 1.07,
+    "total_pg": 2.43,
     "over": {
-     "1.5": 0.692,
-     "2.5": 0.385,
-     "3.5": 0.231
+     "1.5": 0.643,
+     "2.5": 0.357,
+     "3.5": 0.214
     },
-    "btts": 0.462,
-    "clean_sheet": 0.385,
-    "failed_to_score": 0.231,
-    "ppg": 1.46,
-    "xg_pg": 1.77,
-    "xga_pg": 1.17,
-    "xg_n": 13,
-    "g_minus_xg": -0.31,
-    "ga_minus_xga": -0.09,
-    "sot_pg": 6.2,
+    "btts": 0.429,
+    "clean_sheet": 0.357,
+    "failed_to_score": 0.286,
+    "ppg": 1.36,
+    "xg_pg": 1.86,
+    "xga_pg": 1.18,
+    "xg_n": 14,
+    "g_minus_xg": -0.5,
+    "ga_minus_xga": -0.11,
+    "sot_pg": 6.0,
     "sota_pg": 3.8
    },
    "home": {
-    "gp": 6,
+    "gp": 7,
     "w": 3,
     "d": 2,
-    "l": 1,
-    "gf_pg": 1.67,
+    "l": 2,
+    "gf_pg": 1.43,
     "ga_pg": 1.0,
-    "total_pg": 2.67,
+    "total_pg": 2.43,
     "over": {
-     "1.5": 0.667,
-     "2.5": 0.5,
-     "3.5": 0.167
+     "1.5": 0.571,
+     "2.5": 0.429,
+     "3.5": 0.143
     },
-    "btts": 0.5,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.0,
-    "ppg": 1.83,
-    "xg_pg": 2.03,
-    "xga_pg": 0.94,
-    "xg_n": 6,
-    "g_minus_xg": -0.37,
-    "ga_minus_xga": 0.06,
-    "sot_pg": 6.3,
-    "sota_pg": 3.5
+    "btts": 0.429,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.143,
+    "ppg": 1.57,
+    "xg_pg": 2.18,
+    "xga_pg": 1.0,
+    "xg_n": 7,
+    "g_minus_xg": -0.75,
+    "ga_minus_xga": 0.0,
+    "sot_pg": 6.0,
+    "sota_pg": 3.4
    },
    "away": {
     "gp": 7,
@@ -1014,38 +1014,38 @@
    "last6": {
     "gp": 6,
     "w": 2,
-    "d": 3,
-    "l": 1,
-    "gf_pg": 1.5,
-    "ga_pg": 1.17,
-    "total_pg": 2.67,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 1.0,
+    "ga_pg": 0.83,
+    "total_pg": 1.83,
     "over": {
-     "1.5": 0.667,
-     "2.5": 0.333,
-     "3.5": 0.333
+     "1.5": 0.5,
+     "2.5": 0.167,
+     "3.5": 0.167
     },
-    "btts": 0.5,
+    "btts": 0.333,
     "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 1.5,
-    "xg_pg": 1.72,
-    "xga_pg": 1.03,
+    "failed_to_score": 0.5,
+    "ppg": 1.33,
+    "xg_pg": 1.82,
+    "xga_pg": 0.93,
     "xg_n": 6,
-    "g_minus_xg": -0.22,
-    "ga_minus_xga": 0.14,
-    "sot_pg": 6.8,
-    "sota_pg": 3.8
+    "g_minus_xg": -0.82,
+    "ga_minus_xga": -0.1,
+    "sot_pg": 6.0,
+    "sota_pg": 3.7
    },
    "last6_log": [
-    "20261024 H AS Roma 3-3 (xG 2.43-1.9)",
     "20261028 A Monza 4-1 (xG 1.78-1.17)",
     "20261101 A Juventus 0-2 (xG 0.52-0.79)",
     "20261108 H Lazio 1-1 (xG 2.33-0.86)",
     "20261121 H Torino 1-0 (xG 1.75-0.52)",
-    "20261129 A Sassuolo 0-0 (xG 1.51-0.93)"
+    "20261129 A Sassuolo 0-0 (xG 1.51-0.93)",
+    "20261205 H Lecce 0-1 (xG 3.05-1.34)"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 5,
+   "last_game_date": "20261205",
+   "rest_days": 0,
    "rank": 9,
    "points": 19
   },
@@ -1159,7 +1159,7 @@
     "20261130 A Lecce 2-1 (xG 1.81-1.62)"
    ],
    "last_game_date": "20261130",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 10,
    "points": 18
   },
@@ -1273,7 +1273,7 @@
     "20261128 A Inter 0-4 (xG 0.9-2.35)"
    ],
    "last_game_date": "20261128",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 11,
    "points": 16
   },
@@ -1387,7 +1387,7 @@
     "20261130 H AC Milan 0-1 (xG 0.69-1.18)"
    ],
    "last_game_date": "20261130",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 12,
    "points": 16
   },
@@ -1501,60 +1501,60 @@
     "20261128 H Lazio 1-2 (xG 1.1-2.43)"
    ],
    "last_game_date": "20261128",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 13,
    "points": 14
   },
   "Monza": {
    "season": {
-    "gp": 13,
-    "w": 3,
+    "gp": 14,
+    "w": 4,
     "d": 1,
     "l": 9,
-    "gf_pg": 1.54,
-    "ga_pg": 2.23,
-    "total_pg": 3.77,
+    "gf_pg": 1.57,
+    "ga_pg": 2.07,
+    "total_pg": 3.64,
     "over": {
-     "1.5": 0.923,
-     "2.5": 0.846,
-     "3.5": 0.615
+     "1.5": 0.929,
+     "2.5": 0.786,
+     "3.5": 0.571
     },
-    "btts": 0.692,
-    "clean_sheet": 0.154,
-    "failed_to_score": 0.154,
-    "ppg": 0.77,
+    "btts": 0.643,
+    "clean_sheet": 0.214,
+    "failed_to_score": 0.143,
+    "ppg": 0.93,
     "xg_pg": 1.53,
-    "xga_pg": 1.61,
-    "xg_n": 13,
-    "g_minus_xg": 0.01,
-    "ga_minus_xga": 0.62,
-    "sot_pg": 5.4,
-    "sota_pg": 6.0
+    "xga_pg": 1.56,
+    "xg_n": 14,
+    "g_minus_xg": 0.04,
+    "ga_minus_xga": 0.51,
+    "sot_pg": 5.3,
+    "sota_pg": 5.8
    },
    "home": {
-    "gp": 6,
-    "w": 3,
+    "gp": 7,
+    "w": 4,
     "d": 0,
     "l": 3,
     "gf_pg": 2.0,
-    "ga_pg": 1.5,
-    "total_pg": 3.5,
+    "ga_pg": 1.29,
+    "total_pg": 3.29,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.833,
-     "3.5": 0.5
+     "1.5": 0.857,
+     "2.5": 0.714,
+     "3.5": 0.429
     },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.167,
-    "ppg": 1.5,
-    "xg_pg": 1.57,
-    "xga_pg": 1.58,
-    "xg_n": 6,
-    "g_minus_xg": 0.43,
-    "ga_minus_xga": -0.08,
-    "sot_pg": 5.8,
-    "sota_pg": 6.7
+    "btts": 0.429,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.143,
+    "ppg": 1.71,
+    "xg_pg": 1.56,
+    "xga_pg": 1.48,
+    "xg_n": 7,
+    "g_minus_xg": 0.44,
+    "ga_minus_xga": -0.2,
+    "sot_pg": 5.6,
+    "sota_pg": 6.1
    },
    "away": {
     "gp": 7,
@@ -1583,67 +1583,67 @@
    },
    "last6": {
     "gp": 6,
-    "w": 1,
+    "w": 2,
     "d": 0,
-    "l": 5,
+    "l": 4,
     "gf_pg": 1.17,
-    "ga_pg": 2.33,
-    "total_pg": 3.5,
+    "ga_pg": 1.83,
+    "total_pg": 3.0,
     "over": {
      "1.5": 0.833,
-     "2.5": 0.833,
-     "3.5": 0.5
+     "2.5": 0.667,
+     "3.5": 0.333
     },
-    "btts": 0.5,
-    "clean_sheet": 0.167,
+    "btts": 0.333,
+    "clean_sheet": 0.333,
     "failed_to_score": 0.333,
-    "ppg": 0.5,
-    "xg_pg": 1.24,
-    "xga_pg": 1.95,
+    "ppg": 1.0,
+    "xg_pg": 1.38,
+    "xga_pg": 1.88,
     "xg_n": 6,
-    "g_minus_xg": -0.07,
-    "ga_minus_xga": 0.38,
-    "sot_pg": 4.7,
-    "sota_pg": 7.0
+    "g_minus_xg": -0.21,
+    "ga_minus_xga": -0.04,
+    "sot_pg": 4.8,
+    "sota_pg": 6.3
    },
    "last6_log": [
-    "20261023 A Torino 2-3 (xG 0.66-1.36)",
     "20261028 H Napoli 1-4 (xG 1.17-1.78)",
     "20261031 A Bologna 1-2 (xG 1.79-2.03)",
     "20261108 H Atalanta 0-1 (xG 1.35-1.36)",
     "20261123 H Fiorentina 3-0 (xG 1.62-1.78)",
-    "20261129 A AS Roma 0-4 (xG 0.83-3.39)"
+    "20261129 A AS Roma 0-4 (xG 0.83-3.39)",
+    "20261205 H Como 2-0 (xG 1.51-0.92)"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 5,
+   "last_game_date": "20261205",
+   "rest_days": 0,
    "rank": 14,
-   "points": 10
+   "points": 13
   },
   "Lecce": {
    "season": {
-    "gp": 13,
-    "w": 3,
+    "gp": 14,
+    "w": 4,
     "d": 1,
     "l": 9,
     "gf_pg": 1.0,
-    "ga_pg": 2.08,
-    "total_pg": 3.08,
+    "ga_pg": 1.93,
+    "total_pg": 2.93,
     "over": {
-     "1.5": 0.923,
-     "2.5": 0.692,
-     "3.5": 0.231
+     "1.5": 0.857,
+     "2.5": 0.643,
+     "3.5": 0.214
     },
-    "btts": 0.462,
-    "clean_sheet": 0.154,
-    "failed_to_score": 0.385,
-    "ppg": 0.77,
+    "btts": 0.429,
+    "clean_sheet": 0.214,
+    "failed_to_score": 0.357,
+    "ppg": 0.93,
     "xg_pg": 1.26,
-    "xga_pg": 1.82,
-    "xg_n": 13,
+    "xga_pg": 1.91,
+    "xg_n": 14,
     "g_minus_xg": -0.26,
-    "ga_minus_xga": 0.26,
-    "sot_pg": 4.7,
-    "sota_pg": 5.5
+    "ga_minus_xga": 0.02,
+    "sot_pg": 4.6,
+    "sota_pg": 5.4
    },
    "home": {
     "gp": 6,
@@ -1671,67 +1671,67 @@
     "sota_pg": 5.5
    },
    "away": {
-    "gp": 7,
-    "w": 2,
+    "gp": 8,
+    "w": 3,
     "d": 1,
     "l": 4,
     "gf_pg": 1.0,
-    "ga_pg": 1.86,
-    "total_pg": 2.86,
+    "ga_pg": 1.62,
+    "total_pg": 2.62,
     "over": {
-     "1.5": 0.857,
-     "2.5": 0.571,
-     "3.5": 0.143
+     "1.5": 0.75,
+     "2.5": 0.5,
+     "3.5": 0.125
     },
-    "btts": 0.286,
-    "clean_sheet": 0.286,
-    "failed_to_score": 0.429,
-    "ppg": 1.0,
+    "btts": 0.25,
+    "clean_sheet": 0.375,
+    "failed_to_score": 0.375,
+    "ppg": 1.25,
     "xg_pg": 1.33,
-    "xga_pg": 1.68,
-    "xg_n": 7,
+    "xga_pg": 1.85,
+    "xg_n": 8,
     "g_minus_xg": -0.33,
-    "ga_minus_xga": 0.18,
-    "sot_pg": 4.4,
-    "sota_pg": 5.6
+    "ga_minus_xga": -0.23,
+    "sot_pg": 4.2,
+    "sota_pg": 5.4
    },
    "last6": {
     "gp": 6,
-    "w": 0,
+    "w": 1,
     "d": 1,
-    "l": 5,
-    "gf_pg": 0.67,
-    "ga_pg": 2.5,
-    "total_pg": 3.17,
+    "l": 4,
+    "gf_pg": 0.83,
+    "ga_pg": 2.17,
+    "total_pg": 3.0,
     "over": {
-     "1.5": 1.0,
+     "1.5": 0.833,
      "2.5": 0.667,
      "3.5": 0.167
     },
     "btts": 0.667,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.333,
-    "ppg": 0.17,
-    "xg_pg": 1.02,
-    "xga_pg": 1.59,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 0.67,
+    "xg_pg": 1.1,
+    "xga_pg": 1.93,
     "xg_n": 6,
-    "g_minus_xg": -0.35,
-    "ga_minus_xga": 0.9,
-    "sot_pg": 4.7,
-    "sota_pg": 4.3
+    "g_minus_xg": -0.26,
+    "ga_minus_xga": 0.24,
+    "sot_pg": 4.5,
+    "sota_pg": 4.7
    },
    "last6_log": [
-    "20261025 H Juventus 0-2 (xG 0.86-1.06)",
     "20261029 A Frosinone 1-5 (xG 1.4-3.36)",
     "20261101 H Genoa 1-2 (xG 1.19-1.34)",
     "20261107 A Torino 1-1 (xG 0.25-0.86)",
     "20261121 A Lazio 0-3 (xG 0.78-1.14)",
-    "20261130 H Atalanta 1-2 (xG 1.62-1.81)"
+    "20261130 H Atalanta 1-2 (xG 1.62-1.81)",
+    "20261205 A Napoli 1-0 (xG 1.34-3.05)"
    ],
-   "last_game_date": "20261130",
-   "rest_days": 4,
+   "last_game_date": "20261205",
+   "rest_days": 0,
    "rank": 15,
-   "points": 10
+   "points": 13
   },
   "Fiorentina": {
    "season": {
@@ -1843,7 +1843,7 @@
     "20261129 A Udinese 0-1 (xG 0.47-0.78)"
    ],
    "last_game_date": "20261129",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 16,
    "points": 9
   },
@@ -1957,7 +1957,7 @@
     "20261129 H Fiorentina 1-0 (xG 0.78-0.47)"
    ],
    "last_game_date": "20261129",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 17,
    "points": 9
   },
@@ -2071,7 +2071,7 @@
     "20261129 H Napoli 0-0 (xG 0.93-1.51)"
    ],
    "last_game_date": "20261129",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 18,
    "points": 9
   },
@@ -2185,7 +2185,7 @@
     "20261128 A Frosinone 0-3 (xG 0.61-1.99)"
    ],
    "last_game_date": "20261128",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 19,
    "points": 8
   },
@@ -2299,7 +2299,7 @@
     "20261127 H Bologna 0-0 (xG 1.26-0.97)"
    ],
    "last_game_date": "20261127",
-   "rest_days": 7,
+   "rest_days": 8,
    "rank": 20,
    "points": 7
   }
@@ -2632,12 +2632,12 @@
    "20261017 AS Roma 2-0 Genoa"
   ],
   "Lecce vs Napoli": [
-   "20230930 Lecce 0-4 Napoli",
    "20240526 Napoli 0-0 Lecce",
    "20241026 Napoli 1-0 Lecce",
    "20250503 Lecce 0-1 Napoli",
    "20251028 Lecce 0-1 Napoli",
-   "20260314 Napoli 2-1 Lecce"
+   "20260314 Napoli 2-1 Lecce",
+   "20261205 Napoli 0-1 Lecce"
   ],
   "AC Milan vs Lazio": [
    "20240301 Lazio 0-1 AC Milan",
@@ -2939,7 +2939,8 @@
   ],
   "Frosinone vs Inter": [
    "20231112 Inter 2-0 Frosinone",
-   "20240510 Frosinone 0-5 Inter"
+   "20240510 Frosinone 0-5 Inter",
+   "20261205 Frosinone 4-4 Inter"
   ],
   "Atalanta vs Napoli": [
    "20231125 Atalanta 1-2 Napoli",
@@ -3499,7 +3500,8 @@
   ],
   "Como vs Monza": [
    "20241130 Como 1-1 Monza",
-   "20250405 Monza 1-3 Como"
+   "20250405 Monza 1-3 Como",
+   "20261205 Monza 2-0 Como"
   ],
   "Bologna vs Venezia": [
    "20241130 Bologna 3-0 Venezia",
