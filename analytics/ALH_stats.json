@@ -1,43 +1,43 @@
 {
  "meta": {
-  "generated_kst": "2026-12-06 13:29",
+  "generated_kst": "2026-12-07 00:56",
   "league": "ALH",
   "season_start": "20260801",
-  "games": 34,
-  "last_game_date": "20261205",
+  "games": 36,
+  "last_game_date": "20261206",
   "points_rule": {
    "reg_win": 3,
    "ot_win": 2,
    "ot_loss": 1
   },
   "league_avg": {
-   "avg_reg_total": 6.18,
-   "reg_draw_rate": 0.265,
-   "home_win_rate": 0.529,
-   "home_reg_win_rate": 0.412,
+   "avg_reg_total": 6.17,
+   "reg_draw_rate": 0.278,
+   "home_win_rate": 0.5,
+   "home_reg_win_rate": 0.389,
    "over_rate_reg": {
-    "4.5": 0.676,
-    "5.5": 0.529,
-    "6.5": 0.412
+    "4.5": 0.694,
+    "5.5": 0.556,
+    "6.5": 0.389
    }
   },
   "notes": "reg_* = 정규시간(60분) 기준 (하키 언오버 사이트 정산 기준) / w = 정규승+연장승 / shot_share = 유효슈팅 점유율 / rank_pts = 전체 승점 순위"
  },
  "teams": {
   "Red Eagles Hokkaido": {
-   "gp": 14,
+   "gp": 15,
    "w": 9,
    "reg_wins": 7,
    "ot_wins": 2,
-   "otl": 1,
+   "otl": 2,
    "l": 4,
-   "pts": 26,
+   "pts": 27,
    "reg_w": 7,
-   "reg_d": 3,
+   "reg_d": 4,
    "reg_l": 4,
-   "gf_pg": 4.07,
-   "ga_pg": 2.93,
-   "avg_reg_total": 6.79,
+   "gf_pg": 4.0,
+   "ga_pg": 3.0,
+   "avg_reg_total": 6.73,
    "sf_pg": null,
    "sa_pg": null,
    "shot_share": null,
@@ -46,26 +46,26 @@
    "pdo": null,
    "pp_pct": null,
    "pk_pct": null,
-   "reg_draw_rate": 0.214,
+   "reg_draw_rate": 0.267,
    "over_rate_reg": {
-    "4.5": 0.643,
-    "5.5": 0.5,
-    "6.5": 0.5
+    "4.5": 0.667,
+    "5.5": 0.533,
+    "6.5": 0.467
    },
    "home": {
-    "gp": 7,
+    "gp": 8,
     "w": 6,
     "reg_wins": 4,
     "ot_wins": 2,
-    "otl": 1,
+    "otl": 2,
     "l": 0,
-    "pts": 17,
+    "pts": 18,
     "reg_w": 4,
-    "reg_d": 3,
+    "reg_d": 4,
     "reg_l": 0,
-    "gf_pg": 3.86,
-    "ga_pg": 2.43,
-    "avg_reg_total": 5.86
+    "gf_pg": 3.75,
+    "ga_pg": 2.62,
+    "avg_reg_total": 5.88
    },
    "away": {
     "gp": 7,
@@ -87,18 +87,17 @@
     "w": 6,
     "reg_wins": 5,
     "ot_wins": 1,
-    "otl": 0,
-    "l": 4,
-    "pts": 17,
+    "otl": 1,
+    "l": 3,
+    "pts": 18,
     "reg_w": 5,
-    "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 4.4,
-    "ga_pg": 3.2,
-    "avg_reg_total": 7.5
+    "reg_d": 2,
+    "reg_l": 3,
+    "gf_pg": 4.5,
+    "ga_pg": 3.3,
+    "avg_reg_total": 7.6
    },
    "last10_log": [
-    "20261003 @ HL Anyang 2-3 L",
     "20261004 @ HL Anyang 6-4 W",
     "20261006 @ HL Anyang 1-6 L",
     "20261017 vs Tohoku Free Blades 6-2 W",
@@ -107,12 +106,13 @@
     "20261025 @ Yokohama Grits 7-2 W",
     "20261128 @ Nikko Ice Bucks 13-4 W",
     "20261129 @ Nikko Ice Bucks 1-2 L",
-    "20261205 vs HL Anyang 6-5 OTW"
+    "20261205 vs HL Anyang 6-5 OTW",
+    "20261206 vs HL Anyang 3-4 OTL"
    ],
-   "streak": "W1",
-   "last_game_date": "20261205",
+   "streak": "L1",
+   "last_game_date": "20261206",
    "days_since_last": 1,
-   "last_was_b2b": false,
+   "last_was_b2b": true,
    "rank_pts": 1
   },
   "Yokohama Grits": {
@@ -202,24 +202,24 @@
    ],
    "streak": "W1",
    "last_game_date": "20261129",
-   "days_since_last": 7,
+   "days_since_last": 8,
    "last_was_b2b": true,
    "rank_pts": 2
   },
   "Nikko Ice Bucks": {
-   "gp": 12,
-   "w": 7,
-   "reg_wins": 4,
+   "gp": 13,
+   "w": 8,
+   "reg_wins": 5,
    "ot_wins": 3,
    "otl": 0,
    "l": 5,
-   "pts": 18,
-   "reg_w": 4,
+   "pts": 21,
+   "reg_w": 5,
    "reg_d": 3,
    "reg_l": 5,
-   "gf_pg": 3.08,
-   "ga_pg": 3.42,
-   "avg_reg_total": 6.25,
+   "gf_pg": 3.15,
+   "ga_pg": 3.31,
+   "avg_reg_total": 6.23,
    "sf_pg": null,
    "sa_pg": null,
    "shot_share": null,
@@ -228,11 +228,11 @@
    "pdo": null,
    "pp_pct": null,
    "pk_pct": null,
-   "reg_draw_rate": 0.25,
+   "reg_draw_rate": 0.231,
    "over_rate_reg": {
-    "4.5": 0.583,
-    "5.5": 0.583,
-    "6.5": 0.5
+    "4.5": 0.615,
+    "5.5": 0.615,
+    "6.5": 0.462
    },
    "home": {
     "gp": 9,
@@ -250,19 +250,19 @@
     "avg_reg_total": 7.11
    },
    "away": {
-    "gp": 3,
-    "w": 2,
-    "reg_wins": 0,
+    "gp": 4,
+    "w": 3,
+    "reg_wins": 1,
     "ot_wins": 2,
     "otl": 0,
     "l": 1,
-    "pts": 4,
-    "reg_w": 0,
+    "pts": 7,
+    "reg_w": 1,
     "reg_d": 2,
     "reg_l": 1,
-    "gf_pg": 2.33,
+    "gf_pg": 2.75,
     "ga_pg": 2.0,
-    "avg_reg_total": 3.67
+    "avg_reg_total": 4.25
    },
    "last10": {
     "gp": 10,
@@ -276,11 +276,10 @@
     "reg_d": 2,
     "reg_l": 4,
     "gf_pg": 3.1,
-    "ga_pg": 3.5,
-    "avg_reg_total": 6.4
+    "ga_pg": 3.4,
+    "avg_reg_total": 6.3
    },
    "last10_log": [
-    "20260918 vs HL Anyang 4-3 W",
     "20260920 vs HL Anyang 6-2 W",
     "20260921 vs HL Anyang 1-2 L",
     "20261010 vs Tohoku Free Blades 5-2 W",
@@ -289,28 +288,29 @@
     "20261018 vs Yokohama Grits 2-1 OTW",
     "20261128 vs Red Eagles Hokkaido 4-13 L",
     "20261129 vs Red Eagles Hokkaido 2-1 W",
-    "20261205 @ Tohoku Free Blades 1-0 OTW"
+    "20261205 @ Tohoku Free Blades 1-0 OTW",
+    "20261206 @ Tohoku Free Blades 4-2 W"
    ],
-   "streak": "W2",
-   "last_game_date": "20261205",
+   "streak": "W3",
+   "last_game_date": "20261206",
    "days_since_last": 1,
-   "last_was_b2b": false,
+   "last_was_b2b": true,
    "rank_pts": 3
   },
   "HL Anyang": {
-   "gp": 15,
-   "w": 6,
+   "gp": 16,
+   "w": 7,
    "reg_wins": 4,
-   "ot_wins": 2,
+   "ot_wins": 3,
    "otl": 2,
    "l": 7,
-   "pts": 18,
+   "pts": 20,
    "reg_w": 4,
-   "reg_d": 4,
+   "reg_d": 5,
    "reg_l": 7,
-   "gf_pg": 3.27,
-   "ga_pg": 3.73,
-   "avg_reg_total": 6.73,
+   "gf_pg": 3.31,
+   "ga_pg": 3.69,
+   "avg_reg_total": 6.69,
    "sf_pg": null,
    "sa_pg": null,
    "shot_share": null,
@@ -319,11 +319,11 @@
    "pdo": null,
    "pp_pct": null,
    "pk_pct": null,
-   "reg_draw_rate": 0.267,
+   "reg_draw_rate": 0.312,
    "over_rate_reg": {
-    "4.5": 0.867,
-    "5.5": 0.667,
-    "6.5": 0.467
+    "4.5": 0.875,
+    "5.5": 0.688,
+    "6.5": 0.438
    },
    "home": {
     "gp": 6,
@@ -341,37 +341,36 @@
     "avg_reg_total": 7.0
    },
    "away": {
-    "gp": 9,
-    "w": 3,
-    "reg_wins": 2,
-    "ot_wins": 1,
-    "otl": 1,
-    "l": 5,
-    "pts": 9,
-    "reg_w": 2,
-    "reg_d": 2,
-    "reg_l": 5,
-    "gf_pg": 3.0,
-    "ga_pg": 3.78,
-    "avg_reg_total": 6.56
-   },
-   "last10": {
     "gp": 10,
     "w": 4,
     "reg_wins": 2,
     "ot_wins": 2,
+    "otl": 1,
+    "l": 5,
+    "pts": 11,
+    "reg_w": 2,
+    "reg_d": 3,
+    "reg_l": 5,
+    "gf_pg": 3.1,
+    "ga_pg": 3.7,
+    "avg_reg_total": 6.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "reg_wins": 1,
+    "ot_wins": 3,
     "otl": 2,
     "l": 4,
-    "pts": 12,
-    "reg_w": 2,
-    "reg_d": 4,
+    "pts": 11,
+    "reg_w": 1,
+    "reg_d": 5,
     "reg_l": 4,
-    "gf_pg": 3.5,
-    "ga_pg": 3.7,
-    "avg_reg_total": 6.8
+    "gf_pg": 3.3,
+    "ga_pg": 3.9,
+    "avg_reg_total": 6.7
    },
    "last10_log": [
-    "20261006 vs Red Eagles Hokkaido 6-1 W",
     "20261031 @ Tohoku Free Blades 1-4 L",
     "20261101 @ Tohoku Free Blades 4-1 W",
     "20261103 @ Tohoku Free Blades 1-2 L",
@@ -380,28 +379,29 @@
     "20261115 vs Yokohama Grits 1-5 L",
     "20261128 @ Yokohama Grits 4-3 OTW",
     "20261129 @ Yokohama Grits 5-7 L",
-    "20261205 @ Red Eagles Hokkaido 5-6 OTL"
+    "20261205 @ Red Eagles Hokkaido 5-6 OTL",
+    "20261206 @ Red Eagles Hokkaido 4-3 OTW"
    ],
-   "streak": "L2",
-   "last_game_date": "20261205",
+   "streak": "W1",
+   "last_game_date": "20261206",
    "days_since_last": 1,
-   "last_was_b2b": false,
+   "last_was_b2b": true,
    "rank_pts": 4
   },
   "Tohoku Free Blades": {
-   "gp": 12,
+   "gp": 13,
    "w": 5,
    "reg_wins": 5,
    "ot_wins": 0,
    "otl": 2,
-   "l": 5,
+   "l": 6,
    "pts": 17,
    "reg_w": 5,
    "reg_d": 2,
-   "reg_l": 5,
-   "gf_pg": 2.33,
-   "ga_pg": 2.58,
-   "avg_reg_total": 4.75,
+   "reg_l": 6,
+   "gf_pg": 2.31,
+   "ga_pg": 2.69,
+   "avg_reg_total": 4.85,
    "sf_pg": null,
    "sa_pg": null,
    "shot_share": null,
@@ -410,26 +410,26 @@
    "pdo": null,
    "pp_pct": null,
    "pk_pct": null,
-   "reg_draw_rate": 0.167,
+   "reg_draw_rate": 0.154,
    "over_rate_reg": {
-    "4.5": 0.583,
-    "5.5": 0.333,
-    "6.5": 0.25
+    "4.5": 0.615,
+    "5.5": 0.385,
+    "6.5": 0.231
    },
    "home": {
-    "gp": 6,
+    "gp": 7,
     "w": 2,
     "reg_wins": 2,
     "ot_wins": 0,
     "otl": 2,
-    "l": 2,
+    "l": 3,
     "pts": 8,
     "reg_w": 2,
     "reg_d": 2,
-    "reg_l": 2,
-    "gf_pg": 1.83,
-    "ga_pg": 2.17,
-    "avg_reg_total": 3.67
+    "reg_l": 3,
+    "gf_pg": 1.86,
+    "ga_pg": 2.43,
+    "avg_reg_total": 4.0
    },
    "away": {
     "gp": 6,
@@ -458,11 +458,10 @@
     "reg_d": 2,
     "reg_l": 5,
     "gf_pg": 2.0,
-    "ga_pg": 2.8,
-    "avg_reg_total": 4.6
+    "ga_pg": 2.7,
+    "avg_reg_total": 4.5
    },
    "last10_log": [
-    "20261010 @ Nikko Ice Bucks 2-5 L",
     "20261011 @ Nikko Ice Bucks 4-2 W",
     "20261017 @ Red Eagles Hokkaido 2-6 L",
     "20261018 @ Red Eagles Hokkaido 1-2 L",
@@ -471,12 +470,13 @@
     "20261103 vs HL Anyang 2-1 W",
     "20261121 vs Yokohama Grits 2-3 OTL",
     "20261122 vs Yokohama Grits 2-3 L",
-    "20261205 vs Nikko Ice Bucks 0-1 OTL"
+    "20261205 vs Nikko Ice Bucks 0-1 OTL",
+    "20261206 vs Nikko Ice Bucks 2-4 L"
    ],
-   "streak": "L3",
-   "last_game_date": "20261205",
+   "streak": "L4",
+   "last_game_date": "20261206",
    "days_since_last": 1,
-   "last_was_b2b": false,
+   "last_was_b2b": true,
    "rank_pts": 5
   }
  },
@@ -488,6 +488,18 @@
     "g": 4,
     "a": 8,
     "pts": 12
+   },
+   {
+    "name": "Sato H.",
+    "g": 3,
+    "a": 9,
+    "pts": 12
+   },
+   {
+    "name": "Furuhashi M.",
+    "g": 4,
+    "a": 6,
+    "pts": 10
    },
    {
     "name": "Iguchi A.",
@@ -502,36 +514,30 @@
     "pts": 9
    },
    {
-    "name": "Sato H.",
-    "g": 2,
-    "a": 7,
-    "pts": 9
-   },
-   {
-    "name": "Furuhashi M.",
-    "g": 4,
-    "a": 3,
-    "pts": 7
-   },
-   {
     "name": "Staiger A.",
-    "g": 3,
+    "g": 4,
     "a": 4,
-    "pts": 7
+    "pts": 8
    }
   ],
   "Red Eagles Hokkaido": [
    {
     "name": "Kobayashi T.",
     "g": 7,
-    "a": 12,
-    "pts": 19
+    "a": 13,
+    "pts": 20
    },
    {
     "name": "Nakajima T.",
-    "g": 4,
-    "a": 9,
-    "pts": 13
+    "g": 5,
+    "a": 10,
+    "pts": 15
+   },
+   {
+    "name": "Nakajima S.",
+    "g": 3,
+    "a": 11,
+    "pts": 14
    },
    {
     "name": "Ando Y.",
@@ -546,24 +552,18 @@
     "pts": 13
    },
    {
-    "name": "Nakajima S.",
+    "name": "Hashimoto R.",
     "g": 2,
     "a": 11,
     "pts": 13
-   },
-   {
-    "name": "Hashimoto R.",
-    "g": 1,
-    "a": 10,
-    "pts": 11
    }
   ],
   "HL Anyang": [
    {
     "name": "Kim Sang-Wook",
-    "g": 4,
+    "g": 5,
     "a": 18,
-    "pts": 22
+    "pts": 23
    },
    {
     "name": "Kim Sang-Yeob",
@@ -586,8 +586,8 @@
    {
     "name": "Shin Sang-Hoon",
     "g": 4,
-    "a": 8,
-    "pts": 12
+    "a": 9,
+    "pts": 13
    },
    {
     "name": "Kim Geon-Woo",
@@ -599,9 +599,9 @@
   "Tohoku Free Blades": [
    {
     "name": "Igari D.",
-    "g": 3,
+    "g": 4,
     "a": 9,
-    "pts": 12
+    "pts": 13
    },
    {
     "name": "Morita R.",
@@ -610,22 +610,22 @@
     "pts": 10
    },
    {
+    "name": "Hitosato S.",
+    "g": 2,
+    "a": 7,
+    "pts": 9
+   },
+   {
+    "name": "Tokoro M.",
+    "g": 5,
+    "a": 3,
+    "pts": 8
+   },
+   {
     "name": "Takeya R.",
     "g": 2,
     "a": 6,
     "pts": 8
-   },
-   {
-    "name": "Hitosato S.",
-    "g": 2,
-    "a": 6,
-    "pts": 8
-   },
-   {
-    "name": "Tokoro M.",
-    "g": 4,
-    "a": 3,
-    "pts": 7
    },
    {
     "name": "Lee Yun-Suk",
@@ -702,12 +702,14 @@
    "20261003 Red Eagles Hokkaido 2-3 HL Anyang",
    "20261004 Red Eagles Hokkaido 6-4 HL Anyang",
    "20261006 Red Eagles Hokkaido 1-6 HL Anyang",
-   "20261205 HL Anyang 5-6 Red Eagles Hokkaido (SO)"
+   "20261205 HL Anyang 5-6 Red Eagles Hokkaido (SO)",
+   "20261206 HL Anyang 4-3 Red Eagles Hokkaido (SO)"
   ],
   "Nikko Ice Bucks | Tohoku Free Blades": [
    "20261010 Tohoku Free Blades 2-5 Nikko Ice Bucks",
    "20261011 Tohoku Free Blades 4-2 Nikko Ice Bucks",
-   "20261205 Nikko Ice Bucks 1-0 Tohoku Free Blades (SO)"
+   "20261205 Nikko Ice Bucks 1-0 Tohoku Free Blades (SO)",
+   "20261206 Nikko Ice Bucks 4-2 Tohoku Free Blades"
   ],
   "Nikko Ice Bucks | Yokohama Grits": [
    "20261017 Yokohama Grits 7-4 Nikko Ice Bucks",
