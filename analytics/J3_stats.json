@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-06 13:28",
+  "generated_kst": "2026-12-07 13:49",
   "league": "J3",
   "season_start": "20260701",
-  "games": 204,
-  "last_game_date": "20261205",
+  "games": 209,
+  "last_game_date": "20261206",
   "league_avg": {
-   "games": 204,
-   "home_win": 0.451,
-   "draw": 0.206,
-   "away_win": 0.343,
-   "goals_pg": 2.69,
-   "home_gf_pg": 1.45,
-   "away_gf_pg": 1.24,
+   "games": 209,
+   "home_win": 0.45,
+   "draw": 0.211,
+   "away_win": 0.34,
+   "goals_pg": 2.67,
+   "home_gf_pg": 1.44,
+   "away_gf_pg": 1.23,
    "over": {
-    "1.5": 0.696,
-    "2.5": 0.505,
-    "3.5": 0.304
+    "1.5": 0.694,
+    "2.5": 0.498,
+    "3.5": 0.301
    },
-   "btts": 0.495
+   "btts": 0.493
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -113,29 +113,29 @@
     "20261205 H Kusatsu 3-0"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 1,
    "points": 43
   },
   "Osaka": {
    "season": {
-    "gp": 20,
+    "gp": 21,
     "w": 11,
-    "d": 6,
+    "d": 7,
     "l": 3,
-    "gf_pg": 1.75,
-    "ga_pg": 0.9,
-    "total_pg": 2.65,
+    "gf_pg": 1.76,
+    "ga_pg": 0.95,
+    "total_pg": 2.71,
     "over": {
-     "1.5": 0.75,
-     "2.5": 0.55,
-     "3.5": 0.3
+     "1.5": 0.762,
+     "2.5": 0.571,
+     "3.5": 0.333
     },
-    "btts": 0.6,
-    "clean_sheet": 0.3,
-    "failed_to_score": 0.2,
-    "ppg": 1.95,
-    "sot_pg": 5.3,
+    "btts": 0.619,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.19,
+    "ppg": 1.9,
+    "sot_pg": 5.2,
     "sota_pg": 4.3
    },
    "home": {
@@ -159,78 +159,172 @@
     "sota_pg": 4.8
    },
    "away": {
-    "gp": 10,
+    "gp": 11,
     "w": 3,
-    "d": 4,
+    "d": 5,
     "l": 3,
-    "gf_pg": 1.2,
-    "ga_pg": 0.9,
-    "total_pg": 2.1,
+    "gf_pg": 1.27,
+    "ga_pg": 1.0,
+    "total_pg": 2.27,
     "over": {
-     "1.5": 0.6,
-     "2.5": 0.4,
-     "3.5": 0.3
+     "1.5": 0.636,
+     "2.5": 0.455,
+     "3.5": 0.364
     },
-    "btts": 0.5,
-    "clean_sheet": 0.3,
-    "failed_to_score": 0.4,
-    "ppg": 1.3,
-    "sot_pg": 5.2,
+    "btts": 0.545,
+    "clean_sheet": 0.273,
+    "failed_to_score": 0.364,
+    "ppg": 1.27,
+    "sot_pg": 5.1,
     "sota_pg": 3.8
    },
    "last6": {
     "gp": 6,
-    "w": 5,
-    "d": 1,
+    "w": 4,
+    "d": 2,
     "l": 0,
     "gf_pg": 2.0,
-    "ga_pg": 0.67,
-    "total_pg": 2.67,
+    "ga_pg": 0.83,
+    "total_pg": 2.83,
     "over": {
      "1.5": 0.833,
      "2.5": 0.667,
-     "3.5": 0.167
+     "3.5": 0.333
     },
     "btts": 0.667,
     "clean_sheet": 0.333,
     "failed_to_score": 0.0,
-    "ppg": 2.67,
+    "ppg": 2.33,
     "sot_pg": 5.3,
-    "sota_pg": 4.0
+    "sota_pg": 4.3
    },
    "last6_log": [
-    "20261104 H Kumamoto 2-1",
     "20261107 A Kusatsu 2-1",
     "20261115 A Reilac Shiga 1-1",
     "20261122 H Kamatamare 3-0",
     "20261125 H Tochigi SC 1-0",
-    "20261129 A Kumamoto 3-1"
+    "20261129 A Kumamoto 3-1",
+    "20261206 A Nara Club 2-2"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "last_game_date": "20261206",
+   "rest_days": 0,
    "rank": 2,
-   "points": 39
+   "points": 40
+  },
+  "Renofa Yamaguchi": {
+   "season": {
+    "gp": 21,
+    "w": 12,
+    "d": 4,
+    "l": 5,
+    "gf_pg": 1.33,
+    "ga_pg": 0.81,
+    "total_pg": 2.14,
+    "over": {
+     "1.5": 0.714,
+     "2.5": 0.381,
+     "3.5": 0.095
+    },
+    "btts": 0.429,
+    "clean_sheet": 0.476,
+    "failed_to_score": 0.143,
+    "ppg": 1.9,
+    "sot_pg": 4.7,
+    "sota_pg": 4.1
+   },
+   "home": {
+    "gp": 10,
+    "w": 5,
+    "d": 3,
+    "l": 2,
+    "gf_pg": 1.1,
+    "ga_pg": 0.7,
+    "total_pg": 1.8,
+    "over": {
+     "1.5": 0.6,
+     "2.5": 0.2,
+     "3.5": 0.1
+    },
+    "btts": 0.3,
+    "clean_sheet": 0.6,
+    "failed_to_score": 0.2,
+    "ppg": 1.8,
+    "sot_pg": 4.6,
+    "sota_pg": 4.8
+   },
+   "away": {
+    "gp": 11,
+    "w": 7,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.55,
+    "ga_pg": 0.91,
+    "total_pg": 2.45,
+    "over": {
+     "1.5": 0.818,
+     "2.5": 0.545,
+     "3.5": 0.091
+    },
+    "btts": 0.545,
+    "clean_sheet": 0.364,
+    "failed_to_score": 0.091,
+    "ppg": 2.0,
+    "sot_pg": 4.8,
+    "sota_pg": 3.5
+   },
+   "last6": {
+    "gp": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 1.33,
+    "ga_pg": 0.83,
+    "total_pg": 2.17,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.5,
+     "3.5": 0.0
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.0,
+    "ppg": 2.17,
+    "sot_pg": 4.2,
+    "sota_pg": 3.8
+   },
+   "last6_log": [
+    "20261108 A Kumamoto 2-1",
+    "20261115 A Kamatamare 1-1",
+    "20261122 H Reilac Shiga 1-0",
+    "20261125 H Fukushima Utd 1-2",
+    "20261129 A Ryukyu 2-1",
+    "20261206 H Kumamoto 1-0"
+   ],
+   "last_game_date": "20261206",
+   "rest_days": 0,
+   "rank": 3,
+   "points": 40
   },
   "Kagoshima Utd": {
    "season": {
-    "gp": 20,
+    "gp": 21,
     "w": 11,
     "d": 5,
-    "l": 4,
-    "gf_pg": 1.75,
-    "ga_pg": 1.2,
-    "total_pg": 2.95,
+    "l": 5,
+    "gf_pg": 1.67,
+    "ga_pg": 1.19,
+    "total_pg": 2.86,
     "over": {
-     "1.5": 0.75,
-     "2.5": 0.55,
-     "3.5": 0.35
+     "1.5": 0.714,
+     "2.5": 0.524,
+     "3.5": 0.333
     },
-    "btts": 0.65,
-    "clean_sheet": 0.2,
-    "failed_to_score": 0.25,
-    "ppg": 1.9,
+    "btts": 0.619,
+    "clean_sheet": 0.19,
+    "failed_to_score": 0.286,
+    "ppg": 1.81,
     "sot_pg": 5.2,
-    "sota_pg": 3.5
+    "sota_pg": 3.4
    },
    "home": {
     "gp": 10,
@@ -253,56 +347,56 @@
     "sota_pg": 3.3
    },
    "away": {
-    "gp": 10,
+    "gp": 11,
     "w": 4,
     "d": 3,
-    "l": 3,
-    "gf_pg": 1.4,
-    "ga_pg": 1.1,
-    "total_pg": 2.5,
+    "l": 4,
+    "gf_pg": 1.27,
+    "ga_pg": 1.09,
+    "total_pg": 2.36,
     "over": {
-     "1.5": 0.7,
-     "2.5": 0.4,
-     "3.5": 0.2
+     "1.5": 0.636,
+     "2.5": 0.364,
+     "3.5": 0.182
     },
-    "btts": 0.6,
-    "clean_sheet": 0.2,
-    "failed_to_score": 0.3,
-    "ppg": 1.5,
-    "sot_pg": 5.3,
-    "sota_pg": 3.6
+    "btts": 0.545,
+    "clean_sheet": 0.182,
+    "failed_to_score": 0.364,
+    "ppg": 1.36,
+    "sot_pg": 5.4,
+    "sota_pg": 3.5
    },
    "last6": {
     "gp": 6,
     "w": 2,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 1.17,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.0,
     "ga_pg": 1.17,
-    "total_pg": 2.33,
+    "total_pg": 2.17,
     "over": {
-     "1.5": 0.667,
+     "1.5": 0.5,
      "2.5": 0.333,
      "3.5": 0.167
     },
-    "btts": 0.333,
+    "btts": 0.167,
     "clean_sheet": 0.333,
-    "failed_to_score": 0.5,
-    "ppg": 1.33,
-    "sot_pg": 6.0,
-    "sota_pg": 3.7
+    "failed_to_score": 0.667,
+    "ppg": 1.17,
+    "sot_pg": 5.7,
+    "sota_pg": 4.0
    },
    "last6_log": [
-    "20261103 A Renofa Yamaguchi 1-1",
     "20261108 A Sagamihara 0-1",
     "20261115 H Gainare Tottori 0-3",
     "20261121 A Kanazawa 0-0",
     "20261125 A Nagano 2-0",
-    "20261129 H Kamatamare 4-2"
+    "20261129 H Kamatamare 4-2",
+    "20261206 A Gainare Tottori 0-1"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
-   "rank": 3,
+   "last_game_date": "20261206",
+   "rest_days": 0,
+   "rank": 4,
    "points": 38
   },
   "Gifu": {
@@ -395,144 +489,50 @@
     "20261205 H Reilac Shiga 0-0"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
-   "rank": 4,
-   "points": 37
-  },
-  "Renofa Yamaguchi": {
-   "season": {
-    "gp": 20,
-    "w": 11,
-    "d": 4,
-    "l": 5,
-    "gf_pg": 1.35,
-    "ga_pg": 0.85,
-    "total_pg": 2.2,
-    "over": {
-     "1.5": 0.75,
-     "2.5": 0.4,
-     "3.5": 0.1
-    },
-    "btts": 0.45,
-    "clean_sheet": 0.45,
-    "failed_to_score": 0.15,
-    "ppg": 1.85,
-    "sot_pg": 4.8,
-    "sota_pg": 4.3
-   },
-   "home": {
-    "gp": 9,
-    "w": 4,
-    "d": 3,
-    "l": 2,
-    "gf_pg": 1.11,
-    "ga_pg": 0.78,
-    "total_pg": 1.89,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.222,
-     "3.5": 0.111
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.556,
-    "failed_to_score": 0.222,
-    "ppg": 1.67,
-    "sot_pg": 4.8,
-    "sota_pg": 5.3
-   },
-   "away": {
-    "gp": 11,
-    "w": 7,
-    "d": 1,
-    "l": 3,
-    "gf_pg": 1.55,
-    "ga_pg": 0.91,
-    "total_pg": 2.45,
-    "over": {
-     "1.5": 0.818,
-     "2.5": 0.545,
-     "3.5": 0.091
-    },
-    "btts": 0.545,
-    "clean_sheet": 0.364,
-    "failed_to_score": 0.091,
-    "ppg": 2.0,
-    "sot_pg": 4.8,
-    "sota_pg": 3.5
-   },
-   "last6": {
-    "gp": 6,
-    "w": 3,
-    "d": 2,
-    "l": 1,
-    "gf_pg": 1.33,
-    "ga_pg": 1.0,
-    "total_pg": 2.33,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.5,
-     "3.5": 0.0
-    },
-    "btts": 0.833,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.0,
-    "ppg": 1.83,
-    "sot_pg": 3.8,
-    "sota_pg": 5.2
-   },
-   "last6_log": [
-    "20261103 H Kagoshima Utd 1-1",
-    "20261108 A Kumamoto 2-1",
-    "20261115 A Kamatamare 1-1",
-    "20261122 H Reilac Shiga 1-0",
-    "20261125 H Fukushima Utd 1-2",
-    "20261129 A Ryukyu 2-1"
-   ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "rest_days": 1,
    "rank": 5,
    "points": 37
   },
   "Nara Club": {
    "season": {
-    "gp": 20,
+    "gp": 21,
     "w": 11,
-    "d": 2,
+    "d": 3,
     "l": 7,
-    "gf_pg": 1.75,
-    "ga_pg": 1.4,
-    "total_pg": 3.15,
+    "gf_pg": 1.76,
+    "ga_pg": 1.43,
+    "total_pg": 3.19,
     "over": {
-     "1.5": 0.8,
-     "2.5": 0.65,
-     "3.5": 0.5
+     "1.5": 0.81,
+     "2.5": 0.667,
+     "3.5": 0.524
     },
-    "btts": 0.5,
-    "clean_sheet": 0.3,
-    "failed_to_score": 0.2,
-    "ppg": 1.75,
-    "sot_pg": 5.3,
+    "btts": 0.524,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.19,
+    "ppg": 1.71,
+    "sot_pg": 5.2,
     "sota_pg": 5.2
    },
    "home": {
-    "gp": 10,
+    "gp": 11,
     "w": 7,
-    "d": 0,
+    "d": 1,
     "l": 3,
-    "gf_pg": 2.3,
-    "ga_pg": 1.4,
-    "total_pg": 3.7,
+    "gf_pg": 2.27,
+    "ga_pg": 1.45,
+    "total_pg": 3.73,
     "over": {
      "1.5": 1.0,
-     "2.5": 0.9,
-     "3.5": 0.6
+     "2.5": 0.909,
+     "3.5": 0.636
     },
-    "btts": 0.6,
-    "clean_sheet": 0.3,
-    "failed_to_score": 0.1,
-    "ppg": 2.1,
-    "sot_pg": 5.8,
-    "sota_pg": 5.1
+    "btts": 0.636,
+    "clean_sheet": 0.273,
+    "failed_to_score": 0.091,
+    "ppg": 2.0,
+    "sot_pg": 5.6,
+    "sota_pg": 5.0
    },
    "away": {
     "gp": 10,
@@ -556,77 +556,171 @@
    },
    "last6": {
     "gp": 6,
-    "w": 3,
-    "d": 0,
+    "w": 2,
+    "d": 1,
     "l": 3,
-    "gf_pg": 1.67,
-    "ga_pg": 1.17,
-    "total_pg": 2.83,
+    "gf_pg": 1.5,
+    "ga_pg": 1.5,
+    "total_pg": 3.0,
     "over": {
      "1.5": 0.667,
      "2.5": 0.667,
-     "3.5": 0.333
+     "3.5": 0.5
     },
-    "btts": 0.167,
-    "clean_sheet": 0.333,
+    "btts": 0.333,
+    "clean_sheet": 0.167,
     "failed_to_score": 0.5,
-    "ppg": 1.5,
-    "sot_pg": 5.3,
+    "ppg": 1.17,
+    "sot_pg": 5.0,
     "sota_pg": 4.7
    },
    "last6_log": [
-    "20261103 H Kusatsu 3-0",
     "20261107 H Kochi United 5-0",
     "20261115 A Tochigi SC 0-1",
     "20261121 H Sagamihara 0-4",
     "20261125 H Yamaga 2-1",
-    "20261128 A Kochi United 0-1"
+    "20261128 A Kochi United 0-1",
+    "20261206 H Osaka 2-2"
    ],
-   "last_game_date": "20261128",
-   "rest_days": 7,
+   "last_game_date": "20261206",
+   "rest_days": 0,
    "rank": 6,
-   "points": 35
+   "points": 36
+  },
+  "Kanazawa": {
+   "season": {
+    "gp": 21,
+    "w": 9,
+    "d": 5,
+    "l": 7,
+    "gf_pg": 1.67,
+    "ga_pg": 1.19,
+    "total_pg": 2.86,
+    "over": {
+     "1.5": 0.762,
+     "2.5": 0.429,
+     "3.5": 0.333
+    },
+    "btts": 0.571,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.19,
+    "ppg": 1.52,
+    "sot_pg": 5.5,
+    "sota_pg": 4.1
+   },
+   "home": {
+    "gp": 10,
+    "w": 4,
+    "d": 2,
+    "l": 4,
+    "gf_pg": 1.7,
+    "ga_pg": 1.3,
+    "total_pg": 3.0,
+    "over": {
+     "1.5": 0.7,
+     "2.5": 0.5,
+     "3.5": 0.4
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.2,
+    "failed_to_score": 0.4,
+    "ppg": 1.4,
+    "sot_pg": 6.0,
+    "sota_pg": 4.4
+   },
+   "away": {
+    "gp": 11,
+    "w": 5,
+    "d": 3,
+    "l": 3,
+    "gf_pg": 1.64,
+    "ga_pg": 1.09,
+    "total_pg": 2.73,
+    "over": {
+     "1.5": 0.818,
+     "2.5": 0.364,
+     "3.5": 0.273
+    },
+    "btts": 0.636,
+    "clean_sheet": 0.364,
+    "failed_to_score": 0.0,
+    "ppg": 1.64,
+    "sot_pg": 5.0,
+    "sota_pg": 3.9
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 3,
+    "l": 0,
+    "gf_pg": 1.33,
+    "ga_pg": 0.67,
+    "total_pg": 2.0,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.167,
+     "3.5": 0.167
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.167,
+    "ppg": 2.0,
+    "sot_pg": 5.8,
+    "sota_pg": 4.7
+   },
+   "last6_log": [
+    "20261107 A Yamaga 1-0",
+    "20261115 H Kumamoto 3-2",
+    "20261121 H Kagoshima Utd 0-0",
+    "20261125 A Giravanz Kitakyushu 1-1",
+    "20261129 H Gifu 1-1",
+    "20261206 A Nagano 2-0"
+   ],
+   "last_game_date": "20261206",
+   "rest_days": 0,
+   "rank": 7,
+   "points": 32
   },
   "Nagano": {
    "season": {
-    "gp": 20,
+    "gp": 21,
     "w": 10,
     "d": 2,
-    "l": 8,
-    "gf_pg": 1.4,
-    "ga_pg": 1.2,
-    "total_pg": 2.6,
+    "l": 9,
+    "gf_pg": 1.33,
+    "ga_pg": 1.24,
+    "total_pg": 2.57,
     "over": {
-     "1.5": 0.65,
-     "2.5": 0.4,
-     "3.5": 0.3
+     "1.5": 0.667,
+     "2.5": 0.381,
+     "3.5": 0.286
     },
-    "btts": 0.5,
-    "clean_sheet": 0.3,
-    "failed_to_score": 0.2,
-    "ppg": 1.6,
-    "sot_pg": 4.3,
-    "sota_pg": 4.6
+    "btts": 0.476,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.238,
+    "ppg": 1.52,
+    "sot_pg": 4.4,
+    "sota_pg": 4.8
    },
    "home": {
-    "gp": 12,
+    "gp": 13,
     "w": 6,
     "d": 1,
-    "l": 5,
-    "gf_pg": 1.0,
-    "ga_pg": 0.83,
-    "total_pg": 1.83,
+    "l": 6,
+    "gf_pg": 0.92,
+    "ga_pg": 0.92,
+    "total_pg": 1.85,
     "over": {
-     "1.5": 0.5,
-     "2.5": 0.25,
-     "3.5": 0.083
+     "1.5": 0.538,
+     "2.5": 0.231,
+     "3.5": 0.077
     },
-    "btts": 0.333,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 1.58,
-    "sot_pg": 3.8,
-    "sota_pg": 4.5
+    "btts": 0.308,
+    "clean_sheet": 0.308,
+    "failed_to_score": 0.385,
+    "ppg": 1.46,
+    "sot_pg": 4.0,
+    "sota_pg": 4.8
    },
    "away": {
     "gp": 8,
@@ -650,11 +744,11 @@
    },
    "last6": {
     "gp": 6,
-    "w": 4,
+    "w": 3,
     "d": 0,
-    "l": 2,
-    "gf_pg": 1.33,
-    "ga_pg": 0.67,
+    "l": 3,
+    "gf_pg": 1.0,
+    "ga_pg": 1.0,
     "total_pg": 2.0,
     "over": {
      "1.5": 0.667,
@@ -662,23 +756,23 @@
      "3.5": 0.167
     },
     "btts": 0.167,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.333,
-    "ppg": 2.0,
-    "sot_pg": 3.8,
-    "sota_pg": 3.7
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.5,
+    "ppg": 1.5,
+    "sot_pg": 4.2,
+    "sota_pg": 4.8
    },
    "last6_log": [
-    "20261103 A Kanazawa 2-0",
     "20261108 H Kamatamare 0-1",
     "20261115 H Ehime 1-0",
     "20261121 A Gainare Tottori 3-1",
     "20261125 H Kagoshima Utd 0-2",
-    "20261129 H Giravanz Kitakyushu 2-0"
+    "20261129 H Giravanz Kitakyushu 2-0",
+    "20261206 H Kanazawa 0-2"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
-   "rank": 7,
+   "last_game_date": "20261206",
+   "rest_days": 0,
+   "rank": 8,
    "points": 32
   },
   "Ryukyu": {
@@ -771,8 +865,8 @@
     "20261129 H Renofa Yamaguchi 1-2"
    ],
    "last_game_date": "20261129",
-   "rest_days": 6,
-   "rank": 8,
+   "rest_days": 7,
+   "rank": 9,
    "points": 30
   },
   "Tochigi SC": {
@@ -865,103 +959,9 @@
     "20261205 A Giravanz Kitakyushu 2-0"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
-   "rank": 9,
-   "points": 30
-  },
-  "Kanazawa": {
-   "season": {
-    "gp": 20,
-    "w": 8,
-    "d": 5,
-    "l": 7,
-    "gf_pg": 1.65,
-    "ga_pg": 1.25,
-    "total_pg": 2.9,
-    "over": {
-     "1.5": 0.75,
-     "2.5": 0.45,
-     "3.5": 0.35
-    },
-    "btts": 0.6,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.2,
-    "ppg": 1.45,
-    "sot_pg": 5.3,
-    "sota_pg": 4.0
-   },
-   "home": {
-    "gp": 10,
-    "w": 4,
-    "d": 2,
-    "l": 4,
-    "gf_pg": 1.7,
-    "ga_pg": 1.3,
-    "total_pg": 3.0,
-    "over": {
-     "1.5": 0.7,
-     "2.5": 0.5,
-     "3.5": 0.4
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.2,
-    "failed_to_score": 0.4,
-    "ppg": 1.4,
-    "sot_pg": 6.0,
-    "sota_pg": 4.4
-   },
-   "away": {
-    "gp": 10,
-    "w": 4,
-    "d": 3,
-    "l": 3,
-    "gf_pg": 1.6,
-    "ga_pg": 1.2,
-    "total_pg": 2.8,
-    "over": {
-     "1.5": 0.8,
-     "2.5": 0.4,
-     "3.5": 0.3
-    },
-    "btts": 0.7,
-    "clean_sheet": 0.3,
-    "failed_to_score": 0.0,
-    "ppg": 1.5,
-    "sot_pg": 4.6,
-    "sota_pg": 3.7
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 3,
-    "l": 1,
-    "gf_pg": 1.0,
-    "ga_pg": 1.0,
-    "total_pg": 2.0,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.167,
-     "3.5": 0.167
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 1.5,
-    "sot_pg": 4.7,
-    "sota_pg": 4.3
-   },
-   "last6_log": [
-    "20261103 H Nagano 0-2",
-    "20261107 A Yamaga 1-0",
-    "20261115 H Kumamoto 3-2",
-    "20261121 H Kagoshima Utd 0-0",
-    "20261125 A Giravanz Kitakyushu 1-1",
-    "20261129 H Gifu 1-1"
-   ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "rest_days": 1,
    "rank": 10,
-   "points": 29
+   "points": 30
   },
   "Ehime": {
    "season": {
@@ -1053,30 +1053,30 @@
     "20261129 A Reilac Shiga 1-3"
    ],
    "last_game_date": "20261129",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 11,
    "points": 29
   },
   "Kumamoto": {
    "season": {
-    "gp": 20,
+    "gp": 21,
     "w": 7,
     "d": 7,
-    "l": 6,
-    "gf_pg": 1.15,
+    "l": 7,
+    "gf_pg": 1.1,
     "ga_pg": 0.95,
-    "total_pg": 2.1,
+    "total_pg": 2.05,
     "over": {
-     "1.5": 0.65,
-     "2.5": 0.45,
-     "3.5": 0.15
+     "1.5": 0.619,
+     "2.5": 0.429,
+     "3.5": 0.143
     },
-    "btts": 0.45,
-    "clean_sheet": 0.45,
-    "failed_to_score": 0.3,
-    "ppg": 1.4,
-    "sot_pg": 5.1,
-    "sota_pg": 4.7
+    "btts": 0.429,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.333,
+    "ppg": 1.33,
+    "sot_pg": 4.9,
+    "sota_pg": 4.6
    },
    "home": {
     "gp": 10,
@@ -1099,78 +1099,78 @@
     "sota_pg": 5.2
    },
    "away": {
-    "gp": 10,
+    "gp": 11,
     "w": 4,
     "d": 4,
-    "l": 2,
-    "gf_pg": 1.3,
-    "ga_pg": 0.8,
-    "total_pg": 2.1,
+    "l": 3,
+    "gf_pg": 1.18,
+    "ga_pg": 0.82,
+    "total_pg": 2.0,
     "over": {
-     "1.5": 0.7,
-     "2.5": 0.4,
-     "3.5": 0.1
+     "1.5": 0.636,
+     "2.5": 0.364,
+     "3.5": 0.091
     },
-    "btts": 0.5,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.2,
-    "ppg": 1.6,
-    "sot_pg": 4.4,
-    "sota_pg": 4.1
+    "btts": 0.455,
+    "clean_sheet": 0.455,
+    "failed_to_score": 0.273,
+    "ppg": 1.45,
+    "sot_pg": 4.0,
+    "sota_pg": 4.0
    },
    "last6": {
     "gp": 6,
     "w": 1,
     "d": 1,
     "l": 4,
-    "gf_pg": 1.17,
-    "ga_pg": 1.83,
-    "total_pg": 3.0,
+    "gf_pg": 1.0,
+    "ga_pg": 1.67,
+    "total_pg": 2.67,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.667,
+     "1.5": 0.667,
+     "2.5": 0.5,
      "3.5": 0.333
     },
-    "btts": 0.833,
+    "btts": 0.667,
     "clean_sheet": 0.167,
-    "failed_to_score": 0.0,
+    "failed_to_score": 0.167,
     "ppg": 0.67,
-    "sot_pg": 5.7,
-    "sota_pg": 5.8
+    "sot_pg": 5.3,
+    "sota_pg": 5.7
    },
    "last6_log": [
-    "20261104 A Osaka 1-2",
     "20261108 H Renofa Yamaguchi 1-2",
     "20261115 A Kanazawa 2-3",
     "20261122 H Giravanz Kitakyushu 1-0",
     "20261125 A Ryukyu 1-1",
-    "20261129 H Osaka 1-3"
+    "20261129 H Osaka 1-3",
+    "20261206 A Renofa Yamaguchi 0-1"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "last_game_date": "20261206",
+   "rest_days": 0,
    "rank": 12,
    "points": 28
   },
   "Fukushima Utd": {
    "season": {
-    "gp": 20,
+    "gp": 21,
     "w": 7,
-    "d": 5,
+    "d": 6,
     "l": 8,
-    "gf_pg": 1.85,
-    "ga_pg": 1.85,
-    "total_pg": 3.7,
+    "gf_pg": 1.81,
+    "ga_pg": 1.81,
+    "total_pg": 3.62,
     "over": {
-     "1.5": 0.8,
-     "2.5": 0.8,
-     "3.5": 0.55
+     "1.5": 0.81,
+     "2.5": 0.762,
+     "3.5": 0.524
     },
-    "btts": 0.8,
-    "clean_sheet": 0.15,
-    "failed_to_score": 0.15,
-    "ppg": 1.3,
-    "sot_pg": 5.3,
-    "sota_pg": 4.7
+    "btts": 0.81,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.143,
+    "ppg": 1.29,
+    "sot_pg": 5.1,
+    "sota_pg": 4.5
    },
    "home": {
     "gp": 10,
@@ -1193,57 +1193,57 @@
     "sota_pg": 4.6
    },
    "away": {
-    "gp": 10,
+    "gp": 11,
     "w": 3,
-    "d": 2,
+    "d": 3,
     "l": 5,
-    "gf_pg": 1.9,
-    "ga_pg": 2.1,
-    "total_pg": 4.0,
+    "gf_pg": 1.82,
+    "ga_pg": 2.0,
+    "total_pg": 3.82,
     "over": {
-     "1.5": 0.8,
-     "2.5": 0.8,
-     "3.5": 0.6
+     "1.5": 0.818,
+     "2.5": 0.727,
+     "3.5": 0.545
     },
-    "btts": 0.8,
-    "clean_sheet": 0.1,
-    "failed_to_score": 0.2,
-    "ppg": 1.1,
-    "sot_pg": 5.8,
-    "sota_pg": 4.8
+    "btts": 0.818,
+    "clean_sheet": 0.091,
+    "failed_to_score": 0.182,
+    "ppg": 1.09,
+    "sot_pg": 5.5,
+    "sota_pg": 4.5
    },
    "last6": {
     "gp": 6,
     "w": 3,
     "d": 3,
     "l": 0,
-    "gf_pg": 1.67,
-    "ga_pg": 0.83,
-    "total_pg": 2.5,
+    "gf_pg": 1.83,
+    "ga_pg": 1.0,
+    "total_pg": 2.83,
     "over": {
-     "1.5": 0.5,
+     "1.5": 0.667,
      "2.5": 0.5,
      "3.5": 0.333
     },
-    "btts": 0.5,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.333,
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.167,
     "ppg": 2.0,
-    "sot_pg": 4.3,
-    "sota_pg": 5.2
+    "sot_pg": 4.0,
+    "sota_pg": 4.8
    },
    "last6_log": [
-    "20261103 A Tochigi SC 0-0",
     "20261107 H Ryukyu 4-1",
     "20261114 H Sagamihara 1-0",
     "20261121 A Kochi United 3-3",
     "20261125 A Renofa Yamaguchi 2-1",
-    "20261129 H Gainare Tottori 0-0"
+    "20261129 H Gainare Tottori 0-0",
+    "20261206 A Kamatamare 1-1"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "last_game_date": "20261206",
+   "rest_days": 0,
    "rank": 13,
-   "points": 26
+   "points": 27
   },
   "Giravanz Kitakyushu": {
    "season": {
@@ -1335,7 +1335,7 @@
     "20261205 H Tochigi SC 0-2"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 14,
    "points": 23
   },
@@ -1429,7 +1429,7 @@
     "20261205 H Kochi United 1-0"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 15,
    "points": 22
   },
@@ -1523,50 +1523,50 @@
     "20261205 A Gifu 0-0"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 16,
    "points": 22
   },
   "Gainare Tottori": {
    "season": {
-    "gp": 20,
-    "w": 5,
+    "gp": 21,
+    "w": 6,
     "d": 4,
     "l": 11,
     "gf_pg": 0.95,
-    "ga_pg": 1.7,
-    "total_pg": 2.65,
+    "ga_pg": 1.62,
+    "total_pg": 2.57,
     "over": {
-     "1.5": 0.6,
-     "2.5": 0.5,
-     "3.5": 0.3
+     "1.5": 0.571,
+     "2.5": 0.476,
+     "3.5": 0.286
     },
-    "btts": 0.4,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.45,
-    "ppg": 0.95,
+    "btts": 0.381,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.429,
+    "ppg": 1.05,
     "sot_pg": 3.9,
     "sota_pg": 5.5
    },
    "home": {
-    "gp": 10,
-    "w": 1,
+    "gp": 11,
+    "w": 2,
     "d": 3,
     "l": 6,
-    "gf_pg": 0.7,
-    "ga_pg": 1.5,
-    "total_pg": 2.2,
+    "gf_pg": 0.73,
+    "ga_pg": 1.36,
+    "total_pg": 2.09,
     "over": {
-     "1.5": 0.6,
-     "2.5": 0.4,
-     "3.5": 0.2
+     "1.5": 0.545,
+     "2.5": 0.364,
+     "3.5": 0.182
     },
-    "btts": 0.5,
-    "clean_sheet": 0.1,
-    "failed_to_score": 0.5,
-    "ppg": 0.6,
+    "btts": 0.455,
+    "clean_sheet": 0.182,
+    "failed_to_score": 0.455,
+    "ppg": 0.82,
     "sot_pg": 3.3,
-    "sota_pg": 5.2
+    "sota_pg": 5.3
    },
    "away": {
     "gp": 10,
@@ -1590,11 +1590,11 @@
    },
    "last6": {
     "gp": 6,
-    "w": 1,
+    "w": 2,
     "d": 1,
-    "l": 4,
-    "gf_pg": 0.67,
-    "ga_pg": 1.0,
+    "l": 3,
+    "gf_pg": 0.83,
+    "ga_pg": 0.83,
     "total_pg": 1.67,
     "over": {
      "1.5": 0.333,
@@ -1602,65 +1602,65 @@
      "3.5": 0.167
     },
     "btts": 0.167,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.667,
-    "ppg": 0.67,
-    "sot_pg": 3.3,
-    "sota_pg": 4.7
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.5,
+    "ppg": 1.17,
+    "sot_pg": 3.7,
+    "sota_pg": 5.2
    },
    "last6_log": [
-    "20261103 H Sagamihara 0-1",
     "20261108 H Tochigi SC 0-1",
     "20261115 A Kagoshima Utd 3-0",
     "20261121 H Nagano 1-3",
     "20261125 A Kamatamare 0-1",
-    "20261129 A Fukushima Utd 0-0"
+    "20261129 A Fukushima Utd 0-0",
+    "20261206 H Kagoshima Utd 1-0"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "last_game_date": "20261206",
+   "rest_days": 0,
    "rank": 17,
-   "points": 19
+   "points": 22
   },
   "Kamatamare": {
    "season": {
-    "gp": 20,
+    "gp": 21,
     "w": 5,
-    "d": 3,
+    "d": 4,
     "l": 12,
     "gf_pg": 1.05,
-    "ga_pg": 1.75,
-    "total_pg": 2.8,
+    "ga_pg": 1.71,
+    "total_pg": 2.76,
     "over": {
-     "1.5": 0.65,
-     "2.5": 0.55,
-     "3.5": 0.25
+     "1.5": 0.667,
+     "2.5": 0.524,
+     "3.5": 0.238
     },
-    "btts": 0.45,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.4,
+    "btts": 0.476,
+    "clean_sheet": 0.238,
+    "failed_to_score": 0.381,
     "ppg": 0.9,
-    "sot_pg": 3.9,
-    "sota_pg": 5.2
+    "sot_pg": 3.7,
+    "sota_pg": 5.0
    },
    "home": {
-    "gp": 10,
+    "gp": 11,
     "w": 3,
-    "d": 2,
+    "d": 3,
     "l": 5,
-    "gf_pg": 1.2,
-    "ga_pg": 1.8,
-    "total_pg": 3.0,
+    "gf_pg": 1.18,
+    "ga_pg": 1.73,
+    "total_pg": 2.91,
     "over": {
-     "1.5": 0.7,
-     "2.5": 0.5,
-     "3.5": 0.3
+     "1.5": 0.727,
+     "2.5": 0.455,
+     "3.5": 0.273
     },
-    "btts": 0.4,
-    "clean_sheet": 0.3,
-    "failed_to_score": 0.4,
-    "ppg": 1.1,
-    "sot_pg": 4.7,
-    "sota_pg": 5.5
+    "btts": 0.455,
+    "clean_sheet": 0.273,
+    "failed_to_score": 0.364,
+    "ppg": 1.09,
+    "sot_pg": 4.4,
+    "sota_pg": 5.2
    },
    "away": {
     "gp": 10,
@@ -1684,36 +1684,36 @@
    },
    "last6": {
     "gp": 6,
-    "w": 3,
-    "d": 1,
+    "w": 2,
+    "d": 2,
     "l": 2,
     "gf_pg": 1.0,
-    "ga_pg": 1.33,
-    "total_pg": 2.33,
+    "ga_pg": 1.5,
+    "total_pg": 2.5,
     "over": {
-     "1.5": 0.5,
+     "1.5": 0.667,
      "2.5": 0.333,
      "3.5": 0.167
     },
-    "btts": 0.333,
-    "clean_sheet": 0.5,
+    "btts": 0.5,
+    "clean_sheet": 0.333,
     "failed_to_score": 0.167,
-    "ppg": 1.67,
-    "sot_pg": 3.5,
-    "sota_pg": 4.3
+    "ppg": 1.33,
+    "sot_pg": 3.2,
+    "sota_pg": 4.0
    },
    "last6_log": [
-    "20261103 H Yamaga 1-0",
     "20261108 A Nagano 1-0",
     "20261115 H Renofa Yamaguchi 1-1",
     "20261122 A Osaka 0-3",
     "20261125 H Gainare Tottori 1-0",
-    "20261129 A Kagoshima Utd 2-4"
+    "20261129 A Kagoshima Utd 2-4",
+    "20261206 H Fukushima Utd 1-1"
    ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "last_game_date": "20261206",
+   "rest_days": 0,
    "rank": 18,
-   "points": 18
+   "points": 19
   },
   "Kusatsu": {
    "season": {
@@ -1805,7 +1805,7 @@
     "20261205 A Sagamihara 0-3"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 19,
    "points": 17
   },
@@ -1899,7 +1899,7 @@
     "20261205 A Yamaga 0-1"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 20,
    "points": 16
   }
@@ -1922,7 +1922,8 @@
    "20261205 Yamaga 1-0 Kochi United"
   ],
   "Fukushima Utd vs Kamatamare": [
-   "20260809 Fukushima Utd 1-2 Kamatamare"
+   "20260809 Fukushima Utd 1-2 Kamatamare",
+   "20261206 Kamatamare 1-1 Fukushima Utd"
   ],
   "Gifu vs Reilac Shiga": [
    "20260809 Reilac Shiga 0-3 Gifu",
@@ -2268,7 +2269,8 @@
    "20261021 Kumamoto 3-0 Gainare Tottori"
   ],
   "Nara Club vs Osaka": [
-   "20261021 Osaka 2-0 Nara Club"
+   "20261021 Osaka 2-0 Nara Club",
+   "20261206 Nara Club 2-2 Osaka"
   ],
   "Kusatsu vs Yamaga": [
    "20261021 Yamaga 2-0 Kusatsu",
@@ -2346,7 +2348,8 @@
    "20261103 Kamatamare 1-0 Yamaga"
   ],
   "Kanazawa vs Nagano": [
-   "20261103 Kanazawa 0-2 Nagano"
+   "20261103 Kanazawa 0-2 Nagano",
+   "20261206 Nagano 0-2 Kanazawa"
   ],
   "Ehime vs Kochi United": [
    "20261103 Kochi United 4-0 Ehime"
@@ -2388,7 +2391,8 @@
    "20261129 Reilac Shiga 3-1 Ehime"
   ],
   "Kumamoto vs Renofa Yamaguchi": [
-   "20261108 Kumamoto 1-2 Renofa Yamaguchi"
+   "20261108 Kumamoto 1-2 Renofa Yamaguchi",
+   "20261206 Renofa Yamaguchi 1-0 Kumamoto"
   ],
   "Gainare Tottori vs Tochigi SC": [
    "20261108 Gainare Tottori 0-1 Tochigi SC"
@@ -2409,7 +2413,8 @@
    "20261114 Giravanz Kitakyushu 4-3 Kusatsu"
   ],
   "Gainare Tottori vs Kagoshima Utd": [
-   "20261115 Kagoshima Utd 0-3 Gainare Tottori"
+   "20261115 Kagoshima Utd 0-3 Gainare Tottori",
+   "20261206 Gainare Tottori 1-0 Kagoshima Utd"
   ],
   "Kamatamare vs Renofa Yamaguchi": [
    "20261115 Kamatamare 1-1 Renofa Yamaguchi"

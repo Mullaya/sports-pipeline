@@ -114,7 +114,10 @@ def run_daily(date: str = None, mlb_date: str = None):
             catch_up(uploader, mlb_date, {"NHL": NHLCollector, "NBA": NBACollector,
                                           "AHL": lambda: FlashscoreHockeyCollector("AHL"),
                                           "OHL": lambda: FlashscoreHockeyCollector("OHL"),
-                                          "LMP": LMPCollector})
+                                          "LMP": LMPCollector,
+                                          # NFL: 일요일 경기는 월요일 정규 실행이 KST 자정을 넘기면
+                                          # 대상 날짜가 월요일로 밀려 영구 누락됐음 → 누락분 재수집 대상에 포함
+                                          "NFL": NFLCollector})
 
         # NFL 수집 (미국 현지 날짜 = MLB와 동일 기준, 경기 있는 날만 파일 생성)
         try:

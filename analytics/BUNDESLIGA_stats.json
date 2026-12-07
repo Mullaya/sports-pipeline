@@ -1,28 +1,142 @@
 {
  "meta": {
-  "generated_kst": "2026-12-06 13:29",
+  "generated_kst": "2026-12-07 13:49",
   "league": "BUNDESLIGA",
   "season_start": "20260701",
-  "games": 106,
-  "last_game_date": "20261205",
+  "games": 108,
+  "last_game_date": "20261206",
   "league_avg": {
-   "games": 106,
+   "games": 108,
    "home_win": 0.491,
-   "draw": 0.226,
-   "away_win": 0.283,
-   "goals_pg": 3.42,
+   "draw": 0.222,
+   "away_win": 0.287,
+   "goals_pg": 3.43,
    "home_gf_pg": 2.08,
    "away_gf_pg": 1.34,
    "over": {
-    "1.5": 0.802,
-    "2.5": 0.689,
+    "1.5": 0.796,
+    "2.5": 0.685,
     "3.5": 0.5
    },
-   "btts": 0.594
+   "btts": 0.593
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
  "teams": {
+  "Dortmund": {
+   "season": {
+    "gp": 12,
+    "w": 8,
+    "d": 3,
+    "l": 1,
+    "gf_pg": 1.58,
+    "ga_pg": 0.75,
+    "total_pg": 2.33,
+    "over": {
+     "1.5": 0.583,
+     "2.5": 0.5,
+     "3.5": 0.25
+    },
+    "btts": 0.417,
+    "clean_sheet": 0.583,
+    "failed_to_score": 0.083,
+    "ppg": 2.25,
+    "xg_pg": 1.55,
+    "xga_pg": 1.48,
+    "xg_n": 12,
+    "g_minus_xg": 0.03,
+    "ga_minus_xga": -0.73,
+    "sot_pg": 5.1,
+    "sota_pg": 3.8
+   },
+   "home": {
+    "gp": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 1.83,
+    "ga_pg": 0.83,
+    "total_pg": 2.67,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.667,
+     "3.5": 0.167
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.0,
+    "ppg": 2.17,
+    "xg_pg": 1.61,
+    "xga_pg": 1.28,
+    "xg_n": 6,
+    "g_minus_xg": 0.22,
+    "ga_minus_xga": -0.45,
+    "sot_pg": 6.7,
+    "sota_pg": 4.0
+   },
+   "away": {
+    "gp": 6,
+    "w": 4,
+    "d": 2,
+    "l": 0,
+    "gf_pg": 1.33,
+    "ga_pg": 0.67,
+    "total_pg": 2.0,
+    "over": {
+     "1.5": 0.333,
+     "2.5": 0.333,
+     "3.5": 0.333
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.667,
+    "failed_to_score": 0.167,
+    "ppg": 2.33,
+    "xg_pg": 1.5,
+    "xga_pg": 1.68,
+    "xg_n": 6,
+    "g_minus_xg": -0.17,
+    "ga_minus_xga": -1.01,
+    "sot_pg": 3.5,
+    "sota_pg": 3.5
+   },
+   "last6": {
+    "gp": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 1.33,
+    "ga_pg": 0.83,
+    "total_pg": 2.17,
+    "over": {
+     "1.5": 0.5,
+     "2.5": 0.5,
+     "3.5": 0.167
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.0,
+    "ppg": 2.17,
+    "xg_pg": 1.43,
+    "xga_pg": 1.89,
+    "xg_n": 6,
+    "g_minus_xg": -0.1,
+    "ga_minus_xga": -1.06,
+    "sot_pg": 4.7,
+    "sota_pg": 4.5
+   },
+   "last6_log": [
+    "20261024 H Eintracht Frankfurt 1-0 (xG 1.48-0.85)",
+    "20261031 A Bayern Munich 2-2 (xG 0.75-4.49)",
+    "20261107 H Elversberg 2-1 (xG 1.57-1.22)",
+    "20261121 A B. Monchengladbach 1-0 (xG 1.61-0.47)",
+    "20261129 H Bayer Leverkusen 1-2 (xG 1.02-2.89)",
+    "20261206 A Schalke 1-0 (xG 2.18-1.42)"
+   ],
+   "last_game_date": "20261206",
+   "rest_days": 0,
+   "rank": 1,
+   "points": 27
+  },
   "Bayern Munich": {
    "season": {
     "gp": 12,
@@ -133,8 +247,8 @@
     "20261204 H Paderborn 1-0 (xG 2.9-2.37)"
    ],
    "last_game_date": "20261204",
-   "rest_days": 1,
-   "rank": 1,
+   "rest_days": 2,
+   "rank": 2,
    "points": 26
   },
   "Bayer Leverkusen": {
@@ -247,8 +361,8 @@
     "20261205 H B. Monchengladbach 3-1 (xG 4.58-1.09)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
-   "rank": 2,
+   "rest_days": 1,
+   "rank": 3,
    "points": 25
   },
   "Freiburg": {
@@ -361,121 +475,7 @@
     "20261205 H Hoffenheim 1-1 (xG 1.99-1.48)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
-   "rank": 3,
-   "points": 24
-  },
-  "Dortmund": {
-   "season": {
-    "gp": 11,
-    "w": 7,
-    "d": 3,
-    "l": 1,
-    "gf_pg": 1.64,
-    "ga_pg": 0.82,
-    "total_pg": 2.45,
-    "over": {
-     "1.5": 0.636,
-     "2.5": 0.545,
-     "3.5": 0.273
-    },
-    "btts": 0.455,
-    "clean_sheet": 0.545,
-    "failed_to_score": 0.091,
-    "ppg": 2.18,
-    "xg_pg": 1.5,
-    "xga_pg": 1.48,
-    "xg_n": 11,
-    "g_minus_xg": 0.14,
-    "ga_minus_xga": -0.67,
-    "sot_pg": 5.4,
-    "sota_pg": 3.8
-   },
-   "home": {
-    "gp": 6,
-    "w": 4,
-    "d": 1,
-    "l": 1,
-    "gf_pg": 1.83,
-    "ga_pg": 0.83,
-    "total_pg": 2.67,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.667,
-     "3.5": 0.167
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.0,
-    "ppg": 2.17,
-    "xg_pg": 1.61,
-    "xga_pg": 1.28,
-    "xg_n": 6,
-    "g_minus_xg": 0.22,
-    "ga_minus_xga": -0.45,
-    "sot_pg": 6.7,
-    "sota_pg": 4.0
-   },
-   "away": {
-    "gp": 5,
-    "w": 3,
-    "d": 2,
-    "l": 0,
-    "gf_pg": 1.4,
-    "ga_pg": 0.8,
-    "total_pg": 2.2,
-    "over": {
-     "1.5": 0.4,
-     "2.5": 0.4,
-     "3.5": 0.4
-    },
-    "btts": 0.4,
-    "clean_sheet": 0.6,
-    "failed_to_score": 0.2,
-    "ppg": 2.2,
-    "xg_pg": 1.36,
-    "xga_pg": 1.73,
-    "xg_n": 5,
-    "g_minus_xg": 0.04,
-    "ga_minus_xga": -0.93,
-    "sot_pg": 3.8,
-    "sota_pg": 3.6
-   },
-   "last6": {
-    "gp": 6,
-    "w": 3,
-    "d": 2,
-    "l": 1,
-    "gf_pg": 1.17,
-    "ga_pg": 0.83,
-    "total_pg": 2.0,
-    "over": {
-     "1.5": 0.5,
-     "2.5": 0.5,
-     "3.5": 0.167
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.167,
-    "ppg": 1.83,
-    "xg_pg": 1.25,
-    "xga_pg": 1.79,
-    "xg_n": 6,
-    "g_minus_xg": -0.09,
-    "ga_minus_xga": -0.95,
-    "sot_pg": 4.7,
-    "sota_pg": 4.0
-   },
-   "last6_log": [
-    "20261017 A Union Berlin 0-0 (xG 1.09-0.8)",
-    "20261024 H Eintracht Frankfurt 1-0 (xG 1.48-0.85)",
-    "20261031 A Bayern Munich 2-2 (xG 0.75-4.49)",
-    "20261107 H Elversberg 2-1 (xG 1.57-1.22)",
-    "20261121 A B. Monchengladbach 1-0 (xG 1.61-0.47)",
-    "20261129 H Bayer Leverkusen 1-2 (xG 1.02-2.89)"
-   ],
-   "last_game_date": "20261129",
-   "rest_days": 6,
+   "rest_days": 1,
    "rank": 4,
    "points": 24
   },
@@ -589,7 +589,7 @@
     "20261205 H Mainz 1-3 (xG 1.27-2.27)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 5,
    "points": 22
   },
@@ -703,7 +703,7 @@
     "20261205 A Eintracht Frankfurt 1-2 (xG 1.06-2.34)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 6,
    "points": 19
   },
@@ -817,7 +817,7 @@
     "20261205 H Werder Bremen 2-1 (xG 2.34-1.06)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 7,
    "points": 19
   },
@@ -931,7 +931,7 @@
     "20261205 H FC Koln 2-0 (xG 1.24-1.19)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 8,
    "points": 18
   },
@@ -1045,8 +1045,122 @@
     "20261205 A RB Leipzig 3-1 (xG 2.27-1.27)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 9,
+   "points": 16
+  },
+  "Elversberg": {
+   "season": {
+    "gp": 12,
+    "w": 5,
+    "d": 1,
+    "l": 6,
+    "gf_pg": 1.83,
+    "ga_pg": 2.17,
+    "total_pg": 4.0,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.75,
+     "3.5": 0.583
+    },
+    "btts": 0.583,
+    "clean_sheet": 0.083,
+    "failed_to_score": 0.417,
+    "ppg": 1.33,
+    "xg_pg": 1.7,
+    "xga_pg": 2.15,
+    "xg_n": 12,
+    "g_minus_xg": 0.13,
+    "ga_minus_xga": 0.02,
+    "sot_pg": 5.1,
+    "sota_pg": 4.7
+   },
+   "home": {
+    "gp": 6,
+    "w": 4,
+    "d": 0,
+    "l": 2,
+    "gf_pg": 2.83,
+    "ga_pg": 1.83,
+    "total_pg": 4.67,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.833,
+     "3.5": 0.667
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.167,
+    "ppg": 2.0,
+    "xg_pg": 2.11,
+    "xga_pg": 2.32,
+    "xg_n": 6,
+    "g_minus_xg": 0.72,
+    "ga_minus_xga": -0.49,
+    "sot_pg": 5.7,
+    "sota_pg": 4.2
+   },
+   "away": {
+    "gp": 6,
+    "w": 1,
+    "d": 1,
+    "l": 4,
+    "gf_pg": 0.83,
+    "ga_pg": 2.5,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.667,
+     "3.5": 0.5
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.667,
+    "ppg": 0.67,
+    "xg_pg": 1.29,
+    "xga_pg": 1.97,
+    "xg_n": 6,
+    "g_minus_xg": -0.45,
+    "ga_minus_xga": 0.53,
+    "sot_pg": 4.5,
+    "sota_pg": 5.2
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 0,
+    "l": 4,
+    "gf_pg": 1.67,
+    "ga_pg": 2.5,
+    "total_pg": 4.17,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.833,
+     "3.5": 0.667
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.5,
+    "ppg": 1.0,
+    "xg_pg": 1.81,
+    "xga_pg": 2.1,
+    "xg_n": 6,
+    "g_minus_xg": -0.14,
+    "ga_minus_xga": 0.4,
+    "sot_pg": 5.5,
+    "sota_pg": 4.2
+   },
+   "last6_log": [
+    "20261024 A RB Leipzig 0-4 (xG 0.79-2.87)",
+    "20261030 H Mainz 4-1 (xG 0.94-1.17)",
+    "20261107 A Dortmund 1-2 (xG 1.22-1.57)",
+    "20261121 H Freiburg 0-1 (xG 1.15-0.86)",
+    "20261128 A FC Koln 0-5 (xG 2.17-2.87)",
+    "20261206 H Stuttgart 5-2 (xG 4.58-3.28)"
+   ],
+   "last_game_date": "20261206",
+   "rest_days": 0,
+   "rank": 10,
    "points": 16
   },
   "Hamburger SV": {
@@ -1159,35 +1273,35 @@
     "20261205 A Union Berlin 2-1 (xG 3.5-2.3)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
-   "rank": 10,
+   "rest_days": 1,
+   "rank": 11,
    "points": 16
   },
   "Stuttgart": {
    "season": {
-    "gp": 11,
+    "gp": 12,
     "w": 4,
     "d": 2,
-    "l": 5,
-    "gf_pg": 1.55,
-    "ga_pg": 1.55,
-    "total_pg": 3.09,
+    "l": 6,
+    "gf_pg": 1.58,
+    "ga_pg": 1.83,
+    "total_pg": 3.42,
     "over": {
-     "1.5": 0.636,
-     "2.5": 0.545,
-     "3.5": 0.455
+     "1.5": 0.667,
+     "2.5": 0.583,
+     "3.5": 0.5
     },
-    "btts": 0.545,
-    "clean_sheet": 0.273,
-    "failed_to_score": 0.273,
-    "ppg": 1.27,
-    "xg_pg": 1.99,
-    "xga_pg": 2.14,
-    "xg_n": 11,
-    "g_minus_xg": -0.44,
-    "ga_minus_xga": -0.6,
-    "sot_pg": 5.5,
-    "sota_pg": 5.8
+    "btts": 0.583,
+    "clean_sheet": 0.25,
+    "failed_to_score": 0.25,
+    "ppg": 1.17,
+    "xg_pg": 2.09,
+    "xga_pg": 2.35,
+    "xg_n": 12,
+    "g_minus_xg": -0.51,
+    "ga_minus_xga": -0.51,
+    "sot_pg": 5.4,
+    "sota_pg": 6.2
    },
    "home": {
     "gp": 5,
@@ -1215,66 +1329,66 @@
     "sota_pg": 4.6
    },
    "away": {
-    "gp": 6,
+    "gp": 7,
     "w": 2,
     "d": 1,
-    "l": 3,
-    "gf_pg": 1.33,
-    "ga_pg": 1.67,
-    "total_pg": 3.0,
+    "l": 4,
+    "gf_pg": 1.43,
+    "ga_pg": 2.14,
+    "total_pg": 3.57,
     "over": {
-     "1.5": 0.667,
-     "2.5": 0.5,
-     "3.5": 0.333
+     "1.5": 0.714,
+     "2.5": 0.571,
+     "3.5": 0.429
     },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 1.17,
-    "xg_pg": 2.13,
-    "xga_pg": 2.31,
-    "xg_n": 6,
-    "g_minus_xg": -0.8,
-    "ga_minus_xga": -0.65,
-    "sot_pg": 5.5,
-    "sota_pg": 6.8
+    "btts": 0.571,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.286,
+    "ppg": 1.0,
+    "xg_pg": 2.29,
+    "xga_pg": 2.64,
+    "xg_n": 7,
+    "g_minus_xg": -0.87,
+    "ga_minus_xga": -0.5,
+    "sot_pg": 5.3,
+    "sota_pg": 7.4
    },
    "last6": {
     "gp": 6,
     "w": 2,
     "d": 2,
     "l": 2,
-    "gf_pg": 1.5,
-    "ga_pg": 1.33,
-    "total_pg": 2.83,
+    "gf_pg": 1.83,
+    "ga_pg": 2.0,
+    "total_pg": 3.83,
     "over": {
-     "1.5": 0.5,
-     "2.5": 0.5,
-     "3.5": 0.5
+     "1.5": 0.667,
+     "2.5": 0.667,
+     "3.5": 0.667
     },
-    "btts": 0.5,
+    "btts": 0.667,
     "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
+    "failed_to_score": 0.167,
     "ppg": 1.33,
-    "xg_pg": 1.97,
-    "xga_pg": 1.78,
+    "xg_pg": 2.13,
+    "xga_pg": 2.29,
     "xg_n": 6,
-    "g_minus_xg": -0.47,
-    "ga_minus_xga": -0.45,
-    "sot_pg": 5.2,
-    "sota_pg": 6.0
+    "g_minus_xg": -0.3,
+    "ga_minus_xga": -0.29,
+    "sot_pg": 5.0,
+    "sota_pg": 7.3
    },
    "last6_log": [
-    "20261017 A Hamburger SV 0-1 (xG 2.29-1.49)",
     "20261023 H B. Monchengladbach 2-3 (xG 1.52-3.08)",
     "20261031 A Bayer Leverkusen 4-2 (xG 2.61-1.79)",
     "20261107 H Werder Bremen 1-0 (xG 0.71-1.4)",
     "20261121 A Schalke 0-0 (xG 2.46-1.83)",
-    "20261128 H Eintracht Frankfurt 2-2 (xG 2.22-1.08)"
+    "20261128 H Eintracht Frankfurt 2-2 (xG 2.22-1.08)",
+    "20261206 A Elversberg 2-5 (xG 3.28-4.58)"
    ],
-   "last_game_date": "20261128",
-   "rest_days": 7,
-   "rank": 11,
+   "last_game_date": "20261206",
+   "rest_days": 0,
+   "rank": 12,
    "points": 14
   },
   "FC Koln": {
@@ -1387,8 +1501,8 @@
     "20261205 A Augsburg 0-2 (xG 1.19-1.24)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
-   "rank": 12,
+   "rest_days": 1,
+   "rank": 13,
    "points": 13
   },
   "Paderborn": {
@@ -1501,8 +1615,8 @@
     "20261204 A Bayern Munich 0-1 (xG 2.37-2.9)"
    ],
    "last_game_date": "20261204",
-   "rest_days": 1,
-   "rank": 13,
+   "rest_days": 2,
+   "rank": 14,
    "points": 13
   },
   "Hoffenheim": {
@@ -1615,174 +1729,60 @@
     "20261205 A Freiburg 1-1 (xG 1.48-1.99)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
-   "rank": 14,
-   "points": 13
-  },
-  "Elversberg": {
-   "season": {
-    "gp": 11,
-    "w": 4,
-    "d": 1,
-    "l": 6,
-    "gf_pg": 1.55,
-    "ga_pg": 2.18,
-    "total_pg": 3.73,
-    "over": {
-     "1.5": 0.727,
-     "2.5": 0.727,
-     "3.5": 0.545
-    },
-    "btts": 0.545,
-    "clean_sheet": 0.091,
-    "failed_to_score": 0.455,
-    "ppg": 1.18,
-    "xg_pg": 1.44,
-    "xga_pg": 2.04,
-    "xg_n": 11,
-    "g_minus_xg": 0.11,
-    "ga_minus_xga": 0.14,
-    "sot_pg": 4.5,
-    "sota_pg": 4.7
-   },
-   "home": {
-    "gp": 5,
-    "w": 3,
-    "d": 0,
-    "l": 2,
-    "gf_pg": 2.4,
-    "ga_pg": 1.8,
-    "total_pg": 4.2,
-    "over": {
-     "1.5": 0.8,
-     "2.5": 0.8,
-     "3.5": 0.6
-    },
-    "btts": 0.8,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.2,
-    "ppg": 1.8,
-    "xg_pg": 1.61,
-    "xga_pg": 2.13,
-    "xg_n": 5,
-    "g_minus_xg": 0.79,
-    "ga_minus_xga": -0.33,
-    "sot_pg": 4.6,
-    "sota_pg": 4.2
-   },
-   "away": {
-    "gp": 6,
-    "w": 1,
-    "d": 1,
-    "l": 4,
-    "gf_pg": 0.83,
-    "ga_pg": 2.5,
-    "total_pg": 3.33,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.667,
-     "3.5": 0.5
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.667,
-    "ppg": 0.67,
-    "xg_pg": 1.29,
-    "xga_pg": 1.97,
-    "xg_n": 6,
-    "g_minus_xg": -0.45,
-    "ga_minus_xga": 0.53,
-    "sot_pg": 4.5,
-    "sota_pg": 5.2
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 0,
-    "l": 4,
-    "gf_pg": 1.5,
-    "ga_pg": 2.67,
-    "total_pg": 4.17,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.833,
-     "3.5": 0.667
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.5,
-    "ppg": 1.0,
-    "xg_pg": 1.67,
-    "xga_pg": 2.21,
-    "xg_n": 6,
-    "g_minus_xg": -0.17,
-    "ga_minus_xga": 0.46,
-    "sot_pg": 5.0,
-    "sota_pg": 4.8
-   },
-   "last6_log": [
-    "20261017 H Augsburg 4-3 (xG 3.78-3.92)",
-    "20261024 A RB Leipzig 0-4 (xG 0.79-2.87)",
-    "20261030 H Mainz 4-1 (xG 0.94-1.17)",
-    "20261107 A Dortmund 1-2 (xG 1.22-1.57)",
-    "20261121 H Freiburg 0-1 (xG 1.15-0.86)",
-    "20261128 A FC Koln 0-5 (xG 2.17-2.87)"
-   ],
-   "last_game_date": "20261128",
-   "rest_days": 7,
+   "rest_days": 1,
    "rank": 15,
    "points": 13
   },
   "Schalke": {
    "season": {
-    "gp": 11,
+    "gp": 12,
     "w": 1,
     "d": 4,
-    "l": 6,
-    "gf_pg": 0.55,
-    "ga_pg": 1.73,
-    "total_pg": 2.27,
+    "l": 7,
+    "gf_pg": 0.5,
+    "ga_pg": 1.67,
+    "total_pg": 2.17,
     "over": {
-     "1.5": 0.545,
-     "2.5": 0.455,
-     "3.5": 0.182
+     "1.5": 0.5,
+     "2.5": 0.417,
+     "3.5": 0.167
     },
-    "btts": 0.364,
-    "clean_sheet": 0.364,
-    "failed_to_score": 0.636,
-    "ppg": 0.64,
-    "xg_pg": 1.22,
-    "xga_pg": 2.38,
-    "xg_n": 11,
-    "g_minus_xg": -0.67,
-    "ga_minus_xga": -0.66,
+    "btts": 0.333,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.667,
+    "ppg": 0.58,
+    "xg_pg": 1.24,
+    "xga_pg": 2.37,
+    "xg_n": 12,
+    "g_minus_xg": -0.74,
+    "ga_minus_xga": -0.7,
     "sot_pg": 3.5,
-    "sota_pg": 6.7
+    "sota_pg": 6.3
    },
    "home": {
-    "gp": 5,
+    "gp": 6,
     "w": 0,
     "d": 3,
-    "l": 2,
+    "l": 3,
     "gf_pg": 0.0,
-    "ga_pg": 0.6,
-    "total_pg": 0.6,
+    "ga_pg": 0.67,
+    "total_pg": 0.67,
     "over": {
-     "1.5": 0.2,
+     "1.5": 0.167,
      "2.5": 0.0,
      "3.5": 0.0
     },
     "btts": 0.0,
-    "clean_sheet": 0.6,
+    "clean_sheet": 0.5,
     "failed_to_score": 1.0,
-    "ppg": 0.6,
-    "xg_pg": 0.79,
+    "ppg": 0.5,
+    "xg_pg": 0.9,
     "xga_pg": 2.2,
-    "xg_n": 5,
-    "g_minus_xg": -0.79,
-    "ga_minus_xga": -1.6,
-    "sot_pg": 2.6,
-    "sota_pg": 5.2
+    "xg_n": 6,
+    "g_minus_xg": -0.9,
+    "ga_minus_xga": -1.53,
+    "sot_pg": 2.7,
+    "sota_pg": 4.7
    },
    "away": {
     "gp": 6,
@@ -1826,24 +1826,24 @@
     "clean_sheet": 0.333,
     "failed_to_score": 0.667,
     "ppg": 0.33,
-    "xg_pg": 1.21,
-    "xga_pg": 2.74,
+    "xg_pg": 1.38,
+    "xga_pg": 2.78,
     "xg_n": 6,
-    "g_minus_xg": -0.88,
-    "ga_minus_xga": -0.57,
+    "g_minus_xg": -1.04,
+    "ga_minus_xga": -0.61,
     "sot_pg": 3.5,
-    "sota_pg": 7.2
+    "sota_pg": 6.5
    },
    "last6_log": [
-    "20261017 H Mainz 0-1 (xG 0.43-1.94)",
     "20261024 A FC Koln 0-0 (xG 0.61-1.24)",
     "20261031 H RB Leipzig 0-2 (xG 0.49-3.65)",
     "20261108 A Hoffenheim 1-2 (xG 2.61-2.23)",
     "20261121 H Stuttgart 0-0 (xG 1.83-2.46)",
-    "20261128 A Paderborn 1-8 (xG 1.29-4.93)"
+    "20261128 A Paderborn 1-8 (xG 1.29-4.93)",
+    "20261206 H Dortmund 0-1 (xG 1.42-2.18)"
    ],
-   "last_game_date": "20261128",
-   "rest_days": 7,
+   "last_game_date": "20261206",
+   "rest_days": 0,
    "rank": 16,
    "points": 7
   },
@@ -1957,7 +1957,7 @@
     "20261205 H Hamburger SV 1-2 (xG 2.3-3.5)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 17,
    "points": 7
   },
@@ -2071,7 +2071,7 @@
     "20261205 A Bayer Leverkusen 1-3 (xG 1.09-4.58)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 18,
    "points": 5
   }
@@ -2950,6 +2950,12 @@
   ],
   "Bayern Munich vs Paderborn": [
    "20261204 Bayern Munich 1-0 Paderborn"
+  ],
+  "Dortmund vs Schalke": [
+   "20261206 Schalke 0-1 Dortmund"
+  ],
+  "Elversberg vs Stuttgart": [
+   "20261206 Elversberg 5-2 Stuttgart"
   ]
  }
 }
