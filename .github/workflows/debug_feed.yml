@@ -4,15 +4,14 @@ jobs:
   dump:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - run: |
-          pip -q install requests
+          pip -q install -r requirements.txt || pip -q install requests
           python3 - <<'PY'
-          import requests,re
-          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-          r=requests.get("https://stats.swehockey.se/ScheduleAndResults/Schedule/20961",headers=UA,timeout=25); r.encoding="utf-8"; t=r.text
-          i=t.find("/Game/Events/1110040"); print("== SCHED"); print(t[i-2500:i+300])
-          r=requests.get("https://stats.swehockey.se/Game/Events/1109941",headers=UA,timeout=25); r.encoding="utf-8"; t=r.text
-          i=t.find("Goalkeeper Summary"); print("== EVENTS"); print(t[i-200:i+2200])
-          r=requests.get("https://www.hokej.cz/tipsport-extraliga/stats-center?stats-section=goalkeepers",headers=UA,timeout=25); r.encoding="utf-8"; t=r.text
-          i=t.find("Brankáři"); j=t.find("<table",i); print("== CZE"); print(t[j:j+3500])
+          import sys; sys.path.insert(0,'.')
+          from collectors.flashscore_hockey_collector import FlashscoreHockeyCollector
+          c=FlashscoreHockeyCollector('SHL')
+          r=c.collect_daily('20261205')
+          for g in r['games']:
+              print(g['home_team'],g['away_team'],g.get('goalie_source'),[(x['name'],x.get('sv_pct'),x['starter']) for x in g.get('home_goalies',[])],[(x['name'],x.get('sv_pct'),x['starter']) for x in g.get('away_goalies',[])])
           PY

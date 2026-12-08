@@ -17,6 +17,7 @@ import re
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -330,3 +331,97 @@ def shl_goalie_table(date: str) -> dict:
         })
     return {"date": date, "league": "SHL", "source": "stats.swehockey.se", "season_id": sid,
             "header": head, "goalies": goalies}
+
+
+# ----------------------------------------------------------------------
+# SHL — 경기별 선발 골리 (stats.swehockey.se 경기 리포트 'Goalkeeper Summary')
+#   Flashscore 라인업 피드(df_li_1_)가 2026-11-12경부터 "0"만 반환해 SHL 경기별 골리가 비어 있었음.
+#   시즌 일정 페이지에서 날짜·홈·원정 → 경기 id 를 찾고, 경기 리포트의 골리 요약(팀코드·이름·SV%·세이브/슈팅)을 읽는다.
+#   팀별 첫 번째 골리 = 선발.
+# ----------------------------------------------------------------------
+class SHLGoalies:
+    def __init__(self, sleep: float = 0.3):
+        self.s = requests.Session()
+        self.s.headers.update({"User-Agent": UA})
+        self.sleep = sleep
+        self._sched = None          # [(YYYYMMDD, home_raw, away_raw, game_id)]
+
+    def _get(self, url: str) -> str:
+        last = None
+        for i in range(3):
+            try:
+                r = self.s.get(url, timeout=30)
+                if r.status_code == 200:
+                    r.encoding = "utf-8"
+                    return r.text
+                last = f"HTTP {r.status_code}"
+            except Exception as e:
+                last = str(e)
+            time.sleep(2 * (i + 1))
+        raise RuntimeError(f"요청 실패 {url}: {last}")
+
+    @staticmethod
+    def _flat(html_text: str) -> str:
+        import html as _html
+        return re.sub(r"\s+", " ", _html.unescape(html_text))
+
+    def schedule(self) -> list:
+        if self._sched is None:
+            sid = _swehockey_shl_id()
+            t = self._flat(self._get(f"{SWEHOCKEY}/ScheduleAndResults/Schedule/{sid}"))
+            pat = re.compile(r">\s*(\d{4}-\d{2}-\d{2})\s*<|>\s*([^<>]+?)\s+-\s+([^<>]+?)\s*</td>\s*<td[^>]*>\s*"
+                             r"<a href=\"\s*javascript:openonlinewindow\('/Game/Events/(\d+)'")
+            cur, out = None, []
+            for m in pat.finditer(t):
+                if m.group(1):
+                    cur = m.group(1).replace("-", "")
+                elif cur:
+                    out.append((cur, m.group(2).strip(), m.group(3).strip(), m.group(4)))
+            self._sched = out
+        return self._sched
+
+    @staticmethod
+    def _match(fs_name: str, swe_name: str) -> bool:
+        a, b = _norm(fs_name), _norm(swe_name)
+        return bool(a) and (a in b or b in a)
+
+    def find(self, date: str, home: str, away: str):
+        for d, h, a, gid in self.schedule():
+            if d == date and self._match(home, h) and self._match(away, a):
+                return gid
+        return None
+
+    def game_goalies(self, gid: str) -> list:
+        t = self._flat(self._get(f"{SWEHOCKEY}/Game/Events/{gid}"))
+        i = t.find("Goalkeeper Summary")
+        if i < 0:
+            return []
+        j = t.find("<h3>", i + 20)
+        blk = t[i: j if j > 0 else i + 4000]
+        rows = re.findall(r"<td[^>]*>\s*([A-ZÅÄÖ0-9]{2,4})\s*</td>\s*<td[^>]*>\s*(\d+)\.\s*([^,<]+),\s*([^<]+?)\s*</td>\s*"
+                          r"<td[^>]*>\s*<strong>\s*([\d,]+)%\s*</strong>\s*\((\d+)/(\d+)\)", blk)
+        out = []
+        for code, no, last, first, pct, sv, sa in rows:
+            sv, sa = int(sv), int(sa)
+            out.append({"team_code": code, "jersey": no, "name": _short(first, last), "raw_name": f"{last}, {first}",
+                        "saves": sv, "shots_against": sa, "goals_against": max(sa - sv, 0),
+                        "sv_pct": round(sv / sa, 3) if sa else None})
+        return out
+
+    def goalies(self, start_utc: str, home: str, away: str) -> dict:
+        local = datetime.strptime(start_utc, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) \
+            .astimezone(ZoneInfo("Europe/Stockholm")).strftime("%Y%m%d")
+        gid = self.find(local, home, away)
+        if not gid:
+            return {}
+        time.sleep(self.sleep)
+        res = {}
+        for g in self.game_goalies(gid):
+            team = SHL_TEAM_CODES.get(g["team_code"], g["team_code"])
+            side = "home" if self._match(home, team) else "away" if self._match(away, team) else None
+            if not side:
+                continue
+            res.setdefault(side, []).append({**g, "starter": not res.get(side)})
+        if res:
+            res["_swehockey_game_id"] = gid
+        return res
