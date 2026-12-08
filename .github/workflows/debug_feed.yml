@@ -7,22 +7,18 @@ jobs:
       - run: |
           pip -q install requests
           python3 - <<'PY'
-          import requests
-          H={"x-fsign":"SW9D1eZo","Referer":"https://www.flashscore.com/","Origin":"https://www.flashscore.com","User-Agent":"Mozilla/5.0"}
-          for mid in ["dQcYhSFk"]:
-              for key in ["df_ps_1_","df_pst_1_","df_lsi_1_","df_lb_1_","df_mi_1_","df_lic_1_","df_lit_1_","df_pl_1_","df_rs_1_","dc_1_","df_dos_1_","df_li_2_","df_lis_1_","d_li_1_"]:
-                  try:
-                      r=requests.get(f"https://global.flashscore.ninja/2/x/feed/{key}{mid}",headers=H,timeout=20)
-                      t=r.text
-                      print("=====",key,r.status_code,len(t)); print(t[:700].replace("¬"," ¬"))
-                  except Exception as e: print(key,"ERR",e)
-          for base in ["https://local-global.flashscore.ninja/2/x/feed/","https://2.flashscore.ninja/2/x/feed/","https://d.flashscore.com/x/feed/"]:
+          import requests,re
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+          for u in ["https://www.hokej.cz/tipsport-extraliga/stats-center?stats-section=goalkeepers",
+                    "https://www.hokej.cz/tipsport-extraliga/statistiky/brankari",
+                    "https://www.hokej.cz/tipsport-extraliga/stats-center/goalkeepers",
+                    "https://stats.swehockey.se/Game/Events/1109941",
+                    "https://www.penny-del.org/statistik/saison-2026-27/hauptrunde/goaliestats/basis"]:
               try:
-                  r=requests.get(base+"df_li_1_dQcYhSFk",headers=H,timeout=20); print("== base",base,r.status_code,len(r.text),r.text[:300])
-              except Exception as e: print(base,"ERR",e)
-          for u in ["https://www.penny-del.org/spielplan","https://stats.swehockey.se/ScheduleAndResults/Schedule/20961"]:
-              try:
-                  r=requests.get(u,headers={"User-Agent":"Mozilla/5.0"},timeout=20); import re
-                  print("== page",u,r.status_code,len(r.text)); print(sorted(set(re.findall(r'href="([^"]*(?:spiel|Game|game|match)[^"]*)"',r.text)))[:15])
+                  r=requests.get(u,headers=UA,timeout=25)
+                  t=re.sub(r"\s+"," ",re.sub(r"<script.*?</script>|<style.*?</style>","",r.text,flags=re.S))
+                  print("== ",u,r.status_code,len(r.text))
+                  i=max(t.lower().find("brank"),t.lower().find("goalkeeper"),t.lower().find("målvakt"),0)
+                  print(re.sub(r"<[^>]+>"," ",t[i:i+1500])[:900])
               except Exception as e: print(u,"ERR",e)
           PY
