@@ -1,0 +1,19 @@
+name: debug-feed (temporary)
+on: workflow_dispatch
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          pip -q install requests
+          python3 - <<'PY'
+          import requests
+          H={"x-fsign":"SW9D1eZo","Referer":"https://www.flashscore.com/","Origin":"https://www.flashscore.com","User-Agent":"Mozilla/5.0"}
+          for mid in ["dQcYhSFk"]:
+              for key in ["df_li_1_","df_lu_1_","df_li_0_","df_lin_1_","df_lip_1_","df_sui_1_"]:
+                  try:
+                      r=requests.get(f"https://global.flashscore.ninja/2/x/feed/{key}{mid}",headers=H,timeout=20)
+                      t=r.text
+                      print("=====",key,r.status_code,len(t)); print(t[:1500].replace("¬"," ¬"))
+                  except Exception as e: print(key,"ERR",e)
+          PY
