@@ -65,8 +65,32 @@
         "fo_won": 39,
         "en_goals": 0
       },
-      "home_goalies": [],
-      "away_goalies": [],
+      "home_goalies": [
+        {
+          "name": "Bibeau A.",
+          "raw_name": "Bibeau, Antoine",
+          "jersey": "30",
+          "toi_sec": 3600,
+          "goals_against": 2,
+          "saves": 21,
+          "shots_against": 23,
+          "sv_pct": 0.913,
+          "starter": true
+        }
+      ],
+      "away_goalies": [
+        {
+          "name": "Strahlmeier D.",
+          "raw_name": "Strahlmeier, Dustin",
+          "jersey": "1",
+          "toi_sec": 3527,
+          "goals_against": 4,
+          "saves": 30,
+          "shots_against": 34,
+          "sv_pct": 0.882,
+          "starter": true
+        }
+      ],
       "goals": [
         {
           "period": "1st Period",
@@ -128,7 +152,8 @@
             "Pfohl F."
           ]
         }
-      ]
+      ],
+      "goalie_source": "penny-del-table-diff"
     },
     {
       "game_id": "xSBDOP4s",
@@ -192,8 +217,43 @@
         "fo_won": 26,
         "en_goals": 0
       },
-      "home_goalies": [],
-      "away_goalies": [],
+      "home_goalies": [
+        {
+          "name": "Eriksson J.",
+          "raw_name": "Eriksson, Joacim",
+          "jersey": "60",
+          "toi_sec": 3600,
+          "goals_against": 1,
+          "saves": 21,
+          "shots_against": 22,
+          "sv_pct": 0.955,
+          "starter": true
+        }
+      ],
+      "away_goalies": [
+        {
+          "name": "Hane H.",
+          "raw_name": "Hane, Hendrik",
+          "jersey": "32",
+          "toi_sec": 1925,
+          "goals_against": 5,
+          "saves": 6,
+          "shots_against": 11,
+          "sv_pct": 0.545,
+          "starter": true
+        },
+        {
+          "name": "Jenike A.",
+          "raw_name": "Jenike, Andreas",
+          "jersey": "92",
+          "toi_sec": 1675,
+          "goals_against": 1,
+          "saves": 6,
+          "shots_against": 7,
+          "sv_pct": 0.857,
+          "starter": false
+        }
+      ],
       "goals": [
         {
           "period": "1st Period",
@@ -270,7 +330,8 @@
             "Martinsson E."
           ]
         }
-      ]
+      ],
+      "goalie_source": "penny-del-table-diff"
     }
   ]
 }

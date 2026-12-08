@@ -425,3 +425,64 @@ class SHLGoalies:
         if res:
             res["_swehockey_game_id"] = gid
         return res
+
+
+# ----------------------------------------------------------------------
+# DEL — 경기별 골리 역산 (공식 시즌 골리표의 전날 대비 변화)
+#   Flashscore 라인업 피드 공백(2026-11-12~)으로 DEL 경기별 골리가 비어 있음.
+#   매일 받는 penny-del.org 시즌 골리표를 직전 표와 비교 → GP가 늘어난 골리 = 그 사이 경기 출전.
+#   ΔGA·Δ세이브로 그 경기 기록, ΔTOI가 가장 큰 골리 = 선발. 사이에 2경기 이상 치른 팀은 모호하므로 건너뜀.
+# ----------------------------------------------------------------------
+DEL_TEAM_IDS = {   # penny-del.org 로고 id → Flashscore 팀명 (2026-27 골리 명단으로 확인)
+    "team_2": "Adler Mannheim", "team_3": "Eisbaren Berlin", "team_6": "Straubing Tigers",
+    "team_7": "Iserlohn Roosters", "team_8": "Grizzly Wolfsburg", "team_9": "Bremerhaven",
+    "team_11": "Kolner", "team_12": "Munchen", "team_13": "Augsburger Panther",
+    "team_14": "Nurnberg Ice Tigers", "team_15": "Schwenninger", "team_44": "Frankfurt Lowen",
+    "csm_team_1_7a9cf9eecf": "ERC Ingolstadt", "csm_team_5_1c690c0c1c": "Krefeld Pinguine",
+}
+
+
+def _toi_sec(s) -> int:
+    try:
+        m, sec = str(s).split(":")
+        return int(m) * 60 + int(sec)
+    except Exception:
+        return 0
+
+
+def del_assign_goalies(prev_tbl: dict, cur_tbl: dict, games: list) -> dict:
+    """prev/cur: del_goalie_table 결과, games: 두 표 사이(prev 날짜 초과~cur 날짜 이하) 종료 경기.
+    반환 {game_id: {"home": [...], "away": [...]}}"""
+    prev = {(g["raw_name"], g["team"]): g for g in prev_tbl.get("goalies", [])}
+    by_team = {}
+    for g in cur_tbl.get("goalies", []):
+        p = prev.get((g["raw_name"], g["team"])) or {}
+        dgp = (g.get("gp") or 0) - (p.get("gp") or 0)
+        if dgp <= 0:
+            continue
+        team = DEL_TEAM_IDS.get(g["team"])
+        if not team:
+            continue
+        ga = max((g.get("ga") or 0) - (p.get("ga") or 0), 0)
+        sv = max((g.get("saves") or 0) - (p.get("saves") or 0), 0)
+        by_team.setdefault(team, []).append({
+            "name": g["name"], "raw_name": g["raw_name"], "jersey": g.get("jersey"),
+            "dgp": dgp, "toi_sec": _toi_sec(g.get("toi")) - _toi_sec(p.get("toi")),
+            "goals_against": ga, "saves": sv, "shots_against": ga + sv,
+            "sv_pct": round(sv / (ga + sv), 3) if ga + sv else None,
+        })
+    out = {}
+    played = {}
+    for gm in games:
+        for side in ("home", "away"):
+            played.setdefault(gm[f"{side}_team"], []).append(gm)
+    for team, gks in by_team.items():
+        gl = played.get(team, [])
+        if len(gl) != 1 or any(x["dgp"] > 1 for x in gks):
+            continue                       # 표 사이에 2경기 이상 → 모호
+        gm = gl[0]
+        side = "home" if gm["home_team"] == team else "away"
+        gks.sort(key=lambda x: -x["toi_sec"])
+        line = [{**{k: v for k, v in x.items() if k != "dgp"}, "starter": i == 0} for i, x in enumerate(gks)]
+        out.setdefault(gm["game_id"], {})[side] = line
+    return out
