@@ -17,6 +17,7 @@ import re
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -330,3 +331,158 @@ def shl_goalie_table(date: str) -> dict:
         })
     return {"date": date, "league": "SHL", "source": "stats.swehockey.se", "season_id": sid,
             "header": head, "goalies": goalies}
+
+
+# ----------------------------------------------------------------------
+# SHL — 경기별 선발 골리 (stats.swehockey.se 경기 리포트 'Goalkeeper Summary')
+#   Flashscore 라인업 피드(df_li_1_)가 2026-11-12경부터 "0"만 반환해 SHL 경기별 골리가 비어 있었음.
+#   시즌 일정 페이지에서 날짜·홈·원정 → 경기 id 를 찾고, 경기 리포트의 골리 요약(팀코드·이름·SV%·세이브/슈팅)을 읽는다.
+#   팀별 첫 번째 골리 = 선발.
+# ----------------------------------------------------------------------
+class SHLGoalies:
+    def __init__(self, sleep: float = 0.3):
+        self.s = requests.Session()
+        self.s.headers.update({"User-Agent": UA})
+        self.sleep = sleep
+        self._sched = None          # [(YYYYMMDD, home_raw, away_raw, game_id)]
+
+    def _get(self, url: str) -> str:
+        last = None
+        for i in range(3):
+            try:
+                r = self.s.get(url, timeout=30)
+                if r.status_code == 200:
+                    r.encoding = "utf-8"
+                    return r.text
+                last = f"HTTP {r.status_code}"
+            except Exception as e:
+                last = str(e)
+            time.sleep(2 * (i + 1))
+        raise RuntimeError(f"요청 실패 {url}: {last}")
+
+    @staticmethod
+    def _flat(html_text: str) -> str:
+        import html as _html
+        return re.sub(r"\s+", " ", _html.unescape(html_text))
+
+    def schedule(self) -> list:
+        if self._sched is None:
+            sid = _swehockey_shl_id()
+            t = self._flat(self._get(f"{SWEHOCKEY}/ScheduleAndResults/Schedule/{sid}"))
+            pat = re.compile(r">\s*(\d{4}-\d{2}-\d{2})\s*<|>\s*([^<>]+?)\s+-\s+([^<>]+?)\s*</td>\s*<td[^>]*>\s*"
+                             r"<a href=\"\s*javascript:openonlinewindow\('/Game/Events/(\d+)'")
+            cur, out = None, []
+            for m in pat.finditer(t):
+                if m.group(1):
+                    cur = m.group(1).replace("-", "")
+                elif cur:
+                    out.append((cur, m.group(2).strip(), m.group(3).strip(), m.group(4)))
+            self._sched = out
+        return self._sched
+
+    @staticmethod
+    def _match(fs_name: str, swe_name: str) -> bool:
+        a, b = _norm(fs_name), _norm(swe_name)
+        return bool(a) and (a in b or b in a)
+
+    def find(self, date: str, home: str, away: str):
+        for d, h, a, gid in self.schedule():
+            if d == date and self._match(home, h) and self._match(away, a):
+                return gid
+        return None
+
+    def game_goalies(self, gid: str) -> list:
+        t = self._flat(self._get(f"{SWEHOCKEY}/Game/Events/{gid}"))
+        i = t.find("Goalkeeper Summary")
+        if i < 0:
+            return []
+        j = t.find("<h3>", i + 20)
+        blk = t[i: j if j > 0 else i + 4000]
+        rows = re.findall(r"<td[^>]*>\s*([A-ZÅÄÖ0-9]{2,4})\s*</td>\s*<td[^>]*>\s*(\d+)\.\s*([^,<]+),\s*([^<]+?)\s*</td>\s*"
+                          r"<td[^>]*>\s*<strong>\s*([\d,]+)%\s*</strong>\s*\((\d+)/(\d+)\)", blk)
+        out = []
+        for code, no, last, first, pct, sv, sa in rows:
+            sv, sa = int(sv), int(sa)
+            out.append({"team_code": code, "jersey": no, "name": _short(first, last), "raw_name": f"{last}, {first}",
+                        "saves": sv, "shots_against": sa, "goals_against": max(sa - sv, 0),
+                        "sv_pct": round(sv / sa, 3) if sa else None})
+        return out
+
+    def goalies(self, start_utc: str, home: str, away: str) -> dict:
+        local = datetime.strptime(start_utc, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) \
+            .astimezone(ZoneInfo("Europe/Stockholm")).strftime("%Y%m%d")
+        gid = self.find(local, home, away)
+        if not gid:
+            return {}
+        time.sleep(self.sleep)
+        res = {}
+        for g in self.game_goalies(gid):
+            team = SHL_TEAM_CODES.get(g["team_code"], g["team_code"])
+            side = "home" if self._match(home, team) else "away" if self._match(away, team) else None
+            if not side:
+                continue
+            res.setdefault(side, []).append({**g, "starter": not res.get(side)})
+        if res:
+            res["_swehockey_game_id"] = gid
+        return res
+
+
+# ----------------------------------------------------------------------
+# DEL — 경기별 골리 역산 (공식 시즌 골리표의 전날 대비 변화)
+#   Flashscore 라인업 피드 공백(2026-11-12~)으로 DEL 경기별 골리가 비어 있음.
+#   매일 받는 penny-del.org 시즌 골리표를 직전 표와 비교 → GP가 늘어난 골리 = 그 사이 경기 출전.
+#   ΔGA·Δ세이브로 그 경기 기록, ΔTOI가 가장 큰 골리 = 선발. 사이에 2경기 이상 치른 팀은 모호하므로 건너뜀.
+# ----------------------------------------------------------------------
+DEL_TEAM_IDS = {   # penny-del.org 로고 id → Flashscore 팀명 (2026-27 골리 명단으로 확인)
+    "team_2": "Adler Mannheim", "team_3": "Eisbaren Berlin", "team_6": "Straubing Tigers",
+    "team_7": "Iserlohn Roosters", "team_8": "Grizzly Wolfsburg", "team_9": "Bremerhaven",
+    "team_11": "Kolner", "team_12": "Munchen", "team_13": "Augsburger Panther",
+    "team_14": "Nurnberg Ice Tigers", "team_15": "Schwenninger", "team_44": "Frankfurt Lowen",
+    "csm_team_1_7a9cf9eecf": "ERC Ingolstadt", "csm_team_5_1c690c0c1c": "Krefeld Pinguine",
+}
+
+
+def _toi_sec(s) -> int:
+    try:
+        m, sec = str(s).split(":")
+        return int(m) * 60 + int(sec)
+    except Exception:
+        return 0
+
+
+def del_assign_goalies(prev_tbl: dict, cur_tbl: dict, games: list) -> dict:
+    """prev/cur: del_goalie_table 결과, games: 두 표 사이(prev 날짜 초과~cur 날짜 이하) 종료 경기.
+    반환 {game_id: {"home": [...], "away": [...]}}"""
+    prev = {(g["raw_name"], g["team"]): g for g in prev_tbl.get("goalies", [])}
+    by_team = {}
+    for g in cur_tbl.get("goalies", []):
+        p = prev.get((g["raw_name"], g["team"])) or {}
+        dgp = (g.get("gp") or 0) - (p.get("gp") or 0)
+        if dgp <= 0:
+            continue
+        team = DEL_TEAM_IDS.get(g["team"])
+        if not team:
+            continue
+        ga = max((g.get("ga") or 0) - (p.get("ga") or 0), 0)
+        sv = max((g.get("saves") or 0) - (p.get("saves") or 0), 0)
+        by_team.setdefault(team, []).append({
+            "name": g["name"], "raw_name": g["raw_name"], "jersey": g.get("jersey"),
+            "dgp": dgp, "toi_sec": _toi_sec(g.get("toi")) - _toi_sec(p.get("toi")),
+            "goals_against": ga, "saves": sv, "shots_against": ga + sv,
+            "sv_pct": round(sv / (ga + sv), 3) if ga + sv else None,
+        })
+    out = {}
+    played = {}
+    for gm in games:
+        for side in ("home", "away"):
+            played.setdefault(gm[f"{side}_team"], []).append(gm)
+    for team, gks in by_team.items():
+        gl = played.get(team, [])
+        if len(gl) != 1 or any(x["dgp"] > 1 for x in gks):
+            continue                       # 표 사이에 2경기 이상 → 모호
+        gm = gl[0]
+        side = "home" if gm["home_team"] == team else "away"
+        gks.sort(key=lambda x: -x["toi_sec"])
+        line = [{**{k: v for k, v in x.items() if k != "dgp"}, "starter": i == 0} for i, x in enumerate(gks)]
+        out.setdefault(gm["game_id"], {})[side] = line
+    return out

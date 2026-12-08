@@ -33,7 +33,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from collectors.goalie_sources import LiigaGoalies, AHLGoalies
+from collectors.goalie_sources import LiigaGoalies, AHLGoalies, SHLGoalies
 
 SITE = "https://www.flashscore.com"
 FEED = "https://global.flashscore.ninja/2/x/feed/"
@@ -140,7 +140,7 @@ class FlashscoreHockeyCollector:
         if league == "OHL":
             from collectors.hockeytech_goalies import HockeyTechGoalies
             self._gk = HockeyTechGoalies(league)
-        self._gk_source = {"LIIGA": LiigaGoalies, "AHL": AHLGoalies}.get(league)
+        self._gk_source = {"LIIGA": LiigaGoalies, "AHL": AHLGoalies, "SHL": SHLGoalies}.get(league)
         self._gk_source = self._gk_source() if self._gk_source else None
 
     # ------------------------------------------------------------------
@@ -338,7 +338,7 @@ class FlashscoreHockeyCollector:
         if got.get("_xg"):
             game["home_xg"], game["away_xg"] = got["_xg"].get("home"), got["_xg"].get("away")
         if filled:
-            game["goalie_source"] = {"LIIGA": "liiga.fi", "AHL": "hockeytech"}[self.league]
+            game["goalie_source"] = {"LIIGA": "liiga.fi", "AHL": "hockeytech", "SHL": "swehockey"}[self.league]
         return filled
 
     # ------------------------------------------------------------------

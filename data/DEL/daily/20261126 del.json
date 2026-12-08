@@ -65,8 +65,32 @@
         "fo_won": 35,
         "en_goals": 0
       },
-      "home_goalies": [],
-      "away_goalies": [],
+      "home_goalies": [
+        {
+          "name": "Scheel A.",
+          "raw_name": "Scheel, Adam",
+          "jersey": "31",
+          "toi_sec": 3589,
+          "goals_against": 3,
+          "saves": 41,
+          "shots_against": 44,
+          "sv_pct": 0.932,
+          "starter": true
+        }
+      ],
+      "away_goalies": [
+        {
+          "name": "Franzreb M.",
+          "raw_name": "Franzreb, Maximilian",
+          "jersey": "56",
+          "toi_sec": 3600,
+          "goals_against": 0,
+          "saves": 17,
+          "shots_against": 17,
+          "sv_pct": 1.0,
+          "starter": true
+        }
+      ],
       "goals": [
         {
           "period": "1st Period",
@@ -108,7 +132,8 @@
           "author": "Reichel K.",
           "assists": []
         }
-      ]
+      ],
+      "goalie_source": "penny-del-table-diff"
     }
   ]
 }

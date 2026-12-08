@@ -220,6 +220,7 @@ def run_daily(date: str = None, mlb_date: str = None):
         if gt["goalies"]:
             uploader.upload_json(gt, "DEL", npb_date, "goalies")
             print(f"  [DEL 골리] {len(gt['goalies'])}명 완료")
+            del_fill_game_goalies(uploader, gt, npb_date)
     except Exception as e:
         print(f"  [DEL 골리] 실패: {e}")
 
@@ -383,6 +384,44 @@ def extract_player_data(data: dict, league: str, date: str) -> dict:
         "league": league,
         "players": list(players.values())
     }
+
+
+def del_fill_game_goalies(uploader, cur_tbl: dict, date: str):
+    """DEL 경기별 골리 역산: 직전 골리표(저장소 체크아웃본)와 오늘 표 비교 → 그 사이 경기 파일에 골리 채워 재업로드.
+    Flashscore 라인업 피드 공백(2026-11-12~) 대체."""
+    import glob, json, os
+    from collectors.goalie_sources import del_assign_goalies
+    tbls = sorted(f for f in glob.glob("data/DEL/goalies/*.json") if os.path.basename(f)[:8] < date)
+    if not tbls:
+        print("  [DEL 경기 골리] 직전 골리표 없음 → 건너뜀")
+        return
+    prev_date = os.path.basename(tbls[-1])[:8]
+    prev_tbl = json.load(open(tbls[-1], encoding="utf-8"))
+    files = {}
+    for f in glob.glob("data/DEL/daily/*.json"):
+        d = os.path.basename(f)[:8]
+        if prev_date < d <= date:
+            files[d] = json.load(open(f, encoding="utf-8"))
+    if date not in files:                                   # 오늘 수집분은 API로만 올라가 로컬에 없음
+        try:
+            files[date] = FlashscoreHockeyCollector("DEL").collect_daily(date)
+        except Exception as e:
+            print(f"  [DEL 경기 골리] 오늘 경기 재수집 실패: {e}")
+    games = [g for d in files.values() for g in d.get("games", [])]
+    got = del_assign_goalies(prev_tbl, cur_tbl, games)
+    n = 0
+    for d, data in files.items():
+        changed = False
+        for g in data.get("games", []):
+            for side, line in got.get(g["game_id"], {}).items():
+                if not g.get(f"{side}_goalies"):
+                    g[f"{side}_goalies"] = line
+                    g["goalie_source"] = "penny-del-table-diff"
+                    changed = True
+                    n += 1
+        if changed:
+            uploader.upload_json(data, "DEL", d, "daily")
+    print(f"  [DEL 경기 골리] 표 {prev_date}→{date} 비교, {n}팀-경기 채움")
 
 if __name__ == "__main__":
     if len(sys.argv) == 3:
