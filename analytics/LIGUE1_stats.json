@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-11 21:29",
+  "generated_kst": "2026-12-12 08:48",
   "league": "LIGUE1",
   "season_start": "20260701",
-  "games": 117,
-  "last_game_date": "20261206",
+  "games": 118,
+  "last_game_date": "20261211",
   "league_avg": {
-   "games": 117,
-   "home_win": 0.444,
-   "draw": 0.214,
-   "away_win": 0.342,
-   "goals_pg": 2.96,
-   "home_gf_pg": 1.59,
-   "away_gf_pg": 1.37,
+   "games": 118,
+   "home_win": 0.441,
+   "draw": 0.22,
+   "away_win": 0.339,
+   "goals_pg": 2.95,
+   "home_gf_pg": 1.58,
+   "away_gf_pg": 1.36,
    "over": {
-    "1.5": 0.795,
-    "2.5": 0.547,
-    "3.5": 0.342
+    "1.5": 0.797,
+    "2.5": 0.542,
+    "3.5": 0.339
    },
-   "btts": 0.59
+   "btts": 0.593
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -133,7 +133,7 @@
     "20261204 A Toulouse 2-0 (xG 1.52-0.6)"
    ],
    "last_game_date": "20261204",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 1,
    "points": 32
   },
@@ -247,7 +247,7 @@
     "20261205 H Le Mans 0-0 (xG 1.68-0.06)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 2,
    "points": 24
   },
@@ -361,7 +361,7 @@
     "20261206 H Nice 1-0 (xG 1.89-0.82)"
    ],
    "last_game_date": "20261206",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 3,
    "points": 24
   },
@@ -475,7 +475,7 @@
     "20261206 A Troyes 2-1 (xG 1.55-1.57)"
    ],
    "last_game_date": "20261206",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 4,
    "points": 23
   },
@@ -589,7 +589,7 @@
     "20261205 H Angers 2-1 (xG 0.59-0.81)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 5,
    "points": 23
   },
@@ -703,7 +703,7 @@
     "20261205 H Auxerre 1-1 (xG 4.14-1.31)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 6,
    "points": 22
   },
@@ -817,7 +817,7 @@
     "20261206 A Rennes 3-4 (xG 1.45-1.86)"
    ],
    "last_game_date": "20261206",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 7,
    "points": 21
   },
@@ -931,7 +931,7 @@
     "20261206 A Marseille 0-1 (xG 0.82-1.89)"
    ],
    "last_game_date": "20261206",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 8,
    "points": 20
   },
@@ -1045,7 +1045,7 @@
     "20261206 H Brest 4-3 (xG 1.86-1.45)"
    ],
    "last_game_date": "20261206",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 9,
    "points": 20
   },
@@ -1159,9 +1159,123 @@
     "20261205 A Strasbourg 2-0 (xG 2.02-1.21)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 10,
    "points": 19
+  },
+  "Toulouse": {
+   "season": {
+    "gp": 14,
+    "w": 4,
+    "d": 6,
+    "l": 4,
+    "gf_pg": 1.43,
+    "ga_pg": 1.43,
+    "total_pg": 2.86,
+    "over": {
+     "1.5": 0.857,
+     "2.5": 0.5,
+     "3.5": 0.429
+    },
+    "btts": 0.571,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.357,
+    "ppg": 1.29,
+    "xg_pg": 1.66,
+    "xga_pg": 1.39,
+    "xg_n": 14,
+    "g_minus_xg": -0.23,
+    "ga_minus_xga": 0.04,
+    "sot_pg": 4.5,
+    "sota_pg": 4.4
+   },
+   "home": {
+    "gp": 7,
+    "w": 3,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.29,
+    "ga_pg": 1.43,
+    "total_pg": 2.71,
+    "over": {
+     "1.5": 0.714,
+     "2.5": 0.429,
+     "3.5": 0.429
+    },
+    "btts": 0.429,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.571,
+    "ppg": 1.43,
+    "xg_pg": 1.88,
+    "xga_pg": 1.25,
+    "xg_n": 7,
+    "g_minus_xg": -0.59,
+    "ga_minus_xga": 0.18,
+    "sot_pg": 4.4,
+    "sota_pg": 4.6
+   },
+   "away": {
+    "gp": 7,
+    "w": 1,
+    "d": 5,
+    "l": 1,
+    "gf_pg": 1.57,
+    "ga_pg": 1.43,
+    "total_pg": 3.0,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.571,
+     "3.5": 0.429
+    },
+    "btts": 0.714,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.143,
+    "ppg": 1.14,
+    "xg_pg": 1.44,
+    "xga_pg": 1.53,
+    "xg_n": 7,
+    "g_minus_xg": 0.13,
+    "ga_minus_xga": -0.1,
+    "sot_pg": 4.6,
+    "sota_pg": 4.1
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 1.33,
+    "ga_pg": 1.5,
+    "total_pg": 2.83,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.333,
+     "3.5": 0.333
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.333,
+    "ppg": 1.33,
+    "xg_pg": 1.38,
+    "xga_pg": 1.45,
+    "xg_n": 6,
+    "g_minus_xg": -0.04,
+    "ga_minus_xga": 0.05,
+    "sot_pg": 4.7,
+    "sota_pg": 5.0
+   },
+   "last6_log": [
+    "20261101 A Marseille 0-2 (xG 1.9-1.29)",
+    "20261106 H Strasbourg 3-1 (xG 1.17-0.75)",
+    "20261121 A Lens 1-1 (xG 0.82-2.36)",
+    "20261129 H Rennes 3-2 (xG 2.38-1.84)",
+    "20261204 H PSG 0-2 (xG 0.6-1.52)",
+    "20261211 A Auxerre 1-1 (xG 1.38-0.96)"
+   ],
+   "last_game_date": "20261211",
+   "rest_days": 0,
+   "rank": 11,
+   "points": 18
   },
   "Lens": {
    "season": {
@@ -1273,120 +1387,6 @@
     "20261205 H Le Havre 0-1 (xG 2.14-0.43)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
-   "rank": 11,
-   "points": 17
-  },
-  "Toulouse": {
-   "season": {
-    "gp": 13,
-    "w": 4,
-    "d": 5,
-    "l": 4,
-    "gf_pg": 1.46,
-    "ga_pg": 1.46,
-    "total_pg": 2.92,
-    "over": {
-     "1.5": 0.846,
-     "2.5": 0.538,
-     "3.5": 0.462
-    },
-    "btts": 0.538,
-    "clean_sheet": 0.154,
-    "failed_to_score": 0.385,
-    "ppg": 1.31,
-    "xg_pg": 1.68,
-    "xga_pg": 1.42,
-    "xg_n": 13,
-    "g_minus_xg": -0.22,
-    "ga_minus_xga": 0.04,
-    "sot_pg": 4.5,
-    "sota_pg": 4.5
-   },
-   "home": {
-    "gp": 7,
-    "w": 3,
-    "d": 1,
-    "l": 3,
-    "gf_pg": 1.29,
-    "ga_pg": 1.43,
-    "total_pg": 2.71,
-    "over": {
-     "1.5": 0.714,
-     "2.5": 0.429,
-     "3.5": 0.429
-    },
-    "btts": 0.429,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.571,
-    "ppg": 1.43,
-    "xg_pg": 1.88,
-    "xga_pg": 1.25,
-    "xg_n": 7,
-    "g_minus_xg": -0.59,
-    "ga_minus_xga": 0.18,
-    "sot_pg": 4.4,
-    "sota_pg": 4.6
-   },
-   "away": {
-    "gp": 6,
-    "w": 1,
-    "d": 4,
-    "l": 1,
-    "gf_pg": 1.67,
-    "ga_pg": 1.5,
-    "total_pg": 3.17,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.667,
-     "3.5": 0.5
-    },
-    "btts": 0.667,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.167,
-    "ppg": 1.17,
-    "xg_pg": 1.46,
-    "xga_pg": 1.62,
-    "xg_n": 6,
-    "g_minus_xg": 0.21,
-    "ga_minus_xga": -0.12,
-    "sot_pg": 4.5,
-    "sota_pg": 4.3
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 1.17,
-    "ga_pg": 1.33,
-    "total_pg": 2.5,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.333,
-     "3.5": 0.333
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.5,
-    "ppg": 1.33,
-    "xg_pg": 1.28,
-    "xga_pg": 1.36,
-    "xg_n": 6,
-    "g_minus_xg": -0.12,
-    "ga_minus_xga": -0.03,
-    "sot_pg": 4.3,
-    "sota_pg": 4.5
-   },
-   "last6_log": [
-    "20261025 H Troyes 0-0 (xG 0.84-0.39)",
-    "20261101 A Marseille 0-2 (xG 1.9-1.29)",
-    "20261106 H Strasbourg 3-1 (xG 1.17-0.75)",
-    "20261121 A Lens 1-1 (xG 0.82-2.36)",
-    "20261129 H Rennes 3-2 (xG 2.38-1.84)",
-    "20261204 H PSG 0-2 (xG 0.6-1.52)"
-   ],
-   "last_game_date": "20261204",
    "rest_days": 6,
    "rank": 12,
    "points": 17
@@ -1501,7 +1501,7 @@
     "20261205 A Paris FC 0-0 (xG 0.06-1.68)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 13,
    "points": 15
   },
@@ -1615,60 +1615,60 @@
     "20261205 H Lorient 0-2 (xG 1.21-2.02)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 14,
    "points": 13
   },
   "Auxerre": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 3,
-    "d": 3,
+    "d": 4,
     "l": 7,
-    "gf_pg": 1.15,
-    "ga_pg": 2.15,
-    "total_pg": 3.31,
+    "gf_pg": 1.14,
+    "ga_pg": 2.07,
+    "total_pg": 3.21,
     "over": {
-     "1.5": 0.846,
-     "2.5": 0.538,
-     "3.5": 0.462
+     "1.5": 0.857,
+     "2.5": 0.5,
+     "3.5": 0.429
     },
-    "btts": 0.769,
-    "clean_sheet": 0.077,
-    "failed_to_score": 0.154,
-    "ppg": 0.92,
-    "xg_pg": 1.28,
-    "xga_pg": 2.17,
-    "xg_n": 13,
-    "g_minus_xg": -0.12,
-    "ga_minus_xga": -0.02,
-    "sot_pg": 4.2,
+    "btts": 0.786,
+    "clean_sheet": 0.071,
+    "failed_to_score": 0.143,
+    "ppg": 0.93,
+    "xg_pg": 1.26,
+    "xga_pg": 2.12,
+    "xg_n": 14,
+    "g_minus_xg": -0.11,
+    "ga_minus_xga": -0.05,
+    "sot_pg": 4.1,
     "sota_pg": 5.2
    },
    "home": {
-    "gp": 6,
+    "gp": 7,
     "w": 2,
-    "d": 1,
+    "d": 2,
     "l": 3,
-    "gf_pg": 0.83,
-    "ga_pg": 1.33,
-    "total_pg": 2.17,
+    "gf_pg": 0.86,
+    "ga_pg": 1.29,
+    "total_pg": 2.14,
     "over": {
-     "1.5": 0.667,
-     "2.5": 0.333,
-     "3.5": 0.167
+     "1.5": 0.714,
+     "2.5": 0.286,
+     "3.5": 0.143
     },
-    "btts": 0.5,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.333,
-    "ppg": 1.17,
-    "xg_pg": 1.26,
-    "xga_pg": 1.28,
-    "xg_n": 6,
-    "g_minus_xg": -0.42,
-    "ga_minus_xga": 0.06,
-    "sot_pg": 4.8,
-    "sota_pg": 3.5
+    "btts": 0.571,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.286,
+    "ppg": 1.14,
+    "xg_pg": 1.21,
+    "xga_pg": 1.29,
+    "xg_n": 7,
+    "g_minus_xg": -0.36,
+    "ga_minus_xga": -0.01,
+    "sot_pg": 4.6,
+    "sota_pg": 3.7
    },
    "away": {
     "gp": 7,
@@ -1712,26 +1712,26 @@
     "clean_sheet": 0.0,
     "failed_to_score": 0.333,
     "ppg": 0.5,
-    "xg_pg": 0.85,
-    "xga_pg": 2.34,
+    "xg_pg": 0.79,
+    "xga_pg": 2.35,
     "xg_n": 6,
-    "g_minus_xg": -0.18,
-    "ga_minus_xga": -0.51,
-    "sot_pg": 3.0,
-    "sota_pg": 4.0
+    "g_minus_xg": -0.13,
+    "ga_minus_xga": -0.52,
+    "sot_pg": 2.7,
+    "sota_pg": 4.7
    },
    "last6_log": [
-    "20261025 H Le Mans 1-1 (xG 1.28-1.33)",
     "20261101 A Strasbourg 1-5 (xG 0.47-2.82)",
     "20261107 H Paris FC 0-1 (xG 0.81-0.76)",
     "20261121 A Monaco 1-1 (xG 0.28-2.4)",
     "20261129 H Marseille 0-2 (xG 0.94-2.59)",
-    "20261205 A Lille 1-1 (xG 1.31-4.14)"
+    "20261205 A Lille 1-1 (xG 1.31-4.14)",
+    "20261211 H Toulouse 1-1 (xG 0.96-1.38)"
    ],
-   "last_game_date": "20261205",
-   "rest_days": 5,
+   "last_game_date": "20261211",
+   "rest_days": 0,
    "rank": 15,
-   "points": 12
+   "points": 13
   },
   "Troyes": {
    "season": {
@@ -1843,7 +1843,7 @@
     "20261206 H Lyon 1-2 (xG 1.57-1.55)"
    ],
    "last_game_date": "20261206",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 16,
    "points": 11
   },
@@ -1957,7 +1957,7 @@
     "20261205 A Monaco 1-2 (xG 0.81-0.59)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 17,
    "points": 8
   },
@@ -2071,7 +2071,7 @@
     "20261205 A Lens 1-0 (xG 0.43-2.14)"
    ],
    "last_game_date": "20261205",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 18,
    "points": 5
   }
@@ -2806,7 +2806,8 @@
    "20241201 Toulouse 2-0 Auxerre",
    "20250209 Auxerre 2-2 Toulouse",
    "20250921 Auxerre 1-0 Toulouse",
-   "20260201 Toulouse 0-0 Auxerre"
+   "20260201 Toulouse 0-0 Auxerre",
+   "20261211 Auxerre 1-1 Toulouse"
   ],
   "Auxerre vs PSG": [
    "20241206 Auxerre 0-0 PSG",
