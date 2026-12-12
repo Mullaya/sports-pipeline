@@ -91,7 +91,35 @@ BLEAGUE_TEAMS = [
     (("niigata", "albirex"), ("니가타", "新潟", "NIIGATA")),
 ]
 
-TEAMS_BY_LEAGUE = {"KBL": KBL_TEAMS, "WKBL": WKBL_TEAMS, "BLEAGUE": BLEAGUE_TEAMS}
+# CBA(중국 남자프로농구, 2026-12-12 추가): KST 경기일로 저장(다른 아시아 리그와 동일)
+LEAGUES.setdefault("CBA_FS", {"path": "basketball/china/cba", "country": "39",
+                              "tournament": None, "tz": "Asia/Shanghai"})
+
+# (팀명=통계 키(한글, 배팅 사이트 표기), 약칭, 코드). 겹치는 키워드(로열/베이징, 광샤/저장, 광저우/라이온스)는 구체적인 것 먼저
+CBA_TEAMS = [
+    (("royal", "fighters"), ("베이징 로열파이터스", "베이징로열", "BJR")),
+    (("beijing", "ducks", "shougang"), ("베이징", "베이징", "BJ")),
+    (("guangzhou", "loong"), ("광저우", "광저우", "GZ")),
+    (("guangsha", "lions"), ("저장 광샤", "광샤", "ZJG")),
+    (("golden bulls", "chouzhou", "zhejiang"), ("저장 골든불스", "골든불스", "ZJC")),
+    (("guangdong", "southern tigers"), ("광둥", "광둥", "GD")),
+    (("liaoning", "leopards"), ("랴오닝", "랴오닝", "LN")),
+    (("shanghai", "sharks"), ("상하이", "상하이", "SH")),
+    (("shenzhen", "aviators"), ("선전", "선전", "SZ")),
+    (("shandong", "heroes", "kirin"), ("산둥", "산둥", "SD")),
+    (("xinjiang", "flying tigers"), ("신장", "신장", "XJ")),
+    (("jilin", "northeast tigers"), ("지린", "지린", "JL")),
+    (("fujian", "sturgeons"), ("푸젠", "푸젠", "FJ")),
+    (("tianjin", "pioneers"), ("톈진", "톈진", "TJ")),
+    (("qingdao", "eagles"), ("칭다오", "칭다오", "QD")),
+    (("shanxi", "loongs"), ("산시", "산시", "SX")),
+    (("sichuan", "blue whales"), ("쓰촨", "쓰촨", "SC")),
+    (("nanjing", "monkey", "tongxi"), ("난징", "난징", "NJ")),
+    (("ningbo", "rockets"), ("닝보", "닝보", "NB")),
+    (("jiangsu", "dragons", "kentier"), ("장쑤", "장쑤", "JS")),
+]
+
+TEAMS_BY_LEAGUE = {"KBL": KBL_TEAMS, "WKBL": WKBL_TEAMS, "BLEAGUE": BLEAGUE_TEAMS, "CBA": CBA_TEAMS}
 TEAMS = KBL_TEAMS   # 하위 호환
 
 STAT_KEYS = {

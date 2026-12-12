@@ -45,6 +45,9 @@ SOCCER_LEAGUES = {
                "tz": "Europe/Rome", "calendar": "split"},
     "LIGUE1": {"path": "football/france/ligue-1", "country": "77", "tournament": None,
                "tz": "Europe/Paris", "calendar": "split"},
+    # 네덜란드 에레디비시 (2026-12-12 추가, country는 결과 페이지에서 다시 추출)
+    "EREDIVISIE": {"path": "football/netherlands/eredivisie", "country": "139", "tournament": None,
+                   "tz": "Europe/Amsterdam", "calendar": "split"},
 }
 for _k, _v in SOCCER_LEAGUES.items():
     LEAGUES.setdefault(f"{_k}_FS", _v)
