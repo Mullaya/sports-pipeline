@@ -189,6 +189,17 @@ def run_daily(date: str = None, mlb_date: str = None):
     except Exception as e:
         print(f"  [BLEAGUE] 실패: {e}")
 
+    # CBA(중국 남자프로농구) 수집 (KST 날짜 = KST 어제, Flashscore 피드)
+    try:
+        cba_data = FlashscoreKBL("CBA").collect_daily(npb_date)
+        if cba_data["games"]:
+            uploader.upload_json(cba_data, "CBA", npb_date, "daily")
+            print(f"  [CBA] {len(cba_data['games'])}경기 완료")
+        else:
+            print(f"  [CBA] 경기 없음")
+    except Exception as e:
+        print(f"  [CBA] 실패: {e}")
+
     # V-리그 남자부(KOVO)·여자부(WKOVO) 수집 (한국 날짜 = KST 어제, 컵대회 포함)
     for league in ("KOVO", "WKOVO"):
         try:
@@ -278,6 +289,7 @@ def run_daily(date: str = None, mlb_date: str = None):
                                       "KBL": KBLCollector,
                                       "WKBL": lambda: FlashscoreKBL("WKBL"),
                                       "BLEAGUE": lambda: FlashscoreKBL("BLEAGUE"),
+                                      "CBA": lambda: FlashscoreKBL("CBA"),
                                       "KOVO": lambda: KOVOCollector("KOVO"),
                                       "WKOVO": lambda: KOVOCollector("WKOVO"),
                                       "ABL": ABLCollector,

@@ -51,6 +51,7 @@ def load_history(league: str, start: str, end: str):
         "WKBL": FlashscoreKBL("WKBL"),
         # B리그: 2025-26은 B1, 2026-27부터 B.League Premier (경로는 수집기가 시즌별로 선택)
         "BLEAGUE": FlashscoreKBL("BLEAGUE"),
+        "CBA": FlashscoreKBL("CBA"),
     }
     # 축구(J1~J3·K1·K2): 해당 리그 요청 때만 생성 (Flashscore 시즌 목록 조회 비용)
     if league in SOCCER_LEAGUES:
@@ -94,7 +95,7 @@ def load_history(league: str, start: str, end: str):
                     fail += 1
 
                 # NHL/NFL/KHL/NBA/KBL은 선수 기록이 일별 파일에 포함되어 있어 별도 추출 불필요
-                player_data = extract_player_data(data, league, date_str) if league not in ("NHL", "NFL", "KHL", "NBA", "NBL", "ABL", "LMP", "KBL", "KOVO", "WKOVO", "DEL", "CZE", "LIIGA", "SHL", "AHL", "OHL", "ALH", "KHL_FS", "WKBL", "BLEAGUE", *SOCCER_LEAGUES) else {"players": []}
+                player_data = extract_player_data(data, league, date_str) if league not in ("NHL", "NFL", "KHL", "NBA", "NBL", "ABL", "LMP", "KBL", "KOVO", "WKOVO", "DEL", "CZE", "LIIGA", "SHL", "AHL", "OHL", "ALH", "KHL_FS", "WKBL", "BLEAGUE", "CBA", *SOCCER_LEAGUES) else {"players": []}
                 if player_data["players"]:
                     uploader.upload_json(
                         player_data, league, date_str, "historical_players"

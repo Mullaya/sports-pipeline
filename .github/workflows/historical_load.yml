@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       league:
-        description: '리그 (MLB/KBO/NPB/NHL/NFL/KHL/NBA/NBL/ABL/KBL/WKBL/BLEAGUE/KOVO/WKOVO/DEL/CZE/LIIGA/SHL/AHL/OHL/ALH/J1/J2/J3/K1/K2/EPL/LALIGA/BUNDESLIGA/SERIEA/LIGUE1, KHL 지난 시즌은 KHL_FS)'
+        description: '리그 (MLB/KBO/NPB/NHL/NFL/KHL/NBA/NBL/ABL/KBL/WKBL/BLEAGUE/CBA/KOVO/WKOVO/DEL/CZE/LIIGA/SHL/AHL/OHL/ALH/J1/J2/J3/K1/K2/EPL/LALIGA/BUNDESLIGA/SERIEA/LIGUE1/EREDIVISIE, KHL 지난 시즌은 KHL_FS)'
         required: true
         default: 'MLB'
       start_date:
@@ -48,3 +48,16 @@ jobs:
             ${{ github.event.inputs.league }} \
             ${{ github.event.inputs.start_date }} \
             ${{ github.event.inputs.end_date }}
+
+      - name: 적재 후 통계 집계 (농구·축구 리그)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          git pull --ff-only origin main || git pull origin main
+          LG="${{ github.event.inputs.league }}"
+          case "$LG" in
+            KBL|WKBL|BLEAGUE|CBA|NBA) python analytics/build_kbl_stats.py "$LG" ;;
+            J1|J2|J3|K1|K2|EPL|LALIGA|BUNDESLIGA|SERIEA|LIGUE1|EREDIVISIE) python analytics/build_soccer_stats.py "$LG" ;;
+            *) echo "통계 집계 대상 아님: $LG" ;;
+          esac
