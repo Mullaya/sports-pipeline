@@ -200,6 +200,19 @@ def run_daily(date: str = None, mlb_date: str = None):
     except Exception as e:
         print(f"  [CBA] 실패: {e}")
 
+    # 유럽 클럽대항전·SBL·BNXT 농구 수집 (2026-12-15 추가)
+    from collectors.flashscore_kbl import EXTRA_BB
+    for _lg in EXTRA_BB:
+        try:
+            _d = FlashscoreKBL(_lg).collect_daily(npb_date)
+            if _d["games"]:
+                uploader.upload_json(_d, _lg, npb_date, "daily")
+                print(f"  [{_lg}] {len(_d['games'])}경기 완료")
+            else:
+                print(f"  [{_lg}] 경기 없음")
+        except Exception as e:
+            print(f"  [{_lg}] 실패: {e}")
+
     # V-리그 남자부(KOVO)·여자부(WKOVO) 수집 (한국 날짜 = KST 어제, 컵대회 포함)
     for league in ("KOVO", "WKOVO"):
         try:
@@ -290,6 +303,7 @@ def run_daily(date: str = None, mlb_date: str = None):
                                       "WKBL": lambda: FlashscoreKBL("WKBL"),
                                       "BLEAGUE": lambda: FlashscoreKBL("BLEAGUE"),
                                       "CBA": lambda: FlashscoreKBL("CBA"),
+                                      **{lg: (lambda lg=lg: FlashscoreKBL(lg)) for lg in ("EUROLEAGUE", "EUROCUP", "FIBAEC", "BCL", "SBL", "BNXT")},
                                       "KOVO": lambda: KOVOCollector("KOVO"),
                                       "WKOVO": lambda: KOVOCollector("WKOVO"),
                                       "ABL": ABLCollector,

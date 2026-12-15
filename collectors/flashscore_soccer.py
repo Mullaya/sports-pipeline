@@ -65,6 +65,19 @@ SOCCER_LEAGUES = {
                "tz": "Europe/Istanbul", "calendar": "split"},
     "SWISS": {"path": "football/switzerland/super-league", "country": "182", "tournament": None,
               "tz": "Europe/Zurich", "calendar": "split"},
+    # 2026-12-15 추가 2차 6개 리그
+    "PORTUGAL": {"path": "football/portugal/liga-portugal", "alt_paths": ["football/portugal/liga-portugal-betclic", "football/portugal/primeira-liga"],
+                 "country": "155", "tournament": None, "tz": "Europe/Lisbon", "calendar": "split"},
+    "BULGARIA": {"path": "football/bulgaria/efbet-liga", "alt_paths": ["football/bulgaria/parva-liga", "football/bulgaria/first-professional-league"],
+                 "country": "33", "tournament": None, "tz": "Europe/Sofia", "calendar": "split"},
+    "SCOTLAND": {"path": "football/scotland/premiership", "country": "199", "tournament": None,
+                 "tz": "Europe/London", "calendar": "split"},
+    "BRAZIL": {"path": "football/brazil/serie-a-betano", "alt_paths": ["football/brazil/serie-a"],
+               "country": "39", "tournament": None, "tz": "America/Sao_Paulo", "calendar": "year"},
+    "COLOMBIA": {"path": "football/colombia/primera-a", "alt_paths": ["football/colombia/liga-betplay"],
+                 "country": "51", "tournament": None, "tz": "America/Bogota", "calendar": "year"},
+    "ARGENTINA": {"path": "football/argentina/liga-profesional", "alt_paths": ["football/argentina/torneo-betano", "football/argentina/primera-division"],
+                  "country": "22", "tournament": None, "tz": "America/Argentina/Buenos_Aires", "calendar": "year"},
 }
 for _k, _v in SOCCER_LEAGUES.items():
     LEAGUES.setdefault(f"{_k}_FS", _v)
