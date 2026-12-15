@@ -43,11 +43,25 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           SKIP_EXISTING: ${{ github.event.inputs.skip_existing }}
+          LOCAL_COMMIT: '1'
         run: |
           python historical/load_history.py \
             ${{ github.event.inputs.league }} \
             ${{ github.event.inputs.start_date }} \
             ${{ github.event.inputs.end_date }}
+
+      - name: 적재 데이터 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "새 데이터 없음"; exit 0; fi
+          git commit -q -m "[${{ github.event.inputs.league }}] 초기적재 ${{ github.event.inputs.start_date }}~${{ github.event.inputs.end_date }}"
+          for i in $(seq 1 10); do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
 
       - name: 적재 후 통계 집계 (농구·축구 리그)
         env:

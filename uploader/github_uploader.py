@@ -54,6 +54,14 @@ class GitHubUploader:
         filename = f"{date}{FILE_SUFFIX.get(league, '')}.json"
         path = f"data/{league}/{subfolder}/{filename}"
         content = json.dumps(data, ensure_ascii=False, indent=2)
+        # LOCAL_COMMIT=1: 초기적재는 API 대신 작업 트리에 저장 → 워크플로우가 한 번에 커밋
+        # (날짜별 API 업로드는 병렬 백필 시 설치 토큰 시간당 한도(403)를 넘김)
+        if os.getenv("LOCAL_COMMIT") == "1":
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(content)
+            print(f"  💾 {league}/{subfolder}/{filename} 저장")
+            return True
         content_b64 = base64.b64encode(content.encode("utf-8")).decode("utf-8")
 
         url = f"{self.api_base}/contents/{path}"
@@ -82,6 +90,8 @@ class GitHubUploader:
 
     def file_exists(self, league: str, date: str, subfolder: str = "daily") -> bool:
         filename = f"{date}{FILE_SUFFIX.get(league, '')}.json"
+        if os.getenv("LOCAL_COMMIT") == "1":
+            return os.path.exists(f"data/{league}/{subfolder}/{filename}")
         return self._get_file_sha(f"data/{league}/{subfolder}/{filename}") is not None
 
     def _get_file_sha(self, path: str) -> str:
