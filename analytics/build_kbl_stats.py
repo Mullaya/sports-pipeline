@@ -57,6 +57,7 @@ SEASON_START = os.getenv(f"{LEAGUE}_SEASON_START", CONFIG[LEAGUE]["start"])
 OUT_PATH = f"analytics/{LEAGUE}_stats.json"
 TOTAL_LINES = CONFIG[LEAGUE]["lines"]
 COUNTED = ("REG", "PO", "FINAL")
+CUP_LEAGUES = {"EUROCUP", "FIBAEC"}   # 대회명에 cup이 들어가 CUP으로 분류되는 리그
 REG_MIN = CONFIG[LEAGUE].get("reg_min", 40)   # 정규 경기 시간(분) — 연장 1회 = 5분
 
 # B리그 홈 연고지 좌표 (통계 키 = 한글 팀명) — 이동거리 계산용
@@ -150,6 +151,9 @@ def load_games() -> list:
         for g in d.get("games", []):
             g["date"] = d.get("date") or os.path.basename(f)[:8]
             uniq[g["game_id"]] = normalize_nba(g) if LEAGUE == "NBA" else g
+    for g in uniq.values():
+        if LEAGUE in CUP_LEAGUES and g.get("game_type") == "CUP":
+            g["game_type"] = "REG"
     games = [g for g in uniq.values() if g.get("game_type") in COUNTED]
     if LEAGUE == "NBA":
         # 올스타전이 REG로 들어와서 정규 팀(20경기 이상 등장)끼리의 경기만 남김
@@ -436,12 +440,17 @@ def upload(content: str, path: str):
         return
     h = {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json"}
     url = f"https://api.github.com/repos/{repo}/contents/{path}"
-    r = requests.get(url, headers=h)
-    payload = {"message": f"[{LEAGUE}] 통계 집계 업데이트",
-               "content": base64.b64encode(content.encode()).decode(), "branch": "main"}
-    if r.status_code == 200:
-        payload["sha"] = r.json()["sha"]
-    r = requests.put(url, headers=h, json=payload)
+    import time
+    for attempt in range(6):   # 병렬 실행 시 main 갱신 충돌(409) 재시도
+        r = requests.get(url, headers=h, params={"ref": "main"})
+        payload = {"message": f"[{LEAGUE}] 통계 집계 업데이트",
+                   "content": base64.b64encode(content.encode()).decode(), "branch": "main"}
+        if r.status_code == 200:
+            payload["sha"] = r.json()["sha"]
+        r = requests.put(url, headers=h, json=payload)
+        if r.status_code != 409:
+            break
+        time.sleep(3 + attempt * 3)
     if r.status_code not in (200, 201):
         raise RuntimeError(f"업로드 실패 {r.status_code}: {r.text[:200]}")
     print(f"  📁 {path} 업로드 완료")
