@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_kst": "2026-12-15 13:36",
+  "generated_kst": "2026-12-15 13:59",
   "league": "BRAZIL",
   "season_start": "20260201",
   "games": 370,
@@ -2305,70 +2305,707 @@
   }
  },
  "h2h": {
-  "Bragantino vs Mirassol": [
-   "20251001 Mirassol 1-1 Bragantino",
-   "20260405 Mirassol 0-1 Bragantino",
-   "20261007 Bragantino 1-1 Mirassol"
+  "Cruzeiro vs Mirassol": [
+   "20250329 Cruzeiro 2-1 Mirassol",
+   "20250818 Mirassol 1-1 Cruzeiro",
+   "20260211 Mirassol 2-2 Cruzeiro",
+   "20260809 Cruzeiro 3-1 Mirassol"
   ],
-  "Palmeiras vs Vasco": [
-   "20251001 Palmeiras 3-0 Vasco",
-   "20260312 Vasco 2-1 Palmeiras",
-   "20260823 Palmeiras 4-1 Vasco"
+  "Atletico-MG vs Gremio": [
+   "20250329 Gremio 2-1 Atletico-MG",
+   "20250817 Atletico-MG 1-3 Gremio",
+   "20260225 Gremio 2-1 Atletico-MG",
+   "20260816 Atletico-MG 3-0 Gremio"
+  ],
+  "Flamengo RJ vs Internacional": [
+   "20250329 Flamengo RJ 1-1 Internacional",
+   "20250817 Internacional 1-3 Flamengo RJ",
+   "20260204 Flamengo RJ 1-1 Internacional",
+   "20260729 Internacional 1-1 Flamengo RJ"
+  ],
+  "Botafogo RJ vs Palmeiras": [
+   "20250330 Palmeiras 0-0 Botafogo RJ",
+   "20250817 Botafogo RJ 0-1 Palmeiras",
+   "20260318 Palmeiras 2-1 Botafogo RJ",
+   "20260906 Botafogo RJ 0-0 Palmeiras"
+  ],
+  "Santos vs Vasco": [
+   "20250330 Vasco 2-1 Santos",
+   "20250817 Santos 0-6 Vasco",
+   "20260226 Santos 2-1 Vasco",
+   "20260816 Vasco 0-3 Santos"
+  ],
+  "Bahia vs Corinthians": [
+   "20250330 Bahia 1-1 Corinthians",
+   "20250816 Corinthians 1-2 Bahia",
+   "20260128 Corinthians 1-2 Bahia",
+   "20260726 Bahia 1-1 Corinthians"
+  ],
+  "Corinthians vs Vasco": [
+   "20250405 Corinthians 3-0 Vasco",
+   "20250824 Vasco 2-3 Corinthians",
+   "20260426 Corinthians 1-0 Vasco",
+   "20261024 Vasco 3-2 Corinthians"
+  ],
+  "Atletico-MG vs Sao Paulo": [
+   "20250406 Atletico-MG 0-0 Sao Paulo",
+   "20250824 Sao Paulo 2-0 Atletico-MG",
+   "20260318 Atletico-MG 1-0 Sao Paulo",
+   "20260905 Sao Paulo 2-0 Atletico-MG"
+  ],
+  "Bragantino vs Fluminense": [
+   "20250406 Fluminense 2-1 Bragantino",
+   "20250823 Bragantino 4-2 Fluminense",
+   "20260717 Fluminense 1-1 Bragantino",
+   "20261202 Bragantino 2-1 Fluminense"
+  ],
+  "Cruzeiro vs Internacional": [
+   "20250406 Internacional 3-0 Cruzeiro",
+   "20250823 Cruzeiro 2-1 Internacional",
+   "20260722 Internacional 1-2 Cruzeiro",
+   "20261202 Cruzeiro 3-2 Internacional"
+  ],
+  "Flamengo RJ vs Vitoria": [
+   "20250406 Vitoria 1-2 Flamengo RJ",
+   "20250825 Flamengo RJ 8-0 Vitoria",
+   "20260210 Vitoria 1-2 Flamengo RJ",
+   "20260809 Flamengo RJ 2-0 Vitoria"
+  ],
+  "Bahia vs Santos": [
+   "20250406 Santos 2-2 Bahia",
+   "20250824 Bahia 2-0 Santos",
+   "20260425 Bahia 2-2 Santos",
+   "20261024 Santos 1-1 Bahia"
+  ],
+  "Botafogo RJ vs Bragantino": [
+   "20250412 Bragantino 1-0 Botafogo RJ",
+   "20250830 Botafogo RJ 4-1 Bragantino",
+   "20260321 Bragantino 1-2 Botafogo RJ",
+   "20260912 Botafogo RJ 1-1 Bragantino"
+  ],
+  "Corinthians vs Palmeiras": [
+   "20250412 Palmeiras 2-0 Corinthians",
+   "20250831 Corinthians 1-1 Palmeiras",
+   "20260412 Corinthians 0-0 Palmeiras",
+   "20261011 Palmeiras 4-1 Corinthians"
+  ],
+  "Bahia vs Mirassol": [
+   "20250413 Bahia 1-1 Mirassol",
+   "20250831 Mirassol 5-1 Bahia",
+   "20260411 Mirassol 1-2 Bahia",
+   "20261011 Bahia 1-0 Mirassol"
+  ],
+  "Flamengo RJ vs Gremio": [
+   "20250413 Gremio 0-2 Flamengo RJ",
+   "20250831 Flamengo RJ 1-1 Gremio",
+   "20260510 Gremio 0-1 Flamengo RJ",
+   "20261104 Flamengo RJ 3-1 Gremio"
+  ],
+  "Cruzeiro vs Sao Paulo": [
+   "20250413 Sao Paulo 1-1 Cruzeiro",
+   "20250830 Cruzeiro 1-0 Sao Paulo",
+   "20260404 Sao Paulo 4-1 Cruzeiro",
+   "20261007 Cruzeiro 2-0 Sao Paulo"
+  ],
+  "Fluminense vs Santos": [
+   "20250413 Fluminense 1-0 Santos",
+   "20250831 Santos 0-0 Fluminense",
+   "20260419 Santos 2-3 Fluminense",
+   "20261018 Fluminense 1-2 Santos"
+  ],
+  "Atletico-MG vs Vitoria": [
+   "20250413 Atletico-MG 2-2 Vitoria",
+   "20250831 Vitoria 1-0 Atletico-MG",
+   "20260314 Vitoria 2-0 Atletico-MG",
+   "20260829 Atletico-MG 2-1 Vitoria"
+  ],
+  "Botafogo RJ vs Sao Paulo": [
+   "20250416 Botafogo RJ 2-2 Sao Paulo",
+   "20250914 Sao Paulo 1-0 Botafogo RJ",
+   "20260523 Sao Paulo 1-1 Botafogo RJ",
+   "20261123 Botafogo RJ 1-1 Sao Paulo"
+  ],
+  "Gremio vs Mirassol": [
+   "20250416 Mirassol 4-1 Gremio",
+   "20250913 Gremio 0-1 Mirassol",
+   "20260717 Mirassol 2-1 Gremio",
+   "20261202 Gremio 1-0 Mirassol"
+  ],
+  "Corinthians vs Fluminense": [
+   "20250416 Corinthians 0-2 Fluminense",
+   "20250913 Fluminense 0-1 Corinthians",
+   "20260401 Fluminense 3-1 Corinthians",
+   "20260920 Corinthians 1-3 Fluminense"
+  ],
+  "Internacional vs Palmeiras": [
+   "20250416 Internacional 0-1 Palmeiras",
+   "20250913 Palmeiras 4-1 Internacional",
+   "20260212 Internacional 1-3 Palmeiras",
+   "20260809 Palmeiras 0-0 Internacional"
+  ],
+  "Atletico-MG vs Santos": [
+   "20250416 Santos 2-0 Atletico-MG",
+   "20250914 Atletico-MG 1-1 Santos",
+   "20260411 Santos 1-0 Atletico-MG",
+   "20261011 Atletico-MG 2-1 Santos"
+  ],
+  "Bahia vs Cruzeiro": [
+   "20250417 Cruzeiro 3-0 Bahia",
+   "20250915 Bahia 1-2 Cruzeiro",
+   "20260509 Bahia 1-2 Cruzeiro",
+   "20261105 Cruzeiro 3-2 Bahia"
+  ],
+  "Flamengo RJ vs Vasco": [
+   "20250419 Vasco 0-0 Flamengo RJ",
+   "20250921 Flamengo RJ 1-1 Vasco",
+   "20260503 Flamengo RJ 2-2 Vasco",
+   "20261029 Vasco 1-4 Flamengo RJ"
+  ],
+  "Gremio vs Internacional": [
+   "20250419 Gremio 1-1 Internacional",
+   "20250921 Internacional 2-3 Gremio",
+   "20260411 Internacional 0-0 Gremio",
+   "20261011 Gremio 1-1 Internacional"
+  ],
+  "Atletico-MG vs Botafogo RJ": [
+   "20250420 Atletico-MG 1-0 Botafogo RJ",
+   "20250920 Botafogo RJ 1-0 Atletico-MG",
+   "20260510 Atletico-MG 1-1 Botafogo RJ",
+   "20261104 Botafogo RJ 1-0 Atletico-MG"
+  ],
+  "Santos vs Sao Paulo": [
+   "20250420 Sao Paulo 2-1 Santos",
+   "20250921 Santos 1-0 Sao Paulo",
+   "20260204 Santos 1-1 Sao Paulo",
+   "20261002 Sao Paulo 1-2 Santos"
+  ],
+  "Fluminense vs Vitoria": [
+   "20250420 Fluminense 1-1 Vitoria",
+   "20250920 Vitoria 0-1 Fluminense",
+   "20260509 Fluminense 2-2 Vitoria",
+   "20261106 Vitoria 0-3 Fluminense"
+  ],
+  "Bragantino vs Cruzeiro": [
+   "20250420 Bragantino 1-0 Cruzeiro",
+   "20250921 Cruzeiro 2-1 Bragantino",
+   "20260412 Cruzeiro 2-1 Bragantino",
+   "20261012 Bragantino 4-2 Cruzeiro"
+  ],
+  "Atletico-MG vs Mirassol": [
+   "20250426 Mirassol 2-2 Atletico-MG",
+   "20250927 Atletico-MG 1-0 Mirassol",
+   "20260516 Atletico-MG 3-1 Mirassol",
+   "20261114 Mirassol 0-0 Atletico-MG"
+  ],
+  "Botafogo RJ vs Fluminense": [
+   "20250426 Botafogo RJ 2-0 Fluminense",
+   "20250928 Fluminense 2-0 Botafogo RJ",
+   "20260212 Fluminense 1-0 Botafogo RJ",
+   "20260808 Botafogo RJ 1-1 Fluminense"
+  ],
+  "Corinthians vs Flamengo RJ": [
+   "20250427 Flamengo RJ 4-0 Corinthians",
+   "20250928 Corinthians 1-2 Flamengo RJ",
+   "20260322 Corinthians 1-1 Flamengo RJ",
+   "20260913 Flamengo RJ 2-1 Corinthians"
+  ],
+  "Cruzeiro vs Vasco": [
+   "20250427 Cruzeiro 1-0 Vasco",
+   "20250927 Vasco 2-0 Cruzeiro",
+   "20260315 Cruzeiro 3-3 Vasco",
+   "20260829 Vasco 3-1 Cruzeiro"
+  ],
+  "Bahia vs Palmeiras": [
+   "20250427 Palmeiras 0-1 Bahia",
+   "20250928 Bahia 1-0 Palmeiras",
+   "20260405 Bahia 1-2 Palmeiras",
+   "20261008 Palmeiras 1-0 Bahia"
+  ],
+  "Gremio vs Vitoria": [
+   "20250427 Vitoria 1-1 Gremio",
+   "20250928 Gremio 3-1 Vitoria",
+   "20260319 Gremio 2-0 Vitoria",
+   "20260907 Vitoria 1-0 Gremio"
+  ],
+  "Bragantino vs Santos": [
+   "20250427 Santos 1-2 Bragantino",
+   "20250928 Bragantino 2-2 Santos",
+   "20260510 Santos 2-0 Bragantino",
+   "20261102 Bragantino 2-1 Santos"
   ],
   "Corinthians vs Internacional": [
+   "20250503 Corinthians 4-2 Internacional",
    "20251001 Internacional 1-1 Corinthians",
    "20260405 Corinthians 0-1 Internacional",
    "20261007 Internacional 2-1 Corinthians"
   ],
   "Bahia vs Botafogo RJ": [
+   "20250503 Bahia 1-0 Botafogo RJ",
    "20251001 Botafogo RJ 2-1 Bahia",
    "20260530 Bahia 2-1 Botafogo RJ",
    "20261128 Botafogo RJ 1-2 Bahia"
   ],
   "Gremio vs Santos": [
+   "20250504 Gremio 1-0 Santos",
    "20251001 Santos 1-1 Gremio",
    "20260523 Gremio 3-2 Santos",
    "20261123 Santos 0-2 Gremio"
   ],
+  "Palmeiras vs Vasco": [
+   "20250504 Vasco 0-1 Palmeiras",
+   "20251001 Palmeiras 3-0 Vasco",
+   "20260312 Vasco 2-1 Palmeiras",
+   "20260823 Palmeiras 4-1 Vasco"
+  ],
   "Cruzeiro vs Flamengo RJ": [
+   "20250504 Cruzeiro 2-1 Flamengo RJ",
    "20251002 Flamengo RJ 0-0 Cruzeiro",
    "20260311 Flamengo RJ 2-0 Cruzeiro",
    "20260822 Cruzeiro 2-1 Flamengo RJ"
   ],
+  "Bragantino vs Mirassol": [
+   "20250505 Bragantino 1-0 Mirassol",
+   "20251001 Mirassol 1-1 Bragantino",
+   "20260405 Mirassol 0-1 Bragantino",
+   "20261007 Bragantino 1-1 Mirassol"
+  ],
   "Bragantino vs Gremio": [
+   "20250510 Gremio 1-1 Bragantino",
    "20251004 Bragantino 1-0 Gremio",
    "20260312 Gremio 1-1 Bragantino",
    "20260823 Bragantino 1-0 Gremio"
   ],
-  "Atletico-MG vs Fluminense": [
-   "20251004 Fluminense 3-0 Atletico-MG",
-   "20260321 Fluminense 1-0 Atletico-MG",
-   "20260912 Atletico-MG 3-1 Fluminense"
-  ],
-  "Botafogo RJ vs Internacional": [
-   "20251004 Internacional 2-0 Botafogo RJ",
-   "20260425 Botafogo RJ 2-2 Internacional",
-   "20261024 Internacional 3-0 Botafogo RJ"
-  ],
   "Corinthians vs Mirassol": [
+   "20250510 Mirassol 2-1 Corinthians",
    "20251004 Corinthians 3-0 Mirassol",
    "20260503 Mirassol 2-1 Corinthians",
    "20261030 Corinthians 2-0 Mirassol"
   ],
-  "Palmeiras vs Sao Paulo": [
-   "20251005 Sao Paulo 2-3 Palmeiras",
-   "20260321 Sao Paulo 0-1 Palmeiras",
-   "20260912 Palmeiras 2-0 Sao Paulo"
-  ],
   "Vasco vs Vitoria": [
+   "20250510 Vitoria 2-1 Vasco",
    "20251005 Vasco 4-3 Vitoria",
    "20260716 Vitoria 1-0 Vasco",
    "20261202 Vasco 3-0 Vitoria"
   ],
   "Bahia vs Flamengo RJ": [
+   "20250510 Flamengo RJ 1-0 Bahia",
    "20251005 Bahia 1-0 Flamengo RJ",
    "20260419 Flamengo RJ 2-0 Bahia",
    "20261018 Bahia 0-3 Flamengo RJ"
+  ],
+  "Atletico-MG vs Fluminense": [
+   "20250511 Atletico-MG 3-2 Fluminense",
+   "20251004 Fluminense 3-0 Atletico-MG",
+   "20260321 Fluminense 1-0 Atletico-MG",
+   "20260912 Atletico-MG 3-1 Fluminense"
+  ],
+  "Palmeiras vs Sao Paulo": [
+   "20250511 Palmeiras 1-0 Sao Paulo",
+   "20251005 Sao Paulo 2-3 Palmeiras",
+   "20260321 Sao Paulo 0-1 Palmeiras",
+   "20260912 Palmeiras 2-0 Sao Paulo"
+  ],
+  "Botafogo RJ vs Internacional": [
+   "20250511 Botafogo RJ 4-0 Internacional",
+   "20251004 Internacional 2-0 Botafogo RJ",
+   "20260425 Botafogo RJ 2-2 Internacional",
+   "20261024 Internacional 3-0 Botafogo RJ"
+  ],
+  "Gremio vs Sao Paulo": [
+   "20250517 Sao Paulo 2-1 Gremio",
+   "20251016 Gremio 2-0 Sao Paulo",
+   "20260211 Sao Paulo 2-0 Gremio",
+   "20260808 Gremio 2-1 Sao Paulo"
+  ],
+  "Bahia vs Vitoria": [
+   "20250518 Bahia 2-1 Vitoria",
+   "20251016 Vitoria 2-1 Bahia",
+   "20260311 Bahia 1-1 Vitoria",
+   "20260823 Vitoria 0-2 Bahia"
+  ],
+  "Corinthians vs Santos": [
+   "20250518 Corinthians 1-0 Santos",
+   "20251015 Santos 3-1 Corinthians",
+   "20260315 Santos 1-1 Corinthians",
+   "20260830 Corinthians 0-1 Santos"
+  ],
+  "Bragantino vs Palmeiras": [
+   "20250518 Bragantino 1-2 Palmeiras",
+   "20251015 Palmeiras 5-1 Bragantino",
+   "20260426 Bragantino 0-1 Palmeiras",
+   "20261024 Palmeiras 2-0 Bragantino"
+  ],
+  "Botafogo RJ vs Flamengo RJ": [
+   "20250518 Flamengo RJ 0-0 Botafogo RJ",
+   "20251015 Botafogo RJ 0-3 Flamengo RJ",
+   "20260314 Botafogo RJ 0-3 Flamengo RJ",
+   "20260830 Flamengo RJ 3-0 Botafogo RJ"
+  ],
+  "Atletico-MG vs Cruzeiro": [
+   "20250518 Cruzeiro 0-0 Atletico-MG",
+   "20251015 Atletico-MG 1-1 Cruzeiro",
+   "20260502 Cruzeiro 1-3 Atletico-MG",
+   "20261029 Atletico-MG 0-1 Cruzeiro"
+  ],
+  "Internacional vs Mirassol": [
+   "20250518 Internacional 1-1 Mirassol",
+   "20251015 Mirassol 3-1 Internacional",
+   "20260419 Internacional 1-2 Mirassol",
+   "20261016 Mirassol 2-0 Internacional"
+  ],
+  "Fluminense vs Vasco": [
+   "20250524 Fluminense 2-1 Vasco",
+   "20251020 Vasco 2-0 Fluminense",
+   "20260318 Vasco 3-2 Fluminense",
+   "20260905 Fluminense 1-0 Vasco"
+  ],
+  "Mirassol vs Sao Paulo": [
+   "20250524 Sao Paulo 0-2 Mirassol",
+   "20251019 Mirassol 3-0 Sao Paulo",
+   "20260425 Sao Paulo 1-0 Mirassol",
+   "20261024 Mirassol 1-1 Sao Paulo"
+  ],
+  "Atletico-MG vs Corinthians": [
+   "20250524 Atletico-MG 0-0 Corinthians",
+   "20251018 Corinthians 1-0 Atletico-MG",
+   "20260524 Corinthians 1-0 Atletico-MG",
+   "20261125 Atletico-MG 1-1 Corinthians"
+  ],
+  "Bahia vs Gremio": [
+   "20250525 Gremio 1-0 Bahia",
+   "20251019 Bahia 4-0 Gremio",
+   "20260517 Bahia 1-1 Gremio",
+   "20261118 Gremio 0-0 Bahia"
+  ],
+  "Flamengo RJ vs Palmeiras": [
+   "20250525 Palmeiras 0-2 Flamengo RJ",
+   "20251019 Flamengo RJ 3-2 Palmeiras",
+   "20260523 Flamengo RJ 0-3 Palmeiras",
+   "20261121 Palmeiras 1-1 Flamengo RJ"
+  ],
+  "Santos vs Vitoria": [
+   "20250525 Vitoria 0-1 Santos",
+   "20251020 Santos 0-1 Vitoria",
+   "20260530 Santos 3-1 Vitoria",
+   "20261129 Vitoria 2-3 Santos"
+  ],
+  "Bahia vs Sao Paulo": [
+   "20250531 Bahia 2-1 Sao Paulo",
+   "20251025 Sao Paulo 2-0 Bahia",
+   "20260503 Sao Paulo 2-2 Bahia",
+   "20261028 Bahia 3-2 Sao Paulo"
+  ],
+  "Bragantino vs Vasco": [
+   "20250531 Vasco 0-2 Bragantino",
+   "20251026 Bragantino 0-3 Vasco",
+   "20260524 Vasco 0-3 Bragantino",
+   "20261122 Bragantino 1-0 Vasco"
+  ],
+  "Botafogo RJ vs Santos": [
+   "20250601 Santos 0-1 Botafogo RJ",
+   "20251026 Botafogo RJ 2-2 Santos",
+   "20260716 Botafogo RJ 2-1 Santos",
+   "20261202 Santos 4-0 Botafogo RJ"
+  ],
+  "Corinthians vs Vitoria": [
+   "20250601 Corinthians 0-0 Vitoria",
+   "20251025 Vitoria 0-1 Corinthians",
+   "20260418 Vitoria 0-0 Corinthians",
+   "20261019 Corinthians 1-1 Vitoria"
+  ],
+  "Cruzeiro vs Palmeiras": [
+   "20250601 Cruzeiro 2-1 Palmeiras",
+   "20251026 Palmeiras 0-0 Cruzeiro",
+   "20260516 Palmeiras 1-1 Cruzeiro",
+   "20261118 Cruzeiro 2-1 Palmeiras"
+  ],
+  "Fluminense vs Internacional": [
+   "20250601 Internacional 0-2 Fluminense",
+   "20251025 Fluminense 1-0 Internacional",
+   "20260503 Internacional 2-0 Fluminense",
+   "20261028 Fluminense 2-1 Internacional"
+  ],
+  "Bahia vs Bragantino": [
+   "20250612 Bragantino 0-3 Bahia",
+   "20251102 Bahia 2-1 Bragantino",
+   "20260318 Bahia 2-0 Bragantino",
+   "20260905 Bragantino 2-3 Bahia"
+  ],
+  "Cruzeiro vs Vitoria": [
+   "20250612 Vitoria 0-0 Cruzeiro",
+   "20251101 Cruzeiro 3-1 Vitoria",
+   "20260401 Cruzeiro 3-0 Vitoria",
+   "20260920 Vitoria 1-3 Cruzeiro"
+  ],
+  "Corinthians vs Gremio": [
+   "20250612 Gremio 1-1 Corinthians",
+   "20251102 Corinthians 2-0 Gremio",
+   "20260530 Gremio 1-3 Corinthians",
+   "20261129 Corinthians 3-1 Gremio"
+  ],
+  "Atletico-MG vs Internacional": [
+   "20250612 Atletico-MG 2-0 Internacional",
+   "20251102 Internacional 0-0 Atletico-MG",
+   "20260311 Atletico-MG 1-0 Internacional",
+   "20260822 Internacional 0-0 Atletico-MG"
+  ],
+  "Sao Paulo vs Vasco": [
+   "20250612 Sao Paulo 1-3 Vasco",
+   "20251102 Vasco 0-2 Sao Paulo",
+   "20260418 Vasco 2-1 Sao Paulo",
+   "20261017 Sao Paulo 1-0 Vasco"
+  ],
+  "Flamengo RJ vs Sao Paulo": [
+   "20250712 Flamengo RJ 2-0 Sao Paulo",
+   "20251105 Sao Paulo 2-2 Flamengo RJ",
+   "20260128 Sao Paulo 2-1 Flamengo RJ",
+   "20260726 Flamengo RJ 1-1 Sao Paulo"
+  ],
+  "Internacional vs Vitoria": [
+   "20250712 Internacional 1-0 Vitoria",
+   "20251105 Vitoria 1-0 Internacional",
+   "20260523 Vitoria 2-0 Internacional",
+   "20261123 Internacional 2-5 Vitoria"
+  ],
+  "Botafogo RJ vs Vasco": [
+   "20250712 Vasco 0-2 Botafogo RJ",
+   "20251105 Botafogo RJ 3-0 Vasco",
+   "20260404 Vasco 1-2 Botafogo RJ",
+   "20261007 Botafogo RJ 1-2 Vasco"
+  ],
+  "Atletico-MG vs Bahia": [
+   "20250712 Bahia 2-1 Atletico-MG",
+   "20251105 Atletico-MG 3-0 Bahia",
+   "20260721 Atletico-MG 1-1 Bahia",
+   "20261202 Bahia 2-1 Atletico-MG"
+  ],
+  "Bragantino vs Corinthians": [
+   "20250713 Corinthians 1-2 Bragantino",
+   "20251105 Bragantino 2-1 Corinthians",
+   "20260212 Corinthians 2-0 Bragantino",
+   "20260809 Bragantino 0-2 Corinthians"
+  ],
+  "Cruzeiro vs Gremio": [
+   "20250713 Cruzeiro 4-1 Gremio",
+   "20251105 Gremio 0-1 Cruzeiro",
+   "20260418 Cruzeiro 2-0 Gremio",
+   "20261018 Gremio 2-4 Cruzeiro"
+  ],
+  "Mirassol vs Palmeiras": [
+   "20250716 Palmeiras 1-1 Mirassol",
+   "20251109 Mirassol 2-1 Palmeiras",
+   "20260315 Palmeiras 1-0 Mirassol",
+   "20260830 Mirassol 1-1 Palmeiras"
+  ],
+  "Flamengo RJ vs Santos": [
+   "20250716 Santos 1-0 Flamengo RJ",
+   "20251109 Flamengo RJ 3-2 Santos",
+   "20260405 Flamengo RJ 3-1 Santos",
+   "20261008 Santos 2-2 Flamengo RJ"
+  ],
+  "Botafogo RJ vs Vitoria": [
+   "20250716 Botafogo RJ 0-0 Vitoria",
+   "20251109 Vitoria 0-0 Botafogo RJ",
+   "20260723 Botafogo RJ 0-0 Vitoria",
+   "20260816 Vitoria 1-0 Botafogo RJ"
+  ],
+  "Bragantino vs Sao Paulo": [
+   "20250716 Bragantino 2-2 Sao Paulo",
+   "20251108 Sao Paulo 0-1 Bragantino",
+   "20260315 Bragantino 1-2 Sao Paulo",
+   "20260829 Sao Paulo 2-1 Bragantino"
+  ],
+  "Cruzeiro vs Fluminense": [
+   "20250717 Fluminense 0-2 Cruzeiro",
+   "20251109 Cruzeiro 0-0 Fluminense",
+   "20260531 Cruzeiro 1-1 Fluminense",
+   "20261127 Fluminense 0-1 Cruzeiro"
+  ],
+  "Gremio vs Vasco": [
+   "20250719 Vasco 1-1 Gremio",
+   "20251119 Gremio 2-0 Vasco",
+   "20260322 Vasco 2-1 Gremio",
+   "20260912 Gremio 1-2 Vasco"
+  ],
+  "Mirassol vs Santos": [
+   "20250719 Mirassol 3-0 Santos",
+   "20251119 Santos 1-1 Mirassol",
+   "20260310 Mirassol 2-2 Santos",
+   "20260823 Santos 1-1 Mirassol"
+  ],
+  "Corinthians vs Sao Paulo": [
+   "20250719 Sao Paulo 2-0 Corinthians",
+   "20251120 Corinthians 3-1 Sao Paulo",
+   "20260510 Corinthians 3-2 Sao Paulo",
+   "20261104 Sao Paulo 0-0 Corinthians"
+  ],
+  "Bragantino vs Vitoria": [
+   "20250720 Vitoria 1-0 Bragantino",
+   "20251203 Bragantino 4-0 Vitoria",
+   "20260517 Bragantino 2-0 Vitoria",
+   "20261119 Vitoria 2-1 Bragantino"
+  ],
+  "Atletico-MG vs Palmeiras": [
+   "20250720 Palmeiras 3-2 Atletico-MG",
+   "20251203 Atletico-MG 0-3 Palmeiras",
+   "20260128 Atletico-MG 2-2 Palmeiras",
+   "20260726 Palmeiras 1-2 Atletico-MG"
+  ],
+  "Flamengo RJ vs Fluminense": [
+   "20250720 Flamengo RJ 1-0 Fluminense",
+   "20251119 Fluminense 2-1 Flamengo RJ",
+   "20260412 Fluminense 1-2 Flamengo RJ",
+   "20261011 Flamengo RJ 1-0 Fluminense"
+  ],
+  "Fluminense vs Palmeiras": [
+   "20250723 Fluminense 1-2 Palmeiras",
+   "20251122 Palmeiras 0-0 Fluminense",
+   "20260225 Palmeiras 2-1 Fluminense",
+   "20260815 Fluminense 3-2 Palmeiras"
+  ],
+  "Corinthians vs Cruzeiro": [
+   "20250723 Corinthians 0-0 Cruzeiro",
+   "20251123 Cruzeiro 3-0 Corinthians",
+   "20260225 Cruzeiro 1-1 Corinthians",
+   "20260816 Corinthians 1-2 Cruzeiro"
+  ],
+  "Bragantino vs Flamengo RJ": [
+   "20250723 Bragantino 1-2 Flamengo RJ",
+   "20251122 Flamengo RJ 3-0 Bragantino",
+   "20260402 Bragantino 3-0 Flamengo RJ",
+   "20260920 Flamengo RJ 2-1 Bragantino"
+  ],
+  "Internacional vs Santos": [
+   "20250723 Santos 1-2 Internacional",
+   "20251124 Internacional 1-1 Santos",
+   "20260318 Santos 1-2 Internacional",
+   "20260906 Internacional 2-3 Santos"
+  ],
+  "Botafogo RJ vs Corinthians": [
+   "20250726 Botafogo RJ 1-1 Corinthians",
+   "20251130 Corinthians 2-2 Botafogo RJ",
+   "20260517 Botafogo RJ 3-1 Corinthians",
+   "20261118 Corinthians 4-0 Botafogo RJ"
+  ],
+  "Mirassol vs Vitoria": [
+   "20250726 Mirassol 1-1 Vitoria",
+   "20251129 Vitoria 2-0 Mirassol",
+   "20260322 Vitoria 1-0 Mirassol",
+   "20260913 Mirassol 2-2 Vitoria"
+  ],
+  "Gremio vs Palmeiras": [
+   "20250726 Palmeiras 1-0 Gremio",
+   "20251125 Gremio 3-2 Palmeiras",
+   "20260402 Palmeiras 2-1 Gremio",
+   "20260920 Gremio 0-0 Palmeiras"
+  ],
+  "Fluminense vs Sao Paulo": [
+   "20250727 Sao Paulo 3-1 Fluminense",
+   "20251127 Fluminense 6-0 Sao Paulo",
+   "20260516 Fluminense 2-1 Sao Paulo",
+   "20261119 Sao Paulo 0-1 Fluminense"
+  ],
+  "Internacional vs Vasco": [
+   "20250727 Internacional 1-1 Vasco",
+   "20251128 Vasco 5-1 Internacional",
+   "20260516 Internacional 4-1 Vasco",
+   "20261119 Vasco 2-1 Internacional"
+  ],
+  "Atletico-MG vs Flamengo RJ": [
+   "20250727 Flamengo RJ 1-0 Atletico-MG",
+   "20251125 Atletico-MG 1-1 Flamengo RJ",
+   "20260426 Atletico-MG 0-4 Flamengo RJ",
+   "20261026 Flamengo RJ 3-2 Atletico-MG"
+  ],
+  "Mirassol vs Vasco": [
+   "20250802 Mirassol 3-2 Vasco",
+   "20251202 Vasco 0-2 Mirassol",
+   "20260129 Mirassol 2-1 Vasco",
+   "20260725 Vasco 1-1 Mirassol"
+  ],
+  "Fluminense vs Gremio": [
+   "20250802 Fluminense 1-0 Gremio",
+   "20251202 Gremio 1-2 Fluminense",
+   "20260128 Fluminense 2-1 Gremio",
+   "20260726 Gremio 1-1 Fluminense"
+  ],
+  "Botafogo RJ vs Cruzeiro": [
+   "20250803 Botafogo RJ 0-2 Cruzeiro",
+   "20251204 Cruzeiro 2-2 Botafogo RJ",
+   "20260129 Botafogo RJ 4-0 Cruzeiro",
+   "20260726 Cruzeiro 0-1 Botafogo RJ"
+  ],
+  "Atletico-MG vs Bragantino": [
+   "20250803 Atletico-MG 2-1 Bragantino",
+   "20251116 Bragantino 2-0 Atletico-MG",
+   "20260204 Bragantino 1-0 Atletico-MG",
+   "20261003 Atletico-MG 1-0 Bragantino"
+  ],
+  "Palmeiras vs Vitoria": [
+   "20250803 Vitoria 2-2 Palmeiras",
+   "20251119 Palmeiras 0-0 Vitoria",
+   "20260204 Palmeiras 5-1 Vitoria",
+   "20260729 Vitoria 0-4 Palmeiras"
+  ],
+  "Internacional vs Sao Paulo": [
+   "20250803 Internacional 1-2 Sao Paulo",
+   "20251203 Sao Paulo 3-0 Internacional",
+   "20260401 Internacional 1-1 Sao Paulo",
+   "20260919 Sao Paulo 1-0 Internacional"
+  ],
+  "Bragantino vs Internacional": [
+   "20250809 Bragantino 1-3 Internacional",
+   "20251207 Internacional 3-1 Bragantino",
+   "20260531 Bragantino 3-1 Internacional",
+   "20261129 Internacional 1-0 Bragantino"
+  ],
+  "Flamengo RJ vs Mirassol": [
+   "20250809 Flamengo RJ 2-1 Mirassol",
+   "20251206 Mirassol 3-3 Flamengo RJ",
+   "20260816 Mirassol 1-5 Flamengo RJ",
+   "20260902 Flamengo RJ 2-0 Mirassol"
+  ],
+  "Sao Paulo vs Vitoria": [
+   "20250809 Sao Paulo 2-0 Vitoria",
+   "20251207 Vitoria 1-0 Sao Paulo",
+   "20260411 Vitoria 2-0 Sao Paulo",
+   "20261010 Sao Paulo 2-1 Vitoria"
+  ],
+  "Bahia vs Fluminense": [
+   "20250809 Bahia 3-3 Fluminense",
+   "20251207 Fluminense 2-0 Bahia",
+   "20260205 Bahia 1-1 Fluminense",
+   "20260729 Fluminense 0-0 Bahia"
+  ],
+  "Atletico-MG vs Vasco": [
+   "20250810 Vasco 1-1 Atletico-MG",
+   "20251207 Atletico-MG 5-0 Vasco",
+   "20260531 Vasco 0-1 Atletico-MG",
+   "20261129 Atletico-MG 0-2 Vasco"
+  ],
+  "Cruzeiro vs Santos": [
+   "20250810 Cruzeiro 1-2 Santos",
+   "20251207 Santos 3-0 Cruzeiro",
+   "20260322 Cruzeiro 0-0 Santos",
+   "20260912 Santos 2-1 Cruzeiro"
+  ],
+  "Botafogo RJ vs Mirassol": [
+   "20250917 Botafogo RJ 3-3 Mirassol",
+   "20251101 Mirassol 0-0 Botafogo RJ",
+   "20260401 Botafogo RJ 3-2 Mirassol",
+   "20260919 Mirassol 2-0 Botafogo RJ"
+  ],
+  "Botafogo RJ vs Gremio": [
+   "20250924 Gremio 1-1 Botafogo RJ",
+   "20251122 Botafogo RJ 3-2 Gremio",
+   "20260204 Gremio 5-3 Botafogo RJ",
+   "20260916 Botafogo RJ 3-2 Gremio"
+  ],
+  "Bahia vs Vasco": [
+   "20250924 Vasco 3-1 Bahia",
+   "20251123 Bahia 1-0 Vasco",
+   "20260211 Vasco 0-1 Bahia",
+   "20260809 Bahia 0-0 Vasco"
   ],
   "Fluminense vs Mirassol": [
    "20251008 Mirassol 2-1 Fluminense",
@@ -2376,347 +3013,17 @@
    "20260523 Mirassol 1-0 Fluminense",
    "20261122 Fluminense 1-0 Mirassol"
   ],
-  "Bragantino vs Palmeiras": [
-   "20251015 Palmeiras 5-1 Bragantino",
-   "20260426 Bragantino 0-1 Palmeiras",
-   "20261024 Palmeiras 2-0 Bragantino"
-  ],
-  "Botafogo RJ vs Flamengo RJ": [
-   "20251015 Botafogo RJ 0-3 Flamengo RJ",
-   "20260314 Botafogo RJ 0-3 Flamengo RJ",
-   "20260830 Flamengo RJ 3-0 Botafogo RJ"
-  ],
-  "Internacional vs Mirassol": [
-   "20251015 Mirassol 3-1 Internacional",
-   "20260419 Internacional 1-2 Mirassol",
-   "20261016 Mirassol 2-0 Internacional"
-  ],
-  "Atletico-MG vs Cruzeiro": [
-   "20251015 Atletico-MG 1-1 Cruzeiro",
-   "20260502 Cruzeiro 1-3 Atletico-MG",
-   "20261029 Atletico-MG 0-1 Cruzeiro"
-  ],
-  "Corinthians vs Santos": [
-   "20251015 Santos 3-1 Corinthians",
-   "20260315 Santos 1-1 Corinthians",
-   "20260830 Corinthians 0-1 Santos"
-  ],
-  "Gremio vs Sao Paulo": [
-   "20251016 Gremio 2-0 Sao Paulo",
-   "20260211 Sao Paulo 2-0 Gremio",
-   "20260808 Gremio 2-1 Sao Paulo"
-  ],
-  "Bahia vs Vitoria": [
-   "20251016 Vitoria 2-1 Bahia",
-   "20260311 Bahia 1-1 Vitoria",
-   "20260823 Vitoria 0-2 Bahia"
-  ],
-  "Atletico-MG vs Corinthians": [
-   "20251018 Corinthians 1-0 Atletico-MG",
-   "20260524 Corinthians 1-0 Atletico-MG",
-   "20261125 Atletico-MG 1-1 Corinthians"
-  ],
-  "Flamengo RJ vs Palmeiras": [
-   "20251019 Flamengo RJ 3-2 Palmeiras",
-   "20260523 Flamengo RJ 0-3 Palmeiras",
-   "20261121 Palmeiras 1-1 Flamengo RJ"
-  ],
-  "Mirassol vs Sao Paulo": [
-   "20251019 Mirassol 3-0 Sao Paulo",
-   "20260425 Sao Paulo 1-0 Mirassol",
-   "20261024 Mirassol 1-1 Sao Paulo"
-  ],
-  "Bahia vs Gremio": [
-   "20251019 Bahia 4-0 Gremio",
-   "20260517 Bahia 1-1 Gremio",
-   "20261118 Gremio 0-0 Bahia"
-  ],
-  "Fluminense vs Vasco": [
-   "20251020 Vasco 2-0 Fluminense",
-   "20260318 Vasco 3-2 Fluminense",
-   "20260905 Fluminense 1-0 Vasco"
-  ],
-  "Santos vs Vitoria": [
-   "20251020 Santos 0-1 Vitoria",
-   "20260530 Santos 3-1 Vitoria",
-   "20261129 Vitoria 2-3 Santos"
-  ],
   "Bahia vs Internacional": [
    "20251022 Bahia 1-0 Internacional",
    "20251108 Internacional 2-2 Bahia",
    "20260315 Internacional 0-1 Bahia",
    "20260830 Bahia 3-2 Internacional"
   ],
-  "Corinthians vs Vitoria": [
-   "20251025 Vitoria 0-1 Corinthians",
-   "20260418 Vitoria 0-0 Corinthians",
-   "20261019 Corinthians 1-1 Vitoria"
-  ],
-  "Fluminense vs Internacional": [
-   "20251025 Fluminense 1-0 Internacional",
-   "20260503 Internacional 2-0 Fluminense",
-   "20261028 Fluminense 2-1 Internacional"
-  ],
-  "Bahia vs Sao Paulo": [
-   "20251025 Sao Paulo 2-0 Bahia",
-   "20260503 Sao Paulo 2-2 Bahia",
-   "20261028 Bahia 3-2 Sao Paulo"
-  ],
-  "Botafogo RJ vs Santos": [
-   "20251026 Botafogo RJ 2-2 Santos",
-   "20260716 Botafogo RJ 2-1 Santos",
-   "20261202 Santos 4-0 Botafogo RJ"
-  ],
-  "Bragantino vs Vasco": [
-   "20251026 Bragantino 0-3 Vasco",
-   "20260524 Vasco 0-3 Bragantino",
-   "20261122 Bragantino 1-0 Vasco"
-  ],
-  "Cruzeiro vs Palmeiras": [
-   "20251026 Palmeiras 0-0 Cruzeiro",
-   "20260516 Palmeiras 1-1 Cruzeiro",
-   "20261118 Cruzeiro 2-1 Palmeiras"
-  ],
-  "Cruzeiro vs Vitoria": [
-   "20251101 Cruzeiro 3-1 Vitoria",
-   "20260401 Cruzeiro 3-0 Vitoria",
-   "20260920 Vitoria 1-3 Cruzeiro"
-  ],
-  "Botafogo RJ vs Mirassol": [
-   "20251101 Mirassol 0-0 Botafogo RJ",
-   "20260401 Botafogo RJ 3-2 Mirassol",
-   "20260919 Mirassol 2-0 Botafogo RJ"
-  ],
-  "Bahia vs Bragantino": [
-   "20251102 Bahia 2-1 Bragantino",
-   "20260318 Bahia 2-0 Bragantino",
-   "20260905 Bragantino 2-3 Bahia"
-  ],
-  "Corinthians vs Gremio": [
-   "20251102 Corinthians 2-0 Gremio",
-   "20260530 Gremio 1-3 Corinthians",
-   "20261129 Corinthians 3-1 Gremio"
-  ],
-  "Atletico-MG vs Internacional": [
-   "20251102 Internacional 0-0 Atletico-MG",
-   "20260311 Atletico-MG 1-0 Internacional",
-   "20260822 Internacional 0-0 Atletico-MG"
-  ],
-  "Sao Paulo vs Vasco": [
-   "20251102 Vasco 0-2 Sao Paulo",
-   "20260418 Vasco 2-1 Sao Paulo",
-   "20261017 Sao Paulo 1-0 Vasco"
-  ],
-  "Bragantino vs Corinthians": [
-   "20251105 Bragantino 2-1 Corinthians",
-   "20260212 Corinthians 2-0 Bragantino",
-   "20260809 Bragantino 0-2 Corinthians"
-  ],
-  "Internacional vs Vitoria": [
-   "20251105 Vitoria 1-0 Internacional",
-   "20260523 Vitoria 2-0 Internacional",
-   "20261123 Internacional 2-5 Vitoria"
-  ],
-  "Botafogo RJ vs Vasco": [
-   "20251105 Botafogo RJ 3-0 Vasco",
-   "20260404 Vasco 1-2 Botafogo RJ",
-   "20261007 Botafogo RJ 1-2 Vasco"
-  ],
-  "Atletico-MG vs Bahia": [
-   "20251105 Atletico-MG 3-0 Bahia",
-   "20260721 Atletico-MG 1-1 Bahia",
-   "20261202 Bahia 2-1 Atletico-MG"
-  ],
-  "Cruzeiro vs Gremio": [
-   "20251105 Gremio 0-1 Cruzeiro",
-   "20260418 Cruzeiro 2-0 Gremio",
-   "20261018 Gremio 2-4 Cruzeiro"
-  ],
-  "Flamengo RJ vs Sao Paulo": [
-   "20251105 Sao Paulo 2-2 Flamengo RJ",
-   "20260128 Sao Paulo 2-1 Flamengo RJ",
-   "20260726 Flamengo RJ 1-1 Sao Paulo"
-  ],
   "Palmeiras vs Santos": [
    "20251106 Palmeiras 2-0 Santos",
    "20251115 Santos 1-0 Palmeiras",
    "20260502 Palmeiras 1-1 Santos",
    "20261028 Santos 0-0 Palmeiras"
-  ],
-  "Bragantino vs Sao Paulo": [
-   "20251108 Sao Paulo 0-1 Bragantino",
-   "20260315 Bragantino 1-2 Sao Paulo",
-   "20260829 Sao Paulo 2-1 Bragantino"
-  ],
-  "Cruzeiro vs Fluminense": [
-   "20251109 Cruzeiro 0-0 Fluminense",
-   "20260531 Cruzeiro 1-1 Fluminense",
-   "20261127 Fluminense 0-1 Cruzeiro"
-  ],
-  "Botafogo RJ vs Vitoria": [
-   "20251109 Vitoria 0-0 Botafogo RJ",
-   "20260723 Botafogo RJ 0-0 Vitoria",
-   "20260816 Vitoria 1-0 Botafogo RJ"
-  ],
-  "Flamengo RJ vs Santos": [
-   "20251109 Flamengo RJ 3-2 Santos",
-   "20260405 Flamengo RJ 3-1 Santos",
-   "20261008 Santos 2-2 Flamengo RJ"
-  ],
-  "Mirassol vs Palmeiras": [
-   "20251109 Mirassol 2-1 Palmeiras",
-   "20260315 Palmeiras 1-0 Mirassol",
-   "20260830 Mirassol 1-1 Palmeiras"
-  ],
-  "Atletico-MG vs Bragantino": [
-   "20251116 Bragantino 2-0 Atletico-MG",
-   "20260204 Bragantino 1-0 Atletico-MG",
-   "20261003 Atletico-MG 1-0 Bragantino"
-  ],
-  "Palmeiras vs Vitoria": [
-   "20251119 Palmeiras 0-0 Vitoria",
-   "20260204 Palmeiras 5-1 Vitoria",
-   "20260729 Vitoria 0-4 Palmeiras"
-  ],
-  "Flamengo RJ vs Fluminense": [
-   "20251119 Fluminense 2-1 Flamengo RJ",
-   "20260412 Fluminense 1-2 Flamengo RJ",
-   "20261011 Flamengo RJ 1-0 Fluminense"
-  ],
-  "Gremio vs Vasco": [
-   "20251119 Gremio 2-0 Vasco",
-   "20260322 Vasco 2-1 Gremio",
-   "20260912 Gremio 1-2 Vasco"
-  ],
-  "Mirassol vs Santos": [
-   "20251119 Santos 1-1 Mirassol",
-   "20260310 Mirassol 2-2 Santos",
-   "20260823 Santos 1-1 Mirassol"
-  ],
-  "Corinthians vs Sao Paulo": [
-   "20251120 Corinthians 3-1 Sao Paulo",
-   "20260510 Corinthians 3-2 Sao Paulo",
-   "20261104 Sao Paulo 0-0 Corinthians"
-  ],
-  "Botafogo RJ vs Gremio": [
-   "20251122 Botafogo RJ 3-2 Gremio",
-   "20260204 Gremio 5-3 Botafogo RJ",
-   "20260916 Botafogo RJ 3-2 Gremio"
-  ],
-  "Bragantino vs Flamengo RJ": [
-   "20251122 Flamengo RJ 3-0 Bragantino",
-   "20260402 Bragantino 3-0 Flamengo RJ",
-   "20260920 Flamengo RJ 2-1 Bragantino"
-  ],
-  "Fluminense vs Palmeiras": [
-   "20251122 Palmeiras 0-0 Fluminense",
-   "20260225 Palmeiras 2-1 Fluminense",
-   "20260815 Fluminense 3-2 Palmeiras"
-  ],
-  "Bahia vs Vasco": [
-   "20251123 Bahia 1-0 Vasco",
-   "20260211 Vasco 0-1 Bahia",
-   "20260809 Bahia 0-0 Vasco"
-  ],
-  "Corinthians vs Cruzeiro": [
-   "20251123 Cruzeiro 3-0 Corinthians",
-   "20260225 Cruzeiro 1-1 Corinthians",
-   "20260816 Corinthians 1-2 Cruzeiro"
-  ],
-  "Internacional vs Santos": [
-   "20251124 Internacional 1-1 Santos",
-   "20260318 Santos 1-2 Internacional",
-   "20260906 Internacional 2-3 Santos"
-  ],
-  "Atletico-MG vs Flamengo RJ": [
-   "20251125 Atletico-MG 1-1 Flamengo RJ",
-   "20260426 Atletico-MG 0-4 Flamengo RJ",
-   "20261026 Flamengo RJ 3-2 Atletico-MG"
-  ],
-  "Gremio vs Palmeiras": [
-   "20251125 Gremio 3-2 Palmeiras",
-   "20260402 Palmeiras 2-1 Gremio",
-   "20260920 Gremio 0-0 Palmeiras"
-  ],
-  "Fluminense vs Sao Paulo": [
-   "20251127 Fluminense 6-0 Sao Paulo",
-   "20260516 Fluminense 2-1 Sao Paulo",
-   "20261119 Sao Paulo 0-1 Fluminense"
-  ],
-  "Internacional vs Vasco": [
-   "20251128 Vasco 5-1 Internacional",
-   "20260516 Internacional 4-1 Vasco",
-   "20261119 Vasco 2-1 Internacional"
-  ],
-  "Mirassol vs Vitoria": [
-   "20251129 Vitoria 2-0 Mirassol",
-   "20260322 Vitoria 1-0 Mirassol",
-   "20260913 Mirassol 2-2 Vitoria"
-  ],
-  "Botafogo RJ vs Corinthians": [
-   "20251130 Corinthians 2-2 Botafogo RJ",
-   "20260517 Botafogo RJ 3-1 Corinthians",
-   "20261118 Corinthians 4-0 Botafogo RJ"
-  ],
-  "Mirassol vs Vasco": [
-   "20251202 Vasco 0-2 Mirassol",
-   "20260129 Mirassol 2-1 Vasco",
-   "20260725 Vasco 1-1 Mirassol"
-  ],
-  "Fluminense vs Gremio": [
-   "20251202 Gremio 1-2 Fluminense",
-   "20260128 Fluminense 2-1 Gremio",
-   "20260726 Gremio 1-1 Fluminense"
-  ],
-  "Bragantino vs Vitoria": [
-   "20251203 Bragantino 4-0 Vitoria",
-   "20260517 Bragantino 2-0 Vitoria",
-   "20261119 Vitoria 2-1 Bragantino"
-  ],
-  "Internacional vs Sao Paulo": [
-   "20251203 Sao Paulo 3-0 Internacional",
-   "20260401 Internacional 1-1 Sao Paulo",
-   "20260919 Sao Paulo 1-0 Internacional"
-  ],
-  "Atletico-MG vs Palmeiras": [
-   "20251203 Atletico-MG 0-3 Palmeiras",
-   "20260128 Atletico-MG 2-2 Palmeiras",
-   "20260726 Palmeiras 1-2 Atletico-MG"
-  ],
-  "Botafogo RJ vs Cruzeiro": [
-   "20251204 Cruzeiro 2-2 Botafogo RJ",
-   "20260129 Botafogo RJ 4-0 Cruzeiro",
-   "20260726 Cruzeiro 0-1 Botafogo RJ"
-  ],
-  "Flamengo RJ vs Mirassol": [
-   "20251206 Mirassol 3-3 Flamengo RJ",
-   "20260816 Mirassol 1-5 Flamengo RJ",
-   "20260902 Flamengo RJ 2-0 Mirassol"
-  ],
-  "Atletico-MG vs Vasco": [
-   "20251207 Atletico-MG 5-0 Vasco",
-   "20260531 Vasco 0-1 Atletico-MG",
-   "20261129 Atletico-MG 0-2 Vasco"
-  ],
-  "Bahia vs Fluminense": [
-   "20251207 Fluminense 2-0 Bahia",
-   "20260205 Bahia 1-1 Fluminense",
-   "20260729 Fluminense 0-0 Bahia"
-  ],
-  "Bragantino vs Internacional": [
-   "20251207 Internacional 3-1 Bragantino",
-   "20260531 Bragantino 3-1 Internacional",
-   "20261129 Internacional 1-0 Bragantino"
-  ],
-  "Cruzeiro vs Santos": [
-   "20251207 Santos 3-0 Cruzeiro",
-   "20260322 Cruzeiro 0-0 Santos",
-   "20260912 Santos 2-1 Cruzeiro"
-  ],
-  "Sao Paulo vs Vitoria": [
-   "20251207 Vitoria 1-0 Sao Paulo",
-   "20260411 Vitoria 2-0 Sao Paulo",
-   "20261010 Sao Paulo 2-1 Vitoria"
   ],
   "Bragantino vs Coritiba": [
    "20260128 Coritiba 0-1 Bragantino",
@@ -2734,21 +3041,9 @@
    "20260128 Chapecoense-SC 4-2 Santos",
    "20260725 Santos 2-2 Chapecoense-SC"
   ],
-  "Bahia vs Corinthians": [
-   "20260128 Corinthians 1-2 Bahia",
-   "20260726 Bahia 1-1 Corinthians"
-  ],
-  "Flamengo RJ vs Internacional": [
-   "20260204 Flamengo RJ 1-1 Internacional",
-   "20260729 Internacional 1-1 Flamengo RJ"
-  ],
   "Mirassol vs Remo": [
    "20260204 Remo 2-2 Mirassol",
    "20260729 Mirassol 2-1 Remo"
-  ],
-  "Santos vs Sao Paulo": [
-   "20260204 Santos 1-1 Sao Paulo",
-   "20261002 Sao Paulo 1-2 Santos"
   ],
   "Chapecoense-SC vs Vasco": [
    "20260205 Vasco 1-1 Chapecoense-SC",
@@ -2758,17 +3053,9 @@
    "20260205 Cruzeiro 1-2 Coritiba",
    "20260730 Coritiba 0-1 Cruzeiro"
   ],
-  "Flamengo RJ vs Vitoria": [
-   "20260210 Vitoria 1-2 Flamengo RJ",
-   "20260809 Flamengo RJ 2-0 Vitoria"
-  ],
   "Chapecoense-SC vs Coritiba": [
    "20260211 Chapecoense-SC 3-3 Coritiba",
    "20260808 Coritiba 2-1 Chapecoense-SC"
-  ],
-  "Cruzeiro vs Mirassol": [
-   "20260211 Mirassol 2-2 Cruzeiro",
-   "20260809 Cruzeiro 3-1 Mirassol"
   ],
   "Atletico-MG vs Remo": [
    "20260211 Atletico-MG 3-3 Remo",
@@ -2777,14 +3064,6 @@
   "Athletico-PR vs Santos": [
    "20260212 Athletico-PR 2-1 Santos",
    "20260809 Santos 0-2 Athletico-PR"
-  ],
-  "Botafogo RJ vs Fluminense": [
-   "20260212 Fluminense 1-0 Botafogo RJ",
-   "20260808 Botafogo RJ 1-1 Fluminense"
-  ],
-  "Internacional vs Palmeiras": [
-   "20260212 Internacional 1-3 Palmeiras",
-   "20260809 Palmeiras 0-0 Internacional"
   ],
   "Athletico-PR vs Corinthians": [
    "20260219 Athletico-PR 0-1 Corinthians",
@@ -2802,14 +3081,6 @@
    "20260225 Coritiba 0-1 Sao Paulo",
    "20260815 Sao Paulo 1-1 Coritiba"
   ],
-  "Atletico-MG vs Gremio": [
-   "20260225 Gremio 2-1 Atletico-MG",
-   "20260816 Atletico-MG 3-0 Gremio"
-  ],
-  "Santos vs Vasco": [
-   "20260226 Santos 2-1 Vasco",
-   "20260816 Vasco 0-3 Santos"
-  ],
   "Corinthians vs Coritiba": [
    "20260311 Corinthians 0-2 Coritiba",
    "20260823 Coritiba 2-1 Corinthians"
@@ -2822,10 +3093,6 @@
    "20260312 Sao Paulo 2-0 Chapecoense-SC",
    "20260823 Chapecoense-SC 1-0 Sao Paulo"
   ],
-  "Atletico-MG vs Vitoria": [
-   "20260314 Vitoria 2-0 Atletico-MG",
-   "20260829 Atletico-MG 2-1 Vitoria"
-  ],
   "Athletico-PR vs Fluminense": [
    "20260315 Fluminense 3-2 Athletico-PR",
    "20260830 Athletico-PR 3-3 Fluminense"
@@ -2834,33 +3101,17 @@
    "20260315 Coritiba 1-0 Remo",
    "20260831 Remo 2-3 Coritiba"
   ],
-  "Cruzeiro vs Vasco": [
-   "20260315 Cruzeiro 3-3 Vasco",
-   "20260829 Vasco 3-1 Cruzeiro"
-  ],
   "Chapecoense-SC vs Gremio": [
    "20260316 Chapecoense-SC 1-1 Gremio",
    "20260830 Gremio 3-1 Chapecoense-SC"
-  ],
-  "Botafogo RJ vs Palmeiras": [
-   "20260318 Palmeiras 2-1 Botafogo RJ",
-   "20260906 Botafogo RJ 0-0 Palmeiras"
   ],
   "Athletico-PR vs Cruzeiro": [
    "20260318 Athletico-PR 2-1 Cruzeiro",
    "20260906 Cruzeiro 3-1 Athletico-PR"
   ],
-  "Atletico-MG vs Sao Paulo": [
-   "20260318 Atletico-MG 1-0 Sao Paulo",
-   "20260905 Sao Paulo 2-0 Atletico-MG"
-  ],
   "Coritiba vs Mirassol": [
    "20260318 Mirassol 0-1 Coritiba",
    "20260906 Coritiba 1-2 Mirassol"
-  ],
-  "Gremio vs Vitoria": [
-   "20260319 Gremio 2-0 Vitoria",
-   "20260907 Vitoria 1-0 Gremio"
   ],
   "Flamengo RJ vs Remo": [
    "20260319 Flamengo RJ 3-0 Remo",
@@ -2869,10 +3120,6 @@
   "Chapecoense-SC vs Corinthians": [
    "20260319 Chapecoense-SC 0-0 Corinthians",
    "20260906 Corinthians 1-2 Chapecoense-SC"
-  ],
-  "Botafogo RJ vs Bragantino": [
-   "20260321 Bragantino 1-2 Botafogo RJ",
-   "20260912 Botafogo RJ 1-1 Bragantino"
   ],
   "Athletico-PR vs Coritiba": [
    "20260322 Athletico-PR 2-0 Coritiba",
@@ -2886,10 +3133,6 @@
    "20260322 Internacional 2-0 Chapecoense-SC",
    "20260912 Chapecoense-SC 1-2 Internacional"
   ],
-  "Corinthians vs Flamengo RJ": [
-   "20260322 Corinthians 1-1 Flamengo RJ",
-   "20260913 Flamengo RJ 2-1 Corinthians"
-  ],
   "Athletico-PR vs Botafogo RJ": [
    "20260329 Athletico-PR 4-1 Botafogo RJ",
    "20260824 Botafogo RJ 2-3 Athletico-PR"
@@ -2902,10 +3145,6 @@
    "20260401 Coritiba 1-1 Vasco",
    "20260919 Vasco 5-0 Coritiba"
   ],
-  "Corinthians vs Fluminense": [
-   "20260401 Fluminense 3-1 Corinthians",
-   "20260920 Corinthians 1-3 Fluminense"
-  ],
   "Atletico-MG vs Chapecoense-SC": [
    "20260402 Chapecoense-SC 0-4 Atletico-MG",
    "20260919 Atletico-MG 1-1 Chapecoense-SC"
@@ -2913,10 +3152,6 @@
   "Remo vs Santos": [
    "20260402 Santos 2-0 Remo",
    "20260919 Remo 1-2 Santos"
-  ],
-  "Cruzeiro vs Sao Paulo": [
-   "20260404 Sao Paulo 4-1 Cruzeiro",
-   "20261007 Cruzeiro 2-0 Sao Paulo"
   ],
   "Coritiba vs Fluminense": [
    "20260404 Coritiba 1-1 Fluminense",
@@ -2930,10 +3165,6 @@
    "20260405 Atletico-MG 2-1 Athletico-PR",
    "20261008 Athletico-PR 2-2 Atletico-MG"
   ],
-  "Bahia vs Palmeiras": [
-   "20260405 Bahia 1-2 Palmeiras",
-   "20261008 Palmeiras 1-0 Bahia"
-  ],
   "Gremio vs Remo": [
    "20260405 Gremio 0-0 Remo",
    "20261007 Remo 1-1 Gremio"
@@ -2941,18 +3172,6 @@
   "Remo vs Vasco": [
    "20260411 Remo 1-1 Vasco",
    "20261010 Vasco 0-0 Remo"
-  ],
-  "Bahia vs Mirassol": [
-   "20260411 Mirassol 1-2 Bahia",
-   "20261011 Bahia 1-0 Mirassol"
-  ],
-  "Atletico-MG vs Santos": [
-   "20260411 Santos 1-0 Atletico-MG",
-   "20261011 Atletico-MG 2-1 Santos"
-  ],
-  "Gremio vs Internacional": [
-   "20260411 Internacional 0-0 Gremio",
-   "20261011 Gremio 1-1 Internacional"
   ],
   "Athletico-PR vs Chapecoense-SC": [
    "20260412 Athletico-PR 2-0 Chapecoense-SC",
@@ -2962,14 +3181,6 @@
    "20260412 Botafogo RJ 2-2 Coritiba",
    "20261012 Coritiba 1-1 Botafogo RJ"
   ],
-  "Corinthians vs Palmeiras": [
-   "20260412 Corinthians 0-0 Palmeiras",
-   "20261011 Palmeiras 4-1 Corinthians"
-  ],
-  "Bragantino vs Cruzeiro": [
-   "20260412 Cruzeiro 2-1 Bragantino",
-   "20261012 Bragantino 4-2 Cruzeiro"
-  ],
   "Botafogo RJ vs Chapecoense-SC": [
    "20260418 Chapecoense-SC 1-4 Botafogo RJ",
    "20261017 Botafogo RJ 1-0 Chapecoense-SC"
@@ -2977,10 +3188,6 @@
   "Atletico-MG vs Coritiba": [
    "20260419 Coritiba 2-0 Atletico-MG",
    "20261017 Atletico-MG 1-0 Coritiba"
-  ],
-  "Fluminense vs Santos": [
-   "20260419 Santos 2-3 Fluminense",
-   "20261018 Fluminense 1-2 Santos"
   ],
   "Bragantino vs Remo": [
    "20260419 Bragantino 4-2 Remo",
@@ -2990,17 +3197,9 @@
    "20260419 Palmeiras 1-0 Athletico-PR",
    "20261017 Athletico-PR 0-2 Palmeiras"
   ],
-  "Bahia vs Santos": [
-   "20260425 Bahia 2-2 Santos",
-   "20261024 Santos 1-1 Bahia"
-  ],
   "Cruzeiro vs Remo": [
    "20260425 Remo 0-1 Cruzeiro",
    "20261023 Cruzeiro 1-0 Remo"
-  ],
-  "Corinthians vs Vasco": [
-   "20260426 Corinthians 1-0 Vasco",
-   "20261024 Vasco 3-2 Corinthians"
   ],
   "Coritiba vs Gremio": [
    "20260426 Gremio 1-0 Coritiba",
@@ -3026,10 +3225,6 @@
    "20260502 Athletico-PR 0-0 Gremio",
    "20261029 Gremio 2-0 Athletico-PR"
   ],
-  "Flamengo RJ vs Vasco": [
-   "20260503 Flamengo RJ 2-2 Vasco",
-   "20261029 Vasco 1-4 Flamengo RJ"
-  ],
   "Bragantino vs Chapecoense-SC": [
    "20260503 Chapecoense-SC 1-2 Bragantino",
    "20261028 Bragantino 3-0 Chapecoense-SC"
@@ -3037,18 +3232,6 @@
   "Coritiba vs Internacional": [
    "20260509 Coritiba 2-2 Internacional",
    "20261103 Internacional 1-0 Coritiba"
-  ],
-  "Fluminense vs Vitoria": [
-   "20260509 Fluminense 2-2 Vitoria",
-   "20261106 Vitoria 0-3 Fluminense"
-  ],
-  "Bahia vs Cruzeiro": [
-   "20260509 Bahia 1-2 Cruzeiro",
-   "20261105 Cruzeiro 3-2 Bahia"
-  ],
-  "Atletico-MG vs Botafogo RJ": [
-   "20260510 Atletico-MG 1-1 Botafogo RJ",
-   "20261104 Botafogo RJ 1-0 Atletico-MG"
   ],
   "Palmeiras vs Remo": [
    "20260510 Remo 1-1 Palmeiras",
@@ -3058,21 +3241,9 @@
    "20260510 Mirassol 1-1 Chapecoense-SC",
    "20261103 Chapecoense-SC 1-2 Mirassol"
   ],
-  "Bragantino vs Santos": [
-   "20260510 Santos 2-0 Bragantino",
-   "20261102 Bragantino 2-1 Santos"
-  ],
-  "Flamengo RJ vs Gremio": [
-   "20260510 Gremio 0-1 Flamengo RJ",
-   "20261104 Flamengo RJ 3-1 Gremio"
-  ],
   "Athletico-PR vs Vasco": [
    "20260510 Vasco 1-0 Athletico-PR",
    "20261104 Athletico-PR 1-3 Vasco"
-  ],
-  "Atletico-MG vs Mirassol": [
-   "20260516 Atletico-MG 3-1 Mirassol",
-   "20261114 Mirassol 0-0 Atletico-MG"
   ],
   "Coritiba vs Santos": [
    "20260517 Santos 0-3 Coritiba",
@@ -3085,10 +3256,6 @@
   "Athletico-PR vs Flamengo RJ": [
    "20260517 Athletico-PR 1-1 Flamengo RJ",
    "20261118 Flamengo RJ 2-1 Athletico-PR"
-  ],
-  "Botafogo RJ vs Sao Paulo": [
-   "20260523 Sao Paulo 1-1 Botafogo RJ",
-   "20261123 Botafogo RJ 1-1 Sao Paulo"
   ],
   "Chapecoense-SC vs Cruzeiro": [
    "20260524 Cruzeiro 2-1 Chapecoense-SC",
@@ -3122,14 +3289,6 @@
    "20260717 Bahia 2-0 Chapecoense-SC",
    "20260816 Chapecoense-SC 3-3 Bahia"
   ],
-  "Bragantino vs Fluminense": [
-   "20260717 Fluminense 1-1 Bragantino",
-   "20261202 Bragantino 2-1 Fluminense"
-  ],
-  "Gremio vs Mirassol": [
-   "20260717 Mirassol 2-1 Gremio",
-   "20261202 Gremio 1-0 Mirassol"
-  ],
   "Coritiba vs Palmeiras": [
    "20260722 Coritiba 1-3 Palmeiras",
    "20261202 Palmeiras 1-1 Coritiba"
@@ -3137,10 +3296,6 @@
   "Chapecoense-SC vs Flamengo RJ": [
    "20260722 Chapecoense-SC 0-4 Flamengo RJ",
    "20261202 Flamengo RJ 0-0 Chapecoense-SC"
-  ],
-  "Cruzeiro vs Internacional": [
-   "20260722 Internacional 1-2 Cruzeiro",
-   "20261202 Cruzeiro 3-2 Internacional"
   ],
   "Athletico-PR vs Sao Paulo": [
    "20260722 Sao Paulo 1-2 Athletico-PR",
