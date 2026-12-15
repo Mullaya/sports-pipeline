@@ -129,7 +129,7 @@ EXTRA_BB = {
             "country": "6", "tournament": None, "tz": "Europe/Berlin"},
     "SBL": {"path": "basketball/taiwan/sbl", "alt_paths": ["basketball/taiwan/super-basketball-league"],
             "country": "193", "tournament": None, "tz": "Asia/Taipei"},
-    "BNXT": {"path": "basketball/belgium/bnxt-league", "alt_paths": ["basketball/netherlands/bnxt-league", "basketball/belgium/pro-basketball-league"],
+    "BNXT": {"path": "basketball/belgium/bnxt-league", "alt_paths": ["basketball/europe/bnxt-league", "basketball/netherlands/bnxt-league"],
              "country": "32", "tournament": None, "tz": "Europe/Brussels"},
 }
 for _k, _v in EXTRA_BB.items():
@@ -157,7 +157,7 @@ def _int(x, default=0):
 
 def team_info(raw: str, league: str = "KBL"):
     key = f" {raw.lower()} "
-    for words, info in TEAMS_BY_LEAGUE[league]:
+    for words, info in TEAMS_BY_LEAGUE.get(league, []):   # 매핑 없는 리그는 원문 팀명 사용
         if any(w in key for w in words):
             return info
     return None
