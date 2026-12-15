@@ -127,7 +127,7 @@ EXTRA_BB = {
                "country": "6", "tournament": None, "tz": "Europe/Berlin"},
     "BCL": {"path": "basketball/europe/champions-league", "alt_paths": ["basketball/europe/basketball-champions-league"],
             "country": "6", "tournament": None, "tz": "Europe/Berlin"},
-    "SBL": {"path": "basketball/taiwan/sbl", "alt_paths": ["basketball/taiwan/super-basketball-league"],
+    "SBL": {"path": "basketball/taiwan/sbl", "season_fmt": "y2",
             "country": "193", "tournament": None, "tz": "Asia/Taipei"},
     "BNXT": {"path": "basketball/belgium/bnxt-league", "alt_paths": ["basketball/europe/bnxt-league", "basketball/netherlands/bnxt-league"],
              "country": "32", "tournament": None, "tz": "Europe/Brussels"},

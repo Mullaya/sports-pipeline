@@ -45,7 +45,7 @@ CONFIG = {
     "FIBAEC": {"start": "20260925", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
     "BCL": {"start": "20260925", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
     "BNXT": {"start": "20260915", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
-    "SBL": {"start": "20261015", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
+    "SBL": {"start": "20260101", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
     "CBA": {"start": "20261001", "lines": (175.5, 180.5, 185.5, 190.5, 195.5, 200.5, 205.5),
             "alarm": "20261101"},
     "NBA": {"start": "20261020", "lines": (215.5, 220.5, 225.5, 230.5, 235.5, 240.5, 245.5),
@@ -441,7 +441,8 @@ def upload(content: str, path: str):
     h = {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json"}
     url = f"https://api.github.com/repos/{repo}/contents/{path}"
     import time
-    for attempt in range(6):   # 병렬 실행 시 main 갱신 충돌(409) 재시도
+    import random
+    for attempt in range(20):   # 병렬 실행 시 main 갱신 충돌(409) 재시도
         r = requests.get(url, headers=h, params={"ref": "main"})
         payload = {"message": f"[{LEAGUE}] 통계 집계 업데이트",
                    "content": base64.b64encode(content.encode()).decode(), "branch": "main"}
@@ -450,7 +451,7 @@ def upload(content: str, path: str):
         r = requests.put(url, headers=h, json=payload)
         if r.status_code != 409:
             break
-        time.sleep(3 + attempt * 3)
+        time.sleep(random.uniform(2, 10))
     if r.status_code not in (200, 201):
         raise RuntimeError(f"업로드 실패 {r.status_code}: {r.text[:200]}")
     print(f"  📁 {path} 업로드 완료")

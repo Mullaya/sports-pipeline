@@ -172,7 +172,9 @@ class FlashscoreHockeyCollector:
             # alt_paths: 리그명 변경 대비 대체 경로 (2026-12-15 추가)
             for p in [path, *self.cfg.get("alt_paths", [])]:
                 try:
-                    html = self._get(f"{SITE}/{p}-{y1}-{y2}/results/")
+                    # season_fmt="y2": 단일 연도 시즌(대만 SBL 등, 1~6월 시즌) → '-{종료연도}'
+                    suf = f"-{y2}" if self.cfg.get("season_fmt") == "y2" else f"-{y1}-{y2}"
+                    html = self._get(f"{SITE}/{p}{suf}/results/")
                     if re.search(r"seasonId:\s*\d+", html):
                         if p != path:
                             print(f"  [{self.league}] 대체 경로 사용: {p}")
