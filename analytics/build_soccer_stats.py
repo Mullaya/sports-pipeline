@@ -124,8 +124,9 @@ def upload(content: str, path: str, league: str):
         return
     h = {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json"}
     url = f"https://api.github.com/repos/{repo}/contents/{path}"
-    for attempt in range(5):
-        r = requests.get(url, headers=h)
+    import random, time
+    for attempt in range(20):   # 병렬 실행 시 main 갱신 충돌 재시도
+        r = requests.get(url, headers=h, params={"ref": "main"})
         payload = {"message": f"[{league}] 통계 집계 업데이트",
                    "content": base64.b64encode(content.encode()).decode(), "branch": "main"}
         if r.status_code == 200:
@@ -134,7 +135,8 @@ def upload(content: str, path: str, league: str):
         if r.status_code in (200, 201):
             print(f"  📁 {path} 업로드 완료")
             return
-        if r.status_code in (409, 422, 500, 502, 503) and attempt < 4:
+        if r.status_code in (409, 422, 500, 502, 503) and attempt < 19:
+            time.sleep(random.uniform(2, 10))
             continue
         raise RuntimeError(f"업로드 실패 {r.status_code}: {r.text[:200]}")
 

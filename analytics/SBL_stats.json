@@ -1,0 +1,804 @@
+{
+ "meta": {
+  "generated_kst": "2026-12-15 13:58",
+  "season_start": "20260101",
+  "games": 81,
+  "last_game_date": "20260510",
+  "league_avg": {
+   "games": 81,
+   "home_win_pct": 0.543,
+   "avg_total": 148.9,
+   "avg_reg_total": 148.9,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.667,
+    "145.5": 0.556,
+    "150.5": 0.457,
+    "155.5": 0.358,
+    "160.5": 0.296,
+    "165.5": 0.173,
+    "170.5": 0.099,
+    "175.5": 0.049
+   }
+  },
+  "league_avg_last_season": {
+   "games": 60,
+   "home_win_pct": 0.417,
+   "avg_total": 156.3,
+   "avg_reg_total": 154.7,
+   "ot_rate": 0.083,
+   "over_rate_reg": {
+    "140.5": 0.917,
+    "145.5": 0.7,
+    "150.5": 0.6,
+    "155.5": 0.417,
+    "160.5": 0.367,
+    "165.5": 0.233,
+    "170.5": 0.167,
+    "175.5": 0.1
+   }
+  },
+  "notes": "reg_* = 4쿼터까지(연장 제외) / pace = 40분당 포제션 / ortg·drtg = 100포제션당 득·실점 / 컵대회·올스타 제외 / last_rest_days 0 = 연전"
+ },
+ "teams": {
+  "Yulon Luxgen Dinos": {
+   "gp": 36,
+   "w": 24,
+   "l": 12,
+   "win_pct": 0.667,
+   "pf_pg": 75.1,
+   "pa_pg": 71.1,
+   "margin_pg": 3.9,
+   "avg_reg_total": 146.2,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.611,
+    "145.5": 0.444,
+    "150.5": 0.361,
+    "155.5": 0.278,
+    "160.5": 0.222,
+    "165.5": 0.111,
+    "170.5": 0.083,
+    "175.5": 0.028
+   },
+   "home": {
+    "gp": 20,
+    "w": 14,
+    "l": 6,
+    "win_pct": 0.7,
+    "pf_pg": 75.4,
+    "pa_pg": 70.9,
+    "margin_pg": 4.5,
+    "avg_reg_total": 146.3
+   },
+   "away": {
+    "gp": 16,
+    "w": 10,
+    "l": 6,
+    "win_pct": 0.625,
+    "pf_pg": 74.6,
+    "pa_pg": 71.4,
+    "margin_pg": 3.2,
+    "avg_reg_total": 146.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 70.6,
+    "pa_pg": 68.9,
+    "margin_pg": 1.7,
+    "avg_reg_total": 139.5
+   },
+   "last10_log": [
+    "20260416 vs Taiwan Beer 70-68 W",
+    "20260418 @ Keelung Black Kites 75-78 L",
+    "20260423 vs Taiwan Beer 54-55 L",
+    "20260425 @ Taiwan Beer 67-66 W",
+    "20260426 vs Taiwan Beer 81-75 W",
+    "20260430 vs Keelung Black Kites 66-75 L",
+    "20260502 @ Keelung Black Kites 73-70 W",
+    "20260503 vs Keelung Black Kites 81-68 W",
+    "20260509 @ Keelung Black Kites 64-65 L",
+    "20260510 vs Keelung Black Kites 75-69 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20260510",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 13,
+    "w": 10,
+    "l": 3,
+    "win_pct": 0.769,
+    "pf_pg": 77.6,
+    "pa_pg": 72.3,
+    "margin_pg": 5.3,
+    "avg_reg_total": 149.9
+   }
+  },
+  "Bank of Taiwan": {
+   "gp": 31,
+   "w": 19,
+   "l": 12,
+   "win_pct": 0.613,
+   "pf_pg": 74.5,
+   "pa_pg": 72.4,
+   "margin_pg": 2.0,
+   "avg_reg_total": 146.9,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.581,
+    "145.5": 0.516,
+    "150.5": 0.419,
+    "155.5": 0.419,
+    "160.5": 0.355,
+    "165.5": 0.226,
+    "170.5": 0.097,
+    "175.5": 0.065
+   },
+   "home": {
+    "gp": 15,
+    "w": 11,
+    "l": 4,
+    "win_pct": 0.733,
+    "pf_pg": 76.3,
+    "pa_pg": 71.0,
+    "margin_pg": 5.3,
+    "avg_reg_total": 147.3
+   },
+   "away": {
+    "gp": 16,
+    "w": 8,
+    "l": 8,
+    "win_pct": 0.5,
+    "pf_pg": 72.8,
+    "pa_pg": 73.8,
+    "margin_pg": -1.0,
+    "avg_reg_total": 146.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "l": 6,
+    "win_pct": 0.4,
+    "pf_pg": 73.5,
+    "pa_pg": 79.7,
+    "margin_pg": -6.2,
+    "avg_reg_total": 153.2
+   },
+   "last10_log": [
+    "20260404 vs Changhua 76-66 W",
+    "20260405 @ Keelung Black Kites 90-87 W",
+    "20260410 @ Taiwan Beer 80-90 L",
+    "20260412 @ Yulon Luxgen Dinos 65-106 L",
+    "20260416 vs Keelung Black Kites 71-67 W",
+    "20260418 @ Changhua 56-63 L",
+    "20260419 vs Taiwan Beer 71-88 L",
+    "20260423 vs Keelung Black Kites 84-81 W",
+    "20260425 @ Keelung Black Kites 75-81 L",
+    "20260426 vs Keelung Black Kites 67-68 L"
+   ],
+   "streak": "L2",
+   "last_game_date": "20260426",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 74.9,
+    "pa_pg": 69.8,
+    "margin_pg": 5.1,
+    "avg_reg_total": 144.7
+   }
+  },
+  "Keelung Black Kites": {
+   "gp": 36,
+   "w": 17,
+   "l": 19,
+   "win_pct": 0.472,
+   "pf_pg": 75.2,
+   "pa_pg": 77.4,
+   "margin_pg": -2.2,
+   "avg_reg_total": 152.6,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.722,
+    "145.5": 0.639,
+    "150.5": 0.528,
+    "155.5": 0.361,
+    "160.5": 0.306,
+    "165.5": 0.222,
+    "170.5": 0.139,
+    "175.5": 0.083
+   },
+   "home": {
+    "gp": 17,
+    "w": 10,
+    "l": 7,
+    "win_pct": 0.588,
+    "pf_pg": 76.7,
+    "pa_pg": 76.6,
+    "margin_pg": 0.1,
+    "avg_reg_total": 153.4
+   },
+   "away": {
+    "gp": 19,
+    "w": 7,
+    "l": 12,
+    "win_pct": 0.368,
+    "pf_pg": 73.9,
+    "pa_pg": 78.1,
+    "margin_pg": -4.2,
+    "avg_reg_total": 152.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 72.3,
+    "pa_pg": 73.1,
+    "margin_pg": -0.8,
+    "avg_reg_total": 145.4
+   },
+   "last10_log": [
+    "20260418 vs Yulon Luxgen Dinos 78-75 W",
+    "20260419 @ Changhua 68-71 L",
+    "20260423 @ Bank of Taiwan 81-84 L",
+    "20260425 vs Bank of Taiwan 81-75 W",
+    "20260426 @ Bank of Taiwan 68-67 W",
+    "20260430 @ Yulon Luxgen Dinos 75-66 W",
+    "20260502 vs Yulon Luxgen Dinos 70-73 L",
+    "20260503 @ Yulon Luxgen Dinos 68-81 L",
+    "20260509 vs Yulon Luxgen Dinos 65-64 W",
+    "20260510 @ Yulon Luxgen Dinos 69-75 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20260510",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 13,
+    "w": 3,
+    "l": 10,
+    "win_pct": 0.231,
+    "pf_pg": 73.2,
+    "pa_pg": 79.2,
+    "margin_pg": -6.1,
+    "avg_reg_total": 152.4
+   }
+  },
+  "Taiwan Beer": {
+   "gp": 31,
+   "w": 13,
+   "l": 18,
+   "win_pct": 0.419,
+   "pf_pg": 76.7,
+   "pa_pg": 74.8,
+   "margin_pg": 1.9,
+   "avg_reg_total": 151.5,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.742,
+    "145.5": 0.645,
+    "150.5": 0.548,
+    "155.5": 0.419,
+    "160.5": 0.323,
+    "165.5": 0.194,
+    "170.5": 0.129,
+    "175.5": 0.065
+   },
+   "home": {
+    "gp": 12,
+    "w": 5,
+    "l": 7,
+    "win_pct": 0.417,
+    "pf_pg": 76.8,
+    "pa_pg": 75.0,
+    "margin_pg": 1.8,
+    "avg_reg_total": 151.8
+   },
+   "away": {
+    "gp": 19,
+    "w": 8,
+    "l": 11,
+    "win_pct": 0.421,
+    "pf_pg": 76.6,
+    "pa_pg": 74.6,
+    "margin_pg": 2.0,
+    "avg_reg_total": 151.3
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 73.9,
+    "pa_pg": 70.5,
+    "margin_pg": 3.4,
+    "avg_reg_total": 144.4
+   },
+   "last10_log": [
+    "20260404 vs Keelung Black Kites 68-70 L",
+    "20260410 vs Bank of Taiwan 90-80 W",
+    "20260411 @ Yulon Luxgen Dinos 68-77 L",
+    "20260412 @ Changhua 80-65 W",
+    "20260415 vs Keelung Black Kites 81-70 W",
+    "20260416 @ Yulon Luxgen Dinos 68-70 L",
+    "20260419 @ Bank of Taiwan 88-71 W",
+    "20260423 @ Yulon Luxgen Dinos 55-54 W",
+    "20260425 vs Yulon Luxgen Dinos 66-67 L",
+    "20260426 @ Yulon Luxgen Dinos 75-81 L"
+   ],
+   "streak": "L2",
+   "last_game_date": "20260426",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 13,
+    "w": 3,
+    "l": 10,
+    "win_pct": 0.231,
+    "pf_pg": 75.7,
+    "pa_pg": 75.7,
+    "margin_pg": 0.0,
+    "avg_reg_total": 151.4
+   }
+  },
+  "Changhua": {
+   "gp": 28,
+   "w": 8,
+   "l": 20,
+   "win_pct": 0.286,
+   "pf_pg": 70.2,
+   "pa_pg": 76.9,
+   "margin_pg": -6.6,
+   "avg_reg_total": 147.1,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.679,
+    "145.5": 0.536,
+    "150.5": 0.429,
+    "155.5": 0.321,
+    "160.5": 0.286,
+    "165.5": 0.107,
+    "170.5": 0.036,
+    "175.5": 0.0
+   },
+   "home": {
+    "gp": 17,
+    "w": 4,
+    "l": 13,
+    "win_pct": 0.235,
+    "pf_pg": 69.0,
+    "pa_pg": 78.0,
+    "margin_pg": -9.0,
+    "avg_reg_total": 147.0
+   },
+   "away": {
+    "gp": 11,
+    "w": 4,
+    "l": 7,
+    "win_pct": 0.364,
+    "pf_pg": 72.2,
+    "pa_pg": 75.2,
+    "margin_pg": -3.0,
+    "avg_reg_total": 147.4
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "l": 7,
+    "win_pct": 0.3,
+    "pf_pg": 66.3,
+    "pa_pg": 72.8,
+    "margin_pg": -6.5,
+    "avg_reg_total": 139.1
+   },
+   "last10_log": [
+    "20260328 @ Keelung Black Kites 74-84 L",
+    "20260329 vs Bank of Taiwan 45-74 L",
+    "20260403 vs Taiwan Beer 69-73 L",
+    "20260404 @ Bank of Taiwan 66-76 L",
+    "20260405 vs Yulon Luxgen Dinos 64-68 L",
+    "20260411 vs Keelung Black Kites 77-87 L",
+    "20260412 vs Taiwan Beer 65-80 L",
+    "20260415 @ Yulon Luxgen Dinos 69-62 W",
+    "20260418 vs Bank of Taiwan 63-56 W",
+    "20260419 vs Keelung Black Kites 71-68 W"
+   ],
+   "streak": "W3",
+   "last_game_date": "20260419",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 13,
+    "w": 4,
+    "l": 9,
+    "win_pct": 0.308,
+    "pf_pg": 67.9,
+    "pa_pg": 75.9,
+    "margin_pg": -8.0,
+    "avg_reg_total": 143.8
+   }
+  }
+ },
+ "last_season": {
+  "Yulon Luxgen Dinos": {
+   "gp": 30,
+   "w": 18,
+   "l": 12,
+   "win_pct": 0.6,
+   "pf_pg": 78.1,
+   "pa_pg": 77.3,
+   "margin_pg": 0.7,
+   "avg_reg_total": 153.4,
+   "ot_rate": 0.1,
+   "over_rate_reg": {
+    "140.5": 0.867,
+    "145.5": 0.633,
+    "150.5": 0.567,
+    "155.5": 0.4,
+    "160.5": 0.4,
+    "165.5": 0.267,
+    "170.5": 0.167,
+    "175.5": 0.133
+   },
+   "home": {
+    "gp": 14,
+    "w": 8,
+    "l": 6,
+    "win_pct": 0.571,
+    "pf_pg": 74.4,
+    "pa_pg": 76.1,
+    "margin_pg": -1.7,
+    "avg_reg_total": 149.1
+   },
+   "away": {
+    "gp": 16,
+    "w": 10,
+    "l": 6,
+    "win_pct": 0.625,
+    "pf_pg": 81.2,
+    "pa_pg": 78.4,
+    "margin_pg": 2.9,
+    "avg_reg_total": 157.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 73.8,
+    "pa_pg": 75.7,
+    "margin_pg": -1.9,
+    "avg_reg_total": 147.4
+   },
+   "last10_log": [
+    "20250330 vs Taiwan Beer 73-75 L",
+    "20250404 @ Changhua 85-76 W",
+    "20250405 vs Bank of Taiwan 66-73 L",
+    "20250406 @ Taiwan Beer 77-75 W",
+    "20250411 @ Taiwan Beer 85-67 W",
+    "20250412 vs Changhua 73-64 W",
+    "20250413 vs Bank of Taiwan 83-80 W (OT)",
+    "20250418 vs Changhua 56-85 L",
+    "20250419 @ Taiwan Beer 62-79 L",
+    "20250420 @ Bank of Taiwan 78-83 L"
+   ],
+   "streak": "L3",
+   "last_game_date": "20250420",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 19,
+    "w": 10,
+    "l": 9,
+    "win_pct": 0.526,
+    "pf_pg": 77.1,
+    "pa_pg": 77.4,
+    "margin_pg": -0.3,
+    "avg_reg_total": 151.4
+   }
+  },
+  "Taiwan Beer": {
+   "gp": 30,
+   "w": 16,
+   "l": 14,
+   "win_pct": 0.533,
+   "pf_pg": 78.3,
+   "pa_pg": 77.4,
+   "margin_pg": 0.9,
+   "avg_reg_total": 153.8,
+   "ot_rate": 0.1,
+   "over_rate_reg": {
+    "140.5": 0.9,
+    "145.5": 0.733,
+    "150.5": 0.6,
+    "155.5": 0.4,
+    "160.5": 0.3,
+    "165.5": 0.2,
+    "170.5": 0.167,
+    "175.5": 0.1
+   },
+   "home": {
+    "gp": 14,
+    "w": 6,
+    "l": 8,
+    "win_pct": 0.429,
+    "pf_pg": 79.0,
+    "pa_pg": 80.9,
+    "margin_pg": -1.9,
+    "avg_reg_total": 157.1
+   },
+   "away": {
+    "gp": 16,
+    "w": 10,
+    "l": 6,
+    "win_pct": 0.625,
+    "pf_pg": 77.8,
+    "pa_pg": 74.4,
+    "margin_pg": 3.4,
+    "avg_reg_total": 151.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 77.0,
+    "pa_pg": 74.6,
+    "margin_pg": 2.4,
+    "avg_reg_total": 147.8
+   },
+   "last10_log": [
+    "20250330 @ Yulon Luxgen Dinos 75-73 W",
+    "20250404 @ Bank of Taiwan 68-81 L",
+    "20250405 vs Changhua 65-78 L",
+    "20250406 vs Yulon Luxgen Dinos 75-77 L",
+    "20250411 vs Yulon Luxgen Dinos 67-85 L",
+    "20250412 @ Bank of Taiwan 86-82 W (OT)",
+    "20250413 vs Changhua 88-66 W",
+    "20250418 @ Bank of Taiwan 81-64 W",
+    "20250419 vs Yulon Luxgen Dinos 79-62 W",
+    "20250420 vs Changhua 86-78 W (OT)"
+   ],
+   "streak": "W5",
+   "last_game_date": "20250420",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 19,
+    "w": 11,
+    "l": 8,
+    "win_pct": 0.579,
+    "pf_pg": 79.4,
+    "pa_pg": 77.4,
+    "margin_pg": 1.9,
+    "avg_reg_total": 153.7
+   }
+  },
+  "Bank of Taiwan": {
+   "gp": 30,
+   "w": 14,
+   "l": 16,
+   "win_pct": 0.467,
+   "pf_pg": 78.5,
+   "pa_pg": 77.9,
+   "margin_pg": 0.6,
+   "avg_reg_total": 155.1,
+   "ot_rate": 0.067,
+   "over_rate_reg": {
+    "140.5": 0.933,
+    "145.5": 0.7,
+    "150.5": 0.6,
+    "155.5": 0.433,
+    "160.5": 0.4,
+    "165.5": 0.2,
+    "170.5": 0.133,
+    "175.5": 0.067
+   },
+   "home": {
+    "gp": 17,
+    "w": 6,
+    "l": 11,
+    "win_pct": 0.353,
+    "pf_pg": 76.5,
+    "pa_pg": 80.1,
+    "margin_pg": -3.6,
+    "avg_reg_total": 155.5
+   },
+   "away": {
+    "gp": 13,
+    "w": 8,
+    "l": 5,
+    "win_pct": 0.615,
+    "pf_pg": 81.2,
+    "pa_pg": 75.0,
+    "margin_pg": 6.2,
+    "avg_reg_total": 154.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 79.4,
+    "pa_pg": 73.0,
+    "margin_pg": 6.4,
+    "avg_reg_total": 148.5
+   },
+   "last10_log": [
+    "20250330 @ Changhua 85-68 W",
+    "20250404 vs Taiwan Beer 81-68 W",
+    "20250405 @ Yulon Luxgen Dinos 73-66 W",
+    "20250406 @ Changhua 78-71 W",
+    "20250411 @ Changhua 92-62 W",
+    "20250412 vs Taiwan Beer 82-86 L (OT)",
+    "20250413 @ Yulon Luxgen Dinos 80-83 L (OT)",
+    "20250418 vs Taiwan Beer 64-81 L",
+    "20250419 @ Changhua 76-67 W",
+    "20250420 vs Yulon Luxgen Dinos 83-78 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20250420",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 19,
+    "w": 10,
+    "l": 9,
+    "win_pct": 0.526,
+    "pf_pg": 80.0,
+    "pa_pg": 78.4,
+    "margin_pg": 1.6,
+    "avg_reg_total": 156.4
+   }
+  },
+  "Changhua": {
+   "gp": 30,
+   "w": 12,
+   "l": 18,
+   "win_pct": 0.4,
+   "pf_pg": 77.7,
+   "pa_pg": 80.0,
+   "margin_pg": -2.3,
+   "avg_reg_total": 156.4,
+   "ot_rate": 0.067,
+   "over_rate_reg": {
+    "140.5": 0.967,
+    "145.5": 0.733,
+    "150.5": 0.633,
+    "155.5": 0.433,
+    "160.5": 0.367,
+    "165.5": 0.267,
+    "170.5": 0.2,
+    "175.5": 0.1
+   },
+   "home": {
+    "gp": 15,
+    "w": 5,
+    "l": 10,
+    "win_pct": 0.333,
+    "pf_pg": 76.3,
+    "pa_pg": 81.7,
+    "margin_pg": -5.3,
+    "avg_reg_total": 156.8
+   },
+   "away": {
+    "gp": 15,
+    "w": 7,
+    "l": 8,
+    "win_pct": 0.467,
+    "pf_pg": 79.1,
+    "pa_pg": 78.3,
+    "margin_pg": 0.8,
+    "avg_reg_total": 156.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 2,
+    "l": 8,
+    "win_pct": 0.2,
+    "pf_pg": 71.5,
+    "pa_pg": 78.4,
+    "margin_pg": -6.9,
+    "avg_reg_total": 147.9
+   },
+   "last10_log": [
+    "20250330 vs Bank of Taiwan 68-85 L",
+    "20250404 vs Yulon Luxgen Dinos 76-85 L",
+    "20250405 @ Taiwan Beer 78-65 W",
+    "20250406 vs Bank of Taiwan 71-78 L",
+    "20250411 vs Bank of Taiwan 62-92 L",
+    "20250412 @ Yulon Luxgen Dinos 64-73 L",
+    "20250413 @ Taiwan Beer 66-88 L",
+    "20250418 @ Yulon Luxgen Dinos 85-56 W",
+    "20250419 vs Bank of Taiwan 67-76 L",
+    "20250420 @ Taiwan Beer 78-86 L (OT)"
+   ],
+   "streak": "L2",
+   "last_game_date": "20250420",
+   "last_rest_days": 0,
+   "b2b": {
+    "gp": 19,
+    "w": 7,
+    "l": 12,
+    "win_pct": 0.368,
+    "pf_pg": 77.1,
+    "pa_pg": 80.3,
+    "margin_pg": -3.2,
+    "avg_reg_total": 155.4
+   }
+  }
+ },
+ "leaders": {},
+ "h2h": {
+  "Bank of Taiwan vs Changhua": [
+   "20260206 Bank of Taiwan 86-82 Changhua",
+   "20260311 Changhua 84-81 Bank of Taiwan",
+   "20260329 Bank of Taiwan 74-45 Changhua",
+   "20260404 Changhua 66-76 Bank of Taiwan",
+   "20260418 Bank of Taiwan 56-63 Changhua"
+  ],
+  "Taiwan Beer vs Yulon Luxgen Dinos": [
+   "20260411 Taiwan Beer 68-77 Yulon Luxgen Dinos",
+   "20260416 Taiwan Beer 68-70 Yulon Luxgen Dinos",
+   "20260423 Taiwan Beer 55-54 Yulon Luxgen Dinos [PO]",
+   "20260425 Yulon Luxgen Dinos 67-66 Taiwan Beer [PO]",
+   "20260426 Taiwan Beer 75-81 Yulon Luxgen Dinos [PO]"
+  ],
+  "Changhua vs Taiwan Beer": [
+   "20260207 Taiwan Beer 81-83 Changhua",
+   "20260314 Taiwan Beer 85-65 Changhua",
+   "20260321 Changhua 60-70 Taiwan Beer",
+   "20260403 Taiwan Beer 73-69 Changhua",
+   "20260412 Taiwan Beer 80-65 Changhua"
+  ],
+  "Bank of Taiwan vs Yulon Luxgen Dinos": [
+   "20260201 Yulon Luxgen Dinos 63-80 Bank of Taiwan",
+   "20260310 Bank of Taiwan 57-62 Yulon Luxgen Dinos",
+   "20260321 Bank of Taiwan 86-75 Yulon Luxgen Dinos",
+   "20260403 Bank of Taiwan 57-65 Yulon Luxgen Dinos",
+   "20260412 Bank of Taiwan 65-106 Yulon Luxgen Dinos"
+  ],
+  "Bank of Taiwan vs Taiwan Beer": [
+   "20260208 Taiwan Beer 62-73 Bank of Taiwan",
+   "20260315 Bank of Taiwan 84-83 Taiwan Beer",
+   "20260328 Taiwan Beer 84-106 Bank of Taiwan",
+   "20260410 Bank of Taiwan 80-90 Taiwan Beer",
+   "20260419 Taiwan Beer 88-71 Bank of Taiwan"
+  ],
+  "Changhua vs Yulon Luxgen Dinos": [
+   "20260131 Changhua 64-65 Yulon Luxgen Dinos",
+   "20260319 Yulon Luxgen Dinos 100-75 Changhua",
+   "20260322 Yulon Luxgen Dinos 85-60 Changhua",
+   "20260405 Yulon Luxgen Dinos 68-64 Changhua",
+   "20260415 Changhua 69-62 Yulon Luxgen Dinos"
+  ],
+  "Keelung Black Kites vs Taiwan Beer": [
+   "20260201 Taiwan Beer 97-64 Keelung Black Kites",
+   "20260310 Taiwan Beer 84-93 Keelung Black Kites",
+   "20260322 Taiwan Beer 75-79 Keelung Black Kites",
+   "20260404 Keelung Black Kites 70-68 Taiwan Beer",
+   "20260415 Keelung Black Kites 70-81 Taiwan Beer"
+  ],
+  "Keelung Black Kites vs Yulon Luxgen Dinos": [
+   "20260430 Keelung Black Kites 75-66 Yulon Luxgen Dinos [PO]",
+   "20260502 Yulon Luxgen Dinos 73-70 Keelung Black Kites [PO]",
+   "20260503 Keelung Black Kites 68-81 Yulon Luxgen Dinos [PO]",
+   "20260509 Yulon Luxgen Dinos 64-65 Keelung Black Kites [PO]",
+   "20260510 Keelung Black Kites 69-75 Yulon Luxgen Dinos [PO]"
+  ],
+  "Bank of Taiwan vs Keelung Black Kites": [
+   "20260405 Bank of Taiwan 90-87 Keelung Black Kites",
+   "20260416 Keelung Black Kites 67-71 Bank of Taiwan",
+   "20260423 Keelung Black Kites 81-84 Bank of Taiwan [PO]",
+   "20260425 Bank of Taiwan 75-81 Keelung Black Kites [PO]",
+   "20260426 Keelung Black Kites 68-67 Bank of Taiwan [PO]"
+  ],
+  "Changhua vs Keelung Black Kites": [
+   "20260208 Changhua 78-74 Keelung Black Kites",
+   "20260315 Changhua 68-81 Keelung Black Kites",
+   "20260328 Changhua 74-84 Keelung Black Kites",
+   "20260411 Keelung Black Kites 87-77 Changhua",
+   "20260419 Keelung Black Kites 68-71 Changhua"
+  ]
+ }
+}

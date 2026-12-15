@@ -40,6 +40,12 @@ CONFIG = {
     "WKBL": {"start": "20261015", "lines": (120.5, 125.5, 130.5, 135.5, 140.5), "alarm": "20261115"},
     "BLEAGUE": {"start": "20260915", "lines": (150.5, 155.5, 160.5, 165.5, 170.5, 175.5, 180.5, 185.5),
                 "alarm": "20261001"},
+    "EUROLEAGUE": {"start": "20260925", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
+    "EUROCUP": {"start": "20260925", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
+    "FIBAEC": {"start": "20260925", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
+    "BCL": {"start": "20260925", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
+    "BNXT": {"start": "20260915", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
+    "SBL": {"start": "20260101", "lines": (140.5, 145.5, 150.5, 155.5, 160.5, 165.5, 170.5, 175.5), "alarm": "20261101"},
     "CBA": {"start": "20261001", "lines": (175.5, 180.5, 185.5, 190.5, 195.5, 200.5, 205.5),
             "alarm": "20261101"},
     "NBA": {"start": "20261020", "lines": (215.5, 220.5, 225.5, 230.5, 235.5, 240.5, 245.5),
@@ -51,6 +57,7 @@ SEASON_START = os.getenv(f"{LEAGUE}_SEASON_START", CONFIG[LEAGUE]["start"])
 OUT_PATH = f"analytics/{LEAGUE}_stats.json"
 TOTAL_LINES = CONFIG[LEAGUE]["lines"]
 COUNTED = ("REG", "PO", "FINAL")
+CUP_LEAGUES = {"EUROCUP", "FIBAEC"}   # 대회명에 cup이 들어가 CUP으로 분류되는 리그
 REG_MIN = CONFIG[LEAGUE].get("reg_min", 40)   # 정규 경기 시간(분) — 연장 1회 = 5분
 
 # B리그 홈 연고지 좌표 (통계 키 = 한글 팀명) — 이동거리 계산용
@@ -144,6 +151,9 @@ def load_games() -> list:
         for g in d.get("games", []):
             g["date"] = d.get("date") or os.path.basename(f)[:8]
             uniq[g["game_id"]] = normalize_nba(g) if LEAGUE == "NBA" else g
+    for g in uniq.values():
+        if LEAGUE in CUP_LEAGUES and g.get("game_type") == "CUP":
+            g["game_type"] = "REG"
     games = [g for g in uniq.values() if g.get("game_type") in COUNTED]
     if LEAGUE == "NBA":
         # 올스타전이 REG로 들어와서 정규 팀(20경기 이상 등장)끼리의 경기만 남김
@@ -430,12 +440,18 @@ def upload(content: str, path: str):
         return
     h = {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json"}
     url = f"https://api.github.com/repos/{repo}/contents/{path}"
-    r = requests.get(url, headers=h)
-    payload = {"message": f"[{LEAGUE}] 통계 집계 업데이트",
-               "content": base64.b64encode(content.encode()).decode(), "branch": "main"}
-    if r.status_code == 200:
-        payload["sha"] = r.json()["sha"]
-    r = requests.put(url, headers=h, json=payload)
+    import time
+    import random
+    for attempt in range(20):   # 병렬 실행 시 main 갱신 충돌(409) 재시도
+        r = requests.get(url, headers=h, params={"ref": "main"})
+        payload = {"message": f"[{LEAGUE}] 통계 집계 업데이트",
+                   "content": base64.b64encode(content.encode()).decode(), "branch": "main"}
+        if r.status_code == 200:
+            payload["sha"] = r.json()["sha"]
+        r = requests.put(url, headers=h, json=payload)
+        if r.status_code != 409:
+            break
+        time.sleep(random.uniform(2, 10))
     if r.status_code not in (200, 201):
         raise RuntimeError(f"업로드 실패 {r.status_code}: {r.text[:200]}")
     print(f"  📁 {path} 업로드 완료")

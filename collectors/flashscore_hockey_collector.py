@@ -168,7 +168,22 @@ class FlashscoreHockeyCollector:
         # 리그 개편으로 시즌마다 URL이 다른 대회(B리그: B1 → B.League Premier)는 season_paths로 지정
         path = self.cfg.get("season_paths", {}).get(y1, self.cfg["path"])
         if self.cfg.get("season_in_url", True):
-            html = self._get(f"{SITE}/{path}-{y1}-{y2}/results/")
+            html, err = None, None
+            # alt_paths: 리그명 변경 대비 대체 경로 (2026-12-15 추가)
+            for p in [path, *self.cfg.get("alt_paths", [])]:
+                try:
+                    # season_fmt="y2": 단일 연도 시즌(대만 SBL 등, 1~6월 시즌) → '-{종료연도}'
+                    suf = f"-{y2}" if self.cfg.get("season_fmt") == "y2" else f"-{y1}-{y2}"
+                    html = self._get(f"{SITE}/{p}{suf}/results/")
+                    if re.search(r"seasonId:\s*\d+", html):
+                        if p != path:
+                            print(f"  [{self.league}] 대체 경로 사용: {p}")
+                        break
+                except Exception as e:
+                    err = e
+                html = None
+            if html is None:
+                raise RuntimeError(f"{self.league} {y1}-{y2} 시즌 페이지를 찾지 못함 ({err})")
         else:
             html = self._get(f"{SITE}/{self.cfg['path']}/results/")
         sid = re.search(r"seasonId:\s*(\d+)", html)

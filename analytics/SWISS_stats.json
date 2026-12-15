@@ -1,0 +1,1796 @@
+{
+ "meta": {
+  "generated_kst": "2026-12-15 13:56",
+  "league": "SWISS",
+  "season_start": "20260701",
+  "games": 102,
+  "last_game_date": "20261213",
+  "league_avg": {
+   "games": 102,
+   "home_win": 0.422,
+   "draw": 0.255,
+   "away_win": 0.324,
+   "goals_pg": 3.66,
+   "home_gf_pg": 1.93,
+   "away_gf_pg": 1.73,
+   "over": {
+    "1.5": 0.863,
+    "2.5": 0.725,
+    "3.5": 0.51
+   },
+   "btts": 0.696
+  },
+  "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
+ },
+ "teams": {
+  "Lugano": {
+   "season": {
+    "gp": 17,
+    "w": 13,
+    "d": 3,
+    "l": 1,
+    "gf_pg": 2.53,
+    "ga_pg": 1.18,
+    "total_pg": 3.71,
+    "over": {
+     "1.5": 0.941,
+     "2.5": 0.882,
+     "3.5": 0.588
+    },
+    "btts": 0.706,
+    "clean_sheet": 0.235,
+    "failed_to_score": 0.059,
+    "ppg": 2.47,
+    "xg_pg": 1.77,
+    "xga_pg": 1.31,
+    "xg_n": 17,
+    "g_minus_xg": 0.76,
+    "ga_minus_xga": -0.13,
+    "sot_pg": 5.7,
+    "sota_pg": 4.1
+   },
+   "home": {
+    "gp": 9,
+    "w": 8,
+    "d": 1,
+    "l": 0,
+    "gf_pg": 2.67,
+    "ga_pg": 0.78,
+    "total_pg": 3.44,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.889,
+     "3.5": 0.444
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.0,
+    "ppg": 2.78,
+    "xg_pg": 1.85,
+    "xga_pg": 1.1,
+    "xg_n": 9,
+    "g_minus_xg": 0.82,
+    "ga_minus_xga": -0.32,
+    "sot_pg": 6.6,
+    "sota_pg": 3.4
+   },
+   "away": {
+    "gp": 8,
+    "w": 5,
+    "d": 2,
+    "l": 1,
+    "gf_pg": 2.38,
+    "ga_pg": 1.62,
+    "total_pg": 4.0,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.875,
+     "3.5": 0.75
+    },
+    "btts": 0.75,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.125,
+    "ppg": 2.12,
+    "xg_pg": 1.69,
+    "xga_pg": 1.55,
+    "xg_n": 8,
+    "g_minus_xg": 0.69,
+    "ga_minus_xga": 0.08,
+    "sot_pg": 4.8,
+    "sota_pg": 4.8
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf_pg": 1.5,
+    "ga_pg": 1.83,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.833,
+     "3.5": 0.333
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.167,
+    "ppg": 1.83,
+    "xg_pg": 1.74,
+    "xga_pg": 1.39,
+    "xg_n": 6,
+    "g_minus_xg": -0.24,
+    "ga_minus_xga": 0.45,
+    "sot_pg": 5.0,
+    "sota_pg": 4.0
+   },
+   "last6_log": [
+    "20261101 H Basel 2-1 (xG 0.89-0.89)",
+    "20261108 A St. Gallen 0-5 (xG 0.74-2.22)",
+    "20261121 H Grasshoppers 2-1 (xG 2.63-0.41)",
+    "20261129 A Luzern 2-2 (xG 1.94-2.09)",
+    "20261205 A Zurich 1-1 (xG 2.17-1.66)",
+    "20261213 H Thun 2-1 (xG 2.05-1.04)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 1,
+   "points": 42
+  },
+  "Young Boys": {
+   "season": {
+    "gp": 17,
+    "w": 12,
+    "d": 4,
+    "l": 1,
+    "gf_pg": 3.0,
+    "ga_pg": 1.65,
+    "total_pg": 4.65,
+    "over": {
+     "1.5": 0.882,
+     "2.5": 0.765,
+     "3.5": 0.765
+    },
+    "btts": 0.706,
+    "clean_sheet": 0.294,
+    "failed_to_score": 0.0,
+    "ppg": 2.35,
+    "xg_pg": 2.13,
+    "xga_pg": 1.39,
+    "xg_n": 17,
+    "g_minus_xg": 0.87,
+    "ga_minus_xga": 0.26,
+    "sot_pg": 7.2,
+    "sota_pg": 5.2
+   },
+   "home": {
+    "gp": 9,
+    "w": 6,
+    "d": 2,
+    "l": 1,
+    "gf_pg": 3.33,
+    "ga_pg": 2.22,
+    "total_pg": 5.56,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.889,
+     "3.5": 0.889
+    },
+    "btts": 0.889,
+    "clean_sheet": 0.111,
+    "failed_to_score": 0.0,
+    "ppg": 2.22,
+    "xg_pg": 2.36,
+    "xga_pg": 1.44,
+    "xg_n": 9,
+    "g_minus_xg": 0.98,
+    "ga_minus_xga": 0.78,
+    "sot_pg": 7.0,
+    "sota_pg": 6.0
+   },
+   "away": {
+    "gp": 8,
+    "w": 6,
+    "d": 2,
+    "l": 0,
+    "gf_pg": 2.62,
+    "ga_pg": 1.0,
+    "total_pg": 3.62,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.625,
+     "3.5": 0.625
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.0,
+    "ppg": 2.5,
+    "xg_pg": 1.88,
+    "xga_pg": 1.33,
+    "xg_n": 8,
+    "g_minus_xg": 0.75,
+    "ga_minus_xga": -0.33,
+    "sot_pg": 7.4,
+    "sota_pg": 4.4
+   },
+   "last6": {
+    "gp": 6,
+    "w": 5,
+    "d": 0,
+    "l": 1,
+    "gf_pg": 2.67,
+    "ga_pg": 1.67,
+    "total_pg": 4.33,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.667,
+     "3.5": 0.667
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.0,
+    "ppg": 2.5,
+    "xg_pg": 1.82,
+    "xga_pg": 1.51,
+    "xg_n": 6,
+    "g_minus_xg": 0.85,
+    "ga_minus_xga": 0.15,
+    "sot_pg": 6.2,
+    "sota_pg": 6.3
+   },
+   "last6_log": [
+    "20261101 H Zurich 3-5 (xG 2.06-2.77)",
+    "20261107 A Luzern 3-2 (xG 1.85-2.13)",
+    "20261121 H Thun 3-2 (xG 1.98-0.79)",
+    "20261129 A Sion 1-0 (xG 1.19-2.04)",
+    "20261205 A Vaduz 1-0 (xG 1.27-0.44)",
+    "20261212 H Lausanne 5-1 (xG 2.54-0.9)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 2,
+   "points": 40
+  },
+  "Sion": {
+   "season": {
+    "gp": 17,
+    "w": 10,
+    "d": 3,
+    "l": 4,
+    "gf_pg": 2.12,
+    "ga_pg": 1.35,
+    "total_pg": 3.47,
+    "over": {
+     "1.5": 0.882,
+     "2.5": 0.706,
+     "3.5": 0.412
+    },
+    "btts": 0.588,
+    "clean_sheet": 0.294,
+    "failed_to_score": 0.118,
+    "ppg": 1.94,
+    "xg_pg": 2.05,
+    "xga_pg": 1.56,
+    "xg_n": 17,
+    "g_minus_xg": 0.07,
+    "ga_minus_xga": -0.21,
+    "sot_pg": 5.2,
+    "sota_pg": 4.1
+   },
+   "home": {
+    "gp": 9,
+    "w": 6,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 1.89,
+    "ga_pg": 1.11,
+    "total_pg": 3.0,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.556,
+     "3.5": 0.333
+    },
+    "btts": 0.556,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.111,
+    "ppg": 2.11,
+    "xg_pg": 2.17,
+    "xga_pg": 1.47,
+    "xg_n": 9,
+    "g_minus_xg": -0.29,
+    "ga_minus_xga": -0.36,
+    "sot_pg": 5.4,
+    "sota_pg": 3.8
+   },
+   "away": {
+    "gp": 8,
+    "w": 4,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 2.38,
+    "ga_pg": 1.62,
+    "total_pg": 4.0,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.875,
+     "3.5": 0.5
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.25,
+    "failed_to_score": 0.125,
+    "ppg": 1.75,
+    "xg_pg": 1.91,
+    "xga_pg": 1.66,
+    "xg_n": 8,
+    "g_minus_xg": 0.47,
+    "ga_minus_xga": -0.04,
+    "sot_pg": 5.0,
+    "sota_pg": 4.5
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 2,
+    "l": 1,
+    "gf_pg": 2.0,
+    "ga_pg": 1.0,
+    "total_pg": 3.0,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.5,
+     "3.5": 0.5
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.167,
+    "ppg": 1.83,
+    "xg_pg": 1.83,
+    "xga_pg": 1.69,
+    "xg_n": 6,
+    "g_minus_xg": 0.17,
+    "ga_minus_xga": -0.69,
+    "sot_pg": 4.8,
+    "sota_pg": 4.0
+   },
+   "last6_log": [
+    "20261031 A Luzern 1-1 (xG 3.13-0.68)",
+    "20261107 A Vaduz 4-0 (xG 1.89-2.69)",
+    "20261121 H Servette 2-0 (xG 1.71-1.33)",
+    "20261129 H Young Boys 0-1 (xG 2.04-1.19)",
+    "20261206 A Lausanne 2-2 (xG 0.88-2.12)",
+    "20261213 H Basel 3-2 (xG 1.31-2.14)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 3,
+   "points": 33
+  },
+  "St. Gallen": {
+   "season": {
+    "gp": 17,
+    "w": 8,
+    "d": 2,
+    "l": 7,
+    "gf_pg": 1.76,
+    "ga_pg": 1.71,
+    "total_pg": 3.47,
+    "over": {
+     "1.5": 0.941,
+     "2.5": 0.706,
+     "3.5": 0.471
+    },
+    "btts": 0.588,
+    "clean_sheet": 0.176,
+    "failed_to_score": 0.235,
+    "ppg": 1.53,
+    "xg_pg": 1.98,
+    "xga_pg": 1.41,
+    "xg_n": 17,
+    "g_minus_xg": -0.21,
+    "ga_minus_xga": 0.29,
+    "sot_pg": 6.5,
+    "sota_pg": 4.9
+   },
+   "home": {
+    "gp": 9,
+    "w": 5,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 2.11,
+    "ga_pg": 1.56,
+    "total_pg": 3.67,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.889,
+     "3.5": 0.444
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.111,
+    "ppg": 1.78,
+    "xg_pg": 2.2,
+    "xga_pg": 1.27,
+    "xg_n": 9,
+    "g_minus_xg": -0.09,
+    "ga_minus_xga": 0.29,
+    "sot_pg": 7.1,
+    "sota_pg": 4.8
+   },
+   "away": {
+    "gp": 8,
+    "w": 3,
+    "d": 1,
+    "l": 4,
+    "gf_pg": 1.38,
+    "ga_pg": 1.88,
+    "total_pg": 3.25,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.5,
+     "3.5": 0.5
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.375,
+    "ppg": 1.25,
+    "xg_pg": 1.73,
+    "xga_pg": 1.58,
+    "xg_n": 8,
+    "g_minus_xg": -0.35,
+    "ga_minus_xga": 0.3,
+    "sot_pg": 5.9,
+    "sota_pg": 5.1
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 2.17,
+    "ga_pg": 1.33,
+    "total_pg": 3.5,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.833,
+     "3.5": 0.5
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 1.67,
+    "xg_pg": 2.25,
+    "xga_pg": 1.41,
+    "xg_n": 6,
+    "g_minus_xg": -0.08,
+    "ga_minus_xga": -0.08,
+    "sot_pg": 6.8,
+    "sota_pg": 5.3
+   },
+   "last6_log": [
+    "20261031 H Servette 2-1 (xG 1.78-1.11)",
+    "20261108 H Lugano 5-0 (xG 2.22-0.74)",
+    "20261122 A Zurich 2-2 (xG 2.35-0.86)",
+    "20261129 A Thun 0-2 (xG 1.97-2.3)",
+    "20261206 H Grasshoppers 3-1 (xG 2.24-1.0)",
+    "20261212 H Vaduz 1-2 (xG 2.93-2.46)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 4,
+   "points": 26
+  },
+  "Zurich": {
+   "season": {
+    "gp": 17,
+    "w": 6,
+    "d": 7,
+    "l": 4,
+    "gf_pg": 1.88,
+    "ga_pg": 1.94,
+    "total_pg": 3.82,
+    "over": {
+     "1.5": 0.941,
+     "2.5": 0.824,
+     "3.5": 0.529
+    },
+    "btts": 0.882,
+    "clean_sheet": 0.059,
+    "failed_to_score": 0.118,
+    "ppg": 1.47,
+    "xg_pg": 1.49,
+    "xga_pg": 1.84,
+    "xg_n": 17,
+    "g_minus_xg": 0.39,
+    "ga_minus_xga": 0.1,
+    "sot_pg": 4.9,
+    "sota_pg": 5.3
+   },
+   "home": {
+    "gp": 9,
+    "w": 4,
+    "d": 3,
+    "l": 2,
+    "gf_pg": 2.0,
+    "ga_pg": 1.78,
+    "total_pg": 3.78,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.889,
+     "3.5": 0.444
+    },
+    "btts": 1.0,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.0,
+    "ppg": 1.67,
+    "xg_pg": 1.48,
+    "xga_pg": 1.77,
+    "xg_n": 9,
+    "g_minus_xg": 0.52,
+    "ga_minus_xga": 0.0,
+    "sot_pg": 5.1,
+    "sota_pg": 5.8
+   },
+   "away": {
+    "gp": 8,
+    "w": 2,
+    "d": 4,
+    "l": 2,
+    "gf_pg": 1.75,
+    "ga_pg": 2.12,
+    "total_pg": 3.88,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.75,
+     "3.5": 0.625
+    },
+    "btts": 0.75,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.25,
+    "ppg": 1.25,
+    "xg_pg": 1.5,
+    "xga_pg": 1.92,
+    "xg_n": 8,
+    "g_minus_xg": 0.25,
+    "ga_minus_xga": 0.2,
+    "sot_pg": 4.6,
+    "sota_pg": 4.8
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 5,
+    "l": 0,
+    "gf_pg": 2.0,
+    "ga_pg": 1.67,
+    "total_pg": 3.67,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.667,
+     "3.5": 0.667
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 1.33,
+    "xg_pg": 1.6,
+    "xga_pg": 1.63,
+    "xg_n": 6,
+    "g_minus_xg": 0.4,
+    "ga_minus_xga": 0.04,
+    "sot_pg": 5.7,
+    "sota_pg": 5.2
+   },
+   "last6_log": [
+    "20261101 A Young Boys 5-3 (xG 2.77-2.06)",
+    "20261108 A Servette 0-0 (xG 0.62-0.39)",
+    "20261122 H St. Gallen 2-2 (xG 0.86-2.35)",
+    "20261128 A Vaduz 2-2 (xG 1.92-1.31)",
+    "20261205 H Lugano 1-1 (xG 1.66-2.17)",
+    "20261212 H Grasshoppers 2-2 (xG 1.76-1.47)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 5,
+   "points": 25
+  },
+  "Luzern": {
+   "season": {
+    "gp": 17,
+    "w": 5,
+    "d": 6,
+    "l": 6,
+    "gf_pg": 1.88,
+    "ga_pg": 2.06,
+    "total_pg": 3.94,
+    "over": {
+     "1.5": 0.941,
+     "2.5": 0.765,
+     "3.5": 0.588
+    },
+    "btts": 0.765,
+    "clean_sheet": 0.118,
+    "failed_to_score": 0.118,
+    "ppg": 1.24,
+    "xg_pg": 1.97,
+    "xga_pg": 2.03,
+    "xg_n": 17,
+    "g_minus_xg": -0.09,
+    "ga_minus_xga": 0.03,
+    "sot_pg": 5.7,
+    "sota_pg": 6.2
+   },
+   "home": {
+    "gp": 9,
+    "w": 4,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 2.22,
+    "ga_pg": 1.89,
+    "total_pg": 4.11,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.778,
+     "3.5": 0.667
+    },
+    "btts": 0.889,
+    "clean_sheet": 0.111,
+    "failed_to_score": 0.0,
+    "ppg": 1.56,
+    "xg_pg": 2.07,
+    "xga_pg": 1.71,
+    "xg_n": 9,
+    "g_minus_xg": 0.16,
+    "ga_minus_xga": 0.18,
+    "sot_pg": 5.7,
+    "sota_pg": 5.2
+   },
+   "away": {
+    "gp": 8,
+    "w": 1,
+    "d": 4,
+    "l": 3,
+    "gf_pg": 1.5,
+    "ga_pg": 2.25,
+    "total_pg": 3.75,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.75,
+     "3.5": 0.5
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.25,
+    "ppg": 0.88,
+    "xg_pg": 1.86,
+    "xga_pg": 2.38,
+    "xg_n": 8,
+    "g_minus_xg": -0.36,
+    "ga_minus_xga": -0.13,
+    "sot_pg": 5.8,
+    "sota_pg": 7.2
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 3,
+    "l": 1,
+    "gf_pg": 2.33,
+    "ga_pg": 1.83,
+    "total_pg": 4.17,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.667,
+     "3.5": 0.667
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.0,
+    "ppg": 1.5,
+    "xg_pg": 2.1,
+    "xga_pg": 1.92,
+    "xg_n": 6,
+    "g_minus_xg": 0.23,
+    "ga_minus_xga": -0.08,
+    "sot_pg": 6.5,
+    "sota_pg": 5.5
+   },
+   "last6_log": [
+    "20261031 H Sion 1-1 (xG 0.68-3.13)",
+    "20261107 H Young Boys 2-3 (xG 2.13-1.85)",
+    "20261122 A Basel 2-0 (xG 2.1-0.62)",
+    "20261129 H Lugano 2-2 (xG 2.09-1.94)",
+    "20261205 A Thun 3-3 (xG 3.45-2.69)",
+    "20261213 H Servette 4-2 (xG 2.16-1.27)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 6,
+   "points": 21
+  },
+  "Servette": {
+   "season": {
+    "gp": 17,
+    "w": 5,
+    "d": 4,
+    "l": 8,
+    "gf_pg": 1.18,
+    "ga_pg": 1.35,
+    "total_pg": 2.53,
+    "over": {
+     "1.5": 0.706,
+     "2.5": 0.471,
+     "3.5": 0.176
+    },
+    "btts": 0.529,
+    "clean_sheet": 0.235,
+    "failed_to_score": 0.353,
+    "ppg": 1.12,
+    "xg_pg": 1.28,
+    "xga_pg": 1.41,
+    "xg_n": 17,
+    "g_minus_xg": -0.11,
+    "ga_minus_xga": -0.06,
+    "sot_pg": 4.9,
+    "sota_pg": 3.6
+   },
+   "home": {
+    "gp": 8,
+    "w": 3,
+    "d": 3,
+    "l": 2,
+    "gf_pg": 1.0,
+    "ga_pg": 0.75,
+    "total_pg": 1.75,
+    "over": {
+     "1.5": 0.625,
+     "2.5": 0.375,
+     "3.5": 0.0
+    },
+    "btts": 0.375,
+    "clean_sheet": 0.375,
+    "failed_to_score": 0.5,
+    "ppg": 1.5,
+    "xg_pg": 1.33,
+    "xga_pg": 1.0,
+    "xg_n": 8,
+    "g_minus_xg": -0.33,
+    "ga_minus_xga": -0.25,
+    "sot_pg": 5.2,
+    "sota_pg": 2.6
+   },
+   "away": {
+    "gp": 9,
+    "w": 2,
+    "d": 1,
+    "l": 6,
+    "gf_pg": 1.33,
+    "ga_pg": 1.89,
+    "total_pg": 3.22,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.556,
+     "3.5": 0.333
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.111,
+    "failed_to_score": 0.222,
+    "ppg": 0.78,
+    "xg_pg": 1.24,
+    "xga_pg": 1.78,
+    "xg_n": 9,
+    "g_minus_xg": 0.09,
+    "ga_minus_xga": 0.11,
+    "sot_pg": 4.6,
+    "sota_pg": 4.6
+   },
+   "last6": {
+    "gp": 6,
+    "w": 0,
+    "d": 3,
+    "l": 3,
+    "gf_pg": 0.67,
+    "ga_pg": 1.5,
+    "total_pg": 2.17,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.333,
+     "3.5": 0.167
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.5,
+    "ppg": 0.5,
+    "xg_pg": 0.91,
+    "xga_pg": 1.38,
+    "xg_n": 6,
+    "g_minus_xg": -0.25,
+    "ga_minus_xga": 0.12,
+    "sot_pg": 4.5,
+    "sota_pg": 4.2
+   },
+   "last6_log": [
+    "20261031 A St. Gallen 1-2 (xG 1.11-1.78)",
+    "20261108 H Zurich 0-0 (xG 0.39-0.62)",
+    "20261121 A Sion 0-2 (xG 1.33-1.71)",
+    "20261128 H Lausanne 0-0 (xG 0.84-0.29)",
+    "20261206 A Basel 1-1 (xG 0.54-1.73)",
+    "20261213 A Luzern 2-4 (xG 1.27-2.16)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 7,
+   "points": 19
+  },
+  "Thun": {
+   "season": {
+    "gp": 17,
+    "w": 5,
+    "d": 3,
+    "l": 9,
+    "gf_pg": 2.06,
+    "ga_pg": 2.65,
+    "total_pg": 4.71,
+    "over": {
+     "1.5": 0.882,
+     "2.5": 0.824,
+     "3.5": 0.706
+    },
+    "btts": 0.765,
+    "clean_sheet": 0.118,
+    "failed_to_score": 0.176,
+    "ppg": 1.06,
+    "xg_pg": 1.62,
+    "xga_pg": 2.11,
+    "xg_n": 17,
+    "g_minus_xg": 0.43,
+    "ga_minus_xga": 0.54,
+    "sot_pg": 5.1,
+    "sota_pg": 6.1
+   },
+   "home": {
+    "gp": 8,
+    "w": 1,
+    "d": 3,
+    "l": 4,
+    "gf_pg": 1.5,
+    "ga_pg": 2.5,
+    "total_pg": 4.0,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.625,
+     "3.5": 0.625
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.25,
+    "failed_to_score": 0.375,
+    "ppg": 0.75,
+    "xg_pg": 1.74,
+    "xga_pg": 2.11,
+    "xg_n": 8,
+    "g_minus_xg": -0.24,
+    "ga_minus_xga": 0.39,
+    "sot_pg": 4.8,
+    "sota_pg": 7.0
+   },
+   "away": {
+    "gp": 9,
+    "w": 4,
+    "d": 0,
+    "l": 5,
+    "gf_pg": 2.56,
+    "ga_pg": 2.78,
+    "total_pg": 5.33,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.778
+    },
+    "btts": 1.0,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.0,
+    "ppg": 1.33,
+    "xg_pg": 1.52,
+    "xga_pg": 2.11,
+    "xg_n": 9,
+    "g_minus_xg": 1.03,
+    "ga_minus_xga": 0.67,
+    "sot_pg": 5.3,
+    "sota_pg": 5.2
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 2.67,
+    "ga_pg": 2.5,
+    "total_pg": 5.17,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.833,
+     "3.5": 0.667
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.0,
+    "ppg": 1.33,
+    "xg_pg": 1.79,
+    "xga_pg": 2.2,
+    "xg_n": 6,
+    "g_minus_xg": 0.88,
+    "ga_minus_xga": 0.3,
+    "sot_pg": 6.3,
+    "sota_pg": 6.2
+   },
+   "last6_log": [
+    "20261101 A Lausanne 5-4 (xG 2.94-2.0)",
+    "20261108 H Basel 3-3 (xG 0.99-1.77)",
+    "20261121 A Young Boys 2-3 (xG 0.79-1.98)",
+    "20261129 H St. Gallen 2-0 (xG 2.3-1.97)",
+    "20261205 H Luzern 3-3 (xG 2.69-3.45)",
+    "20261213 A Lugano 1-2 (xG 1.04-2.05)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 8,
+   "points": 18
+  },
+  "Basel": {
+   "season": {
+    "gp": 17,
+    "w": 4,
+    "d": 4,
+    "l": 9,
+    "gf_pg": 1.47,
+    "ga_pg": 1.94,
+    "total_pg": 3.41,
+    "over": {
+     "1.5": 0.824,
+     "2.5": 0.706,
+     "3.5": 0.412
+    },
+    "btts": 0.706,
+    "clean_sheet": 0.118,
+    "failed_to_score": 0.235,
+    "ppg": 0.94,
+    "xg_pg": 1.32,
+    "xga_pg": 1.45,
+    "xg_n": 17,
+    "g_minus_xg": 0.15,
+    "ga_minus_xga": 0.49,
+    "sot_pg": 3.8,
+    "sota_pg": 5.0
+   },
+   "home": {
+    "gp": 8,
+    "w": 1,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 1.0,
+    "ga_pg": 1.75,
+    "total_pg": 2.75,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.5,
+     "3.5": 0.375
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.375,
+    "ppg": 0.62,
+    "xg_pg": 0.99,
+    "xga_pg": 1.37,
+    "xg_n": 8,
+    "g_minus_xg": 0.01,
+    "ga_minus_xga": 0.38,
+    "sot_pg": 2.9,
+    "sota_pg": 4.8
+   },
+   "away": {
+    "gp": 9,
+    "w": 3,
+    "d": 2,
+    "l": 4,
+    "gf_pg": 1.89,
+    "ga_pg": 2.11,
+    "total_pg": 4.0,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.889,
+     "3.5": 0.444
+    },
+    "btts": 0.778,
+    "clean_sheet": 0.111,
+    "failed_to_score": 0.111,
+    "ppg": 1.22,
+    "xg_pg": 1.6,
+    "xga_pg": 1.51,
+    "xg_n": 9,
+    "g_minus_xg": 0.28,
+    "ga_minus_xga": 0.6,
+    "sot_pg": 4.6,
+    "sota_pg": 5.2
+   },
+   "last6": {
+    "gp": 6,
+    "w": 0,
+    "d": 2,
+    "l": 4,
+    "gf_pg": 1.33,
+    "ga_pg": 2.17,
+    "total_pg": 3.5,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.167,
+    "ppg": 0.33,
+    "xg_pg": 1.43,
+    "xga_pg": 1.16,
+    "xg_n": 6,
+    "g_minus_xg": -0.1,
+    "ga_minus_xga": 1.01,
+    "sot_pg": 4.3,
+    "sota_pg": 5.0
+   },
+   "last6_log": [
+    "20261101 A Lugano 1-2 (xG 0.89-0.89)",
+    "20261108 A Thun 3-3 (xG 1.77-0.99)",
+    "20261122 H Luzern 0-2 (xG 0.62-2.1)",
+    "20261128 A Grasshoppers 1-2 (xG 1.45-1.12)",
+    "20261206 H Servette 1-1 (xG 1.73-0.54)",
+    "20261213 A Sion 2-3 (xG 2.14-1.31)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 9,
+   "points": 16
+  },
+  "Vaduz": {
+   "season": {
+    "gp": 17,
+    "w": 4,
+    "d": 3,
+    "l": 10,
+    "gf_pg": 1.76,
+    "ga_pg": 2.06,
+    "total_pg": 3.82,
+    "over": {
+     "1.5": 0.941,
+     "2.5": 0.941,
+     "3.5": 0.529
+    },
+    "btts": 0.824,
+    "clean_sheet": 0.059,
+    "failed_to_score": 0.118,
+    "ppg": 0.88,
+    "xg_pg": 1.69,
+    "xga_pg": 1.92,
+    "xg_n": 17,
+    "g_minus_xg": 0.07,
+    "ga_minus_xga": 0.14,
+    "sot_pg": 4.7,
+    "sota_pg": 6.8
+   },
+   "home": {
+    "gp": 8,
+    "w": 3,
+    "d": 1,
+    "l": 4,
+    "gf_pg": 2.0,
+    "ga_pg": 1.88,
+    "total_pg": 3.88,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.875,
+     "3.5": 0.625
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.25,
+    "ppg": 1.25,
+    "xg_pg": 2.03,
+    "xga_pg": 1.67,
+    "xg_n": 8,
+    "g_minus_xg": -0.03,
+    "ga_minus_xga": 0.21,
+    "sot_pg": 5.2,
+    "sota_pg": 5.6
+   },
+   "away": {
+    "gp": 9,
+    "w": 1,
+    "d": 2,
+    "l": 6,
+    "gf_pg": 1.56,
+    "ga_pg": 2.22,
+    "total_pg": 3.78,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.444
+    },
+    "btts": 1.0,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.0,
+    "ppg": 0.56,
+    "xg_pg": 1.39,
+    "xga_pg": 2.14,
+    "xg_n": 9,
+    "g_minus_xg": 0.16,
+    "ga_minus_xga": 0.08,
+    "sot_pg": 4.2,
+    "sota_pg": 7.9
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 3,
+    "l": 2,
+    "gf_pg": 1.33,
+    "ga_pg": 2.0,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.833,
+     "3.5": 0.667
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.333,
+    "ppg": 1.0,
+    "xg_pg": 1.73,
+    "xga_pg": 2.05,
+    "xg_n": 6,
+    "g_minus_xg": -0.4,
+    "ga_minus_xga": -0.05,
+    "sot_pg": 4.2,
+    "sota_pg": 7.7
+   },
+   "last6_log": [
+    "20261031 A Grasshoppers 2-2 (xG 2.0-2.69)",
+    "20261107 H Sion 0-4 (xG 2.69-1.89)",
+    "20261122 A Lausanne 2-2 (xG 1.49-1.61)",
+    "20261128 H Zurich 2-2 (xG 1.31-1.92)",
+    "20261205 H Young Boys 0-1 (xG 0.44-1.27)",
+    "20261212 A St. Gallen 2-1 (xG 2.46-2.93)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 10,
+   "points": 15
+  },
+  "Grasshoppers": {
+   "season": {
+    "gp": 17,
+    "w": 3,
+    "d": 6,
+    "l": 8,
+    "gf_pg": 1.29,
+    "ga_pg": 2.18,
+    "total_pg": 3.47,
+    "over": {
+     "1.5": 0.882,
+     "2.5": 0.647,
+     "3.5": 0.471
+    },
+    "btts": 0.765,
+    "clean_sheet": 0.176,
+    "failed_to_score": 0.118,
+    "ppg": 0.88,
+    "xg_pg": 1.63,
+    "xga_pg": 2.07,
+    "xg_n": 17,
+    "g_minus_xg": -0.34,
+    "ga_minus_xga": 0.11,
+    "sot_pg": 4.6,
+    "sota_pg": 5.6
+   },
+   "home": {
+    "gp": 8,
+    "w": 2,
+    "d": 3,
+    "l": 3,
+    "gf_pg": 1.5,
+    "ga_pg": 2.12,
+    "total_pg": 3.62,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.625,
+     "3.5": 0.5
+    },
+    "btts": 0.75,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.125,
+    "ppg": 1.12,
+    "xg_pg": 1.85,
+    "xga_pg": 2.0,
+    "xg_n": 8,
+    "g_minus_xg": -0.35,
+    "ga_minus_xga": 0.12,
+    "sot_pg": 5.0,
+    "sota_pg": 5.9
+   },
+   "away": {
+    "gp": 9,
+    "w": 1,
+    "d": 3,
+    "l": 5,
+    "gf_pg": 1.11,
+    "ga_pg": 2.22,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.667,
+     "3.5": 0.444
+    },
+    "btts": 0.778,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.111,
+    "ppg": 0.67,
+    "xg_pg": 1.44,
+    "xga_pg": 2.13,
+    "xg_n": 9,
+    "g_minus_xg": -0.33,
+    "ga_minus_xga": 0.09,
+    "sot_pg": 4.2,
+    "sota_pg": 5.4
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 3,
+    "l": 2,
+    "gf_pg": 1.5,
+    "ga_pg": 1.83,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.833,
+     "3.5": 0.5
+    },
+    "btts": 1.0,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.0,
+    "ppg": 1.0,
+    "xg_pg": 1.34,
+    "xga_pg": 2.03,
+    "xg_n": 6,
+    "g_minus_xg": 0.16,
+    "ga_minus_xga": -0.19,
+    "sot_pg": 5.0,
+    "sota_pg": 6.0
+   },
+   "last6_log": [
+    "20261031 H Vaduz 2-2 (xG 2.69-2.0)",
+    "20261107 H Lausanne 1-1 (xG 1.36-2.08)",
+    "20261121 A Lugano 1-2 (xG 0.41-2.63)",
+    "20261128 H Basel 2-1 (xG 1.12-1.45)",
+    "20261206 A St. Gallen 1-3 (xG 1.0-2.24)",
+    "20261212 A Zurich 2-2 (xG 1.47-1.76)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 11,
+   "points": 15
+  },
+  "Lausanne": {
+   "season": {
+    "gp": 17,
+    "w": 1,
+    "d": 7,
+    "l": 9,
+    "gf_pg": 1.0,
+    "ga_pg": 1.88,
+    "total_pg": 2.88,
+    "over": {
+     "1.5": 0.588,
+     "2.5": 0.471,
+     "3.5": 0.471
+    },
+    "btts": 0.529,
+    "clean_sheet": 0.176,
+    "failed_to_score": 0.412,
+    "ppg": 0.59,
+    "xg_pg": 1.1,
+    "xga_pg": 1.54,
+    "xg_n": 17,
+    "g_minus_xg": -0.1,
+    "ga_minus_xga": 0.34,
+    "sot_pg": 3.6,
+    "sota_pg": 4.8
+   },
+   "home": {
+    "gp": 8,
+    "w": 0,
+    "d": 4,
+    "l": 4,
+    "gf_pg": 1.62,
+    "ga_pg": 2.5,
+    "total_pg": 4.12,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.75,
+     "3.5": 0.75
+    },
+    "btts": 0.75,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.25,
+    "ppg": 0.5,
+    "xg_pg": 1.4,
+    "xga_pg": 1.59,
+    "xg_n": 8,
+    "g_minus_xg": 0.22,
+    "ga_minus_xga": 0.91,
+    "sot_pg": 3.8,
+    "sota_pg": 4.5
+   },
+   "away": {
+    "gp": 9,
+    "w": 1,
+    "d": 3,
+    "l": 5,
+    "gf_pg": 0.44,
+    "ga_pg": 1.33,
+    "total_pg": 1.78,
+    "over": {
+     "1.5": 0.333,
+     "2.5": 0.222,
+     "3.5": 0.222
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.556,
+    "ppg": 0.67,
+    "xg_pg": 0.83,
+    "xga_pg": 1.51,
+    "xg_n": 9,
+    "g_minus_xg": -0.39,
+    "ga_minus_xga": -0.17,
+    "sot_pg": 3.4,
+    "sota_pg": 5.1
+   },
+   "last6": {
+    "gp": 6,
+    "w": 0,
+    "d": 4,
+    "l": 2,
+    "gf_pg": 1.67,
+    "ga_pg": 2.5,
+    "total_pg": 4.17,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.667,
+     "3.5": 0.667
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 0.67,
+    "xg_pg": 1.5,
+    "xga_pg": 1.68,
+    "xg_n": 6,
+    "g_minus_xg": 0.17,
+    "ga_minus_xga": 0.82,
+    "sot_pg": 4.5,
+    "sota_pg": 4.5
+   },
+   "last6_log": [
+    "20261101 H Thun 4-5 (xG 2.0-2.94)",
+    "20261107 A Grasshoppers 1-1 (xG 2.08-1.36)",
+    "20261122 H Vaduz 2-2 (xG 1.61-1.49)",
+    "20261128 A Servette 0-0 (xG 0.29-0.84)",
+    "20261206 H Sion 2-2 (xG 2.12-0.88)",
+    "20261212 A Young Boys 1-5 (xG 0.9-2.54)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 12,
+   "points": 10
+  }
+ },
+ "h2h": {
+  "Sion vs Zurich": [
+   "20250725 Zurich 2-3 Sion",
+   "20251123 Sion 2-2 Zurich",
+   "20260314 Zurich 1-2 Sion",
+   "20260919 Sion 1-1 Zurich"
+  ],
+  "Grasshoppers vs Luzern": [
+   "20250726 Grasshoppers 2-3 Luzern",
+   "20251102 Luzern 6-0 Grasshoppers",
+   "20260210 Luzern 4-3 Grasshoppers",
+   "20260919 Luzern 5-1 Grasshoppers"
+  ],
+  "Basel vs St. Gallen": [
+   "20250726 St. Gallen 2-1 Basel",
+   "20251130 Basel 0-0 St. Gallen",
+   "20260308 St. Gallen 3-0 Basel",
+   "20260920 Basel 1-3 St. Gallen"
+  ],
+  "Servette vs Young Boys": [
+   "20250726 Young Boys 3-1 Servette",
+   "20251130 Servette 4-4 Young Boys",
+   "20260412 Young Boys 1-1 Servette",
+   "20260919 Young Boys 3-2 Servette"
+  ],
+  "Lugano vs Thun": [
+   "20250727 Lugano 1-2 Thun",
+   "20251122 Thun 0-1 Lugano",
+   "20260404 Lugano 1-0 Thun",
+   "20261025 Thun 2-3 Lugano",
+   "20261213 Lugano 2-1 Thun"
+  ],
+  "Servette vs St. Gallen": [
+   "20250802 Servette 1-4 St. Gallen",
+   "20260125 St. Gallen 2-4 Servette",
+   "20260221 Servette 1-1 St. Gallen",
+   "20260906 Servette 0-2 St. Gallen",
+   "20261031 St. Gallen 2-1 Servette"
+  ],
+  "Basel vs Grasshoppers": [
+   "20250802 Basel 2-1 Grasshoppers",
+   "20251123 Grasshoppers 1-1 Basel",
+   "20260305 Basel 1-0 Grasshoppers",
+   "20261025 Basel 0-0 Grasshoppers",
+   "20261128 Grasshoppers 2-1 Basel"
+  ],
+  "Lausanne vs Thun": [
+   "20250803 Thun 2-1 Lausanne",
+   "20251130 Lausanne 2-1 Thun",
+   "20260212 Thun 5-1 Lausanne",
+   "20260902 Thun 0-0 Lausanne",
+   "20261101 Lausanne 4-5 Thun"
+  ],
+  "Luzern vs Zurich": [
+   "20250803 Luzern 1-1 Zurich",
+   "20251108 Zurich 3-2 Luzern",
+   "20260214 Zurich 1-4 Luzern",
+   "20261024 Zurich 2-1 Luzern"
+  ],
+  "Lugano vs Sion": [
+   "20250803 Sion 4-0 Lugano",
+   "20251129 Lugano 1-1 Sion",
+   "20260304 Lugano 2-1 Sion",
+   "20260830 Sion 1-2 Lugano"
+  ],
+  "Basel vs Young Boys": [
+   "20250806 Basel 4-1 Young Boys",
+   "20251102 Young Boys 0-0 Basel",
+   "20260404 Basel 3-3 Young Boys",
+   "20260829 Young Boys 3-3 Basel"
+  ],
+  "Luzern vs Thun": [
+   "20250809 Luzern 1-2 Thun",
+   "20251206 Thun 4-1 Luzern",
+   "20260228 Thun 2-1 Luzern",
+   "20260725 Luzern 1-3 Thun",
+   "20261205 Thun 3-3 Luzern"
+  ],
+  "Sion vs Young Boys": [
+   "20250810 Young Boys 0-0 Sion",
+   "20251207 Sion 2-0 Young Boys",
+   "20260222 Sion 3-1 Young Boys",
+   "20260726 Young Boys 4-2 Sion",
+   "20261129 Sion 0-1 Young Boys"
+  ],
+  "Lausanne vs Zurich": [
+   "20250810 Lausanne 1-2 Zurich",
+   "20251101 Zurich 1-2 Lausanne",
+   "20260304 Zurich 1-2 Lausanne",
+   "20260829 Lausanne 2-3 Zurich"
+  ],
+  "Basel vs Lugano": [
+   "20250810 Lugano 3-1 Basel",
+   "20251109 Basel 0-1 Lugano",
+   "20260215 Basel 1-1 Lugano",
+   "20260906 Basel 1-3 Lugano",
+   "20261101 Lugano 2-1 Basel"
+  ],
+  "Grasshoppers vs Servette": [
+   "20250810 Servette 1-1 Grasshoppers",
+   "20251206 Grasshoppers 0-1 Servette",
+   "20260321 Servette 5-0 Grasshoppers",
+   "20260808 Servette 2-1 Grasshoppers"
+  ],
+  "Thun vs Zurich": [
+   "20250823 Zurich 0-4 Thun",
+   "20251220 Thun 4-2 Zurich",
+   "20260321 Zurich 2-1 Thun",
+   "20261010 Zurich 4-2 Thun"
+  ],
+  "Luzern vs St. Gallen": [
+   "20250824 St. Gallen 0-1 Luzern",
+   "20260201 Luzern 2-2 St. Gallen",
+   "20260412 Luzern 2-2 St. Gallen",
+   "20260809 St. Gallen 2-2 Luzern"
+  ],
+  "Grasshoppers vs Thun": [
+   "20250830 Thun 1-1 Grasshoppers",
+   "20260118 Grasshoppers 1-3 Thun",
+   "20260314 Thun 5-1 Grasshoppers",
+   "20260912 Thun 0-1 Grasshoppers"
+  ],
+  "Basel vs Sion": [
+   "20250830 Sion 0-1 Basel",
+   "20260118 Basel 1-1 Sion",
+   "20260212 Sion 2-0 Basel",
+   "20260903 Basel 1-2 Sion",
+   "20261213 Sion 3-2 Basel"
+  ],
+  "Lausanne vs St. Gallen": [
+   "20250831 Lausanne 1-2 St. Gallen",
+   "20251123 St. Gallen 1-0 Lausanne",
+   "20260208 Lausanne 1-1 St. Gallen",
+   "20261011 St. Gallen 1-0 Lausanne"
+  ],
+  "Luzern vs Servette": [
+   "20250831 Servette 2-2 Luzern",
+   "20251122 Luzern 2-2 Servette",
+   "20260406 Servette 3-0 Luzern",
+   "20260829 Servette 1-1 Luzern",
+   "20261213 Luzern 4-2 Servette"
+  ],
+  "Lugano vs Young Boys": [
+   "20250831 Young Boys 3-1 Lugano",
+   "20251221 Lugano 3-0 Young Boys",
+   "20260322 Young Boys 1-1 Lugano",
+   "20260912 Lugano 2-2 Young Boys"
+  ],
+  "Basel vs Thun": [
+   "20250913 Thun 1-3 Basel",
+   "20260201 Basel 1-2 Thun",
+   "20260418 Thun 3-1 Basel",
+   "20260809 Basel 4-2 Thun",
+   "20261108 Thun 3-3 Basel"
+  ],
+  "Servette vs Zurich": [
+   "20250913 Zurich 2-1 Servette",
+   "20260118 Servette 1-1 Zurich",
+   "20260307 Servette 2-1 Zurich",
+   "20260801 Zurich 2-1 Servette",
+   "20261108 Servette 0-0 Zurich"
+  ],
+  "Lugano vs St. Gallen": [
+   "20250913 St. Gallen 1-0 Lugano",
+   "20251126 Lugano 1-3 St. Gallen",
+   "20260317 St. Gallen 1-1 Lugano",
+   "20260916 Lugano 4-1 St. Gallen",
+   "20261108 St. Gallen 5-0 Lugano"
+  ],
+  "Grasshoppers vs Lausanne": [
+   "20250914 Grasshoppers 3-1 Lausanne",
+   "20260124 Lausanne 1-1 Grasshoppers",
+   "20260308 Grasshoppers 2-3 Lausanne",
+   "20260725 Lausanne 1-1 Grasshoppers",
+   "20261107 Grasshoppers 1-1 Lausanne"
+  ],
+  "Luzern vs Young Boys": [
+   "20250914 Luzern 1-2 Young Boys",
+   "20251214 Young Boys 2-0 Luzern",
+   "20260304 Luzern 1-2 Young Boys",
+   "20260905 Young Boys 3-3 Luzern",
+   "20261107 Luzern 2-3 Young Boys"
+  ],
+  "Lausanne vs Lugano": [
+   "20250917 Lugano 1-1 Lausanne",
+   "20251207 Lausanne 0-0 Lugano",
+   "20260222 Lugano 2-1 Lausanne",
+   "20260920 Lausanne 0-4 Lugano"
+  ],
+  "Servette vs Sion": [
+   "20250917 Sion 0-2 Servette",
+   "20260131 Servette 3-3 Sion",
+   "20260228 Servette 0-0 Sion",
+   "20261010 Servette 3-0 Sion",
+   "20261121 Sion 2-0 Servette"
+  ],
+  "Grasshoppers vs Lugano": [
+   "20250927 Lugano 2-1 Grasshoppers",
+   "20260131 Grasshoppers 1-1 Lugano",
+   "20260301 Grasshoppers 1-0 Lugano",
+   "20260802 Grasshoppers 1-4 Lugano",
+   "20261121 Lugano 2-1 Grasshoppers"
+  ],
+  "St. Gallen vs Zurich": [
+   "20250927 Zurich 3-1 St. Gallen",
+   "20251206 St. Gallen 1-2 Zurich",
+   "20260406 St. Gallen 2-1 Zurich",
+   "20260726 St. Gallen 2-1 Zurich",
+   "20261122 Zurich 2-2 St. Gallen"
+  ],
+  "Thun vs Young Boys": [
+   "20250928 Young Boys 4-2 Thun",
+   "20260125 Thun 4-1 Young Boys",
+   "20260308 Young Boys 1-2 Thun",
+   "20260801 Thun 0-6 Young Boys",
+   "20261121 Young Boys 3-2 Thun"
+  ],
+  "Basel vs Luzern": [
+   "20250928 Basel 1-2 Luzern",
+   "20251217 Luzern 1-2 Basel",
+   "20260222 Luzern 4-2 Basel",
+   "20260913 Luzern 2-4 Basel",
+   "20261122 Basel 0-2 Luzern"
+  ],
+  "Lausanne vs Sion": [
+   "20250928 Sion 0-0 Lausanne",
+   "20251109 Lausanne 2-2 Sion",
+   "20260412 Sion 3-0 Lausanne",
+   "20261025 Sion 1-0 Lausanne",
+   "20261206 Lausanne 2-2 Sion"
+  ],
+  "Luzern vs Sion": [
+   "20251004 Luzern 3-3 Sion",
+   "20260124 Sion 1-1 Luzern",
+   "20260207 Sion 0-0 Luzern",
+   "20260802 Sion 3-0 Luzern",
+   "20261031 Luzern 1-1 Sion"
+  ],
+  "St. Gallen vs Thun": [
+   "20251004 St. Gallen 1-2 Thun",
+   "20251213 Thun 0-2 St. Gallen",
+   "20260305 Thun 2-2 St. Gallen",
+   "20260830 St. Gallen 3-4 Thun",
+   "20261129 Thun 2-0 St. Gallen"
+  ],
+  "Grasshoppers vs Zurich": [
+   "20251004 Grasshoppers 3-0 Zurich",
+   "20251129 Zurich 1-0 Grasshoppers",
+   "20260221 Grasshoppers 1-2 Zurich",
+   "20260905 Grasshoppers 2-2 Zurich",
+   "20261212 Zurich 2-2 Grasshoppers"
+  ],
+  "Lausanne vs Young Boys": [
+   "20251005 Lausanne 5-0 Young Boys",
+   "20260117 Young Boys 1-3 Lausanne",
+   "20260315 Lausanne 0-2 Young Boys",
+   "20260808 Lausanne 2-2 Young Boys",
+   "20261212 Young Boys 5-1 Lausanne"
+  ],
+  "Basel vs Servette": [
+   "20251005 Servette 0-3 Basel",
+   "20251220 Basel 1-1 Servette",
+   "20260315 Basel 3-1 Servette",
+   "20260725 Servette 0-1 Basel",
+   "20261206 Basel 1-1 Servette"
+  ],
+  "Servette vs Thun": [
+   "20251018 Thun 3-1 Servette",
+   "20251108 Servette 0-1 Thun",
+   "20260208 Servette 1-3 Thun",
+   "20260916 Thun 2-4 Servette"
+  ],
+  "Lugano vs Zurich": [
+   "20251018 Lugano 1-0 Zurich",
+   "20251217 Zurich 0-1 Lugano",
+   "20260411 Zurich 0-1 Lugano",
+   "20260809 Lugano 5-0 Zurich",
+   "20261205 Zurich 1-1 Lugano"
+  ],
+  "Grasshoppers vs Sion": [
+   "20251019 Grasshoppers 0-1 Sion",
+   "20251213 Sion 1-0 Grasshoppers",
+   "20260406 Grasshoppers 0-4 Sion",
+   "20260915 Grasshoppers 2-5 Sion"
+  ],
+  "Lausanne vs Luzern": [
+   "20251019 Luzern 2-2 Lausanne",
+   "20251221 Lausanne 0-4 Luzern",
+   "20260322 Luzern 4-0 Lausanne",
+   "20260822 Luzern 1-0 Lausanne"
+  ],
+  "St. Gallen vs Young Boys": [
+   "20251019 Young Boys 1-2 St. Gallen",
+   "20251109 St. Gallen 1-4 Young Boys",
+   "20260211 St. Gallen 2-1 Young Boys",
+   "20261024 Young Boys 2-0 St. Gallen"
+  ],
+  "Sion vs Thun": [
+   "20251025 Sion 0-1 Thun",
+   "20251101 Thun 2-1 Sion",
+   "20260215 Thun 1-0 Sion",
+   "20260906 Sion 3-2 Thun"
+  ],
+  "Grasshoppers vs St. Gallen": [
+   "20251025 St. Gallen 5-0 Grasshoppers",
+   "20251221 Grasshoppers 1-2 St. Gallen",
+   "20260214 St. Gallen 0-0 Grasshoppers",
+   "20260902 Grasshoppers 2-0 St. Gallen",
+   "20261206 St. Gallen 3-1 Grasshoppers"
+  ],
+  "Young Boys vs Zurich": [
+   "20251026 Zurich 2-3 Young Boys",
+   "20260201 Young Boys 3-0 Zurich",
+   "20260301 Young Boys 3-0 Zurich",
+   "20260901 Zurich 2-4 Young Boys",
+   "20261101 Young Boys 3-5 Zurich"
+  ],
+  "Basel vs Lausanne": [
+   "20251026 Lausanne 5-1 Basel",
+   "20251214 Basel 0-0 Lausanne",
+   "20260301 Lausanne 1-2 Basel",
+   "20260801 Basel 0-1 Lausanne"
+  ],
+  "Lugano vs Servette": [
+   "20251026 Servette 2-1 Lugano",
+   "20251214 Lugano 4-2 Servette",
+   "20260211 Lugano 1-1 Servette",
+   "20260903 Lugano 1-0 Servette"
+  ],
+  "Sion vs St. Gallen": [
+   "20251028 Sion 3-2 St. Gallen",
+   "20251216 St. Gallen 3-1 Sion",
+   "20260321 Sion 1-1 St. Gallen",
+   "20260912 St. Gallen 0-3 Sion"
+  ],
+  "Basel vs Zurich": [
+   "20251029 Basel 2-0 Zurich",
+   "20260125 Zurich 3-4 Basel",
+   "20260208 Basel 2-1 Zurich",
+   "20260822 Zurich 1-2 Basel"
+  ],
+  "Lausanne vs Servette": [
+   "20251029 Lausanne 1-3 Servette",
+   "20260114 Servette 0-1 Lausanne",
+   "20260215 Lausanne 3-3 Servette",
+   "20260913 Lausanne 0-1 Servette",
+   "20261128 Servette 0-0 Lausanne"
+  ],
+  "Grasshoppers vs Young Boys": [
+   "20251030 Grasshoppers 3-3 Young Boys",
+   "20251217 Young Boys 2-6 Grasshoppers",
+   "20260207 Grasshoppers 1-1 Young Boys",
+   "20261011 Grasshoppers 0-2 Young Boys"
+  ],
+  "Lugano vs Luzern": [
+   "20251030 Lugano 2-0 Luzern",
+   "20260117 Luzern 2-5 Lugano",
+   "20260307 Lugano 1-3 Luzern",
+   "20261010 Lugano 4-0 Luzern",
+   "20261129 Luzern 2-2 Lugano"
+  ],
+  "Lugano vs Vaduz": [
+   "20260726 Lugano 2-1 Vaduz"
+  ],
+  "St. Gallen vs Vaduz": [
+   "20260802 Vaduz 2-3 St. Gallen",
+   "20261212 St. Gallen 1-2 Vaduz"
+  ],
+  "Sion vs Vaduz": [
+   "20260809 Sion 3-2 Vaduz",
+   "20261107 Vaduz 0-4 Sion"
+  ],
+  "Vaduz vs Young Boys": [
+   "20260823 Young Boys 4-2 Vaduz",
+   "20261205 Vaduz 0-1 Young Boys"
+  ],
+  "Grasshoppers vs Vaduz": [
+   "20260830 Vaduz 5-2 Grasshoppers",
+   "20261031 Grasshoppers 2-2 Vaduz"
+  ],
+  "Luzern vs Vaduz": [
+   "20260902 Luzern 2-1 Vaduz"
+  ],
+  "Lausanne vs Vaduz": [
+   "20260905 Vaduz 3-1 Lausanne",
+   "20261122 Lausanne 2-2 Vaduz"
+  ],
+  "Vaduz vs Zurich": [
+   "20260913 Zurich 2-1 Vaduz",
+   "20261128 Vaduz 2-2 Zurich"
+  ],
+  "Thun vs Vaduz": [
+   "20260920 Vaduz 1-2 Thun"
+  ],
+  "Basel vs Vaduz": [
+   "20261011 Vaduz 3-0 Basel"
+  ],
+  "Servette vs Vaduz": [
+   "20261024 Servette 2-1 Vaduz"
+  ]
+ }
+}

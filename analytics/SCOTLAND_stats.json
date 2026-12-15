@@ -1,0 +1,1799 @@
+{
+ "meta": {
+  "generated_kst": "2026-12-15 13:57",
+  "league": "SCOTLAND",
+  "season_start": "20260701",
+  "games": 105,
+  "last_game_date": "20261213",
+  "league_avg": {
+   "games": 105,
+   "home_win": 0.429,
+   "draw": 0.181,
+   "away_win": 0.39,
+   "goals_pg": 3.11,
+   "home_gf_pg": 1.55,
+   "away_gf_pg": 1.56,
+   "over": {
+    "1.5": 0.819,
+    "2.5": 0.638,
+    "3.5": 0.343
+   },
+   "btts": 0.581
+  },
+  "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
+ },
+ "teams": {
+  "Rangers": {
+   "season": {
+    "gp": 17,
+    "w": 13,
+    "d": 3,
+    "l": 1,
+    "gf_pg": 1.94,
+    "ga_pg": 0.82,
+    "total_pg": 2.76,
+    "over": {
+     "1.5": 0.765,
+     "2.5": 0.647,
+     "3.5": 0.294
+    },
+    "btts": 0.588,
+    "clean_sheet": 0.412,
+    "failed_to_score": 0.0,
+    "ppg": 2.47,
+    "xg_pg": 2.59,
+    "xga_pg": 1.05,
+    "xg_n": 17,
+    "g_minus_xg": -0.65,
+    "ga_minus_xga": -0.23,
+    "sot_pg": 6.8,
+    "sota_pg": 3.4
+   },
+   "home": {
+    "gp": 8,
+    "w": 7,
+    "d": 0,
+    "l": 1,
+    "gf_pg": 2.25,
+    "ga_pg": 0.75,
+    "total_pg": 3.0,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.75,
+     "3.5": 0.375
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.0,
+    "ppg": 2.62,
+    "xg_pg": 3.0,
+    "xga_pg": 0.95,
+    "xg_n": 8,
+    "g_minus_xg": -0.75,
+    "ga_minus_xga": -0.2,
+    "sot_pg": 6.9,
+    "sota_pg": 3.0
+   },
+   "away": {
+    "gp": 9,
+    "w": 6,
+    "d": 3,
+    "l": 0,
+    "gf_pg": 1.67,
+    "ga_pg": 0.89,
+    "total_pg": 2.56,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.556,
+     "3.5": 0.222
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.0,
+    "ppg": 2.33,
+    "xg_pg": 2.23,
+    "xga_pg": 1.14,
+    "xg_n": 9,
+    "g_minus_xg": -0.56,
+    "ga_minus_xga": -0.26,
+    "sot_pg": 6.7,
+    "sota_pg": 3.7
+   },
+   "last6": {
+    "gp": 6,
+    "w": 6,
+    "d": 0,
+    "l": 0,
+    "gf_pg": 2.33,
+    "ga_pg": 0.83,
+    "total_pg": 3.17,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.833,
+     "3.5": 0.167
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.0,
+    "ppg": 3.0,
+    "xg_pg": 2.98,
+    "xga_pg": 0.93,
+    "xg_n": 6,
+    "g_minus_xg": -0.65,
+    "ga_minus_xga": -0.1,
+    "sot_pg": 6.8,
+    "sota_pg": 3.5
+   },
+   "last6_log": [
+    "20261107 A St. Mirren 2-0 (xG 3.24-1.33)",
+    "20261121 A Motherwell 2-1 (xG 2.75-0.37)",
+    "20261124 H Aberdeen 3-2 (xG 3.16-0.67)",
+    "20261128 H Falkirk 2-1 (xG 4.3-1.21)",
+    "20261202 H Dundee Utd 3-0 (xG 1.46-0.39)",
+    "20261207 A Hibernian 2-1 (xG 2.96-1.62)"
+   ],
+   "last_game_date": "20261207",
+   "rest_days": 7,
+   "rank": 1,
+   "points": 42
+  },
+  "Celtic": {
+   "season": {
+    "gp": 17,
+    "w": 13,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 2.41,
+    "ga_pg": 0.94,
+    "total_pg": 3.35,
+    "over": {
+     "1.5": 0.765,
+     "2.5": 0.647,
+     "3.5": 0.412
+    },
+    "btts": 0.588,
+    "clean_sheet": 0.294,
+    "failed_to_score": 0.118,
+    "ppg": 2.35,
+    "xg_pg": 2.63,
+    "xga_pg": 1.03,
+    "xg_n": 17,
+    "g_minus_xg": -0.22,
+    "ga_minus_xga": -0.09,
+    "sot_pg": 8.1,
+    "sota_pg": 3.6
+   },
+   "home": {
+    "gp": 9,
+    "w": 7,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 2.78,
+    "ga_pg": 0.78,
+    "total_pg": 3.56,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.667,
+     "3.5": 0.444
+    },
+    "btts": 0.556,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.111,
+    "ppg": 2.44,
+    "xg_pg": 2.42,
+    "xga_pg": 1.0,
+    "xg_n": 9,
+    "g_minus_xg": 0.35,
+    "ga_minus_xga": -0.22,
+    "sot_pg": 7.2,
+    "sota_pg": 3.8
+   },
+   "away": {
+    "gp": 8,
+    "w": 6,
+    "d": 0,
+    "l": 2,
+    "gf_pg": 2.0,
+    "ga_pg": 1.12,
+    "total_pg": 3.12,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.625,
+     "3.5": 0.375
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.25,
+    "failed_to_score": 0.125,
+    "ppg": 2.25,
+    "xg_pg": 2.87,
+    "xga_pg": 1.06,
+    "xg_n": 8,
+    "g_minus_xg": -0.87,
+    "ga_minus_xga": 0.06,
+    "sot_pg": 9.0,
+    "sota_pg": 3.5
+   },
+   "last6": {
+    "gp": 6,
+    "w": 4,
+    "d": 0,
+    "l": 2,
+    "gf_pg": 2.33,
+    "ga_pg": 1.33,
+    "total_pg": 3.67,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.667,
+     "3.5": 0.667
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 2.0,
+    "xg_pg": 2.55,
+    "xga_pg": 1.03,
+    "xg_n": 6,
+    "g_minus_xg": -0.21,
+    "ga_minus_xga": 0.3,
+    "sot_pg": 7.0,
+    "sota_pg": 3.3
+   },
+   "last6_log": [
+    "20261101 A Falkirk 0-2 (xG 2.84-0.97)",
+    "20261108 H Kilmarnock 1-0 (xG 2.09-1.34)",
+    "20261121 H St. Mirren 4-1 (xG 1.67-1.86)",
+    "20261129 A Hearts 1-3 (xG 0.82-1.23)",
+    "20261202 A Dundee FC 3-1 (xG 4.72-0.46)",
+    "20261205 H St Johnstone 5-1 (xG 3.14-0.31)"
+   ],
+   "last_game_date": "20261205",
+   "rest_days": 9,
+   "rank": 2,
+   "points": 40
+  },
+  "Hearts": {
+   "season": {
+    "gp": 17,
+    "w": 11,
+    "d": 2,
+    "l": 4,
+    "gf_pg": 2.88,
+    "ga_pg": 1.41,
+    "total_pg": 4.29,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.882,
+     "3.5": 0.588
+    },
+    "btts": 0.647,
+    "clean_sheet": 0.353,
+    "failed_to_score": 0.0,
+    "ppg": 2.06,
+    "xg_pg": 2.08,
+    "xga_pg": 1.37,
+    "xg_n": 17,
+    "g_minus_xg": 0.81,
+    "ga_minus_xga": 0.05,
+    "sot_pg": 6.5,
+    "sota_pg": 3.2
+   },
+   "home": {
+    "gp": 9,
+    "w": 7,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 3.0,
+    "ga_pg": 1.22,
+    "total_pg": 4.22,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.667
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.0,
+    "ppg": 2.44,
+    "xg_pg": 2.3,
+    "xga_pg": 1.14,
+    "xg_n": 9,
+    "g_minus_xg": 0.7,
+    "ga_minus_xga": 0.08,
+    "sot_pg": 7.2,
+    "sota_pg": 2.9
+   },
+   "away": {
+    "gp": 8,
+    "w": 4,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 2.75,
+    "ga_pg": 1.62,
+    "total_pg": 4.38,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.75,
+     "3.5": 0.5
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.375,
+    "failed_to_score": 0.0,
+    "ppg": 1.62,
+    "xg_pg": 1.82,
+    "xga_pg": 1.62,
+    "xg_n": 8,
+    "g_minus_xg": 0.93,
+    "ga_minus_xga": 0.0,
+    "sot_pg": 5.8,
+    "sota_pg": 3.6
+   },
+   "last6": {
+    "gp": 6,
+    "w": 5,
+    "d": 0,
+    "l": 1,
+    "gf_pg": 4.17,
+    "ga_pg": 1.17,
+    "total_pg": 5.33,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.833
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.0,
+    "ppg": 2.5,
+    "xg_pg": 2.56,
+    "xga_pg": 0.92,
+    "xg_n": 6,
+    "g_minus_xg": 1.61,
+    "ga_minus_xga": 0.25,
+    "sot_pg": 8.7,
+    "sota_pg": 2.8
+   },
+   "last6_log": [
+    "20261108 H Falkirk 2-5 (xG 1.93-2.55)",
+    "20261121 A Dundee FC 8-0 (xG 3.47-0.25)",
+    "20261129 H Celtic 3-1 (xG 1.23-0.82)",
+    "20261202 H Aberdeen 4-1 (xG 4.33-0.84)",
+    "20261205 A St. Mirren 5-0 (xG 2.44-0.42)",
+    "20261213 H Motherwell 3-0 (xG 1.93-0.61)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 3,
+   "points": 35
+  },
+  "Falkirk": {
+   "season": {
+    "gp": 18,
+    "w": 7,
+    "d": 5,
+    "l": 6,
+    "gf_pg": 1.33,
+    "ga_pg": 1.06,
+    "total_pg": 2.39,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.5,
+     "3.5": 0.056
+    },
+    "btts": 0.611,
+    "clean_sheet": 0.278,
+    "failed_to_score": 0.222,
+    "ppg": 1.44,
+    "xg_pg": 1.27,
+    "xga_pg": 1.94,
+    "xg_n": 18,
+    "g_minus_xg": 0.06,
+    "ga_minus_xga": -0.89,
+    "sot_pg": 3.9,
+    "sota_pg": 5.5
+   },
+   "home": {
+    "gp": 9,
+    "w": 4,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 1.33,
+    "ga_pg": 1.0,
+    "total_pg": 2.33,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.556,
+     "3.5": 0.0
+    },
+    "btts": 0.556,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.222,
+    "ppg": 1.56,
+    "xg_pg": 1.47,
+    "xga_pg": 1.75,
+    "xg_n": 9,
+    "g_minus_xg": -0.14,
+    "ga_minus_xga": -0.75,
+    "sot_pg": 4.3,
+    "sota_pg": 5.3
+   },
+   "away": {
+    "gp": 9,
+    "w": 3,
+    "d": 3,
+    "l": 3,
+    "gf_pg": 1.33,
+    "ga_pg": 1.11,
+    "total_pg": 2.44,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.444,
+     "3.5": 0.111
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.222,
+    "ppg": 1.33,
+    "xg_pg": 1.07,
+    "xga_pg": 2.13,
+    "xg_n": 9,
+    "g_minus_xg": 0.26,
+    "ga_minus_xga": -1.02,
+    "sot_pg": 3.6,
+    "sota_pg": 5.7
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 1.5,
+    "ga_pg": 1.17,
+    "total_pg": 2.67,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.5,
+     "3.5": 0.167
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 1.33,
+    "xg_pg": 1.54,
+    "xga_pg": 2.23,
+    "xg_n": 6,
+    "g_minus_xg": -0.04,
+    "ga_minus_xga": -1.06,
+    "sot_pg": 4.5,
+    "sota_pg": 5.5
+   },
+   "last6_log": [
+    "20261108 A Hearts 5-2 (xG 2.55-1.93)",
+    "20261121 H St Johnstone 2-1 (xG 2.97-1.92)",
+    "20261128 A Rangers 1-2 (xG 1.21-4.3)",
+    "20261202 H Motherwell 1-1 (xG 1.01-2.06)",
+    "20261205 A Dundee FC 0-1 (xG 0.5-1.87)",
+    "20261212 H Aberdeen 0-0 (xG 1.03-1.28)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 4,
+   "points": 26
+  },
+  "Dundee Utd": {
+   "season": {
+    "gp": 17,
+    "w": 6,
+    "d": 5,
+    "l": 6,
+    "gf_pg": 1.47,
+    "ga_pg": 1.76,
+    "total_pg": 3.24,
+    "over": {
+     "1.5": 0.941,
+     "2.5": 0.588,
+     "3.5": 0.353
+    },
+    "btts": 0.471,
+    "clean_sheet": 0.235,
+    "failed_to_score": 0.294,
+    "ppg": 1.35,
+    "xg_pg": 1.5,
+    "xga_pg": 1.65,
+    "xg_n": 17,
+    "g_minus_xg": -0.03,
+    "ga_minus_xga": 0.11,
+    "sot_pg": 5.8,
+    "sota_pg": 5.2
+   },
+   "home": {
+    "gp": 8,
+    "w": 2,
+    "d": 3,
+    "l": 3,
+    "gf_pg": 1.12,
+    "ga_pg": 2.0,
+    "total_pg": 3.12,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.25,
+     "3.5": 0.25
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.25,
+    "ppg": 1.12,
+    "xg_pg": 1.72,
+    "xga_pg": 1.65,
+    "xg_n": 8,
+    "g_minus_xg": -0.6,
+    "ga_minus_xga": 0.35,
+    "sot_pg": 5.9,
+    "sota_pg": 5.4
+   },
+   "away": {
+    "gp": 9,
+    "w": 4,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 1.78,
+    "ga_pg": 1.56,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.889,
+     "3.5": 0.444
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.333,
+    "ppg": 1.56,
+    "xg_pg": 1.3,
+    "xga_pg": 1.65,
+    "xg_n": 9,
+    "g_minus_xg": 0.47,
+    "ga_minus_xga": -0.09,
+    "sot_pg": 5.7,
+    "sota_pg": 5.0
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.5,
+    "ga_pg": 2.33,
+    "total_pg": 3.83,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 1.17,
+    "xg_pg": 1.44,
+    "xga_pg": 1.99,
+    "xg_n": 6,
+    "g_minus_xg": 0.06,
+    "ga_minus_xga": 0.35,
+    "sot_pg": 6.2,
+    "sota_pg": 5.8
+   },
+   "last6_log": [
+    "20261107 H Motherwell 1-1 (xG 1.9-1.84)",
+    "20261121 A Hibernian 4-0 (xG 2.12-1.74)",
+    "20261128 H St Johnstone 2-7 (xG 1.68-3.09)",
+    "20261202 A Rangers 0-3 (xG 0.39-1.46)",
+    "20261205 A Aberdeen 2-1 (xG 1.43-2.0)",
+    "20261212 H St. Mirren 0-2 (xG 1.12-1.79)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 5,
+   "points": 23
+  },
+  "St Johnstone": {
+   "season": {
+    "gp": 17,
+    "w": 5,
+    "d": 5,
+    "l": 7,
+    "gf_pg": 1.59,
+    "ga_pg": 1.94,
+    "total_pg": 3.53,
+    "over": {
+     "1.5": 0.824,
+     "2.5": 0.647,
+     "3.5": 0.412
+    },
+    "btts": 0.765,
+    "clean_sheet": 0.059,
+    "failed_to_score": 0.176,
+    "ppg": 1.18,
+    "xg_pg": 1.36,
+    "xga_pg": 1.94,
+    "xg_n": 17,
+    "g_minus_xg": 0.23,
+    "ga_minus_xga": 0.0,
+    "sot_pg": 3.7,
+    "sota_pg": 5.9
+   },
+   "home": {
+    "gp": 8,
+    "w": 3,
+    "d": 3,
+    "l": 2,
+    "gf_pg": 1.62,
+    "ga_pg": 1.75,
+    "total_pg": 3.38,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.625,
+     "3.5": 0.375
+    },
+    "btts": 0.875,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.125,
+    "ppg": 1.5,
+    "xg_pg": 1.46,
+    "xga_pg": 1.32,
+    "xg_n": 8,
+    "g_minus_xg": 0.16,
+    "ga_minus_xga": 0.43,
+    "sot_pg": 4.0,
+    "sota_pg": 5.5
+   },
+   "away": {
+    "gp": 9,
+    "w": 2,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 1.56,
+    "ga_pg": 2.11,
+    "total_pg": 3.67,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.667,
+     "3.5": 0.444
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.111,
+    "failed_to_score": 0.222,
+    "ppg": 0.89,
+    "xg_pg": 1.27,
+    "xga_pg": 2.48,
+    "xg_n": 9,
+    "g_minus_xg": 0.28,
+    "ga_minus_xga": -0.37,
+    "sot_pg": 3.4,
+    "sota_pg": 6.2
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 2.33,
+    "ga_pg": 2.67,
+    "total_pg": 5.0,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.667
+    },
+    "btts": 1.0,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.0,
+    "ppg": 1.17,
+    "xg_pg": 1.51,
+    "xga_pg": 2.22,
+    "xg_n": 6,
+    "g_minus_xg": 0.82,
+    "ga_minus_xga": 0.45,
+    "sot_pg": 4.3,
+    "sota_pg": 6.2
+   },
+   "last6_log": [
+    "20261031 A Kilmarnock 2-2 (xG 0.74-3.31)",
+    "20261107 H Dundee FC 2-1 (xG 1.6-0.61)",
+    "20261121 A Falkirk 1-2 (xG 1.92-2.97)",
+    "20261128 A Dundee Utd 7-2 (xG 3.09-1.68)",
+    "20261202 H St. Mirren 1-4 (xG 1.4-1.58)",
+    "20261205 A Celtic 1-5 (xG 0.31-3.14)"
+   ],
+   "last_game_date": "20261205",
+   "rest_days": 9,
+   "rank": 6,
+   "points": 20
+  },
+  "Dundee FC": {
+   "season": {
+    "gp": 18,
+    "w": 6,
+    "d": 2,
+    "l": 10,
+    "gf_pg": 1.22,
+    "ga_pg": 1.83,
+    "total_pg": 3.06,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.667,
+     "3.5": 0.278
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 1.11,
+    "xg_pg": 1.25,
+    "xga_pg": 2.04,
+    "xg_n": 18,
+    "g_minus_xg": -0.03,
+    "ga_minus_xga": -0.21,
+    "sot_pg": 4.0,
+    "sota_pg": 5.5
+   },
+   "home": {
+    "gp": 9,
+    "w": 4,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 1.44,
+    "ga_pg": 2.0,
+    "total_pg": 3.44,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.667,
+     "3.5": 0.444
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.111,
+    "ppg": 1.56,
+    "xg_pg": 1.43,
+    "xga_pg": 2.04,
+    "xg_n": 9,
+    "g_minus_xg": 0.01,
+    "ga_minus_xga": -0.04,
+    "sot_pg": 4.0,
+    "sota_pg": 6.1
+   },
+   "away": {
+    "gp": 9,
+    "w": 2,
+    "d": 0,
+    "l": 7,
+    "gf_pg": 1.0,
+    "ga_pg": 1.67,
+    "total_pg": 2.67,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.667,
+     "3.5": 0.111
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.111,
+    "failed_to_score": 0.222,
+    "ppg": 0.67,
+    "xg_pg": 1.06,
+    "xga_pg": 2.05,
+    "xg_n": 9,
+    "g_minus_xg": -0.06,
+    "ga_minus_xga": -0.38,
+    "sot_pg": 4.0,
+    "sota_pg": 4.9
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 0,
+    "l": 5,
+    "gf_pg": 0.67,
+    "ga_pg": 3.0,
+    "total_pg": 3.67,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.667,
+     "3.5": 0.5
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 0.5,
+    "xg_pg": 0.91,
+    "xga_pg": 2.7,
+    "xg_n": 6,
+    "g_minus_xg": -0.24,
+    "ga_minus_xga": 0.3,
+    "sot_pg": 2.8,
+    "sota_pg": 6.7
+   },
+   "last6_log": [
+    "20261121 H Hearts 0-8 (xG 0.25-3.47)",
+    "20261124 A Hibernian 1-2 (xG 1.4-1.45)",
+    "20261128 A Aberdeen 0-2 (xG 0.72-2.81)",
+    "20261202 H Celtic 1-3 (xG 0.46-4.72)",
+    "20261205 H Falkirk 1-0 (xG 1.87-0.5)",
+    "20261212 A Kilmarnock 1-3 (xG 0.76-3.23)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 7,
+   "points": 20
+  },
+  "St. Mirren": {
+   "season": {
+    "gp": 18,
+    "w": 6,
+    "d": 2,
+    "l": 10,
+    "gf_pg": 1.11,
+    "ga_pg": 2.0,
+    "total_pg": 3.11,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.556,
+     "3.5": 0.389
+    },
+    "btts": 0.444,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.333,
+    "ppg": 1.11,
+    "xg_pg": 1.37,
+    "xga_pg": 1.98,
+    "xg_n": 18,
+    "g_minus_xg": -0.26,
+    "ga_minus_xga": 0.02,
+    "sot_pg": 3.9,
+    "sota_pg": 4.9
+   },
+   "home": {
+    "gp": 9,
+    "w": 2,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 1.0,
+    "ga_pg": 2.33,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.556,
+    "clean_sheet": 0.111,
+    "failed_to_score": 0.333,
+    "ppg": 0.89,
+    "xg_pg": 1.5,
+    "xga_pg": 2.16,
+    "xg_n": 9,
+    "g_minus_xg": -0.5,
+    "ga_minus_xga": 0.17,
+    "sot_pg": 4.1,
+    "sota_pg": 5.9
+   },
+   "away": {
+    "gp": 9,
+    "w": 4,
+    "d": 0,
+    "l": 5,
+    "gf_pg": 1.22,
+    "ga_pg": 1.67,
+    "total_pg": 2.89,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.444,
+     "3.5": 0.444
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.333,
+    "ppg": 1.33,
+    "xg_pg": 1.24,
+    "xga_pg": 1.79,
+    "xg_n": 9,
+    "g_minus_xg": -0.02,
+    "ga_minus_xga": -0.12,
+    "sot_pg": 3.7,
+    "sota_pg": 4.0
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 0,
+    "l": 4,
+    "gf_pg": 1.33,
+    "ga_pg": 2.67,
+    "total_pg": 4.0,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.667,
+     "3.5": 0.667
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 1.0,
+    "xg_pg": 1.39,
+    "xga_pg": 2.08,
+    "xg_n": 6,
+    "g_minus_xg": -0.05,
+    "ga_minus_xga": 0.59,
+    "sot_pg": 4.3,
+    "sota_pg": 5.7
+   },
+   "last6_log": [
+    "20261107 H Rangers 0-2 (xG 1.33-3.24)",
+    "20261121 A Celtic 1-4 (xG 1.86-1.67)",
+    "20261128 H Kilmarnock 1-4 (xG 1.33-2.61)",
+    "20261202 A St Johnstone 4-1 (xG 1.58-1.4)",
+    "20261205 H Hearts 0-5 (xG 0.42-2.44)",
+    "20261212 A Dundee Utd 2-0 (xG 1.79-1.12)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 8,
+   "points": 20
+  },
+  "Aberdeen": {
+   "season": {
+    "gp": 18,
+    "w": 5,
+    "d": 3,
+    "l": 10,
+    "gf_pg": 1.22,
+    "ga_pg": 1.61,
+    "total_pg": 2.83,
+    "over": {
+     "1.5": 0.722,
+     "2.5": 0.556,
+     "3.5": 0.389
+    },
+    "btts": 0.444,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.444,
+    "ppg": 1.0,
+    "xg_pg": 1.38,
+    "xga_pg": 1.79,
+    "xg_n": 18,
+    "g_minus_xg": -0.16,
+    "ga_minus_xga": -0.17,
+    "sot_pg": 3.8,
+    "sota_pg": 5.8
+   },
+   "home": {
+    "gp": 9,
+    "w": 3,
+    "d": 1,
+    "l": 5,
+    "gf_pg": 0.89,
+    "ga_pg": 1.22,
+    "total_pg": 2.11,
+    "over": {
+     "1.5": 0.556,
+     "2.5": 0.444,
+     "3.5": 0.222
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.556,
+    "ppg": 1.11,
+    "xg_pg": 1.74,
+    "xga_pg": 1.41,
+    "xg_n": 9,
+    "g_minus_xg": -0.85,
+    "ga_minus_xga": -0.19,
+    "sot_pg": 3.9,
+    "sota_pg": 4.7
+   },
+   "away": {
+    "gp": 9,
+    "w": 2,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 1.56,
+    "ga_pg": 2.0,
+    "total_pg": 3.56,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.667,
+     "3.5": 0.556
+    },
+    "btts": 0.556,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.333,
+    "ppg": 0.89,
+    "xg_pg": 1.02,
+    "xga_pg": 2.16,
+    "xg_n": 9,
+    "g_minus_xg": 0.54,
+    "ga_minus_xga": -0.16,
+    "sot_pg": 3.8,
+    "sota_pg": 6.9
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.67,
+    "ga_pg": 1.83,
+    "total_pg": 3.5,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.667,
+     "3.5": 0.5
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.167,
+    "ppg": 1.17,
+    "xg_pg": 1.56,
+    "xga_pg": 2.18,
+    "xg_n": 6,
+    "g_minus_xg": 0.1,
+    "ga_minus_xga": -0.35,
+    "sot_pg": 4.8,
+    "sota_pg": 6.8
+   },
+   "last6_log": [
+    "20261121 A Kilmarnock 4-2 (xG 1.78-2.42)",
+    "20261124 A Rangers 2-3 (xG 0.67-3.16)",
+    "20261128 H Dundee FC 2-0 (xG 2.81-0.72)",
+    "20261202 A Hearts 1-4 (xG 0.84-4.33)",
+    "20261205 H Dundee Utd 1-2 (xG 2.0-1.43)",
+    "20261212 A Falkirk 0-0 (xG 1.28-1.03)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 9,
+   "points": 18
+  },
+  "Kilmarnock": {
+   "season": {
+    "gp": 18,
+    "w": 5,
+    "d": 3,
+    "l": 10,
+    "gf_pg": 1.33,
+    "ga_pg": 2.06,
+    "total_pg": 3.39,
+    "over": {
+     "1.5": 0.722,
+     "2.5": 0.667,
+     "3.5": 0.556
+    },
+    "btts": 0.611,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.278,
+    "ppg": 1.0,
+    "xg_pg": 1.56,
+    "xga_pg": 1.87,
+    "xg_n": 18,
+    "g_minus_xg": -0.23,
+    "ga_minus_xga": 0.18,
+    "sot_pg": 4.6,
+    "sota_pg": 5.5
+   },
+   "home": {
+    "gp": 9,
+    "w": 2,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 1.44,
+    "ga_pg": 2.44,
+    "total_pg": 3.89,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.778,
+     "3.5": 0.667
+    },
+    "btts": 0.778,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.222,
+    "ppg": 0.89,
+    "xg_pg": 1.61,
+    "xga_pg": 2.12,
+    "xg_n": 9,
+    "g_minus_xg": -0.16,
+    "ga_minus_xga": 0.32,
+    "sot_pg": 4.8,
+    "sota_pg": 6.1
+   },
+   "away": {
+    "gp": 9,
+    "w": 3,
+    "d": 1,
+    "l": 5,
+    "gf_pg": 1.22,
+    "ga_pg": 1.67,
+    "total_pg": 2.89,
+    "over": {
+     "1.5": 0.556,
+     "2.5": 0.556,
+     "3.5": 0.444
+    },
+    "btts": 0.444,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.333,
+    "ppg": 1.11,
+    "xg_pg": 1.52,
+    "xga_pg": 1.63,
+    "xg_n": 9,
+    "g_minus_xg": -0.3,
+    "ga_minus_xga": 0.04,
+    "sot_pg": 4.4,
+    "sota_pg": 4.9
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 0,
+    "l": 3,
+    "gf_pg": 1.83,
+    "ga_pg": 1.5,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.667,
+     "3.5": 0.5
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 1.5,
+    "xg_pg": 1.98,
+    "xga_pg": 1.42,
+    "xg_n": 6,
+    "g_minus_xg": -0.15,
+    "ga_minus_xga": 0.08,
+    "sot_pg": 6.0,
+    "sota_pg": 4.8
+   },
+   "last6_log": [
+    "20261108 A Celtic 0-1 (xG 1.34-2.09)",
+    "20261121 H Aberdeen 2-4 (xG 2.42-1.78)",
+    "20261128 A St. Mirren 4-1 (xG 2.61-1.33)",
+    "20261202 H Hibernian 1-2 (xG 0.96-1.39)",
+    "20261205 A Motherwell 1-0 (xG 1.32-1.16)",
+    "20261212 H Dundee FC 3-1 (xG 3.23-0.76)"
+   ],
+   "last_game_date": "20261212",
+   "rest_days": 2,
+   "rank": 10,
+   "points": 18
+  },
+  "Motherwell": {
+   "season": {
+    "gp": 18,
+    "w": 4,
+    "d": 5,
+    "l": 9,
+    "gf_pg": 1.11,
+    "ga_pg": 1.56,
+    "total_pg": 2.67,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.556,
+     "3.5": 0.222
+    },
+    "btts": 0.444,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.389,
+    "ppg": 0.94,
+    "xg_pg": 1.43,
+    "xga_pg": 1.58,
+    "xg_n": 18,
+    "g_minus_xg": -0.32,
+    "ga_minus_xga": -0.03,
+    "sot_pg": 4.6,
+    "sota_pg": 5.6
+   },
+   "home": {
+    "gp": 9,
+    "w": 3,
+    "d": 1,
+    "l": 5,
+    "gf_pg": 0.89,
+    "ga_pg": 1.22,
+    "total_pg": 2.11,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.444,
+     "3.5": 0.111
+    },
+    "btts": 0.111,
+    "clean_sheet": 0.444,
+    "failed_to_score": 0.556,
+    "ppg": 1.11,
+    "xg_pg": 1.2,
+    "xga_pg": 1.19,
+    "xg_n": 9,
+    "g_minus_xg": -0.31,
+    "ga_minus_xga": 0.03,
+    "sot_pg": 3.8,
+    "sota_pg": 4.9
+   },
+   "away": {
+    "gp": 9,
+    "w": 1,
+    "d": 4,
+    "l": 4,
+    "gf_pg": 1.33,
+    "ga_pg": 1.89,
+    "total_pg": 3.22,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.778,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.222,
+    "ppg": 0.78,
+    "xg_pg": 1.66,
+    "xga_pg": 1.98,
+    "xg_n": 9,
+    "g_minus_xg": -0.32,
+    "ga_minus_xga": -0.09,
+    "sot_pg": 5.4,
+    "sota_pg": 6.2
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 1.0,
+    "ga_pg": 1.33,
+    "total_pg": 2.33,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.5,
+     "3.5": 0.0
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 0.83,
+    "xg_pg": 1.12,
+    "xga_pg": 1.61,
+    "xg_n": 6,
+    "g_minus_xg": -0.12,
+    "ga_minus_xga": -0.28,
+    "sot_pg": 4.3,
+    "sota_pg": 6.2
+   },
+   "last6_log": [
+    "20261107 A Dundee Utd 1-1 (xG 1.84-1.9)",
+    "20261121 H Rangers 1-2 (xG 0.37-2.75)",
+    "20261128 H Hibernian 3-0 (xG 0.68-0.77)",
+    "20261202 A Falkirk 1-1 (xG 2.06-1.01)",
+    "20261205 H Kilmarnock 0-1 (xG 1.16-1.32)",
+    "20261213 A Hearts 0-3 (xG 0.61-1.93)"
+   ],
+   "last_game_date": "20261213",
+   "rest_days": 1,
+   "rank": 11,
+   "points": 17
+  },
+  "Hibernian": {
+   "season": {
+    "gp": 17,
+    "w": 5,
+    "d": 2,
+    "l": 10,
+    "gf_pg": 1.18,
+    "ga_pg": 1.65,
+    "total_pg": 2.82,
+    "over": {
+     "1.5": 0.882,
+     "2.5": 0.765,
+     "3.5": 0.176
+    },
+    "btts": 0.706,
+    "clean_sheet": 0.059,
+    "failed_to_score": 0.235,
+    "ppg": 1.0,
+    "xg_pg": 1.54,
+    "xga_pg": 1.54,
+    "xg_n": 17,
+    "g_minus_xg": -0.36,
+    "ga_minus_xga": 0.11,
+    "sot_pg": 3.8,
+    "sota_pg": 4.9
+   },
+   "home": {
+    "gp": 9,
+    "w": 1,
+    "d": 1,
+    "l": 7,
+    "gf_pg": 0.89,
+    "ga_pg": 2.0,
+    "total_pg": 2.89,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.778,
+     "3.5": 0.222
+    },
+    "btts": 0.778,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.222,
+    "ppg": 0.44,
+    "xg_pg": 1.53,
+    "xga_pg": 1.59,
+    "xg_n": 9,
+    "g_minus_xg": -0.65,
+    "ga_minus_xga": 0.41,
+    "sot_pg": 3.9,
+    "sota_pg": 5.0
+   },
+   "away": {
+    "gp": 8,
+    "w": 4,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.5,
+    "ga_pg": 1.25,
+    "total_pg": 2.75,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.75,
+     "3.5": 0.125
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.25,
+    "ppg": 1.62,
+    "xg_pg": 1.54,
+    "xga_pg": 1.48,
+    "xg_n": 8,
+    "g_minus_xg": -0.04,
+    "ga_minus_xga": -0.23,
+    "sot_pg": 3.6,
+    "sota_pg": 4.9
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 0,
+    "l": 3,
+    "gf_pg": 1.5,
+    "ga_pg": 1.83,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.333
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 1.5,
+    "xg_pg": 1.53,
+    "xga_pg": 1.52,
+    "xg_n": 6,
+    "g_minus_xg": -0.03,
+    "ga_minus_xga": 0.32,
+    "sot_pg": 3.8,
+    "sota_pg": 4.8
+   },
+   "last6_log": [
+    "20261107 A Aberdeen 4-0 (xG 2.19-0.99)",
+    "20261121 H Dundee Utd 0-4 (xG 1.74-2.12)",
+    "20261124 H Dundee FC 2-1 (xG 1.45-1.4)",
+    "20261128 A Motherwell 0-3 (xG 0.77-0.68)",
+    "20261202 A Kilmarnock 2-1 (xG 1.39-0.96)",
+    "20261207 H Rangers 1-2 (xG 1.62-2.96)"
+   ],
+   "last_game_date": "20261207",
+   "rest_days": 7,
+   "rank": 12,
+   "points": 17
+  }
+ },
+ "h2h": {
+  "Motherwell vs Rangers": [
+   "20250802 Motherwell 1-1 Rangers",
+   "20251227 Rangers 1-0 Motherwell",
+   "20260211 Motherwell 1-1 Rangers",
+   "20260905 Rangers 1-0 Motherwell",
+   "20261121 Motherwell 1-2 Rangers"
+  ],
+  "Dundee Utd vs Falkirk": [
+   "20250803 Falkirk 2-2 Dundee Utd",
+   "20251122 Dundee Utd 0-3 Falkirk",
+   "20260214 Falkirk 2-3 Dundee Utd",
+   "20260905 Dundee Utd 1-1 Falkirk"
+  ],
+  "Dundee FC vs Hibernian": [
+   "20250803 Dundee FC 1-2 Hibernian",
+   "20251122 Hibernian 2-0 Dundee FC",
+   "20260228 Dundee FC 3-3 Hibernian",
+   "20260830 Dundee FC 1-2 Hibernian",
+   "20261124 Hibernian 2-1 Dundee FC"
+  ],
+  "Celtic vs St. Mirren": [
+   "20250803 Celtic 1-0 St. Mirren",
+   "20251122 St. Mirren 0-1 Celtic",
+   "20260411 Celtic 1-0 St. Mirren",
+   "20260905 St. Mirren 1-2 Celtic",
+   "20261121 Celtic 4-1 St. Mirren"
+  ],
+  "Aberdeen vs Hearts": [
+   "20250804 Hearts 2-0 Aberdeen",
+   "20251123 Aberdeen 1-0 Hearts",
+   "20260228 Hearts 1-0 Aberdeen",
+   "20260801 Aberdeen 2-1 Hearts",
+   "20261202 Hearts 4-1 Aberdeen"
+  ],
+  "Motherwell vs St. Mirren": [
+   "20250809 St. Mirren 0-0 Motherwell",
+   "20260103 Motherwell 2-0 St. Mirren",
+   "20260221 St. Mirren 0-5 Motherwell",
+   "20260830 St. Mirren 3-3 Motherwell",
+   "20261031 Motherwell 1-0 St. Mirren"
+  ],
+  "Dundee FC vs Rangers": [
+   "20250809 Rangers 1-1 Dundee FC",
+   "20251109 Dundee FC 0-3 Rangers",
+   "20260125 Rangers 3-0 Dundee FC",
+   "20261017 Dundee FC 2-2 Rangers"
+  ],
+  "Aberdeen vs Celtic": [
+   "20250810 Aberdeen 0-2 Celtic",
+   "20251221 Celtic 3-1 Aberdeen",
+   "20260304 Aberdeen 1-2 Celtic",
+   "20260902 Celtic 3-0 Aberdeen"
+  ],
+  "Dundee Utd vs Hearts": [
+   "20250810 Dundee Utd 2-3 Hearts",
+   "20251109 Hearts 1-1 Dundee Utd",
+   "20260131 Dundee Utd 0-3 Hearts",
+   "20260809 Hearts 4-0 Dundee Utd"
+  ],
+  "Hibernian vs Kilmarnock": [
+   "20250810 Hibernian 2-2 Kilmarnock",
+   "20260103 Kilmarnock 1-3 Hibernian",
+   "20260404 Hibernian 3-0 Kilmarnock",
+   "20260915 Hibernian 0-1 Kilmarnock",
+   "20261202 Kilmarnock 1-2 Hibernian"
+  ],
+  "Hearts vs Motherwell": [
+   "20250823 Hearts 3-3 Motherwell",
+   "20251129 Motherwell 0-0 Hearts",
+   "20260411 Hearts 3-1 Motherwell",
+   "20261025 Motherwell 0-2 Hearts",
+   "20261213 Hearts 3-0 Motherwell"
+  ],
+  "Dundee FC vs Kilmarnock": [
+   "20250823 Kilmarnock 0-0 Dundee FC",
+   "20251230 Dundee FC 2-1 Kilmarnock",
+   "20260411 Kilmarnock 2-2 Dundee FC",
+   "20261028 Dundee FC 3-1 Kilmarnock",
+   "20261212 Kilmarnock 3-1 Dundee FC"
+  ],
+  "Rangers vs St. Mirren": [
+   "20250824 St. Mirren 1-1 Rangers",
+   "20251230 Rangers 2-1 St. Mirren",
+   "20260315 St. Mirren 0-1 Rangers",
+   "20260909 Rangers 1-0 St. Mirren",
+   "20261107 St. Mirren 0-2 Rangers"
+  ],
+  "Kilmarnock vs Motherwell": [
+   "20250830 Motherwell 2-2 Kilmarnock",
+   "20251122 Kilmarnock 1-3 Motherwell",
+   "20260124 Motherwell 4-0 Kilmarnock",
+   "20261017 Kilmarnock 3-2 Motherwell",
+   "20261205 Motherwell 0-1 Kilmarnock"
+  ],
+  "Celtic vs Rangers": [
+   "20250831 Rangers 0-0 Celtic",
+   "20260103 Celtic 1-3 Rangers",
+   "20260301 Rangers 2-2 Celtic",
+   "20260920 Celtic 0-1 Rangers"
+  ],
+  "Dundee FC vs Dundee Utd": [
+   "20250831 Dundee FC 0-2 Dundee Utd",
+   "20260103 Dundee Utd 0-1 Dundee FC",
+   "20260315 Dundee FC 2-2 Dundee Utd",
+   "20260822 Dundee Utd 0-2 Dundee FC"
+  ],
+  "Aberdeen vs Falkirk": [
+   "20250831 Aberdeen 0-1 Falkirk",
+   "20260103 Falkirk 1-0 Aberdeen",
+   "20260314 Aberdeen 1-1 Falkirk",
+   "20261028 Aberdeen 0-1 Falkirk",
+   "20261212 Falkirk 0-0 Aberdeen"
+  ],
+  "Hibernian vs St. Mirren": [
+   "20250831 Hibernian 1-1 St. Mirren",
+   "20251108 St. Mirren 0-3 Hibernian",
+   "20260214 Hibernian 2-0 St. Mirren",
+   "20261028 St. Mirren 1-1 Hibernian"
+  ],
+  "Dundee FC vs Motherwell": [
+   "20250913 Dundee FC 1-1 Motherwell",
+   "20251220 Motherwell 1-0 Dundee FC",
+   "20260307 Dundee FC 2-1 Motherwell",
+   "20260919 Dundee FC 2-1 Motherwell"
+  ],
+  "Falkirk vs St. Mirren": [
+   "20250913 Falkirk 1-2 St. Mirren",
+   "20260110 St. Mirren 0-2 Falkirk",
+   "20260321 Falkirk 1-2 St. Mirren",
+   "20260801 Falkirk 0-2 St. Mirren"
+  ],
+  "Hearts vs Rangers": [
+   "20250913 Rangers 0-2 Hearts",
+   "20251221 Hearts 2-1 Rangers",
+   "20260215 Rangers 4-2 Hearts",
+   "20261028 Hearts 2-2 Rangers"
+  ],
+  "Dundee Utd vs Hibernian": [
+   "20250913 Hibernian 3-3 Dundee Utd",
+   "20251220 Dundee Utd 1-1 Hibernian",
+   "20260204 Hibernian 3-2 Dundee Utd",
+   "20261010 Dundee Utd 1-0 Hibernian",
+   "20261121 Hibernian 0-4 Dundee Utd"
+  ],
+  "Celtic vs Kilmarnock": [
+   "20250914 Kilmarnock 1-2 Celtic",
+   "20251109 Celtic 4-0 Kilmarnock",
+   "20260215 Kilmarnock 2-3 Celtic",
+   "20260809 Kilmarnock 1-5 Celtic",
+   "20261108 Celtic 1-0 Kilmarnock"
+  ],
+  "Aberdeen vs Dundee Utd": [
+   "20250923 Dundee Utd 2-0 Aberdeen",
+   "20251227 Aberdeen 1-1 Dundee Utd",
+   "20260224 Dundee Utd 0-0 Aberdeen",
+   "20261024 Dundee Utd 3-2 Aberdeen",
+   "20261205 Aberdeen 1-2 Dundee Utd"
+  ],
+  "Falkirk vs Hibernian": [
+   "20250923 Falkirk 2-2 Hibernian",
+   "20251206 Hibernian 3-0 Falkirk",
+   "20260124 Falkirk 4-1 Hibernian",
+   "20261017 Hibernian 1-2 Falkirk"
+  ],
+  "Celtic vs Hibernian": [
+   "20250927 Celtic 0-0 Hibernian",
+   "20251130 Hibernian 1-2 Celtic",
+   "20260222 Celtic 1-2 Hibernian",
+   "20261025 Hibernian 1-2 Celtic"
+  ],
+  "Dundee Utd vs Kilmarnock": [
+   "20250927 Dundee Utd 0-2 Kilmarnock",
+   "20251129 Kilmarnock 1-1 Dundee Utd",
+   "20260221 Dundee Utd 1-1 Kilmarnock",
+   "20260829 Kilmarnock 0-4 Dundee Utd"
+  ],
+  "Falkirk vs Hearts": [
+   "20250927 Hearts 3-0 Falkirk",
+   "20251213 Falkirk 0-2 Hearts",
+   "20260221 Hearts 1-0 Falkirk",
+   "20260915 Falkirk 2-1 Hearts",
+   "20261108 Hearts 2-5 Falkirk"
+  ],
+  "Dundee FC vs St. Mirren": [
+   "20250927 St. Mirren 1-0 Dundee FC",
+   "20251129 Dundee FC 3-1 St. Mirren",
+   "20260131 St. Mirren 0-0 Dundee FC",
+   "20261024 St. Mirren 2-1 Dundee FC"
+  ],
+  "Aberdeen vs Motherwell": [
+   "20250927 Motherwell 2-0 Aberdeen",
+   "20251109 Aberdeen 1-1 Motherwell",
+   "20260215 Motherwell 2-0 Aberdeen",
+   "20260915 Motherwell 0-4 Aberdeen"
+  ],
+  "Kilmarnock vs St. Mirren": [
+   "20251004 Kilmarnock 2-0 St. Mirren",
+   "20251227 St. Mirren 0-0 Kilmarnock",
+   "20260211 Kilmarnock 4-3 St. Mirren",
+   "20260902 Kilmarnock 0-1 St. Mirren",
+   "20261128 St. Mirren 1-4 Kilmarnock"
+  ],
+  "Hearts vs Hibernian": [
+   "20251004 Hearts 1-0 Hibernian",
+   "20251227 Hibernian 3-2 Hearts",
+   "20260210 Hearts 1-0 Hibernian",
+   "20260903 Hibernian 1-3 Hearts"
+  ],
+  "Aberdeen vs Dundee FC": [
+   "20251005 Aberdeen 4-0 Dundee FC",
+   "20251206 Dundee FC 1-3 Aberdeen",
+   "20260221 Aberdeen 2-3 Dundee FC",
+   "20260808 Dundee FC 2-0 Aberdeen",
+   "20261128 Aberdeen 2-0 Dundee FC"
+  ],
+  "Celtic vs Motherwell": [
+   "20251005 Celtic 3-2 Motherwell",
+   "20251230 Motherwell 2-0 Celtic",
+   "20260314 Celtic 3-1 Motherwell",
+   "20261011 Motherwell 0-2 Celtic"
+  ],
+  "Falkirk vs Rangers": [
+   "20251005 Falkirk 1-1 Rangers",
+   "20251130 Rangers 0-0 Falkirk",
+   "20260412 Falkirk 3-6 Rangers",
+   "20260902 Falkirk 1-2 Rangers",
+   "20261128 Rangers 2-1 Falkirk"
+  ],
+  "Falkirk vs Motherwell": [
+   "20251018 Motherwell 1-2 Falkirk",
+   "20251203 Falkirk 0-0 Motherwell",
+   "20260404 Motherwell 2-3 Falkirk",
+   "20260809 Motherwell 0-0 Falkirk",
+   "20261202 Falkirk 1-1 Motherwell"
+  ],
+  "Dundee Utd vs Rangers": [
+   "20251018 Rangers 2-2 Dundee Utd",
+   "20251203 Dundee Utd 2-2 Rangers",
+   "20260404 Rangers 4-2 Dundee Utd",
+   "20260731 Dundee Utd 1-1 Rangers",
+   "20261202 Rangers 3-0 Dundee Utd"
+  ],
+  "Aberdeen vs St. Mirren": [
+   "20251018 St. Mirren 0-1 Aberdeen",
+   "20251203 Aberdeen 3-3 St. Mirren",
+   "20260404 St. Mirren 2-0 Aberdeen",
+   "20261017 Aberdeen 3-1 St. Mirren"
+  ],
+  "Hearts vs Kilmarnock": [
+   "20251018 Kilmarnock 0-3 Hearts",
+   "20251203 Hearts 1-1 Kilmarnock",
+   "20260314 Kilmarnock 1-0 Hearts",
+   "20260919 Kilmarnock 1-1 Hearts"
+  ],
+  "Celtic vs Dundee FC": [
+   "20251019 Dundee FC 2-0 Celtic",
+   "20251203 Celtic 1-0 Dundee FC",
+   "20260405 Dundee FC 1-2 Celtic",
+   "20260803 Celtic 1-0 Dundee FC",
+   "20261202 Dundee FC 1-3 Celtic"
+  ],
+  "Dundee Utd vs St. Mirren": [
+   "20251025 Dundee Utd 3-1 St. Mirren",
+   "20251206 St. Mirren 2-0 Dundee Utd",
+   "20260303 Dundee Utd 2-1 St. Mirren",
+   "20260919 St. Mirren 0-3 Dundee Utd",
+   "20261212 Dundee Utd 0-2 St. Mirren"
+  ],
+  "Dundee FC vs Falkirk": [
+   "20251025 Falkirk 2-1 Dundee FC",
+   "20251227 Dundee FC 1-0 Falkirk",
+   "20260211 Falkirk 1-0 Dundee FC",
+   "20261010 Falkirk 1-2 Dundee FC",
+   "20261205 Dundee FC 1-0 Falkirk"
+  ],
+  "Celtic vs Hearts": [
+   "20251026 Hearts 3-1 Celtic",
+   "20251207 Celtic 1-2 Hearts",
+   "20260125 Hearts 2-2 Celtic",
+   "20261018 Celtic 7-1 Hearts",
+   "20261129 Hearts 3-1 Celtic"
+  ],
+  "Aberdeen vs Hibernian": [
+   "20251026 Aberdeen 1-2 Hibernian",
+   "20251230 Hibernian 2-0 Aberdeen",
+   "20260411 Aberdeen 2-0 Hibernian",
+   "20260919 Hibernian 1-1 Aberdeen",
+   "20261107 Aberdeen 0-4 Hibernian"
+  ],
+  "Kilmarnock vs Rangers": [
+   "20251026 Rangers 3-1 Kilmarnock",
+   "20251206 Kilmarnock 0-3 Rangers",
+   "20260204 Rangers 5-1 Kilmarnock",
+   "20261010 Rangers 3-1 Kilmarnock"
+  ],
+  "Celtic vs Falkirk": [
+   "20251029 Celtic 4-0 Falkirk",
+   "20260114 Falkirk 0-1 Celtic",
+   "20260201 Celtic 2-0 Falkirk",
+   "20260829 Celtic 2-1 Falkirk",
+   "20261101 Falkirk 2-0 Celtic"
+  ],
+  "Hibernian vs Rangers": [
+   "20251029 Hibernian 0-1 Rangers",
+   "20251215 Rangers 1-0 Hibernian",
+   "20260201 Hibernian 0-0 Rangers",
+   "20260809 Rangers 1-2 Hibernian",
+   "20261207 Hibernian 1-2 Rangers"
+  ],
+  "Aberdeen vs Kilmarnock": [
+   "20251029 Kilmarnock 0-1 Aberdeen",
+   "20251214 Aberdeen 2-1 Kilmarnock",
+   "20260131 Kilmarnock 3-0 Aberdeen",
+   "20260905 Aberdeen 0-0 Kilmarnock",
+   "20261121 Kilmarnock 2-4 Aberdeen"
+  ],
+  "Dundee Utd vs Motherwell": [
+   "20251029 Motherwell 2-0 Dundee Utd",
+   "20251213 Dundee Utd 0-0 Motherwell",
+   "20260228 Motherwell 2-0 Dundee Utd",
+   "20260902 Motherwell 3-0 Dundee Utd",
+   "20261107 Dundee Utd 1-1 Motherwell"
+  ],
+  "Hearts vs St. Mirren": [
+   "20251029 St. Mirren 2-2 Hearts",
+   "20260114 Hearts 2-0 St. Mirren",
+   "20260203 St. Mirren 1-0 Hearts",
+   "20261010 Hearts 5-0 St. Mirren",
+   "20261205 St. Mirren 0-5 Hearts"
+  ],
+  "Falkirk vs Kilmarnock": [
+   "20251101 Falkirk 3-1 Kilmarnock",
+   "20251220 Kilmarnock 0-1 Falkirk",
+   "20260228 Falkirk 5-1 Kilmarnock",
+   "20261024 Falkirk 3-0 Kilmarnock"
+  ],
+  "Dundee FC vs Hearts": [
+   "20251101 Hearts 4-0 Dundee FC",
+   "20260111 Dundee FC 0-1 Hearts",
+   "20260321 Hearts 1-0 Dundee FC",
+   "20260906 Hearts 2-1 Dundee FC",
+   "20261121 Dundee FC 0-8 Hearts"
+  ],
+  "Hibernian vs Motherwell": [
+   "20251125 Motherwell 2-0 Hibernian",
+   "20260110 Hibernian 1-1 Motherwell",
+   "20260321 Motherwell 0-0 Hibernian",
+   "20260802 Hibernian 1-2 Motherwell",
+   "20261128 Motherwell 3-0 Hibernian"
+  ],
+  "Celtic vs Dundee Utd": [
+   "20251217 Dundee Utd 2-1 Celtic",
+   "20260110 Celtic 4-0 Dundee Utd",
+   "20260322 Dundee Utd 2-0 Celtic",
+   "20261028 Celtic 2-2 Dundee Utd"
+  ],
+  "Aberdeen vs Rangers": [
+   "20260106 Rangers 2-0 Aberdeen",
+   "20260111 Aberdeen 0-2 Rangers",
+   "20260321 Rangers 4-1 Aberdeen",
+   "20260830 Aberdeen 0-1 Rangers",
+   "20261124 Rangers 3-2 Aberdeen"
+  ],
+  "Kilmarnock vs St Johnstone": [
+   "20260802 St Johnstone 4-3 Kilmarnock",
+   "20261031 Kilmarnock 2-2 St Johnstone"
+  ],
+  "St Johnstone vs St. Mirren": [
+   "20260808 St. Mirren 1-0 St Johnstone",
+   "20261202 St Johnstone 1-4 St. Mirren"
+  ],
+  "Hearts vs St Johnstone": [
+   "20260829 Hearts 2-1 St Johnstone"
+  ],
+  "Dundee FC vs St Johnstone": [
+   "20260902 Dundee FC 1-1 St Johnstone",
+   "20261107 St Johnstone 2-1 Dundee FC"
+  ],
+  "Hibernian vs St Johnstone": [
+   "20260906 St Johnstone 2-1 Hibernian"
+  ],
+  "Celtic vs St Johnstone": [
+   "20260909 St Johnstone 0-1 Celtic",
+   "20261205 Celtic 5-1 St Johnstone"
+  ],
+  "Falkirk vs St Johnstone": [
+   "20260919 St Johnstone 1-1 Falkirk",
+   "20261121 Falkirk 2-1 St Johnstone"
+  ],
+  "Aberdeen vs St Johnstone": [
+   "20261011 Aberdeen 0-1 St Johnstone"
+  ],
+  "Dundee Utd vs St Johnstone": [
+   "20261017 St Johnstone 1-1 Dundee Utd",
+   "20261128 Dundee Utd 2-7 St Johnstone"
+  ],
+  "Rangers vs St Johnstone": [
+   "20261024 Rangers 4-0 St Johnstone"
+  ],
+  "Motherwell vs St Johnstone": [
+   "20261028 St Johnstone 2-2 Motherwell"
+  ]
+ }
+}

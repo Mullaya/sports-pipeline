@@ -119,6 +119,22 @@ CBA_TEAMS = [
     (("jiangsu", "dragons", "kentier"), ("장쑤", "장쑤", "JS")),
 ]
 
+# 2026-12-15 추가: 유럽 클럽대항전·SBL·BNXT (팀명은 원문 그대로 통계 키로 사용)
+EXTRA_BB = {
+    "EUROLEAGUE": {"path": "basketball/europe/euroleague", "country": "6", "tournament": None, "tz": "Europe/Berlin"},
+    "EUROCUP": {"path": "basketball/europe/eurocup", "country": "6", "tournament": None, "tz": "Europe/Berlin"},
+    "FIBAEC": {"path": "basketball/europe/fiba-europe-cup", "alt_paths": ["basketball/europe/europe-cup"],
+               "country": "6", "tournament": None, "tz": "Europe/Berlin"},
+    "BCL": {"path": "basketball/europe/champions-league", "alt_paths": ["basketball/europe/basketball-champions-league"],
+            "country": "6", "tournament": None, "tz": "Europe/Berlin"},
+    "SBL": {"path": "basketball/taiwan/sbl", "season_fmt": "y2",
+            "country": "193", "tournament": None, "tz": "Asia/Taipei"},
+    "BNXT": {"path": "basketball/belgium/bnxt-league", "alt_paths": ["basketball/europe/bnxt-league", "basketball/netherlands/bnxt-league"],
+             "country": "32", "tournament": None, "tz": "Europe/Brussels"},
+}
+for _k, _v in EXTRA_BB.items():
+    LEAGUES.setdefault(f"{_k}_FS", _v)
+
 TEAMS_BY_LEAGUE = {"KBL": KBL_TEAMS, "WKBL": WKBL_TEAMS, "BLEAGUE": BLEAGUE_TEAMS, "CBA": CBA_TEAMS}
 TEAMS = KBL_TEAMS   # 하위 호환
 
@@ -141,7 +157,7 @@ def _int(x, default=0):
 
 def team_info(raw: str, league: str = "KBL"):
     key = f" {raw.lower()} "
-    for words, info in TEAMS_BY_LEAGUE[league]:
+    for words, info in TEAMS_BY_LEAGUE.get(league, []):   # 매핑 없는 리그는 원문 팀명 사용
         if any(w in key for w in words):
             return info
     return None

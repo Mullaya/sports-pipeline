@@ -1,0 +1,4617 @@
+{
+ "meta": {
+  "generated_kst": "2026-12-15 13:55",
+  "season_start": "20260925",
+  "games": 160,
+  "last_game_date": "20261212",
+  "league_avg": {
+   "games": 160,
+   "home_win_pct": 0.544,
+   "avg_total": 173.9,
+   "avg_reg_total": 172.5,
+   "ot_rate": 0.056,
+   "over_rate_reg": {
+    "140.5": 0.963,
+    "145.5": 0.956,
+    "150.5": 0.9,
+    "155.5": 0.812,
+    "160.5": 0.731,
+    "165.5": 0.637,
+    "170.5": 0.519,
+    "175.5": 0.431
+   }
+  },
+  "league_avg_last_season": {
+   "games": 383,
+   "home_win_pct": 0.64,
+   "avg_total": 172.2,
+   "avg_reg_total": 170.9,
+   "ot_rate": 0.039,
+   "over_rate_reg": {
+    "140.5": 0.977,
+    "145.5": 0.945,
+    "150.5": 0.885,
+    "155.5": 0.804,
+    "160.5": 0.726,
+    "165.5": 0.606,
+    "170.5": 0.499,
+    "175.5": 0.392
+   }
+  },
+  "notes": "reg_* = 4쿼터까지(연장 제외) / pace = 40분당 포제션 / ortg·drtg = 100포제션당 득·실점 / 컵대회·올스타 제외 / last_rest_days 0 = 연전"
+ },
+ "teams": {
+  "Panathinaikos": {
+   "gp": 16,
+   "w": 12,
+   "l": 4,
+   "win_pct": 0.75,
+   "pf_pg": 85.6,
+   "pa_pg": 78.1,
+   "margin_pg": 7.4,
+   "avg_reg_total": 162.1,
+   "pace": 74.0,
+   "ortg": 114.7,
+   "drtg": 104.7,
+   "net_rtg": 10.0,
+   "efg": 0.553,
+   "opp_efg": 0.504,
+   "tov_pct": 0.183,
+   "opp_tov_pct": 0.187,
+   "oreb_pct": 0.339,
+   "dreb_pct": 0.69,
+   "ft_rate": 0.256,
+   "opp_ft_rate": 0.212,
+   "fg3a_rate": 0.438,
+   "fg3_pct": 0.356,
+   "opp_fg3_pct": 0.303,
+   "reg_pf_pg": 84.7,
+   "reg_pa_pg": 77.4,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 0.938,
+    "145.5": 0.938,
+    "150.5": 0.875,
+    "155.5": 0.75,
+    "160.5": 0.5,
+    "165.5": 0.312,
+    "170.5": 0.188,
+    "175.5": 0.125
+   },
+   "home": {
+    "gp": 9,
+    "w": 7,
+    "l": 2,
+    "win_pct": 0.778,
+    "pf_pg": 86.4,
+    "pa_pg": 76.6,
+    "margin_pg": 9.9,
+    "avg_reg_total": 163.0
+   },
+   "away": {
+    "gp": 7,
+    "w": 5,
+    "l": 2,
+    "win_pct": 0.714,
+    "pf_pg": 84.4,
+    "pa_pg": 80.1,
+    "margin_pg": 4.3,
+    "avg_reg_total": 161.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 84.1,
+    "pa_pg": 81.2,
+    "margin_pg": 2.9,
+    "avg_reg_total": 162.8,
+    "pace": 73.8,
+    "ortg": 112.5,
+    "drtg": 108.7,
+    "net_rtg": 3.9
+   },
+   "last10_log": [
+    "20261023 vs Baskonia 85-79 W",
+    "20261028 vs Olimpia Milano 80-75 W",
+    "20261031 @ Anadolu Efes 68-83 L",
+    "20261105 @ Real Madrid 115-112 W (OT)",
+    "20261114 vs Barcelona 74-76 L",
+    "20261118 @ Virtus Bologna 79-84 L",
+    "20261120 @ Zalgiris Kaunas 87-72 W",
+    "20261125 @ Valencia 86-83 W",
+    "20261205 @ Besiktas 84-72 W",
+    "20261212 vs Olympiacos 83-76 W"
+   ],
+   "streak": "W4",
+   "last_game_date": "20261212",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Olympiacos": {
+   "gp": 16,
+   "w": 12,
+   "l": 4,
+   "win_pct": 0.75,
+   "pf_pg": 89.9,
+   "pa_pg": 81.4,
+   "margin_pg": 8.6,
+   "avg_reg_total": 167.1,
+   "pace": 73.7,
+   "ortg": 119.2,
+   "drtg": 107.8,
+   "net_rtg": 11.3,
+   "efg": 0.573,
+   "opp_efg": 0.535,
+   "tov_pct": 0.171,
+   "opp_tov_pct": 0.198,
+   "oreb_pct": 0.342,
+   "dreb_pct": 0.67,
+   "ft_rate": 0.232,
+   "opp_ft_rate": 0.161,
+   "fg3a_rate": 0.403,
+   "fg3_pct": 0.354,
+   "opp_fg3_pct": 0.354,
+   "reg_pf_pg": 87.4,
+   "reg_pa_pg": 79.6,
+   "ot_rate": 0.188,
+   "over_rate_reg": {
+    "140.5": 0.875,
+    "145.5": 0.875,
+    "150.5": 0.875,
+    "155.5": 0.75,
+    "160.5": 0.688,
+    "165.5": 0.562,
+    "170.5": 0.5,
+    "175.5": 0.438
+   },
+   "home": {
+    "gp": 8,
+    "w": 6,
+    "l": 2,
+    "win_pct": 0.75,
+    "pf_pg": 85.6,
+    "pa_pg": 72.2,
+    "margin_pg": 13.4,
+    "avg_reg_total": 157.9
+   },
+   "away": {
+    "gp": 8,
+    "w": 6,
+    "l": 2,
+    "win_pct": 0.75,
+    "pf_pg": 94.2,
+    "pa_pg": 90.5,
+    "margin_pg": 3.8,
+    "avg_reg_total": 176.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 85.0,
+    "pa_pg": 76.3,
+    "margin_pg": 8.7,
+    "avg_reg_total": 158.5,
+    "pace": 71.9,
+    "ortg": 116.8,
+    "drtg": 104.8,
+    "net_rtg": 12.0
+   },
+   "last10_log": [
+    "20261024 vs Fenerbahce 61-64 L",
+    "20261029 @ Besiktas 81-73 W",
+    "20261031 vs Olimpia Milano 84-78 W",
+    "20261107 vs Crvena Zvezda Meridianbet 57-62 L",
+    "20261113 vs Dubai 101-72 W",
+    "20261118 @ Maccabi Tel Aviv 97-95 W (OT)",
+    "20261121 vs Real Madrid 92-76 W",
+    "20261126 vs Hapoel Tel Aviv 104-79 W",
+    "20261205 vs Lyon-Villeurbanne 97-81 W",
+    "20261212 @ Panathinaikos 76-83 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20261212",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Dubai": {
+   "gp": 16,
+   "w": 11,
+   "l": 5,
+   "win_pct": 0.688,
+   "pf_pg": 87.2,
+   "pa_pg": 84.2,
+   "margin_pg": 3.0,
+   "avg_reg_total": 171.4,
+   "pace": 72.8,
+   "ortg": 119.8,
+   "drtg": 115.7,
+   "net_rtg": 4.1,
+   "efg": 0.546,
+   "opp_efg": 0.528,
+   "tov_pct": 0.153,
+   "opp_tov_pct": 0.13,
+   "oreb_pct": 0.353,
+   "dreb_pct": 0.685,
+   "ft_rate": 0.272,
+   "opp_ft_rate": 0.193,
+   "fg3a_rate": 0.37,
+   "fg3_pct": 0.356,
+   "opp_fg3_pct": 0.346,
+   "reg_pf_pg": 87.2,
+   "reg_pa_pg": 84.2,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.938,
+    "145.5": 0.875,
+    "150.5": 0.875,
+    "155.5": 0.625,
+    "160.5": 0.625,
+    "165.5": 0.625,
+    "170.5": 0.562,
+    "175.5": 0.438
+   },
+   "home": {
+    "gp": 8,
+    "w": 5,
+    "l": 3,
+    "win_pct": 0.625,
+    "pf_pg": 84.2,
+    "pa_pg": 83.0,
+    "margin_pg": 1.2,
+    "avg_reg_total": 167.2
+   },
+   "away": {
+    "gp": 8,
+    "w": 6,
+    "l": 2,
+    "win_pct": 0.75,
+    "pf_pg": 90.1,
+    "pa_pg": 85.4,
+    "margin_pg": 4.8,
+    "avg_reg_total": 175.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 90.5,
+    "pa_pg": 85.4,
+    "margin_pg": 5.1,
+    "avg_reg_total": 175.9,
+    "pace": 73.6,
+    "ortg": 122.9,
+    "drtg": 116.0,
+    "net_rtg": 6.9
+   },
+   "last10_log": [
+    "20261023 @ Bayern 107-91 W",
+    "20261028 vs Paris 93-99 L",
+    "20261031 vs Hapoel Tel Aviv 97-83 W",
+    "20261107 @ Virtus Bologna 93-75 W",
+    "20261113 @ Olympiacos 72-101 L",
+    "20261118 vs Anadolu Efes 80-75 W",
+    "20261120 @ Maccabi Tel Aviv 80-74 W",
+    "20261126 vs Partizan Mozzart Bet 71-84 L",
+    "20261205 @ Zalgiris Kaunas 109-90 W",
+    "20261212 vs Besiktas 103-82 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20261212",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Valencia": {
+   "gp": 16,
+   "w": 11,
+   "l": 5,
+   "win_pct": 0.688,
+   "pf_pg": 93.4,
+   "pa_pg": 88.1,
+   "margin_pg": 5.2,
+   "avg_reg_total": 180.3,
+   "pace": 76.7,
+   "ortg": 120.8,
+   "drtg": 114.0,
+   "net_rtg": 6.8,
+   "efg": 0.538,
+   "opp_efg": 0.553,
+   "tov_pct": 0.139,
+   "opp_tov_pct": 0.176,
+   "oreb_pct": 0.371,
+   "dreb_pct": 0.681,
+   "ft_rate": 0.203,
+   "opp_ft_rate": 0.216,
+   "fg3a_rate": 0.402,
+   "fg3_pct": 0.368,
+   "opp_fg3_pct": 0.358,
+   "reg_pf_pg": 92.9,
+   "reg_pa_pg": 87.4,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 0.938,
+    "145.5": 0.938,
+    "150.5": 0.938,
+    "155.5": 0.938,
+    "160.5": 0.812,
+    "165.5": 0.75,
+    "170.5": 0.688,
+    "175.5": 0.625
+   },
+   "home": {
+    "gp": 9,
+    "w": 5,
+    "l": 4,
+    "win_pct": 0.556,
+    "pf_pg": 95.1,
+    "pa_pg": 90.9,
+    "margin_pg": 4.2,
+    "avg_reg_total": 183.9
+   },
+   "away": {
+    "gp": 7,
+    "w": 6,
+    "l": 1,
+    "win_pct": 0.857,
+    "pf_pg": 91.1,
+    "pa_pg": 84.6,
+    "margin_pg": 6.6,
+    "avg_reg_total": 175.7
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 90.4,
+    "pa_pg": 86.1,
+    "margin_pg": 4.3,
+    "avg_reg_total": 176.5,
+    "pace": 75.6,
+    "ortg": 119.5,
+    "drtg": 113.8,
+    "net_rtg": 5.7
+   },
+   "last10_log": [
+    "20261024 @ Paris 104-93 W",
+    "20261028 vs Fenerbahce 86-78 W",
+    "20261031 @ Barcelona 94-98 L",
+    "20261106 @ Olimpia Milano 84-73 W",
+    "20261113 vs Bayern 102-87 W",
+    "20261118 @ Partizan Mozzart Bet 76-64 W",
+    "20261120 vs Virtus Bologna 92-87 W",
+    "20261125 vs Panathinaikos 83-86 L",
+    "20261204 @ Anadolu Efes 79-78 W",
+    "20261211 vs Crvena Zvezda Meridianbet 104-117 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Fenerbahce": {
+   "gp": 16,
+   "w": 11,
+   "l": 5,
+   "win_pct": 0.688,
+   "pf_pg": 85.1,
+   "pa_pg": 79.1,
+   "margin_pg": 6.0,
+   "avg_reg_total": 161.9,
+   "pace": 73.7,
+   "ortg": 114.5,
+   "drtg": 106.4,
+   "net_rtg": 8.1,
+   "efg": 0.544,
+   "opp_efg": 0.495,
+   "tov_pct": 0.181,
+   "opp_tov_pct": 0.178,
+   "oreb_pct": 0.333,
+   "dreb_pct": 0.682,
+   "ft_rate": 0.241,
+   "opp_ft_rate": 0.248,
+   "fg3a_rate": 0.448,
+   "fg3_pct": 0.345,
+   "opp_fg3_pct": 0.313,
+   "reg_pf_pg": 84.0,
+   "reg_pa_pg": 77.9,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 0.875,
+    "145.5": 0.812,
+    "150.5": 0.625,
+    "155.5": 0.625,
+    "160.5": 0.562,
+    "165.5": 0.438,
+    "170.5": 0.375,
+    "175.5": 0.312
+   },
+   "home": {
+    "gp": 9,
+    "w": 9,
+    "l": 0,
+    "win_pct": 1.0,
+    "pf_pg": 89.7,
+    "pa_pg": 73.9,
+    "margin_pg": 15.8,
+    "avg_reg_total": 163.6
+   },
+   "away": {
+    "gp": 7,
+    "w": 2,
+    "l": 5,
+    "win_pct": 0.286,
+    "pf_pg": 79.1,
+    "pa_pg": 85.7,
+    "margin_pg": -6.6,
+    "avg_reg_total": 159.7
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 86.0,
+    "pa_pg": 81.8,
+    "margin_pg": 4.2,
+    "avg_reg_total": 164.2,
+    "pace": 74.8,
+    "ortg": 113.5,
+    "drtg": 107.9,
+    "net_rtg": 5.5
+   },
+   "last10_log": [
+    "20261024 @ Olympiacos 64-61 W",
+    "20261028 @ Valencia 78-86 L",
+    "20261030 @ Real Madrid 76-95 L",
+    "20261106 vs Baskonia 84-65 W",
+    "20261112 @ Paris 109-111 L (OT)",
+    "20261118 vs Lyon-Villeurbanne 115-81 W",
+    "20261120 @ Olimpia Milano 70-78 L",
+    "20261125 @ Barcelona 83-77 W",
+    "20261204 vs Crvena Zvezda Meridianbet 95-85 W",
+    "20261211 vs Anadolu Efes 86-79 W"
+   ],
+   "streak": "W3",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Paris": {
+   "gp": 16,
+   "w": 10,
+   "l": 6,
+   "win_pct": 0.625,
+   "pf_pg": 90.1,
+   "pa_pg": 90.3,
+   "margin_pg": -0.2,
+   "avg_reg_total": 178.2,
+   "pace": 78.2,
+   "ortg": 114.3,
+   "drtg": 114.5,
+   "net_rtg": -0.2,
+   "efg": 0.545,
+   "opp_efg": 0.543,
+   "tov_pct": 0.17,
+   "opp_tov_pct": 0.193,
+   "oreb_pct": 0.339,
+   "dreb_pct": 0.631,
+   "ft_rate": 0.175,
+   "opp_ft_rate": 0.243,
+   "fg3a_rate": 0.472,
+   "fg3_pct": 0.342,
+   "opp_fg3_pct": 0.352,
+   "reg_pf_pg": 88.9,
+   "reg_pa_pg": 89.2,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 1.0,
+    "155.5": 0.938,
+    "160.5": 0.875,
+    "165.5": 0.688,
+    "170.5": 0.688,
+    "175.5": 0.5
+   },
+   "home": {
+    "gp": 8,
+    "w": 4,
+    "l": 4,
+    "win_pct": 0.5,
+    "pf_pg": 91.5,
+    "pa_pg": 93.5,
+    "margin_pg": -2.0,
+    "avg_reg_total": 180.5
+   },
+   "away": {
+    "gp": 8,
+    "w": 6,
+    "l": 2,
+    "win_pct": 0.75,
+    "pf_pg": 88.8,
+    "pa_pg": 87.1,
+    "margin_pg": 1.6,
+    "avg_reg_total": 175.9
+   },
+   "last10": {
+    "gp": 10,
+    "w": 9,
+    "l": 1,
+    "win_pct": 0.9,
+    "pf_pg": 93.8,
+    "pa_pg": 90.0,
+    "margin_pg": 3.8,
+    "avg_reg_total": 180.2,
+    "pace": 79.5,
+    "ortg": 116.6,
+    "drtg": 111.8,
+    "net_rtg": 4.7
+   },
+   "last10_log": [
+    "20261024 vs Valencia 93-104 L",
+    "20261028 @ Dubai 99-93 W",
+    "20261030 @ Maccabi Tel Aviv 99-94 W",
+    "20261106 @ Anadolu Efes 95-90 W",
+    "20261112 vs Fenerbahce 111-109 W (OT)",
+    "20261118 @ Barcelona 89-86 W",
+    "20261120 vs Hapoel Tel Aviv 97-96 W",
+    "20261125 @ Besiktas 88-76 W",
+    "20261204 @ Bayern 87-77 W",
+    "20261211 vs Real Madrid 80-75 W"
+   ],
+   "streak": "W9",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Partizan Mozzart Bet": {
+   "gp": 16,
+   "w": 10,
+   "l": 6,
+   "win_pct": 0.625,
+   "pf_pg": 80.3,
+   "pa_pg": 78.0,
+   "margin_pg": 2.3,
+   "avg_reg_total": 155.8,
+   "pace": 72.0,
+   "ortg": 109.8,
+   "drtg": 106.7,
+   "net_rtg": 3.2,
+   "efg": 0.516,
+   "opp_efg": 0.513,
+   "tov_pct": 0.146,
+   "opp_tov_pct": 0.194,
+   "oreb_pct": 0.286,
+   "dreb_pct": 0.681,
+   "ft_rate": 0.226,
+   "opp_ft_rate": 0.229,
+   "fg3a_rate": 0.378,
+   "fg3_pct": 0.311,
+   "opp_fg3_pct": 0.321,
+   "reg_pf_pg": 78.8,
+   "reg_pa_pg": 76.9,
+   "ot_rate": 0.125,
+   "over_rate_reg": {
+    "140.5": 0.812,
+    "145.5": 0.812,
+    "150.5": 0.688,
+    "155.5": 0.5,
+    "160.5": 0.375,
+    "165.5": 0.312,
+    "170.5": 0.125,
+    "175.5": 0.0
+   },
+   "home": {
+    "gp": 8,
+    "w": 6,
+    "l": 2,
+    "win_pct": 0.75,
+    "pf_pg": 79.8,
+    "pa_pg": 75.2,
+    "margin_pg": 4.5,
+    "avg_reg_total": 149.9
+   },
+   "away": {
+    "gp": 8,
+    "w": 4,
+    "l": 4,
+    "win_pct": 0.5,
+    "pf_pg": 80.9,
+    "pa_pg": 80.8,
+    "margin_pg": 0.1,
+    "avg_reg_total": 161.6
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 81.9,
+    "pa_pg": 77.7,
+    "margin_pg": 4.2,
+    "avg_reg_total": 155.5,
+    "pace": 71.1,
+    "ortg": 112.3,
+    "drtg": 106.6,
+    "net_rtg": 5.8
+   },
+   "last10_log": [
+    "20261023 vs Crvena Zvezda Meridianbet 85-82 W (OT)",
+    "20261029 @ Lyon-Villeurbanne 75-82 L",
+    "20261031 @ Zalgiris Kaunas 80-87 L",
+    "20261107 vs Maccabi Tel Aviv 88-67 W",
+    "20261112 vs Baskonia 80-66 W",
+    "20261118 vs Valencia 64-76 L",
+    "20261121 vs Besiktas 91-87 W (OT)",
+    "20261126 @ Dubai 84-71 W",
+    "20261204 @ Virtus Bologna 89-83 W",
+    "20261212 vs Barcelona 83-76 W"
+   ],
+   "streak": "W4",
+   "last_game_date": "20261212",
+   "last_rest_days": 7,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Real Madrid": {
+   "gp": 16,
+   "w": 9,
+   "l": 7,
+   "win_pct": 0.562,
+   "pf_pg": 94.4,
+   "pa_pg": 88.5,
+   "margin_pg": 5.9,
+   "avg_reg_total": 181.3,
+   "pace": 77.5,
+   "ortg": 120.8,
+   "drtg": 113.3,
+   "net_rtg": 7.5,
+   "efg": 0.562,
+   "opp_efg": 0.534,
+   "tov_pct": 0.17,
+   "opp_tov_pct": 0.161,
+   "oreb_pct": 0.342,
+   "dreb_pct": 0.698,
+   "ft_rate": 0.268,
+   "opp_ft_rate": 0.233,
+   "fg3a_rate": 0.462,
+   "fg3_pct": 0.385,
+   "opp_fg3_pct": 0.375,
+   "reg_pf_pg": 93.7,
+   "reg_pa_pg": 87.6,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 1.0,
+    "155.5": 0.875,
+    "160.5": 0.875,
+    "165.5": 0.75,
+    "170.5": 0.625,
+    "175.5": 0.562
+   },
+   "home": {
+    "gp": 7,
+    "w": 6,
+    "l": 1,
+    "win_pct": 0.857,
+    "pf_pg": 100.9,
+    "pa_pg": 87.6,
+    "margin_pg": 13.3,
+    "avg_reg_total": 184.9
+   },
+   "away": {
+    "gp": 9,
+    "w": 3,
+    "l": 6,
+    "win_pct": 0.333,
+    "pf_pg": 89.3,
+    "pa_pg": 89.2,
+    "margin_pg": 0.1,
+    "avg_reg_total": 178.6
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 95.6,
+    "pa_pg": 88.5,
+    "margin_pg": 7.1,
+    "avg_reg_total": 181.6,
+    "pace": 77.8,
+    "ortg": 121.4,
+    "drtg": 112.4,
+    "net_rtg": 9.0
+   },
+   "last10_log": [
+    "20261023 @ Maccabi Tel Aviv 113-99 W",
+    "20261028 @ Baskonia 104-86 W",
+    "20261030 vs Fenerbahce 95-76 W",
+    "20261105 vs Panathinaikos 112-115 L (OT)",
+    "20261113 vs Crvena Zvezda Meridianbet 105-84 W",
+    "20261119 @ Besiktas 79-83 L",
+    "20261121 @ Olympiacos 76-92 L",
+    "20261126 vs Zalgiris Kaunas 108-93 W",
+    "20261204 vs Barcelona 89-77 W",
+    "20261211 @ Paris 75-80 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Crvena Zvezda Meridianbet": {
+   "gp": 16,
+   "w": 9,
+   "l": 7,
+   "win_pct": 0.562,
+   "pf_pg": 86.4,
+   "pa_pg": 84.6,
+   "margin_pg": 1.8,
+   "avg_reg_total": 167.8,
+   "pace": 74.6,
+   "ortg": 114.1,
+   "drtg": 111.7,
+   "net_rtg": 2.4,
+   "efg": 0.545,
+   "opp_efg": 0.511,
+   "tov_pct": 0.174,
+   "opp_tov_pct": 0.184,
+   "oreb_pct": 0.326,
+   "dreb_pct": 0.633,
+   "ft_rate": 0.212,
+   "opp_ft_rate": 0.247,
+   "fg3a_rate": 0.429,
+   "fg3_pct": 0.371,
+   "opp_fg3_pct": 0.331,
+   "reg_pf_pg": 84.8,
+   "reg_pa_pg": 83.0,
+   "ot_rate": 0.125,
+   "over_rate_reg": {
+    "140.5": 0.875,
+    "145.5": 0.875,
+    "150.5": 0.75,
+    "155.5": 0.75,
+    "160.5": 0.688,
+    "165.5": 0.625,
+    "170.5": 0.438,
+    "175.5": 0.375
+   },
+   "home": {
+    "gp": 7,
+    "w": 4,
+    "l": 3,
+    "win_pct": 0.571,
+    "pf_pg": 87.3,
+    "pa_pg": 82.3,
+    "margin_pg": 5.0,
+    "avg_reg_total": 169.6
+   },
+   "away": {
+    "gp": 9,
+    "w": 5,
+    "l": 4,
+    "win_pct": 0.556,
+    "pf_pg": 85.7,
+    "pa_pg": 86.3,
+    "margin_pg": -0.7,
+    "avg_reg_total": 166.4
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 89.7,
+    "pa_pg": 89.6,
+    "margin_pg": 0.1,
+    "avg_reg_total": 174.3,
+    "pace": 74.2,
+    "ortg": 118.0,
+    "drtg": 117.9,
+    "net_rtg": 0.1
+   },
+   "last10_log": [
+    "20261023 @ Partizan Mozzart Bet 82-85 L (OT)",
+    "20261028 vs Maccabi Tel Aviv 100-78 W",
+    "20261030 vs Bayern 103-73 W",
+    "20261107 @ Olympiacos 62-57 W",
+    "20261113 @ Real Madrid 84-105 L",
+    "20261118 @ Olimpia Milano 77-91 L",
+    "20261121 @ Barcelona 103-100 W (OT)",
+    "20261125 vs Virtus Bologna 84-108 L",
+    "20261204 @ Fenerbahce 85-95 L",
+    "20261211 @ Valencia 117-104 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Hapoel Tel Aviv": {
+   "gp": 16,
+   "w": 8,
+   "l": 8,
+   "win_pct": 0.5,
+   "pf_pg": 89.9,
+   "pa_pg": 87.9,
+   "margin_pg": 2.0,
+   "avg_reg_total": 177.8,
+   "pace": 75.7,
+   "ortg": 118.8,
+   "drtg": 116.1,
+   "net_rtg": 2.6,
+   "efg": 0.571,
+   "opp_efg": 0.538,
+   "tov_pct": 0.146,
+   "opp_tov_pct": 0.154,
+   "oreb_pct": 0.268,
+   "dreb_pct": 0.681,
+   "ft_rate": 0.262,
+   "opp_ft_rate": 0.23,
+   "fg3a_rate": 0.394,
+   "fg3_pct": 0.372,
+   "opp_fg3_pct": 0.342,
+   "reg_pf_pg": 89.9,
+   "reg_pa_pg": 87.9,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 1.0,
+    "155.5": 0.938,
+    "160.5": 0.875,
+    "165.5": 0.812,
+    "170.5": 0.688,
+    "175.5": 0.5
+   },
+   "home": {
+    "gp": 8,
+    "w": 5,
+    "l": 3,
+    "win_pct": 0.625,
+    "pf_pg": 96.0,
+    "pa_pg": 86.5,
+    "margin_pg": 9.5,
+    "avg_reg_total": 182.5
+   },
+   "away": {
+    "gp": 8,
+    "w": 3,
+    "l": 5,
+    "win_pct": 0.375,
+    "pf_pg": 83.8,
+    "pa_pg": 89.2,
+    "margin_pg": -5.5,
+    "avg_reg_total": 173.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "l": 6,
+    "win_pct": 0.4,
+    "pf_pg": 89.8,
+    "pa_pg": 88.6,
+    "margin_pg": 1.2,
+    "avg_reg_total": 178.4,
+    "pace": 75.5,
+    "ortg": 118.9,
+    "drtg": 117.3,
+    "net_rtg": 1.6
+   },
+   "last10_log": [
+    "20261022 vs Virtus Bologna 90-81 W",
+    "20261029 vs Anadolu Efes 118-88 W",
+    "20261031 @ Dubai 83-97 L",
+    "20261106 vs Barcelona 90-93 L",
+    "20261113 @ Maccabi Tel Aviv 73-80 L",
+    "20261118 @ Baskonia 85-82 W",
+    "20261120 @ Paris 96-97 L",
+    "20261126 @ Olympiacos 79-104 L",
+    "20261204 vs Olimpia Milano 74-83 L",
+    "20261211 vs Lyon-Villeurbanne 110-81 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Zalgiris Kaunas": {
+   "gp": 16,
+   "w": 8,
+   "l": 8,
+   "win_pct": 0.5,
+   "pf_pg": 87.9,
+   "pa_pg": 89.4,
+   "margin_pg": -1.5,
+   "avg_reg_total": 175.6,
+   "pace": 75.9,
+   "ortg": 115.0,
+   "drtg": 117.0,
+   "net_rtg": -2.0,
+   "efg": 0.529,
+   "opp_efg": 0.548,
+   "tov_pct": 0.165,
+   "opp_tov_pct": 0.146,
+   "oreb_pct": 0.352,
+   "dreb_pct": 0.713,
+   "ft_rate": 0.238,
+   "opp_ft_rate": 0.225,
+   "fg3a_rate": 0.378,
+   "fg3_pct": 0.383,
+   "opp_fg3_pct": 0.368,
+   "reg_pf_pg": 86.9,
+   "reg_pa_pg": 88.6,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.938,
+    "155.5": 0.875,
+    "160.5": 0.688,
+    "165.5": 0.625,
+    "170.5": 0.438,
+    "175.5": 0.438
+   },
+   "home": {
+    "gp": 8,
+    "w": 3,
+    "l": 5,
+    "win_pct": 0.375,
+    "pf_pg": 90.6,
+    "pa_pg": 95.0,
+    "margin_pg": -4.4,
+    "avg_reg_total": 182.0
+   },
+   "away": {
+    "gp": 8,
+    "w": 5,
+    "l": 3,
+    "win_pct": 0.625,
+    "pf_pg": 85.2,
+    "pa_pg": 83.9,
+    "margin_pg": 1.4,
+    "avg_reg_total": 169.1
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 91.7,
+    "pa_pg": 91.4,
+    "margin_pg": 0.3,
+    "avg_reg_total": 180.2,
+    "pace": 77.1,
+    "ortg": 117.4,
+    "drtg": 117.1,
+    "net_rtg": 0.4
+   },
+   "last10_log": [
+    "20261024 vs Lyon-Villeurbanne 105-85 W",
+    "20261029 @ Virtus Bologna 91-74 W",
+    "20261031 vs Partizan Mozzart Bet 87-80 W",
+    "20261107 @ Besiktas 83-67 W",
+    "20261113 @ Olimpia Milano 86-83 W",
+    "20261118 vs Bayern 117-114 W (OT)",
+    "20261120 vs Panathinaikos 72-87 L",
+    "20261126 @ Real Madrid 93-108 L",
+    "20261205 vs Dubai 90-109 L",
+    "20261211 vs Baskonia 93-107 L"
+   ],
+   "streak": "L4",
+   "last_game_date": "20261211",
+   "last_rest_days": 5,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Barcelona": {
+   "gp": 16,
+   "w": 8,
+   "l": 8,
+   "win_pct": 0.5,
+   "pf_pg": 87.6,
+   "pa_pg": 88.0,
+   "margin_pg": -0.4,
+   "avg_reg_total": 172.2,
+   "pace": 75.0,
+   "ortg": 114.9,
+   "drtg": 115.4,
+   "net_rtg": -0.5,
+   "efg": 0.559,
+   "opp_efg": 0.549,
+   "tov_pct": 0.182,
+   "opp_tov_pct": 0.175,
+   "oreb_pct": 0.341,
+   "dreb_pct": 0.683,
+   "ft_rate": 0.193,
+   "opp_ft_rate": 0.251,
+   "fg3a_rate": 0.431,
+   "fg3_pct": 0.373,
+   "opp_fg3_pct": 0.372,
+   "reg_pf_pg": 86.2,
+   "reg_pa_pg": 86.1,
+   "ot_rate": 0.125,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.938,
+    "155.5": 0.938,
+    "160.5": 0.812,
+    "165.5": 0.812,
+    "170.5": 0.562,
+    "175.5": 0.375
+   },
+   "home": {
+    "gp": 8,
+    "w": 3,
+    "l": 5,
+    "win_pct": 0.375,
+    "pf_pg": 90.1,
+    "pa_pg": 91.4,
+    "margin_pg": -1.2,
+    "avg_reg_total": 174.8
+   },
+   "away": {
+    "gp": 8,
+    "w": 5,
+    "l": 3,
+    "win_pct": 0.625,
+    "pf_pg": 85.1,
+    "pa_pg": 84.6,
+    "margin_pg": 0.5,
+    "avg_reg_total": 169.8
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 86.0,
+    "pa_pg": 87.0,
+    "margin_pg": -1.0,
+    "avg_reg_total": 169.7,
+    "pace": 76.0,
+    "ortg": 111.8,
+    "drtg": 113.1,
+    "net_rtg": -1.3
+   },
+   "last10_log": [
+    "20261023 @ Olimpia Milano 89-81 W",
+    "20261028 @ Bayern 88-84 W",
+    "20261031 vs Valencia 98-94 W",
+    "20261106 @ Hapoel Tel Aviv 93-90 W",
+    "20261114 @ Panathinaikos 76-74 W",
+    "20261118 vs Paris 86-89 L",
+    "20261121 vs Crvena Zvezda Meridianbet 100-103 L (OT)",
+    "20261125 vs Fenerbahce 77-83 L",
+    "20261204 @ Real Madrid 77-89 L",
+    "20261212 @ Partizan Mozzart Bet 76-83 L"
+   ],
+   "streak": "L5",
+   "last_game_date": "20261212",
+   "last_rest_days": 7,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Virtus Bologna": {
+   "gp": 16,
+   "w": 7,
+   "l": 9,
+   "win_pct": 0.438,
+   "pf_pg": 88.1,
+   "pa_pg": 89.3,
+   "margin_pg": -1.2,
+   "avg_reg_total": 177.4,
+   "pace": 75.9,
+   "ortg": 116.0,
+   "drtg": 117.7,
+   "net_rtg": -1.6,
+   "efg": 0.523,
+   "opp_efg": 0.531,
+   "tov_pct": 0.166,
+   "opp_tov_pct": 0.147,
+   "oreb_pct": 0.369,
+   "dreb_pct": 0.649,
+   "ft_rate": 0.255,
+   "opp_ft_rate": 0.204,
+   "fg3a_rate": 0.428,
+   "fg3_pct": 0.335,
+   "opp_fg3_pct": 0.369,
+   "reg_pf_pg": 88.1,
+   "reg_pa_pg": 89.3,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.938,
+    "155.5": 0.938,
+    "160.5": 0.938,
+    "165.5": 0.75,
+    "170.5": 0.688,
+    "175.5": 0.5
+   },
+   "home": {
+    "gp": 8,
+    "w": 4,
+    "l": 4,
+    "win_pct": 0.5,
+    "pf_pg": 87.4,
+    "pa_pg": 89.2,
+    "margin_pg": -1.9,
+    "avg_reg_total": 176.6
+   },
+   "away": {
+    "gp": 8,
+    "w": 3,
+    "l": 5,
+    "win_pct": 0.375,
+    "pf_pg": 88.8,
+    "pa_pg": 89.4,
+    "margin_pg": -0.6,
+    "avg_reg_total": 178.1
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "l": 7,
+    "win_pct": 0.3,
+    "pf_pg": 88.4,
+    "pa_pg": 91.1,
+    "margin_pg": -2.7,
+    "avg_reg_total": 179.5,
+    "pace": 75.7,
+    "ortg": 116.8,
+    "drtg": 120.3,
+    "net_rtg": -3.6
+   },
+   "last10_log": [
+    "20261022 @ Hapoel Tel Aviv 81-90 L",
+    "20261029 vs Zalgiris Kaunas 74-91 L",
+    "20261031 vs Besiktas 101-103 L",
+    "20261107 vs Dubai 75-93 L",
+    "20261114 @ Anadolu Efes 91-103 L",
+    "20261118 vs Panathinaikos 84-79 W",
+    "20261120 @ Valencia 87-92 L",
+    "20261125 @ Crvena Zvezda Meridianbet 108-84 W",
+    "20261204 vs Partizan Mozzart Bet 83-89 L",
+    "20261212 vs Maccabi Tel Aviv 100-87 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261212",
+   "last_rest_days": 7,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Anadolu Efes": {
+   "gp": 16,
+   "w": 6,
+   "l": 10,
+   "win_pct": 0.375,
+   "pf_pg": 85.3,
+   "pa_pg": 85.9,
+   "margin_pg": -0.6,
+   "avg_reg_total": 171.2,
+   "pace": 75.9,
+   "ortg": 112.5,
+   "drtg": 113.2,
+   "net_rtg": -0.7,
+   "efg": 0.536,
+   "opp_efg": 0.546,
+   "tov_pct": 0.173,
+   "opp_tov_pct": 0.173,
+   "oreb_pct": 0.29,
+   "dreb_pct": 0.695,
+   "ft_rate": 0.252,
+   "opp_ft_rate": 0.212,
+   "fg3a_rate": 0.397,
+   "fg3_pct": 0.355,
+   "opp_fg3_pct": 0.362,
+   "reg_pf_pg": 85.3,
+   "reg_pa_pg": 85.9,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.938,
+    "155.5": 0.688,
+    "160.5": 0.625,
+    "165.5": 0.562,
+    "170.5": 0.438,
+    "175.5": 0.375
+   },
+   "home": {
+    "gp": 8,
+    "w": 5,
+    "l": 3,
+    "win_pct": 0.625,
+    "pf_pg": 92.1,
+    "pa_pg": 84.9,
+    "margin_pg": 7.2,
+    "avg_reg_total": 177.0
+   },
+   "away": {
+    "gp": 8,
+    "w": 1,
+    "l": 7,
+    "win_pct": 0.125,
+    "pf_pg": 78.5,
+    "pa_pg": 86.9,
+    "margin_pg": -8.4,
+    "avg_reg_total": 165.4
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "l": 6,
+    "win_pct": 0.4,
+    "pf_pg": 87.3,
+    "pa_pg": 86.4,
+    "margin_pg": 0.9,
+    "avg_reg_total": 173.7,
+    "pace": 75.2,
+    "ortg": 116.1,
+    "drtg": 114.9,
+    "net_rtg": 1.2
+   },
+   "last10_log": [
+    "20261023 vs Besiktas 89-80 W",
+    "20261029 @ Hapoel Tel Aviv 88-118 L",
+    "20261031 vs Panathinaikos 83-68 W",
+    "20261106 vs Paris 90-95 L",
+    "20261114 vs Virtus Bologna 103-91 W",
+    "20261118 @ Dubai 75-80 L",
+    "20261121 vs Lyon-Villeurbanne 107-81 W",
+    "20261126 @ Baskonia 81-86 L",
+    "20261204 vs Valencia 78-79 L",
+    "20261211 @ Fenerbahce 79-86 L"
+   ],
+   "streak": "L3",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Besiktas": {
+   "gp": 16,
+   "w": 6,
+   "l": 10,
+   "win_pct": 0.375,
+   "pf_pg": 85.8,
+   "pa_pg": 90.3,
+   "margin_pg": -4.6,
+   "avg_reg_total": 174.6,
+   "pace": 75.6,
+   "ortg": 112.5,
+   "drtg": 118.5,
+   "net_rtg": -6.0,
+   "efg": 0.541,
+   "opp_efg": 0.556,
+   "tov_pct": 0.167,
+   "opp_tov_pct": 0.169,
+   "oreb_pct": 0.3,
+   "dreb_pct": 0.684,
+   "ft_rate": 0.198,
+   "opp_ft_rate": 0.331,
+   "fg3a_rate": 0.445,
+   "fg3_pct": 0.369,
+   "opp_fg3_pct": 0.347,
+   "reg_pf_pg": 85.1,
+   "reg_pa_pg": 89.4,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.938,
+    "155.5": 0.812,
+    "160.5": 0.75,
+    "165.5": 0.625,
+    "170.5": 0.562,
+    "175.5": 0.562
+   },
+   "home": {
+    "gp": 8,
+    "w": 2,
+    "l": 6,
+    "win_pct": 0.25,
+    "pf_pg": 80.2,
+    "pa_pg": 86.6,
+    "margin_pg": -6.4,
+    "avg_reg_total": 166.9
+   },
+   "away": {
+    "gp": 8,
+    "w": 4,
+    "l": 4,
+    "win_pct": 0.5,
+    "pf_pg": 91.2,
+    "pa_pg": 94.0,
+    "margin_pg": -2.8,
+    "avg_reg_total": 182.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "l": 7,
+    "win_pct": 0.3,
+    "pf_pg": 81.8,
+    "pa_pg": 89.0,
+    "margin_pg": -7.2,
+    "avg_reg_total": 168.4,
+    "pace": 75.4,
+    "ortg": 107.1,
+    "drtg": 116.6,
+    "net_rtg": -9.4
+   },
+   "last10_log": [
+    "20261023 @ Anadolu Efes 80-89 L",
+    "20261029 vs Olympiacos 73-81 L",
+    "20261031 @ Virtus Bologna 103-101 W",
+    "20261107 vs Zalgiris Kaunas 67-83 L",
+    "20261114 @ Lyon-Villeurbanne 95-91 W",
+    "20261119 vs Real Madrid 83-79 W",
+    "20261121 @ Partizan Mozzart Bet 87-91 L (OT)",
+    "20261125 vs Paris 76-88 L",
+    "20261205 vs Panathinaikos 72-84 L",
+    "20261212 @ Dubai 82-103 L"
+   ],
+   "streak": "L4",
+   "last_game_date": "20261212",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Olimpia Milano": {
+   "gp": 16,
+   "w": 6,
+   "l": 10,
+   "win_pct": 0.375,
+   "pf_pg": 82.6,
+   "pa_pg": 85.0,
+   "margin_pg": -2.4,
+   "avg_reg_total": 167.6,
+   "pace": 73.8,
+   "ortg": 111.9,
+   "drtg": 115.2,
+   "net_rtg": -3.2,
+   "efg": 0.523,
+   "opp_efg": 0.573,
+   "tov_pct": 0.179,
+   "opp_tov_pct": 0.193,
+   "oreb_pct": 0.326,
+   "dreb_pct": 0.669,
+   "ft_rate": 0.244,
+   "opp_ft_rate": 0.236,
+   "fg3a_rate": 0.431,
+   "fg3_pct": 0.331,
+   "opp_fg3_pct": 0.384,
+   "reg_pf_pg": 82.6,
+   "reg_pa_pg": 85.0,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.875,
+    "155.5": 0.812,
+    "160.5": 0.688,
+    "165.5": 0.562,
+    "170.5": 0.312,
+    "175.5": 0.25
+   },
+   "home": {
+    "gp": 9,
+    "w": 4,
+    "l": 5,
+    "win_pct": 0.444,
+    "pf_pg": 84.4,
+    "pa_pg": 84.0,
+    "margin_pg": 0.4,
+    "avg_reg_total": 168.4
+   },
+   "away": {
+    "gp": 7,
+    "w": 2,
+    "l": 5,
+    "win_pct": 0.286,
+    "pf_pg": 80.3,
+    "pa_pg": 86.3,
+    "margin_pg": -6.0,
+    "avg_reg_total": 166.6
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 81.8,
+    "pa_pg": 80.1,
+    "margin_pg": 1.7,
+    "avg_reg_total": 161.9,
+    "pace": 73.5,
+    "ortg": 111.3,
+    "drtg": 109.0,
+    "net_rtg": 2.3
+   },
+   "last10_log": [
+    "20261023 vs Barcelona 81-89 L",
+    "20261028 @ Panathinaikos 75-80 L",
+    "20261031 @ Olympiacos 78-84 L",
+    "20261106 vs Valencia 73-84 L",
+    "20261113 vs Zalgiris Kaunas 83-86 L",
+    "20261118 vs Crvena Zvezda Meridianbet 91-77 W",
+    "20261120 vs Fenerbahce 78-70 W",
+    "20261125 @ Lyon-Villeurbanne 95-91 W",
+    "20261204 @ Hapoel Tel Aviv 83-74 W",
+    "20261211 vs Bayern 81-66 W"
+   ],
+   "streak": "W5",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Bayern": {
+   "gp": 16,
+   "w": 4,
+   "l": 12,
+   "win_pct": 0.25,
+   "pf_pg": 86.9,
+   "pa_pg": 93.8,
+   "margin_pg": -6.8,
+   "avg_reg_total": 178.9,
+   "pace": 75.7,
+   "ortg": 113.9,
+   "drtg": 122.9,
+   "net_rtg": -8.9,
+   "efg": 0.557,
+   "opp_efg": 0.58,
+   "tov_pct": 0.189,
+   "opp_tov_pct": 0.147,
+   "oreb_pct": 0.322,
+   "dreb_pct": 0.661,
+   "ft_rate": 0.234,
+   "opp_ft_rate": 0.205,
+   "fg3a_rate": 0.397,
+   "fg3_pct": 0.376,
+   "opp_fg3_pct": 0.36,
+   "reg_pf_pg": 86.1,
+   "reg_pa_pg": 92.8,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.938,
+    "155.5": 0.938,
+    "160.5": 0.938,
+    "165.5": 0.875,
+    "170.5": 0.688,
+    "175.5": 0.625
+   },
+   "home": {
+    "gp": 7,
+    "w": 1,
+    "l": 6,
+    "win_pct": 0.143,
+    "pf_pg": 86.0,
+    "pa_pg": 90.0,
+    "margin_pg": -4.0,
+    "avg_reg_total": 176.0
+   },
+   "away": {
+    "gp": 9,
+    "w": 3,
+    "l": 6,
+    "win_pct": 0.333,
+    "pf_pg": 87.7,
+    "pa_pg": 96.7,
+    "margin_pg": -9.0,
+    "avg_reg_total": 181.1
+   },
+   "last10": {
+    "gp": 10,
+    "w": 2,
+    "l": 8,
+    "win_pct": 0.2,
+    "pf_pg": 87.0,
+    "pa_pg": 94.8,
+    "margin_pg": -7.8,
+    "avg_reg_total": 178.9,
+    "pace": 76.1,
+    "ortg": 112.9,
+    "drtg": 123.0,
+    "net_rtg": -10.1
+   },
+   "last10_log": [
+    "20261023 vs Dubai 91-107 L",
+    "20261028 vs Barcelona 84-88 L",
+    "20261030 @ Crvena Zvezda Meridianbet 73-103 L",
+    "20261106 @ Lyon-Villeurbanne 99-95 W",
+    "20261113 @ Valencia 87-102 L",
+    "20261118 @ Zalgiris Kaunas 114-117 L (OT)",
+    "20261120 vs Baskonia 100-81 W",
+    "20261125 vs Maccabi Tel Aviv 79-87 L",
+    "20261204 vs Paris 77-87 L",
+    "20261211 @ Olimpia Milano 66-81 L"
+   ],
+   "streak": "L3",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Baskonia": {
+   "gp": 16,
+   "w": 4,
+   "l": 12,
+   "win_pct": 0.25,
+   "pf_pg": 82.8,
+   "pa_pg": 89.6,
+   "margin_pg": -6.9,
+   "avg_reg_total": 172.4,
+   "pace": 75.5,
+   "ortg": 109.6,
+   "drtg": 118.7,
+   "net_rtg": -9.1,
+   "efg": 0.529,
+   "opp_efg": 0.557,
+   "tov_pct": 0.191,
+   "opp_tov_pct": 0.152,
+   "oreb_pct": 0.328,
+   "dreb_pct": 0.677,
+   "ft_rate": 0.234,
+   "opp_ft_rate": 0.229,
+   "fg3a_rate": 0.406,
+   "fg3_pct": 0.317,
+   "opp_fg3_pct": 0.352,
+   "reg_pf_pg": 82.8,
+   "reg_pa_pg": 89.6,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.875,
+    "155.5": 0.812,
+    "160.5": 0.812,
+    "165.5": 0.625,
+    "170.5": 0.5,
+    "175.5": 0.375
+   },
+   "home": {
+    "gp": 8,
+    "w": 3,
+    "l": 5,
+    "win_pct": 0.375,
+    "pf_pg": 85.1,
+    "pa_pg": 87.6,
+    "margin_pg": -2.5,
+    "avg_reg_total": 172.8
+   },
+   "away": {
+    "gp": 8,
+    "w": 1,
+    "l": 7,
+    "win_pct": 0.125,
+    "pf_pg": 80.4,
+    "pa_pg": 91.6,
+    "margin_pg": -11.2,
+    "avg_reg_total": 172.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "l": 7,
+    "win_pct": 0.3,
+    "pf_pg": 82.0,
+    "pa_pg": 87.0,
+    "margin_pg": -5.0,
+    "avg_reg_total": 169.0,
+    "pace": 74.3,
+    "ortg": 110.3,
+    "drtg": 117.1,
+    "net_rtg": -6.7
+   },
+   "last10_log": [
+    "20261023 @ Panathinaikos 79-85 L",
+    "20261028 vs Real Madrid 86-104 L",
+    "20261031 @ Lyon-Villeurbanne 79-94 L",
+    "20261106 @ Fenerbahce 65-84 L",
+    "20261112 @ Partizan Mozzart Bet 66-80 L",
+    "20261118 vs Hapoel Tel Aviv 82-85 L",
+    "20261120 @ Bayern 81-100 L",
+    "20261126 vs Anadolu Efes 86-81 W",
+    "20261204 vs Maccabi Tel Aviv 89-64 W",
+    "20261211 @ Zalgiris Kaunas 107-93 W"
+   ],
+   "streak": "W3",
+   "last_game_date": "20261211",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Lyon-Villeurbanne": {
+   "gp": 16,
+   "w": 4,
+   "l": 12,
+   "win_pct": 0.25,
+   "pf_pg": 86.8,
+   "pa_pg": 96.8,
+   "margin_pg": -10.0,
+   "avg_reg_total": 183.6,
+   "pace": 76.8,
+   "ortg": 113.1,
+   "drtg": 126.1,
+   "net_rtg": -13.0,
+   "efg": 0.567,
+   "opp_efg": 0.61,
+   "tov_pct": 0.186,
+   "opp_tov_pct": 0.18,
+   "oreb_pct": 0.284,
+   "dreb_pct": 0.62,
+   "ft_rate": 0.223,
+   "opp_ft_rate": 0.257,
+   "fg3a_rate": 0.419,
+   "fg3_pct": 0.394,
+   "opp_fg3_pct": 0.401,
+   "reg_pf_pg": 86.8,
+   "reg_pa_pg": 96.8,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 1.0,
+    "155.5": 1.0,
+    "160.5": 0.875,
+    "165.5": 0.875,
+    "170.5": 0.812,
+    "175.5": 0.75
+   },
+   "home": {
+    "gp": 8,
+    "w": 3,
+    "l": 5,
+    "win_pct": 0.375,
+    "pf_pg": 88.9,
+    "pa_pg": 88.2,
+    "margin_pg": 0.6,
+    "avg_reg_total": 177.1
+   },
+   "away": {
+    "gp": 8,
+    "w": 1,
+    "l": 7,
+    "win_pct": 0.125,
+    "pf_pg": 84.8,
+    "pa_pg": 105.4,
+    "margin_pg": -20.6,
+    "avg_reg_total": 190.1
+   },
+   "last10": {
+    "gp": 10,
+    "w": 2,
+    "l": 8,
+    "win_pct": 0.2,
+    "pf_pg": 86.2,
+    "pa_pg": 97.7,
+    "margin_pg": -11.5,
+    "avg_reg_total": 183.9,
+    "pace": 76.5,
+    "ortg": 112.8,
+    "drtg": 127.8,
+    "net_rtg": -15.0
+   },
+   "last10_log": [
+    "20261024 @ Zalgiris Kaunas 85-105 L",
+    "20261029 vs Partizan Mozzart Bet 82-75 W",
+    "20261031 vs Baskonia 94-79 W",
+    "20261106 vs Bayern 95-99 L",
+    "20261114 vs Besiktas 91-95 L",
+    "20261118 @ Fenerbahce 81-115 L",
+    "20261121 @ Anadolu Efes 81-107 L",
+    "20261125 vs Olimpia Milano 91-95 L",
+    "20261205 @ Olympiacos 81-97 L",
+    "20261211 @ Hapoel Tel Aviv 81-110 L"
+   ],
+   "streak": "L7",
+   "last_game_date": "20261211",
+   "last_rest_days": 5,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Maccabi Tel Aviv": {
+   "gp": 16,
+   "w": 4,
+   "l": 12,
+   "win_pct": 0.25,
+   "pf_pg": 83.4,
+   "pa_pg": 91.1,
+   "margin_pg": -7.8,
+   "avg_reg_total": 172.8,
+   "pace": 74.0,
+   "ortg": 111.8,
+   "drtg": 122.2,
+   "net_rtg": -10.4,
+   "efg": 0.54,
+   "opp_efg": 0.596,
+   "tov_pct": 0.184,
+   "opp_tov_pct": 0.176,
+   "oreb_pct": 0.325,
+   "dreb_pct": 0.666,
+   "ft_rate": 0.2,
+   "opp_ft_rate": 0.257,
+   "fg3a_rate": 0.415,
+   "fg3_pct": 0.338,
+   "opp_fg3_pct": 0.407,
+   "reg_pf_pg": 82.6,
+   "reg_pa_pg": 90.2,
+   "ot_rate": 0.062,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 1.0,
+    "155.5": 0.75,
+    "160.5": 0.625,
+    "165.5": 0.562,
+    "170.5": 0.5,
+    "175.5": 0.5
+   },
+   "home": {
+    "gp": 7,
+    "w": 2,
+    "l": 5,
+    "win_pct": 0.286,
+    "pf_pg": 90.3,
+    "pa_pg": 92.9,
+    "margin_pg": -2.6,
+    "avg_reg_total": 179.1
+   },
+   "away": {
+    "gp": 9,
+    "w": 2,
+    "l": 7,
+    "win_pct": 0.222,
+    "pf_pg": 78.0,
+    "pa_pg": 89.8,
+    "margin_pg": -11.8,
+    "avg_reg_total": 167.8
+   },
+   "last10": {
+    "gp": 10,
+    "w": 2,
+    "l": 8,
+    "win_pct": 0.2,
+    "pf_pg": 82.5,
+    "pa_pg": 91.8,
+    "margin_pg": -9.3,
+    "avg_reg_total": 171.5,
+    "pace": 73.6,
+    "ortg": 110.7,
+    "drtg": 123.2,
+    "net_rtg": -12.5
+   },
+   "last10_log": [
+    "20261023 vs Real Madrid 99-113 L",
+    "20261028 @ Crvena Zvezda Meridianbet 78-100 L",
+    "20261030 vs Paris 94-99 L",
+    "20261107 @ Partizan Mozzart Bet 67-88 L",
+    "20261113 vs Hapoel Tel Aviv 80-73 W",
+    "20261118 vs Olympiacos 95-97 L (OT)",
+    "20261120 vs Dubai 74-80 L",
+    "20261125 @ Bayern 87-79 W",
+    "20261204 @ Baskonia 64-89 L",
+    "20261212 @ Virtus Bologna 87-100 L"
+   ],
+   "streak": "L2",
+   "last_game_date": "20261212",
+   "last_rest_days": 7,
+   "b2b": {
+    "gp": 0
+   }
+  }
+ },
+ "last_season": {
+  "Olympiacos": {
+   "gp": 38,
+   "w": 26,
+   "l": 12,
+   "win_pct": 0.684,
+   "pf_pg": 90.3,
+   "pa_pg": 83.8,
+   "margin_pg": 6.5,
+   "avg_reg_total": 172.4,
+   "pace": 73.4,
+   "ortg": 122.1,
+   "drtg": 113.3,
+   "net_rtg": 8.8,
+   "efg": 0.566,
+   "opp_efg": 0.547,
+   "tov_pct": 0.168,
+   "opp_tov_pct": 0.168,
+   "oreb_pct": 0.36,
+   "dreb_pct": 0.692,
+   "ft_rate": 0.299,
+   "opp_ft_rate": 0.187,
+   "fg3a_rate": 0.437,
+   "fg3_pct": 0.351,
+   "opp_fg3_pct": 0.361,
+   "reg_pf_pg": 89.6,
+   "reg_pa_pg": 82.7,
+   "ot_rate": 0.053,
+   "over_rate_reg": {
+    "140.5": 0.974,
+    "145.5": 0.947,
+    "150.5": 0.921,
+    "155.5": 0.868,
+    "160.5": 0.816,
+    "165.5": 0.737,
+    "170.5": 0.526,
+    "175.5": 0.395
+   },
+   "home": {
+    "gp": 19,
+    "w": 16,
+    "l": 3,
+    "win_pct": 0.842,
+    "pf_pg": 91.3,
+    "pa_pg": 81.0,
+    "margin_pg": 10.3,
+    "avg_reg_total": 172.3
+   },
+   "away": {
+    "gp": 19,
+    "w": 10,
+    "l": 9,
+    "win_pct": 0.526,
+    "pf_pg": 89.2,
+    "pa_pg": 86.5,
+    "margin_pg": 2.7,
+    "avg_reg_total": 172.4
+   },
+   "last10": {
+    "gp": 10,
+    "w": 8,
+    "l": 2,
+    "win_pct": 0.8,
+    "pf_pg": 90.6,
+    "pa_pg": 82.3,
+    "margin_pg": 8.3,
+    "avg_reg_total": 172.9,
+    "pace": 73.7,
+    "ortg": 123.0,
+    "drtg": 111.7,
+    "net_rtg": 11.3
+   },
+   "last10_log": [
+    "20260307 vs Panathinaikos 86-80 W",
+    "20260311 @ Paris 104-87 W",
+    "20260313 @ Monaco 80-81 L",
+    "20260318 vs Fenerbahce 104-87 W",
+    "20260320 vs Baskonia 90-80 W",
+    "20260325 @ Valencia 84-85 L",
+    "20260404 @ Lyon-Villeurbanne 82-74 W",
+    "20260408 vs Real Madrid 102-88 W",
+    "20260410 @ Hapoel Tel Aviv 89-85 W",
+    "20260417 vs Olimpia Milano 85-76 W"
+   ],
+   "streak": "W4",
+   "last_game_date": "20260417",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Valencia": {
+   "gp": 38,
+   "w": 25,
+   "l": 13,
+   "win_pct": 0.658,
+   "pf_pg": 90.9,
+   "pa_pg": 86.3,
+   "margin_pg": 4.6,
+   "avg_reg_total": 175.3,
+   "pace": 75.7,
+   "ortg": 119.2,
+   "drtg": 113.2,
+   "net_rtg": 6.0,
+   "efg": 0.563,
+   "opp_efg": 0.54,
+   "tov_pct": 0.165,
+   "opp_tov_pct": 0.174,
+   "oreb_pct": 0.351,
+   "dreb_pct": 0.692,
+   "ft_rate": 0.205,
+   "opp_ft_rate": 0.244,
+   "fg3a_rate": 0.467,
+   "fg3_pct": 0.367,
+   "opp_fg3_pct": 0.347,
+   "reg_pf_pg": 89.9,
+   "reg_pa_pg": 85.3,
+   "ot_rate": 0.053,
+   "over_rate_reg": {
+    "140.5": 0.974,
+    "145.5": 0.974,
+    "150.5": 0.921,
+    "155.5": 0.895,
+    "160.5": 0.816,
+    "165.5": 0.737,
+    "170.5": 0.632,
+    "175.5": 0.5
+   },
+   "home": {
+    "gp": 19,
+    "w": 16,
+    "l": 3,
+    "win_pct": 0.842,
+    "pf_pg": 89.7,
+    "pa_pg": 81.7,
+    "margin_pg": 8.0,
+    "avg_reg_total": 171.4
+   },
+   "away": {
+    "gp": 19,
+    "w": 9,
+    "l": 10,
+    "win_pct": 0.474,
+    "pf_pg": 92.1,
+    "pa_pg": 90.9,
+    "margin_pg": 1.2,
+    "avg_reg_total": 179.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 92.2,
+    "pa_pg": 86.8,
+    "margin_pg": 5.4,
+    "avg_reg_total": 174.4,
+    "pace": 74.2,
+    "ortg": 122.5,
+    "drtg": 115.3,
+    "net_rtg": 7.2
+   },
+   "last10_log": [
+    "20260227 @ Baskonia 108-79 W",
+    "20260306 vs Zalgiris Kaunas 91-87 W",
+    "20260313 @ Real Madrid 79-96 L",
+    "20260320 vs Barcelona 62-66 L",
+    "20260325 vs Olympiacos 85-84 W",
+    "20260328 @ Partizan Mozzart Bet 104-110 L (OT)",
+    "20260404 @ Virtus Bologna 94-81 W",
+    "20260408 vs Olimpia Milano 102-96 W",
+    "20260410 vs Panathinaikos 102-84 W",
+    "20260418 @ Dubai 95-85 W"
+   ],
+   "streak": "W4",
+   "last_game_date": "20260418",
+   "last_rest_days": 7,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Real Madrid": {
+   "gp": 38,
+   "w": 24,
+   "l": 14,
+   "win_pct": 0.632,
+   "pf_pg": 87.9,
+   "pa_pg": 83.1,
+   "margin_pg": 4.9,
+   "avg_reg_total": 171.0,
+   "pace": 73.0,
+   "ortg": 120.5,
+   "drtg": 113.8,
+   "net_rtg": 6.7,
+   "efg": 0.566,
+   "opp_efg": 0.535,
+   "tov_pct": 0.173,
+   "opp_tov_pct": 0.145,
+   "oreb_pct": 0.355,
+   "dreb_pct": 0.715,
+   "ft_rate": 0.269,
+   "opp_ft_rate": 0.204,
+   "fg3a_rate": 0.412,
+   "fg3_pct": 0.379,
+   "opp_fg3_pct": 0.367,
+   "reg_pf_pg": 87.9,
+   "reg_pa_pg": 83.1,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 0.895,
+    "150.5": 0.816,
+    "155.5": 0.789,
+    "160.5": 0.737,
+    "165.5": 0.605,
+    "170.5": 0.553,
+    "175.5": 0.421
+   },
+   "home": {
+    "gp": 19,
+    "w": 18,
+    "l": 1,
+    "win_pct": 0.947,
+    "pf_pg": 92.4,
+    "pa_pg": 80.0,
+    "margin_pg": 12.4,
+    "avg_reg_total": 172.4
+   },
+   "away": {
+    "gp": 19,
+    "w": 6,
+    "l": 13,
+    "win_pct": 0.316,
+    "pf_pg": 83.5,
+    "pa_pg": 86.1,
+    "margin_pg": -2.6,
+    "avg_reg_total": 169.6
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 90.1,
+    "pa_pg": 82.5,
+    "margin_pg": 7.6,
+    "avg_reg_total": 172.6,
+    "pace": 72.1,
+    "ortg": 125.0,
+    "drtg": 114.4,
+    "net_rtg": 10.5
+   },
+   "last10_log": [
+    "20260227 vs Bayern 93-70 W",
+    "20260306 vs Virtus Bologna 92-84 W",
+    "20260313 vs Valencia 96-79 W",
+    "20260321 @ Zalgiris Kaunas 85-87 L",
+    "20260325 vs Hapoel Tel Aviv 92-83 W",
+    "20260327 vs Anadolu Efes 82-71 W",
+    "20260404 @ Baskonia 96-98 L",
+    "20260408 @ Olympiacos 88-102 L",
+    "20260410 @ Fenerbahce 74-69 W",
+    "20260417 vs Crvena Zvezda Meridianbet 103-82 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20260417",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Fenerbahce": {
+   "gp": 38,
+   "w": 24,
+   "l": 14,
+   "win_pct": 0.632,
+   "pf_pg": 81.9,
+   "pa_pg": 80.6,
+   "margin_pg": 1.4,
+   "avg_reg_total": 162.5,
+   "pace": 72.7,
+   "ortg": 112.7,
+   "drtg": 110.8,
+   "net_rtg": 1.9,
+   "efg": 0.542,
+   "opp_efg": 0.503,
+   "tov_pct": 0.189,
+   "opp_tov_pct": 0.164,
+   "oreb_pct": 0.332,
+   "dreb_pct": 0.68,
+   "ft_rate": 0.246,
+   "opp_ft_rate": 0.273,
+   "fg3a_rate": 0.423,
+   "fg3_pct": 0.361,
+   "opp_fg3_pct": 0.321,
+   "reg_pf_pg": 81.9,
+   "reg_pa_pg": 80.6,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.974,
+    "145.5": 0.842,
+    "150.5": 0.789,
+    "155.5": 0.711,
+    "160.5": 0.526,
+    "165.5": 0.368,
+    "170.5": 0.289,
+    "175.5": 0.158
+   },
+   "home": {
+    "gp": 19,
+    "w": 14,
+    "l": 5,
+    "win_pct": 0.737,
+    "pf_pg": 80.0,
+    "pa_pg": 75.6,
+    "margin_pg": 4.4,
+    "avg_reg_total": 155.6
+   },
+   "away": {
+    "gp": 19,
+    "w": 10,
+    "l": 9,
+    "win_pct": 0.526,
+    "pf_pg": 83.9,
+    "pa_pg": 85.5,
+    "margin_pg": -1.6,
+    "avg_reg_total": 169.4
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "l": 7,
+    "win_pct": 0.3,
+    "pf_pg": 80.4,
+    "pa_pg": 84.4,
+    "margin_pg": -4.0,
+    "avg_reg_total": 164.8,
+    "pace": 73.1,
+    "ortg": 109.9,
+    "drtg": 115.4,
+    "net_rtg": -5.5
+   },
+   "last10_log": [
+    "20260306 vs Monaco 88-70 W",
+    "20260314 @ Crvena Zvezda Meridianbet 73-79 L",
+    "20260318 @ Olympiacos 87-104 L",
+    "20260321 vs Olimpia Milano 79-75 W",
+    "20260325 @ Maccabi Tel Aviv 89-94 L",
+    "20260328 vs Zalgiris Kaunas 82-92 L",
+    "20260402 @ Bayern 76-85 L",
+    "20260408 @ Hapoel Tel Aviv 80-95 L",
+    "20260410 vs Real Madrid 69-74 L",
+    "20260417 @ Lyon-Villeurbanne 81-76 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20260417",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Hapoel Tel Aviv": {
+   "gp": 38,
+   "w": 23,
+   "l": 15,
+   "win_pct": 0.605,
+   "pf_pg": 88.2,
+   "pa_pg": 85.3,
+   "margin_pg": 2.9,
+   "avg_reg_total": 172.1,
+   "pace": 74.0,
+   "ortg": 118.4,
+   "drtg": 114.5,
+   "net_rtg": 3.9,
+   "efg": 0.585,
+   "opp_efg": 0.537,
+   "tov_pct": 0.163,
+   "opp_tov_pct": 0.163,
+   "oreb_pct": 0.278,
+   "dreb_pct": 0.677,
+   "ft_rate": 0.226,
+   "opp_ft_rate": 0.222,
+   "fg3a_rate": 0.388,
+   "fg3_pct": 0.373,
+   "opp_fg3_pct": 0.333,
+   "reg_pf_pg": 87.6,
+   "reg_pa_pg": 84.5,
+   "ot_rate": 0.053,
+   "over_rate_reg": {
+    "140.5": 0.947,
+    "145.5": 0.868,
+    "150.5": 0.842,
+    "155.5": 0.737,
+    "160.5": 0.737,
+    "165.5": 0.658,
+    "170.5": 0.605,
+    "175.5": 0.421
+   },
+   "home": {
+    "gp": 19,
+    "w": 13,
+    "l": 6,
+    "win_pct": 0.684,
+    "pf_pg": 89.4,
+    "pa_pg": 83.7,
+    "margin_pg": 5.7,
+    "avg_reg_total": 171.7
+   },
+   "away": {
+    "gp": 19,
+    "w": 10,
+    "l": 9,
+    "win_pct": 0.526,
+    "pf_pg": 87.1,
+    "pa_pg": 86.9,
+    "margin_pg": 0.1,
+    "avg_reg_total": 172.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "l": 4,
+    "win_pct": 0.6,
+    "pf_pg": 93.0,
+    "pa_pg": 90.8,
+    "margin_pg": 2.2,
+    "avg_reg_total": 183.8,
+    "pace": 76.2,
+    "ortg": 122.1,
+    "drtg": 119.2,
+    "net_rtg": 2.9
+   },
+   "last10_log": [
+    "20260314 @ Barcelona 80-75 W",
+    "20260318 vs Paris 93-82 W",
+    "20260320 vs Virtus Bologna 109-91 W",
+    "20260325 @ Real Madrid 83-92 L",
+    "20260328 @ Baskonia 109-118 L",
+    "20260403 vs Panathinaikos 92-88 W",
+    "20260408 vs Fenerbahce 95-80 W",
+    "20260410 vs Olympiacos 85-89 L",
+    "20260413 @ Maccabi Tel Aviv 99-88 W",
+    "20260418 @ Monaco 85-105 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20260418",
+   "last_rest_days": 4,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Zalgiris Kaunas": {
+   "gp": 38,
+   "w": 23,
+   "l": 15,
+   "win_pct": 0.605,
+   "pf_pg": 87.6,
+   "pa_pg": 82.8,
+   "margin_pg": 4.8,
+   "avg_reg_total": 169.2,
+   "pace": 72.7,
+   "ortg": 120.2,
+   "drtg": 113.5,
+   "net_rtg": 6.6,
+   "efg": 0.566,
+   "opp_efg": 0.533,
+   "tov_pct": 0.159,
+   "opp_tov_pct": 0.156,
+   "oreb_pct": 0.336,
+   "dreb_pct": 0.68,
+   "ft_rate": 0.23,
+   "opp_ft_rate": 0.211,
+   "fg3a_rate": 0.382,
+   "fg3_pct": 0.398,
+   "opp_fg3_pct": 0.347,
+   "reg_pf_pg": 86.9,
+   "reg_pa_pg": 82.2,
+   "ot_rate": 0.026,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 0.974,
+    "150.5": 0.868,
+    "155.5": 0.763,
+    "160.5": 0.737,
+    "165.5": 0.605,
+    "170.5": 0.474,
+    "175.5": 0.263
+   },
+   "home": {
+    "gp": 19,
+    "w": 14,
+    "l": 5,
+    "win_pct": 0.737,
+    "pf_pg": 85.7,
+    "pa_pg": 77.9,
+    "margin_pg": 7.7,
+    "avg_reg_total": 161.2
+   },
+   "away": {
+    "gp": 19,
+    "w": 9,
+    "l": 10,
+    "win_pct": 0.474,
+    "pf_pg": 89.6,
+    "pa_pg": 87.6,
+    "margin_pg": 1.9,
+    "avg_reg_total": 177.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 84.7,
+    "pa_pg": 81.6,
+    "margin_pg": 3.1,
+    "avg_reg_total": 161.6,
+    "pace": 71.2,
+    "ortg": 117.4,
+    "drtg": 113.1,
+    "net_rtg": 4.3
+   },
+   "last10_log": [
+    "20260226 vs Olympiacos 99-94 W (OT)",
+    "20260306 @ Valencia 87-91 L",
+    "20260313 @ Panathinaikos 88-92 L",
+    "20260321 vs Real Madrid 87-85 W",
+    "20260325 vs Bayern 78-71 W",
+    "20260328 @ Fenerbahce 92-82 W",
+    "20260403 vs Barcelona 83-71 W",
+    "20260408 vs Dubai 65-77 L",
+    "20260411 @ Partizan Mozzart Bet 83-74 W",
+    "20260418 vs Paris 85-79 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20260418",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Panathinaikos": {
+   "gp": 39,
+   "w": 23,
+   "l": 16,
+   "win_pct": 0.59,
+   "pf_pg": 87.2,
+   "pa_pg": 84.8,
+   "margin_pg": 2.4,
+   "avg_reg_total": 172.0,
+   "pace": 73.3,
+   "ortg": 119.0,
+   "drtg": 115.7,
+   "net_rtg": 3.3,
+   "efg": 0.553,
+   "opp_efg": 0.551,
+   "tov_pct": 0.146,
+   "opp_tov_pct": 0.173,
+   "oreb_pct": 0.317,
+   "dreb_pct": 0.673,
+   "ft_rate": 0.238,
+   "opp_ft_rate": 0.231,
+   "fg3a_rate": 0.368,
+   "fg3_pct": 0.352,
+   "opp_fg3_pct": 0.349,
+   "reg_pf_pg": 87.2,
+   "reg_pa_pg": 84.8,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.974,
+    "145.5": 0.974,
+    "150.5": 0.949,
+    "155.5": 0.897,
+    "160.5": 0.769,
+    "165.5": 0.667,
+    "170.5": 0.436,
+    "175.5": 0.385
+   },
+   "home": {
+    "gp": 20,
+    "w": 14,
+    "l": 6,
+    "win_pct": 0.7,
+    "pf_pg": 90.0,
+    "pa_pg": 83.2,
+    "margin_pg": 6.9,
+    "avg_reg_total": 173.2
+   },
+   "away": {
+    "gp": 19,
+    "w": 9,
+    "l": 10,
+    "win_pct": 0.474,
+    "pf_pg": 84.2,
+    "pa_pg": 86.5,
+    "margin_pg": -2.3,
+    "avg_reg_total": 170.7
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 91.7,
+    "pa_pg": 86.3,
+    "margin_pg": 5.4,
+    "avg_reg_total": 178.0,
+    "pace": 72.3,
+    "ortg": 126.8,
+    "drtg": 119.3,
+    "net_rtg": 7.5
+   },
+   "last10_log": [
+    "20260307 @ Olympiacos 80-86 L",
+    "20260313 vs Zalgiris Kaunas 92-88 W",
+    "20260321 vs Crvena Zvezda Meridianbet 82-74 W",
+    "20260325 @ Dubai 107-104 W",
+    "20260328 vs Monaco 107-97 W",
+    "20260403 @ Hapoel Tel Aviv 88-92 L",
+    "20260408 @ Barcelona 93-79 W",
+    "20260410 @ Valencia 84-102 L",
+    "20260418 vs Anadolu Efes 97-62 W",
+    "20260422 vs Monaco 87-79 W"
+   ],
+   "streak": "W2",
+   "last_game_date": "20260422",
+   "last_rest_days": 3,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Monaco": {
+   "gp": 40,
+   "w": 23,
+   "l": 17,
+   "win_pct": 0.575,
+   "pf_pg": 89.9,
+   "pa_pg": 86.5,
+   "margin_pg": 3.4,
+   "avg_reg_total": 175.3,
+   "pace": 74.3,
+   "ortg": 120.2,
+   "drtg": 115.6,
+   "net_rtg": 4.6,
+   "efg": 0.556,
+   "opp_efg": 0.552,
+   "tov_pct": 0.144,
+   "opp_tov_pct": 0.174,
+   "oreb_pct": 0.306,
+   "dreb_pct": 0.663,
+   "ft_rate": 0.28,
+   "opp_ft_rate": 0.21,
+   "fg3a_rate": 0.379,
+   "fg3_pct": 0.353,
+   "opp_fg3_pct": 0.369,
+   "reg_pf_pg": 89.4,
+   "reg_pa_pg": 86.0,
+   "ot_rate": 0.05,
+   "over_rate_reg": {
+    "140.5": 0.975,
+    "145.5": 0.975,
+    "150.5": 0.925,
+    "155.5": 0.9,
+    "160.5": 0.825,
+    "165.5": 0.725,
+    "170.5": 0.6,
+    "175.5": 0.5
+   },
+   "home": {
+    "gp": 20,
+    "w": 15,
+    "l": 5,
+    "win_pct": 0.75,
+    "pf_pg": 94.0,
+    "pa_pg": 85.2,
+    "margin_pg": 8.8,
+    "avg_reg_total": 178.5
+   },
+   "away": {
+    "gp": 20,
+    "w": 8,
+    "l": 12,
+    "win_pct": 0.4,
+    "pf_pg": 85.8,
+    "pa_pg": 87.8,
+    "margin_pg": -1.9,
+    "avg_reg_total": 172.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 89.4,
+    "pa_pg": 87.0,
+    "margin_pg": 2.4,
+    "avg_reg_total": 176.4,
+    "pace": 73.3,
+    "ortg": 121.9,
+    "drtg": 118.6,
+    "net_rtg": 3.3
+   },
+   "last10_log": [
+    "20260313 vs Olympiacos 81-80 W",
+    "20260320 @ Anadolu Efes 98-93 W",
+    "20260325 vs Olimpia Milano 90-85 W",
+    "20260328 @ Panathinaikos 97-107 L",
+    "20260403 @ Dubai 91-101 L",
+    "20260409 vs Lyon-Villeurbanne 81-76 W",
+    "20260411 vs Barcelona 93-86 W",
+    "20260418 vs Hapoel Tel Aviv 105-85 W",
+    "20260422 @ Panathinaikos 79-87 L",
+    "20260425 vs Barcelona 79-70 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20260425",
+   "last_rest_days": 2,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Barcelona": {
+   "gp": 40,
+   "w": 22,
+   "l": 18,
+   "win_pct": 0.55,
+   "pf_pg": 84.3,
+   "pa_pg": 83.5,
+   "margin_pg": 0.8,
+   "avg_reg_total": 165.4,
+   "pace": 71.8,
+   "ortg": 116.5,
+   "drtg": 115.4,
+   "net_rtg": 1.1,
+   "efg": 0.554,
+   "opp_efg": 0.556,
+   "tov_pct": 0.166,
+   "opp_tov_pct": 0.179,
+   "oreb_pct": 0.329,
+   "dreb_pct": 0.68,
+   "ft_rate": 0.206,
+   "opp_ft_rate": 0.251,
+   "fg3a_rate": 0.403,
+   "fg3_pct": 0.373,
+   "opp_fg3_pct": 0.352,
+   "reg_pf_pg": 82.9,
+   "reg_pa_pg": 82.5,
+   "ot_rate": 0.05,
+   "over_rate_reg": {
+    "140.5": 0.975,
+    "145.5": 0.925,
+    "150.5": 0.775,
+    "155.5": 0.65,
+    "160.5": 0.575,
+    "165.5": 0.4,
+    "170.5": 0.325,
+    "175.5": 0.275
+   },
+   "home": {
+    "gp": 20,
+    "w": 13,
+    "l": 7,
+    "win_pct": 0.65,
+    "pf_pg": 87.6,
+    "pa_pg": 85.2,
+    "margin_pg": 2.5,
+    "avg_reg_total": 168.1
+   },
+   "away": {
+    "gp": 20,
+    "w": 9,
+    "l": 11,
+    "win_pct": 0.45,
+    "pf_pg": 81.0,
+    "pa_pg": 81.8,
+    "margin_pg": -0.8,
+    "avg_reg_total": 162.7
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 79.2,
+    "pa_pg": 79.0,
+    "margin_pg": 0.2,
+    "avg_reg_total": 155.2,
+    "pace": 68.9,
+    "ortg": 113.5,
+    "drtg": 113.2,
+    "net_rtg": 0.3
+   },
+   "last10_log": [
+    "20260314 vs Hapoel Tel Aviv 75-80 L",
+    "20260320 @ Valencia 66-62 W",
+    "20260325 vs Anadolu Efes 78-71 W",
+    "20260328 vs Crvena Zvezda Meridianbet 92-88 W (OT)",
+    "20260403 @ Zalgiris Kaunas 71-83 L",
+    "20260408 vs Panathinaikos 79-93 L",
+    "20260411 @ Monaco 86-93 L",
+    "20260418 vs Bayern 95-69 W",
+    "20260422 vs Crvena Zvezda Meridianbet 80-72 W",
+    "20260425 @ Monaco 70-79 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20260425",
+   "last_rest_days": 2,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Crvena Zvezda Meridianbet": {
+   "gp": 39,
+   "w": 21,
+   "l": 18,
+   "win_pct": 0.538,
+   "pf_pg": 87.2,
+   "pa_pg": 86.1,
+   "margin_pg": 1.1,
+   "avg_reg_total": 171.4,
+   "pace": 74.4,
+   "ortg": 116.0,
+   "drtg": 114.5,
+   "net_rtg": 1.4,
+   "efg": 0.545,
+   "opp_efg": 0.553,
+   "tov_pct": 0.185,
+   "opp_tov_pct": 0.173,
+   "oreb_pct": 0.375,
+   "dreb_pct": 0.695,
+   "ft_rate": 0.241,
+   "opp_ft_rate": 0.249,
+   "fg3a_rate": 0.393,
+   "fg3_pct": 0.351,
+   "opp_fg3_pct": 0.355,
+   "reg_pf_pg": 86.1,
+   "reg_pa_pg": 85.3,
+   "ot_rate": 0.077,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 0.974,
+    "150.5": 0.923,
+    "155.5": 0.795,
+    "160.5": 0.769,
+    "165.5": 0.615,
+    "170.5": 0.487,
+    "175.5": 0.359
+   },
+   "home": {
+    "gp": 19,
+    "w": 13,
+    "l": 6,
+    "win_pct": 0.684,
+    "pf_pg": 86.6,
+    "pa_pg": 81.7,
+    "margin_pg": 4.8,
+    "avg_reg_total": 168.3
+   },
+   "away": {
+    "gp": 20,
+    "w": 8,
+    "l": 12,
+    "win_pct": 0.4,
+    "pf_pg": 87.7,
+    "pa_pg": 90.2,
+    "margin_pg": -2.5,
+    "avg_reg_total": 174.3
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "l": 6,
+    "win_pct": 0.4,
+    "pf_pg": 86.5,
+    "pa_pg": 87.8,
+    "margin_pg": -1.3,
+    "avg_reg_total": 168.7,
+    "pace": 73.8,
+    "ortg": 114.3,
+    "drtg": 116.0,
+    "net_rtg": -1.7
+   },
+   "last10_log": [
+    "20260307 vs Bayern 80-85 L",
+    "20260314 vs Fenerbahce 79-73 W",
+    "20260321 @ Panathinaikos 74-82 L",
+    "20260326 @ Baskonia 108-100 W (OT)",
+    "20260328 @ Barcelona 88-92 L (OT)",
+    "20260403 vs Partizan Mozzart Bet 82-89 L",
+    "20260408 vs Paris 94-81 W",
+    "20260411 @ Lyon-Villeurbanne 106-93 W",
+    "20260417 @ Real Madrid 82-103 L",
+    "20260422 @ Barcelona 72-80 L"
+   ],
+   "streak": "L2",
+   "last_game_date": "20260422",
+   "last_rest_days": 4,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Dubai": {
+   "gp": 38,
+   "w": 19,
+   "l": 19,
+   "win_pct": 0.5,
+   "pf_pg": 88.1,
+   "pa_pg": 88.0,
+   "margin_pg": 0.1,
+   "avg_reg_total": 175.0,
+   "pace": 73.8,
+   "ortg": 118.6,
+   "drtg": 118.5,
+   "net_rtg": 0.2,
+   "efg": 0.543,
+   "opp_efg": 0.545,
+   "tov_pct": 0.144,
+   "opp_tov_pct": 0.144,
+   "oreb_pct": 0.306,
+   "dreb_pct": 0.676,
+   "ft_rate": 0.3,
+   "opp_ft_rate": 0.234,
+   "fg3a_rate": 0.371,
+   "fg3_pct": 0.35,
+   "opp_fg3_pct": 0.378,
+   "reg_pf_pg": 87.5,
+   "reg_pa_pg": 87.5,
+   "ot_rate": 0.053,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 0.947,
+    "150.5": 0.947,
+    "155.5": 0.868,
+    "160.5": 0.789,
+    "165.5": 0.632,
+    "170.5": 0.632,
+    "175.5": 0.579
+   },
+   "home": {
+    "gp": 19,
+    "w": 13,
+    "l": 6,
+    "win_pct": 0.684,
+    "pf_pg": 92.6,
+    "pa_pg": 89.7,
+    "margin_pg": 2.8,
+    "avg_reg_total": 181.5
+   },
+   "away": {
+    "gp": 19,
+    "w": 6,
+    "l": 13,
+    "win_pct": 0.316,
+    "pf_pg": 83.7,
+    "pa_pg": 86.3,
+    "margin_pg": -2.6,
+    "avg_reg_total": 168.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 89.3,
+    "pa_pg": 88.8,
+    "margin_pg": 0.5,
+    "avg_reg_total": 175.3,
+    "pace": 75.3,
+    "ortg": 117.1,
+    "drtg": 116.4,
+    "net_rtg": 0.7
+   },
+   "last10_log": [
+    "20260227 vs Lyon-Villeurbanne 96-85 W",
+    "20260313 vs Baskonia 100-94 W",
+    "20260318 @ Partizan Mozzart Bet 74-88 L",
+    "20260320 @ Bayern 87-74 W",
+    "20260325 vs Panathinaikos 104-107 L",
+    "20260327 @ Maccabi Tel Aviv 100-104 L (OT)",
+    "20260403 vs Monaco 101-91 W",
+    "20260408 @ Zalgiris Kaunas 77-65 W",
+    "20260411 vs Anadolu Efes 69-85 L",
+    "20260418 vs Valencia 85-95 L"
+   ],
+   "streak": "L2",
+   "last_game_date": "20260418",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Maccabi Tel Aviv": {
+   "gp": 38,
+   "w": 18,
+   "l": 20,
+   "win_pct": 0.474,
+   "pf_pg": 90.1,
+   "pa_pg": 92.7,
+   "margin_pg": -2.5,
+   "avg_reg_total": 180.8,
+   "pace": 75.9,
+   "ortg": 117.6,
+   "drtg": 120.9,
+   "net_rtg": -3.3,
+   "efg": 0.535,
+   "opp_efg": 0.568,
+   "tov_pct": 0.16,
+   "opp_tov_pct": 0.167,
+   "oreb_pct": 0.345,
+   "dreb_pct": 0.653,
+   "ft_rate": 0.268,
+   "opp_ft_rate": 0.26,
+   "fg3a_rate": 0.424,
+   "fg3_pct": 0.353,
+   "opp_fg3_pct": 0.354,
+   "reg_pf_pg": 89.1,
+   "reg_pa_pg": 91.7,
+   "ot_rate": 0.079,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.947,
+    "155.5": 0.947,
+    "160.5": 0.921,
+    "165.5": 0.842,
+    "170.5": 0.789,
+    "175.5": 0.711
+   },
+   "home": {
+    "gp": 19,
+    "w": 11,
+    "l": 8,
+    "win_pct": 0.579,
+    "pf_pg": 92.6,
+    "pa_pg": 93.4,
+    "margin_pg": -0.8,
+    "avg_reg_total": 182.1
+   },
+   "away": {
+    "gp": 19,
+    "w": 7,
+    "l": 12,
+    "win_pct": 0.368,
+    "pf_pg": 87.7,
+    "pa_pg": 91.9,
+    "margin_pg": -4.3,
+    "avg_reg_total": 179.6
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 91.9,
+    "pa_pg": 94.7,
+    "margin_pg": -2.8,
+    "avg_reg_total": 183.8,
+    "pace": 77.6,
+    "ortg": 117.0,
+    "drtg": 120.6,
+    "net_rtg": -3.6
+   },
+   "last10_log": [
+    "20260227 @ Monaco 91-86 W",
+    "20260314 @ Olimpia Milano 87-96 L",
+    "20260321 @ Lyon-Villeurbanne 89-85 W",
+    "20260325 vs Fenerbahce 94-89 W",
+    "20260327 vs Dubai 104-100 W (OT)",
+    "20260403 vs Anadolu Efes 103-89 W",
+    "20260408 @ Baskonia 98-101 L",
+    "20260410 @ Paris 80-113 L",
+    "20260413 vs Hapoel Tel Aviv 88-99 L",
+    "20260417 vs Virtus Bologna 85-89 L"
+   ],
+   "streak": "L4",
+   "last_game_date": "20260417",
+   "last_rest_days": 3,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Olimpia Milano": {
+   "gp": 38,
+   "w": 17,
+   "l": 21,
+   "win_pct": 0.447,
+   "pf_pg": 86.1,
+   "pa_pg": 87.2,
+   "margin_pg": -1.2,
+   "avg_reg_total": 172.1,
+   "pace": 72.5,
+   "ortg": 118.3,
+   "drtg": 119.9,
+   "net_rtg": -1.6,
+   "efg": 0.565,
+   "opp_efg": 0.557,
+   "tov_pct": 0.16,
+   "opp_tov_pct": 0.147,
+   "oreb_pct": 0.302,
+   "dreb_pct": 0.684,
+   "ft_rate": 0.251,
+   "opp_ft_rate": 0.225,
+   "fg3a_rate": 0.422,
+   "fg3_pct": 0.392,
+   "opp_fg3_pct": 0.374,
+   "reg_pf_pg": 85.4,
+   "reg_pa_pg": 86.7,
+   "ot_rate": 0.026,
+   "over_rate_reg": {
+    "140.5": 0.974,
+    "145.5": 0.974,
+    "150.5": 0.921,
+    "155.5": 0.842,
+    "160.5": 0.789,
+    "165.5": 0.632,
+    "170.5": 0.553,
+    "175.5": 0.395
+   },
+   "home": {
+    "gp": 19,
+    "w": 11,
+    "l": 8,
+    "win_pct": 0.579,
+    "pf_pg": 88.4,
+    "pa_pg": 87.6,
+    "margin_pg": 0.8,
+    "avg_reg_total": 176.0
+   },
+   "away": {
+    "gp": 19,
+    "w": 6,
+    "l": 13,
+    "win_pct": 0.316,
+    "pf_pg": 83.7,
+    "pa_pg": 86.8,
+    "margin_pg": -3.2,
+    "avg_reg_total": 168.2
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "l": 7,
+    "win_pct": 0.3,
+    "pf_pg": 88.1,
+    "pa_pg": 90.3,
+    "margin_pg": -2.2,
+    "avg_reg_total": 178.4,
+    "pace": 75.2,
+    "ortg": 117.2,
+    "drtg": 120.1,
+    "net_rtg": -2.9
+   },
+   "last10_log": [
+    "20260227 @ Hapoel Tel Aviv 86-92 L",
+    "20260306 vs Barcelona 87-84 W",
+    "20260314 vs Maccabi Tel Aviv 96-87 W",
+    "20260321 @ Fenerbahce 75-79 L",
+    "20260325 @ Monaco 85-90 L",
+    "20260327 vs Virtus Bologna 103-87 W",
+    "20260403 @ Paris 93-103 L",
+    "20260408 @ Valencia 96-102 L",
+    "20260410 vs Bayern 84-94 L",
+    "20260417 @ Olympiacos 76-85 L"
+   ],
+   "streak": "L4",
+   "last_game_date": "20260417",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Bayern": {
+   "gp": 38,
+   "w": 17,
+   "l": 21,
+   "win_pct": 0.447,
+   "pf_pg": 80.8,
+   "pa_pg": 83.7,
+   "margin_pg": -2.9,
+   "avg_reg_total": 164.0,
+   "pace": 72.6,
+   "ortg": 110.8,
+   "drtg": 114.8,
+   "net_rtg": -4.0,
+   "efg": 0.541,
+   "opp_efg": 0.554,
+   "tov_pct": 0.178,
+   "opp_tov_pct": 0.182,
+   "oreb_pct": 0.301,
+   "dreb_pct": 0.678,
+   "ft_rate": 0.192,
+   "opp_ft_rate": 0.238,
+   "fg3a_rate": 0.427,
+   "fg3_pct": 0.356,
+   "opp_fg3_pct": 0.361,
+   "reg_pf_pg": 80.6,
+   "reg_pa_pg": 83.4,
+   "ot_rate": 0.026,
+   "over_rate_reg": {
+    "140.5": 0.947,
+    "145.5": 0.921,
+    "150.5": 0.816,
+    "155.5": 0.763,
+    "160.5": 0.711,
+    "165.5": 0.474,
+    "170.5": 0.316,
+    "175.5": 0.237
+   },
+   "home": {
+    "gp": 19,
+    "w": 12,
+    "l": 7,
+    "win_pct": 0.632,
+    "pf_pg": 82.1,
+    "pa_pg": 80.2,
+    "margin_pg": 1.9,
+    "avg_reg_total": 162.3
+   },
+   "away": {
+    "gp": 19,
+    "w": 5,
+    "l": 14,
+    "win_pct": 0.263,
+    "pf_pg": 79.5,
+    "pa_pg": 87.2,
+    "margin_pg": -7.7,
+    "avg_reg_total": 165.6
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 80.6,
+    "pa_pg": 83.7,
+    "margin_pg": -3.1,
+    "avg_reg_total": 164.3,
+    "pace": 71.3,
+    "ortg": 113.1,
+    "drtg": 117.5,
+    "net_rtg": -4.4
+   },
+   "last10_log": [
+    "20260227 @ Real Madrid 70-93 L",
+    "20260307 @ Crvena Zvezda Meridianbet 85-80 W",
+    "20260313 vs Anadolu Efes 80-81 L",
+    "20260320 vs Dubai 74-87 L",
+    "20260325 @ Zalgiris Kaunas 71-78 L",
+    "20260327 vs Lyon-Villeurbanne 93-83 W",
+    "20260402 vs Fenerbahce 85-76 W",
+    "20260408 @ Virtus Bologna 85-80 W",
+    "20260410 @ Olimpia Milano 94-84 W",
+    "20260418 @ Barcelona 69-95 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20260418",
+   "last_rest_days": 7,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Partizan Mozzart Bet": {
+   "gp": 38,
+   "w": 16,
+   "l": 22,
+   "win_pct": 0.421,
+   "pf_pg": 81.6,
+   "pa_pg": 86.6,
+   "margin_pg": -4.9,
+   "avg_reg_total": 165.6,
+   "pace": 73.2,
+   "ortg": 110.4,
+   "drtg": 117.1,
+   "net_rtg": -6.7,
+   "efg": 0.53,
+   "opp_efg": 0.57,
+   "tov_pct": 0.169,
+   "opp_tov_pct": 0.175,
+   "oreb_pct": 0.294,
+   "dreb_pct": 0.694,
+   "ft_rate": 0.206,
+   "opp_ft_rate": 0.255,
+   "fg3a_rate": 0.384,
+   "fg3_pct": 0.341,
+   "opp_fg3_pct": 0.377,
+   "reg_pf_pg": 80.3,
+   "reg_pa_pg": 85.3,
+   "ot_rate": 0.079,
+   "over_rate_reg": {
+    "140.5": 0.921,
+    "145.5": 0.921,
+    "150.5": 0.895,
+    "155.5": 0.763,
+    "160.5": 0.579,
+    "165.5": 0.5,
+    "170.5": 0.368,
+    "175.5": 0.289
+   },
+   "home": {
+    "gp": 19,
+    "w": 11,
+    "l": 8,
+    "win_pct": 0.579,
+    "pf_pg": 83.5,
+    "pa_pg": 86.3,
+    "margin_pg": -2.8,
+    "avg_reg_total": 165.8
+   },
+   "away": {
+    "gp": 19,
+    "w": 5,
+    "l": 14,
+    "win_pct": 0.263,
+    "pf_pg": 79.7,
+    "pa_pg": 86.8,
+    "margin_pg": -7.1,
+    "avg_reg_total": 165.4
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "l": 3,
+    "win_pct": 0.7,
+    "pf_pg": 85.9,
+    "pa_pg": 82.3,
+    "margin_pg": 3.6,
+    "avg_reg_total": 161.5,
+    "pace": 73.8,
+    "ortg": 113.5,
+    "drtg": 108.8,
+    "net_rtg": 4.8
+   },
+   "last10_log": [
+    "20260226 @ Fenerbahce 78-81 L",
+    "20260312 @ Virtus Bologna 88-82 W",
+    "20260318 vs Dubai 88-74 W",
+    "20260320 @ Paris 90-81 W",
+    "20260325 vs Lyon-Villeurbanne 79-78 W",
+    "20260328 vs Valencia 110-104 W (OT)",
+    "20260403 @ Crvena Zvezda Meridianbet 89-82 W",
+    "20260409 @ Anadolu Efes 72-79 L (OT)",
+    "20260411 vs Zalgiris Kaunas 74-83 L",
+    "20260417 vs Baskonia 91-79 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20260417",
+   "last_rest_days": 5,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Paris": {
+   "gp": 38,
+   "w": 15,
+   "l": 23,
+   "win_pct": 0.395,
+   "pf_pg": 90.1,
+   "pa_pg": 90.9,
+   "margin_pg": -0.9,
+   "avg_reg_total": 181.0,
+   "pace": 78.3,
+   "ortg": 115.0,
+   "drtg": 116.2,
+   "net_rtg": -1.1,
+   "efg": 0.539,
+   "opp_efg": 0.546,
+   "tov_pct": 0.176,
+   "opp_tov_pct": 0.188,
+   "oreb_pct": 0.343,
+   "dreb_pct": 0.645,
+   "ft_rate": 0.23,
+   "opp_ft_rate": 0.286,
+   "fg3a_rate": 0.478,
+   "fg3_pct": 0.37,
+   "opp_fg3_pct": 0.359,
+   "reg_pf_pg": 90.1,
+   "reg_pa_pg": 90.9,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 1.0,
+    "155.5": 0.974,
+    "160.5": 0.921,
+    "165.5": 0.842,
+    "170.5": 0.763,
+    "175.5": 0.632
+   },
+   "home": {
+    "gp": 19,
+    "w": 8,
+    "l": 11,
+    "win_pct": 0.421,
+    "pf_pg": 91.3,
+    "pa_pg": 91.0,
+    "margin_pg": 0.3,
+    "avg_reg_total": 182.3
+   },
+   "away": {
+    "gp": 19,
+    "w": 7,
+    "l": 12,
+    "win_pct": 0.368,
+    "pf_pg": 88.8,
+    "pa_pg": 90.9,
+    "margin_pg": -2.1,
+    "avg_reg_total": 179.7
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 91.6,
+    "pa_pg": 88.3,
+    "margin_pg": 3.3,
+    "avg_reg_total": 179.9,
+    "pace": 78.2,
+    "ortg": 117.2,
+    "drtg": 113.0,
+    "net_rtg": 4.2
+   },
+   "last10_log": [
+    "20260307 @ Baskonia 97-81 W",
+    "20260311 vs Olympiacos 87-104 L",
+    "20260313 vs Lyon-Villeurbanne 90-81 W",
+    "20260318 @ Hapoel Tel Aviv 82-93 L",
+    "20260320 vs Partizan Mozzart Bet 81-90 L",
+    "20260401 @ Virtus Bologna 103-82 W",
+    "20260403 vs Olimpia Milano 103-93 W",
+    "20260408 @ Crvena Zvezda Meridianbet 81-94 L",
+    "20260410 vs Maccabi Tel Aviv 113-80 W",
+    "20260418 @ Zalgiris Kaunas 79-85 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20260418",
+   "last_rest_days": 7,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Virtus Bologna": {
+   "gp": 38,
+   "w": 14,
+   "l": 24,
+   "win_pct": 0.368,
+   "pf_pg": 81.8,
+   "pa_pg": 86.4,
+   "margin_pg": -4.6,
+   "avg_reg_total": 168.3,
+   "pace": 73.4,
+   "ortg": 111.6,
+   "drtg": 117.8,
+   "net_rtg": -6.3,
+   "efg": 0.544,
+   "opp_efg": 0.559,
+   "tov_pct": 0.19,
+   "opp_tov_pct": 0.166,
+   "oreb_pct": 0.313,
+   "dreb_pct": 0.668,
+   "ft_rate": 0.232,
+   "opp_ft_rate": 0.227,
+   "fg3a_rate": 0.415,
+   "fg3_pct": 0.351,
+   "opp_fg3_pct": 0.364,
+   "reg_pf_pg": 81.8,
+   "reg_pa_pg": 86.4,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "140.5": 0.974,
+    "145.5": 0.947,
+    "150.5": 0.895,
+    "155.5": 0.711,
+    "160.5": 0.658,
+    "165.5": 0.526,
+    "170.5": 0.395,
+    "175.5": 0.316
+   },
+   "home": {
+    "gp": 19,
+    "w": 9,
+    "l": 10,
+    "win_pct": 0.474,
+    "pf_pg": 83.8,
+    "pa_pg": 84.8,
+    "margin_pg": -0.9,
+    "avg_reg_total": 168.6
+   },
+   "away": {
+    "gp": 19,
+    "w": 5,
+    "l": 14,
+    "win_pct": 0.263,
+    "pf_pg": 79.8,
+    "pa_pg": 88.1,
+    "margin_pg": -8.3,
+    "avg_reg_total": 167.9
+   },
+   "last10": {
+    "gp": 10,
+    "w": 2,
+    "l": 8,
+    "win_pct": 0.2,
+    "pf_pg": 83.3,
+    "pa_pg": 92.1,
+    "margin_pg": -8.8,
+    "avg_reg_total": 175.4,
+    "pace": 75.5,
+    "ortg": 110.4,
+    "drtg": 122.1,
+    "net_rtg": -11.7
+   },
+   "last10_log": [
+    "20260226 vs Barcelona 85-80 W",
+    "20260306 @ Real Madrid 84-92 L",
+    "20260312 vs Partizan Mozzart Bet 82-88 L",
+    "20260320 @ Hapoel Tel Aviv 91-109 L",
+    "20260327 @ Olimpia Milano 87-103 L",
+    "20260401 vs Paris 82-103 L",
+    "20260404 vs Valencia 81-94 L",
+    "20260408 vs Bayern 80-85 L",
+    "20260411 vs Baskonia 72-82 L",
+    "20260417 @ Maccabi Tel Aviv 89-85 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20260417",
+   "last_rest_days": 5,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Baskonia": {
+   "gp": 38,
+   "w": 13,
+   "l": 25,
+   "win_pct": 0.342,
+   "pf_pg": 88.3,
+   "pa_pg": 93.1,
+   "margin_pg": -4.7,
+   "avg_reg_total": 179.1,
+   "pace": 76.1,
+   "ortg": 115.3,
+   "drtg": 121.4,
+   "net_rtg": -6.2,
+   "efg": 0.551,
+   "opp_efg": 0.568,
+   "tov_pct": 0.171,
+   "opp_tov_pct": 0.163,
+   "oreb_pct": 0.297,
+   "dreb_pct": 0.666,
+   "ft_rate": 0.266,
+   "opp_ft_rate": 0.276,
+   "fg3a_rate": 0.436,
+   "fg3_pct": 0.343,
+   "opp_fg3_pct": 0.408,
+   "reg_pf_pg": 87.4,
+   "reg_pa_pg": 91.7,
+   "ot_rate": 0.053,
+   "over_rate_reg": {
+    "140.5": 1.0,
+    "145.5": 1.0,
+    "150.5": 0.974,
+    "155.5": 0.895,
+    "160.5": 0.868,
+    "165.5": 0.763,
+    "170.5": 0.579,
+    "175.5": 0.526
+   },
+   "home": {
+    "gp": 19,
+    "w": 11,
+    "l": 8,
+    "win_pct": 0.579,
+    "pf_pg": 91.2,
+    "pa_pg": 90.7,
+    "margin_pg": 0.5,
+    "avg_reg_total": 180.6
+   },
+   "away": {
+    "gp": 19,
+    "w": 2,
+    "l": 17,
+    "win_pct": 0.105,
+    "pf_pg": 85.5,
+    "pa_pg": 95.4,
+    "margin_pg": -9.9,
+    "avg_reg_total": 177.5
+   },
+   "last10": {
+    "gp": 10,
+    "w": 4,
+    "l": 6,
+    "win_pct": 0.4,
+    "pf_pg": 91.2,
+    "pa_pg": 96.9,
+    "margin_pg": -5.7,
+    "avg_reg_total": 185.5,
+    "pace": 77.8,
+    "ortg": 115.8,
+    "drtg": 123.1,
+    "net_rtg": -7.2
+   },
+   "last10_log": [
+    "20260227 vs Valencia 79-108 L",
+    "20260307 vs Paris 81-97 L",
+    "20260313 @ Dubai 94-100 L",
+    "20260320 @ Olympiacos 80-90 L",
+    "20260326 vs Crvena Zvezda Meridianbet 100-108 L (OT)",
+    "20260328 vs Hapoel Tel Aviv 118-109 W",
+    "20260404 vs Real Madrid 98-96 W",
+    "20260408 vs Maccabi Tel Aviv 101-98 W",
+    "20260411 @ Virtus Bologna 82-72 W",
+    "20260417 @ Partizan Mozzart Bet 79-91 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20260417",
+   "last_rest_days": 5,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Anadolu Efes": {
+   "gp": 38,
+   "w": 12,
+   "l": 26,
+   "win_pct": 0.316,
+   "pf_pg": 80.1,
+   "pa_pg": 84.3,
+   "margin_pg": -4.2,
+   "avg_reg_total": 161.6,
+   "pace": 71.5,
+   "ortg": 110.9,
+   "drtg": 116.7,
+   "net_rtg": -5.9,
+   "efg": 0.539,
+   "opp_efg": 0.551,
+   "tov_pct": 0.174,
+   "opp_tov_pct": 0.172,
+   "oreb_pct": 0.282,
+   "dreb_pct": 0.673,
+   "ft_rate": 0.23,
+   "opp_ft_rate": 0.272,
+   "fg3a_rate": 0.421,
+   "fg3_pct": 0.355,
+   "opp_fg3_pct": 0.365,
+   "reg_pf_pg": 78.7,
+   "reg_pa_pg": 82.9,
+   "ot_rate": 0.079,
+   "over_rate_reg": {
+    "140.5": 0.947,
+    "145.5": 0.895,
+    "150.5": 0.763,
+    "155.5": 0.632,
+    "160.5": 0.5,
+    "165.5": 0.342,
+    "170.5": 0.263,
+    "175.5": 0.211
+   },
+   "home": {
+    "gp": 19,
+    "w": 7,
+    "l": 12,
+    "win_pct": 0.368,
+    "pf_pg": 81.3,
+    "pa_pg": 82.6,
+    "margin_pg": -1.3,
+    "avg_reg_total": 160.5
+   },
+   "away": {
+    "gp": 19,
+    "w": 5,
+    "l": 14,
+    "win_pct": 0.263,
+    "pf_pg": 78.9,
+    "pa_pg": 86.1,
+    "margin_pg": -7.2,
+    "avg_reg_total": 162.8
+   },
+   "last10": {
+    "gp": 10,
+    "w": 3,
+    "l": 7,
+    "win_pct": 0.3,
+    "pf_pg": 80.0,
+    "pa_pg": 86.1,
+    "margin_pg": -6.1,
+    "avg_reg_total": 164.0,
+    "pace": 70.8,
+    "ortg": 111.7,
+    "drtg": 120.2,
+    "net_rtg": -8.5
+   },
+   "last10_log": [
+    "20260226 @ Crvena Zvezda Meridianbet 81-91 L",
+    "20260307 vs Lyon-Villeurbanne 88-91 L",
+    "20260313 @ Bayern 81-80 W",
+    "20260320 vs Monaco 93-98 L",
+    "20260325 @ Barcelona 71-78 L",
+    "20260327 @ Real Madrid 71-82 L",
+    "20260403 @ Maccabi Tel Aviv 89-103 L",
+    "20260409 vs Partizan Mozzart Bet 79-72 W (OT)",
+    "20260411 @ Dubai 85-69 W",
+    "20260418 @ Panathinaikos 62-97 L"
+   ],
+   "streak": "L1",
+   "last_game_date": "20260418",
+   "last_rest_days": 6,
+   "b2b": {
+    "gp": 0
+   }
+  },
+  "Lyon-Villeurbanne": {
+   "gp": 38,
+   "w": 8,
+   "l": 30,
+   "win_pct": 0.211,
+   "pf_pg": 79.3,
+   "pa_pg": 86.6,
+   "margin_pg": -7.3,
+   "avg_reg_total": 164.7,
+   "pace": 73.4,
+   "ortg": 107.6,
+   "drtg": 117.5,
+   "net_rtg": -9.9,
+   "efg": 0.508,
+   "opp_efg": 0.567,
+   "tov_pct": 0.176,
+   "opp_tov_pct": 0.178,
+   "oreb_pct": 0.311,
+   "dreb_pct": 0.672,
+   "ft_rate": 0.217,
+   "opp_ft_rate": 0.281,
+   "fg3a_rate": 0.434,
+   "fg3_pct": 0.33,
+   "opp_fg3_pct": 0.357,
+   "reg_pf_pg": 78.7,
+   "reg_pa_pg": 86.1,
+   "ot_rate": 0.026,
+   "over_rate_reg": {
+    "140.5": 0.974,
+    "145.5": 0.947,
+    "150.5": 0.816,
+    "155.5": 0.684,
+    "160.5": 0.474,
+    "165.5": 0.447,
+    "170.5": 0.395,
+    "175.5": 0.263
+   },
+   "home": {
+    "gp": 19,
+    "w": 6,
+    "l": 13,
+    "win_pct": 0.316,
+    "pf_pg": 81.7,
+    "pa_pg": 86.6,
+    "margin_pg": -4.9,
+    "avg_reg_total": 166.1
+   },
+   "away": {
+    "gp": 19,
+    "w": 2,
+    "l": 17,
+    "win_pct": 0.105,
+    "pf_pg": 76.8,
+    "pa_pg": 86.5,
+    "margin_pg": -9.6,
+    "avg_reg_total": 163.3
+   },
+   "last10": {
+    "gp": 10,
+    "w": 1,
+    "l": 9,
+    "win_pct": 0.1,
+    "pf_pg": 82.2,
+    "pa_pg": 88.5,
+    "margin_pg": -6.3,
+    "avg_reg_total": 170.7,
+    "pace": 74.4,
+    "ortg": 110.5,
+    "drtg": 119.0,
+    "net_rtg": -8.5
+   },
+   "last10_log": [
+    "20260227 @ Dubai 85-96 L",
+    "20260307 @ Anadolu Efes 91-88 W",
+    "20260313 @ Paris 81-90 L",
+    "20260321 vs Maccabi Tel Aviv 85-89 L",
+    "20260325 @ Partizan Mozzart Bet 78-79 L",
+    "20260327 @ Bayern 83-93 L",
+    "20260404 vs Olympiacos 74-82 L",
+    "20260409 @ Monaco 76-81 L",
+    "20260411 vs Crvena Zvezda Meridianbet 93-106 L",
+    "20260417 vs Fenerbahce 76-81 L"
+   ],
+   "streak": "L8",
+   "last_game_date": "20260417",
+   "last_rest_days": 5,
+   "b2b": {
+    "gp": 0
+   }
+  }
+ },
+ "leaders": {},
+ "h2h": {
+  "Dubai vs Partizan Mozzart Bet": [
+   "20251001 Partizan Mozzart Bet 76-89 Dubai",
+   "20260318 Dubai 74-88 Partizan Mozzart Bet",
+   "20261126 Partizan Mozzart Bet 84-71 Dubai"
+  ],
+  "Barcelona vs Hapoel Tel Aviv": [
+   "20251001 Barcelona 87-103 Hapoel Tel Aviv",
+   "20260314 Hapoel Tel Aviv 80-75 Barcelona",
+   "20261106 Barcelona 93-90 Hapoel Tel Aviv"
+  ],
+  "Anadolu Efes vs Maccabi Tel Aviv": [
+   "20251001 Maccabi Tel Aviv 78-85 Anadolu Efes",
+   "20260403 Anadolu Efes 89-103 Maccabi Tel Aviv"
+  ],
+  "Crvena Zvezda Meridianbet vs Olimpia Milano": [
+   "20251001 Olimpia Milano 92-82 Crvena Zvezda Meridianbet",
+   "20260116 Crvena Zvezda Meridianbet 104-96 Olimpia Milano",
+   "20261118 Crvena Zvezda Meridianbet 77-91 Olimpia Milano"
+  ],
+  "Bayern vs Panathinaikos": [
+   "20251001 Bayern 79-87 Panathinaikos",
+   "20260116 Panathinaikos 78-85 Bayern"
+  ],
+  "Baskonia vs Olympiacos": [
+   "20251001 Olympiacos 102-96 Baskonia",
+   "20260320 Baskonia 80-90 Olympiacos",
+   "20260925 Olympiacos 106-89 Baskonia"
+  ],
+  "Real Madrid vs Virtus Bologna": [
+   "20251001 Real Madrid 68-74 Virtus Bologna",
+   "20260306 Virtus Bologna 84-92 Real Madrid"
+  ],
+  "Monaco vs Zalgiris Kaunas": [
+   "20251002 Zalgiris Kaunas 89-84 Monaco",
+   "20260204 Monaco 87-104 Zalgiris Kaunas"
+  ],
+  "Fenerbahce vs Paris": [
+   "20251002 Paris 77-96 Fenerbahce",
+   "20260206 Fenerbahce 92-90 Paris",
+   "20261112 Fenerbahce 109-111 Paris (OT)"
+  ],
+  "Lyon-Villeurbanne vs Valencia": [
+   "20251002 Valencia 80-77 Lyon-Villeurbanne",
+   "20260213 Lyon-Villeurbanne 67-82 Valencia",
+   "20261003 Valencia 105-92 Lyon-Villeurbanne"
+  ],
+  "Bayern vs Crvena Zvezda Meridianbet": [
+   "20251003 Crvena Zvezda Meridianbet 88-97 Bayern",
+   "20260307 Bayern 85-80 Crvena Zvezda Meridianbet",
+   "20261030 Bayern 73-103 Crvena Zvezda Meridianbet"
+  ],
+  "Olimpia Milano vs Partizan Mozzart Bet": [
+   "20251003 Olimpia Milano 78-80 Partizan Mozzart Bet",
+   "20260130 Partizan Mozzart Bet 79-85 Olimpia Milano",
+   "20260926 Olimpia Milano 76-92 Partizan Mozzart Bet"
+  ],
+  "Olympiacos vs Real Madrid": [
+   "20251003 Olympiacos 77-89 Real Madrid",
+   "20260408 Real Madrid 88-102 Olympiacos",
+   "20260525 Real Madrid 85-92 Olympiacos [FINAL]",
+   "20261121 Real Madrid 76-92 Olympiacos"
+  ],
+  "Fenerbahce vs Zalgiris Kaunas": [
+   "20260429 Zalgiris Kaunas 78-89 Fenerbahce [PO]",
+   "20260501 Zalgiris Kaunas 74-86 Fenerbahce [PO]",
+   "20260507 Fenerbahce 78-81 Zalgiris Kaunas [PO]",
+   "20260509 Fenerbahce 94-90 Zalgiris Kaunas (OT) [PO]",
+   "20261014 Zalgiris Kaunas 80-99 Fenerbahce"
+  ],
+  "Anadolu Efes vs Hapoel Tel Aviv": [
+   "20251004 Hapoel Tel Aviv 87-81 Anadolu Efes",
+   "20260121 Anadolu Efes 66-71 Hapoel Tel Aviv",
+   "20261029 Anadolu Efes 88-118 Hapoel Tel Aviv"
+  ],
+  "Dubai vs Monaco": [
+   "20251004 Dubai 81-103 Monaco",
+   "20260403 Monaco 91-101 Dubai"
+  ],
+  "Baskonia vs Lyon-Villeurbanne": [
+   "20251004 Baskonia 95-102 Lyon-Villeurbanne",
+   "20260110 Lyon-Villeurbanne 73-78 Baskonia",
+   "20261031 Baskonia 79-94 Lyon-Villeurbanne"
+  ],
+  "Barcelona vs Panathinaikos": [
+   "20251004 Barcelona 103-96 Panathinaikos",
+   "20260408 Panathinaikos 93-79 Barcelona",
+   "20261114 Barcelona 76-74 Panathinaikos"
+  ],
+  "Valencia vs Virtus Bologna": [
+   "20251004 Virtus Bologna 94-103 Valencia",
+   "20260404 Valencia 94-81 Virtus Bologna",
+   "20261120 Virtus Bologna 87-92 Valencia"
+  ],
+  "Maccabi Tel Aviv vs Paris": [
+   "20251004 Paris 101-94 Maccabi Tel Aviv",
+   "20260410 Maccabi Tel Aviv 80-113 Paris",
+   "20261030 Paris 99-94 Maccabi Tel Aviv"
+  ],
+  "Hapoel Tel Aviv vs Maccabi Tel Aviv": [
+   "20251009 Maccabi Tel Aviv 103-90 Hapoel Tel Aviv",
+   "20260413 Hapoel Tel Aviv 99-88 Maccabi Tel Aviv",
+   "20261113 Hapoel Tel Aviv 73-80 Maccabi Tel Aviv"
+  ],
+  "Baskonia vs Panathinaikos": [
+   "20251010 Panathinaikos 86-84 Baskonia",
+   "20260121 Baskonia 74-93 Panathinaikos",
+   "20261023 Baskonia 79-85 Panathinaikos"
+  ],
+  "Monaco vs Olimpia Milano": [
+   "20251010 Monaco 82-79 Olimpia Milano",
+   "20260325 Olimpia Milano 85-90 Monaco"
+  ],
+  "Anadolu Efes vs Partizan Mozzart Bet": [
+   "20251010 Anadolu Efes 87-93 Partizan Mozzart Bet",
+   "20260409 Partizan Mozzart Bet 72-79 Anadolu Efes (OT)"
+  ],
+  "Paris vs Virtus Bologna": [
+   "20251010 Virtus Bologna 79-90 Paris",
+   "20260401 Paris 103-82 Virtus Bologna",
+   "20261015 Virtus Bologna 96-94 Paris"
+  ],
+  "Lyon-Villeurbanne vs Real Madrid": [
+   "20251010 Lyon-Villeurbanne 72-85 Real Madrid",
+   "20260107 Real Madrid 80-69 Lyon-Villeurbanne",
+   "20261016 Lyon-Villeurbanne 92-111 Real Madrid"
+  ],
+  "Crvena Zvezda Meridianbet vs Fenerbahce": [
+   "20251011 Crvena Zvezda Meridianbet 86-81 Fenerbahce",
+   "20260314 Fenerbahce 73-79 Crvena Zvezda Meridianbet",
+   "20261204 Crvena Zvezda Meridianbet 85-95 Fenerbahce"
+  ],
+  "Dubai vs Olympiacos": [
+   "20251011 Dubai 67-86 Olympiacos",
+   "20260204 Olympiacos 98-108 Dubai (OT)",
+   "20261113 Dubai 72-101 Olympiacos"
+  ],
+  "Barcelona vs Valencia": [
+   "20251011 Valencia 102-108 Barcelona",
+   "20260320 Barcelona 66-62 Valencia",
+   "20261031 Valencia 94-98 Barcelona"
+  ],
+  "Bayern vs Zalgiris Kaunas": [
+   "20251011 Zalgiris Kaunas 98-70 Bayern",
+   "20260325 Bayern 71-78 Zalgiris Kaunas",
+   "20261118 Bayern 114-117 Zalgiris Kaunas (OT)"
+  ],
+  "Barcelona vs Maccabi Tel Aviv": [
+   "20251015 Barcelona 92-71 Maccabi Tel Aviv",
+   "20260107 Maccabi Tel Aviv 83-93 Barcelona",
+   "20261014 Maccabi Tel Aviv 87-90 Barcelona"
+  ],
+  "Dubai vs Fenerbahce": [
+   "20251015 Dubai 93-69 Fenerbahce",
+   "20260109 Fenerbahce 81-92 Dubai",
+   "20261003 Dubai 66-76 Fenerbahce"
+  ],
+  "Crvena Zvezda Meridianbet vs Zalgiris Kaunas": [
+   "20251015 Zalgiris Kaunas 79-88 Crvena Zvezda Meridianbet",
+   "20260110 Crvena Zvezda Meridianbet 67-99 Zalgiris Kaunas",
+   "20260925 Zalgiris Kaunas 83-77 Crvena Zvezda Meridianbet"
+  ],
+  "Anadolu Efes vs Olympiacos": [
+   "20251015 Anadolu Efes 82-78 Olympiacos",
+   "20260123 Olympiacos 74-68 Anadolu Efes",
+   "20261010 Anadolu Efes 66-89 Olympiacos"
+  ],
+  "Bayern vs Olimpia Milano": [
+   "20251015 Olimpia Milano 53-64 Bayern",
+   "20260410 Bayern 94-84 Olimpia Milano",
+   "20261211 Bayern 66-81 Olimpia Milano"
+  ],
+  "Lyon-Villeurbanne vs Panathinaikos": [
+   "20251016 Lyon-Villeurbanne 85-91 Panathinaikos",
+   "20260131 Panathinaikos 79-78 Lyon-Villeurbanne",
+   "20261001 Lyon-Villeurbanne 79-102 Panathinaikos"
+  ],
+  "Hapoel Tel Aviv vs Valencia": [
+   "20251016 Hapoel Tel Aviv 100-93 Valencia",
+   "20260206 Valencia 104-99 Hapoel Tel Aviv (OT)",
+   "20261009 Hapoel Tel Aviv 82-93 Valencia"
+  ],
+  "Monaco vs Virtus Bologna": [
+   "20251016 Monaco 73-77 Virtus Bologna",
+   "20260131 Virtus Bologna 84-82 Monaco"
+  ],
+  "Baskonia vs Paris": [
+   "20251016 Baskonia 87-105 Paris",
+   "20260307 Paris 97-81 Baskonia"
+  ],
+  "Partizan Mozzart Bet vs Real Madrid": [
+   "20251016 Partizan Mozzart Bet 86-93 Real Madrid",
+   "20260214 Real Madrid 77-73 Partizan Mozzart Bet",
+   "20261009 Partizan Mozzart Bet 76-86 Real Madrid"
+  ],
+  "Barcelona vs Dubai": [
+   "20251017 Barcelona 78-83 Dubai",
+   "20260121 Dubai 89-91 Barcelona",
+   "20260930 Barcelona 87-94 Dubai"
+  ],
+  "Olimpia Milano vs Zalgiris Kaunas": [
+   "20251017 Olimpia Milano 89-78 Zalgiris Kaunas",
+   "20260123 Zalgiris Kaunas 86-82 Olimpia Milano",
+   "20261113 Zalgiris Kaunas 86-83 Olimpia Milano"
+  ],
+  "Bayern vs Fenerbahce": [
+   "20251017 Bayern 73-88 Fenerbahce",
+   "20260402 Fenerbahce 76-85 Bayern",
+   "20260930 Bayern 76-100 Fenerbahce"
+  ],
+  "Maccabi Tel Aviv vs Olympiacos": [
+   "20251017 Olympiacos 95-94 Maccabi Tel Aviv",
+   "20260121 Maccabi Tel Aviv 93-100 Olympiacos",
+   "20261118 Olympiacos 97-95 Maccabi Tel Aviv (OT)"
+  ],
+  "Crvena Zvezda Meridianbet vs Real Madrid": [
+   "20251018 Real Madrid 75-90 Crvena Zvezda Meridianbet",
+   "20260417 Crvena Zvezda Meridianbet 82-103 Real Madrid",
+   "20261113 Crvena Zvezda Meridianbet 84-105 Real Madrid"
+  ],
+  "Anadolu Efes vs Panathinaikos": [
+   "20251018 Panathinaikos 95-81 Anadolu Efes",
+   "20260418 Anadolu Efes 62-97 Panathinaikos",
+   "20261031 Panathinaikos 68-83 Anadolu Efes"
+  ],
+  "Monaco vs Valencia": [
+   "20251018 Valencia 84-90 Monaco",
+   "20260109 Monaco 101-92 Valencia"
+  ],
+  "Lyon-Villeurbanne vs Virtus Bologna": [
+   "20251018 Virtus Bologna 90-83 Lyon-Villeurbanne",
+   "20260205 Lyon-Villeurbanne 80-70 Virtus Bologna"
+  ],
+  "Baskonia vs Partizan Mozzart Bet": [
+   "20251018 Partizan Mozzart Bet 91-79 Baskonia",
+   "20260417 Baskonia 79-91 Partizan Mozzart Bet",
+   "20261112 Baskonia 66-80 Partizan Mozzart Bet"
+  ],
+  "Hapoel Tel Aviv vs Paris": [
+   "20251018 Hapoel Tel Aviv 89-88 Paris",
+   "20260318 Paris 82-93 Hapoel Tel Aviv",
+   "20261120 Hapoel Tel Aviv 96-97 Paris"
+  ],
+  "Maccabi Tel Aviv vs Real Madrid": [
+   "20251023 Real Madrid 91-92 Maccabi Tel Aviv",
+   "20260109 Maccabi Tel Aviv 86-98 Real Madrid",
+   "20261023 Real Madrid 113-99 Maccabi Tel Aviv"
+  ],
+  "Dubai vs Lyon-Villeurbanne": [
+   "20251024 Dubai 79-85 Lyon-Villeurbanne",
+   "20260227 Lyon-Villeurbanne 85-96 Dubai"
+  ],
+  "Hapoel Tel Aviv vs Monaco": [
+   "20251024 Monaco 77-85 Hapoel Tel Aviv",
+   "20260418 Hapoel Tel Aviv 85-105 Monaco"
+  ],
+  "Barcelona vs Zalgiris Kaunas": [
+   "20251024 Zalgiris Kaunas 88-73 Barcelona",
+   "20260403 Barcelona 71-83 Zalgiris Kaunas",
+   "20261010 Zalgiris Kaunas 88-81 Barcelona"
+  ],
+  "Olimpia Milano vs Valencia": [
+   "20251024 Valencia 103-100 Olimpia Milano",
+   "20260408 Olimpia Milano 96-102 Valencia",
+   "20261106 Valencia 84-73 Olimpia Milano"
+  ],
+  "Baskonia vs Crvena Zvezda Meridianbet": [
+   "20251024 Baskonia 72-90 Crvena Zvezda Meridianbet",
+   "20260326 Crvena Zvezda Meridianbet 108-100 Baskonia (OT)"
+  ],
+  "Anadolu Efes vs Fenerbahce": [
+   "20251025 Fenerbahce 79-69 Anadolu Efes",
+   "20260130 Anadolu Efes 62-79 Fenerbahce",
+   "20261211 Anadolu Efes 79-86 Fenerbahce"
+  ],
+  "Panathinaikos vs Virtus Bologna": [
+   "20251025 Panathinaikos 75-92 Virtus Bologna",
+   "20260109 Virtus Bologna 71-84 Panathinaikos",
+   "20261118 Panathinaikos 79-84 Virtus Bologna"
+  ],
+  "Paris vs Partizan Mozzart Bet": [
+   "20251025 Paris 101-83 Partizan Mozzart Bet",
+   "20260320 Partizan Mozzart Bet 90-81 Paris",
+   "20260930 Partizan Mozzart Bet 92-79 Paris"
+  ],
+  "Bayern vs Olympiacos": [
+   "20251025 Olympiacos 96-71 Bayern",
+   "20260110 Bayern 80-95 Olympiacos"
+  ],
+  "Crvena Zvezda Meridianbet vs Lyon-Villeurbanne": [
+   "20251029 Lyon-Villeurbanne 65-79 Crvena Zvezda Meridianbet",
+   "20260411 Crvena Zvezda Meridianbet 106-93 Lyon-Villeurbanne",
+   "20261014 Crvena Zvezda Meridianbet 84-82 Lyon-Villeurbanne"
+  ],
+  "Virtus Bologna vs Zalgiris Kaunas": [
+   "20251029 Virtus Bologna 65-86 Zalgiris Kaunas",
+   "20260107 Zalgiris Kaunas 79-83 Virtus Bologna",
+   "20261029 Zalgiris Kaunas 91-74 Virtus Bologna"
+  ],
+  "Bayern vs Real Madrid": [
+   "20251029 Real Madrid 84-90 Bayern",
+   "20260227 Bayern 70-93 Real Madrid"
+  ],
+  "Maccabi Tel Aviv vs Panathinaikos": [
+   "20251029 Maccabi Tel Aviv 85-99 Panathinaikos",
+   "20260123 Panathinaikos 71-75 Maccabi Tel Aviv",
+   "20261003 Maccabi Tel Aviv 67-90 Panathinaikos"
+  ],
+  "Barcelona vs Olimpia Milano": [
+   "20251029 Olimpia Milano 72-74 Barcelona",
+   "20260306 Barcelona 84-87 Olimpia Milano",
+   "20261023 Barcelona 89-81 Olimpia Milano"
+  ],
+  "Baskonia vs Dubai": [
+   "20251029 Dubai 85-92 Baskonia",
+   "20260313 Baskonia 94-100 Dubai",
+   "20261014 Dubai 93-79 Baskonia"
+  ],
+  "Anadolu Efes vs Paris": [
+   "20251029 Anadolu Efes 90-80 Paris",
+   "20260108 Paris 84-79 Anadolu Efes",
+   "20261106 Paris 95-90 Anadolu Efes"
+  ],
+  "Fenerbahce vs Valencia": [
+   "20251029 Fenerbahce 79-94 Valencia",
+   "20260117 Valencia 79-82 Fenerbahce",
+   "20261028 Fenerbahce 78-86 Valencia"
+  ],
+  "Hapoel Tel Aviv vs Partizan Mozzart Bet": [
+   "20251030 Partizan Mozzart Bet 84-97 Hapoel Tel Aviv",
+   "20260124 Hapoel Tel Aviv 101-104 Partizan Mozzart Bet (OT)"
+  ],
+  "Monaco vs Olympiacos": [
+   "20251030 Monaco 92-87 Olympiacos",
+   "20260313 Olympiacos 80-81 Monaco",
+   "20260429 Monaco 70-91 Olympiacos [PO]",
+   "20260501 Monaco 64-94 Olympiacos [PO]",
+   "20260506 Olympiacos 105-82 Monaco [PO]"
+  ],
+  "Lyon-Villeurbanne vs Zalgiris Kaunas": [
+   "20251031 Lyon-Villeurbanne 59-96 Zalgiris Kaunas",
+   "20260121 Zalgiris Kaunas 96-77 Lyon-Villeurbanne",
+   "20261024 Lyon-Villeurbanne 85-105 Zalgiris Kaunas"
+  ],
+  "Crvena Zvezda Meridianbet vs Maccabi Tel Aviv": [
+   "20251031 Crvena Zvezda Meridianbet 99-92 Maccabi Tel Aviv",
+   "20260207 Maccabi Tel Aviv 83-82 Crvena Zvezda Meridianbet",
+   "20261028 Maccabi Tel Aviv 78-100 Crvena Zvezda Meridianbet"
+  ],
+  "Bayern vs Virtus Bologna": [
+   "20251031 Virtus Bologna 70-86 Bayern",
+   "20260408 Bayern 85-80 Virtus Bologna",
+   "20261009 Virtus Bologna 94-87 Bayern"
+  ],
+  "Olimpia Milano vs Paris": [
+   "20251031 Paris 77-86 Olimpia Milano",
+   "20260403 Olimpia Milano 93-103 Paris"
+  ],
+  "Dubai vs Valencia": [
+   "20251031 Dubai 78-80 Valencia",
+   "20260418 Valencia 95-85 Dubai"
+  ],
+  "Fenerbahce vs Real Madrid": [
+   "20251031 Fenerbahce 58-84 Real Madrid",
+   "20260410 Real Madrid 74-69 Fenerbahce",
+   "20261030 Fenerbahce 76-95 Real Madrid"
+  ],
+  "Monaco vs Panathinaikos": [
+   "20251101 Panathinaikos 84-92 Monaco",
+   "20260328 Monaco 97-107 Panathinaikos",
+   "20260422 Monaco 79-87 Panathinaikos"
+  ],
+  "Hapoel Tel Aviv vs Olympiacos": [
+   "20251101 Hapoel Tel Aviv 58-62 Olympiacos",
+   "20260410 Olympiacos 89-85 Hapoel Tel Aviv",
+   "20261126 Hapoel Tel Aviv 79-104 Olympiacos"
+  ],
+  "Anadolu Efes vs Baskonia": [
+   "20251101 Anadolu Efes 75-86 Baskonia",
+   "20260116 Baskonia 89-75 Anadolu Efes",
+   "20261126 Anadolu Efes 81-86 Baskonia"
+  ],
+  "Barcelona vs Partizan Mozzart Bet": [
+   "20251101 Barcelona 78-76 Partizan Mozzart Bet",
+   "20260110 Partizan Mozzart Bet 70-88 Barcelona",
+   "20261212 Barcelona 76-83 Partizan Mozzart Bet"
+  ],
+  "Crvena Zvezda Meridianbet vs Panathinaikos": [
+   "20251106 Panathinaikos 68-86 Crvena Zvezda Meridianbet",
+   "20260321 Crvena Zvezda Meridianbet 74-82 Panathinaikos"
+  ],
+  "Fenerbahce vs Lyon-Villeurbanne": [
+   "20251107 Lyon-Villeurbanne 67-81 Fenerbahce",
+   "20260417 Fenerbahce 81-76 Lyon-Villeurbanne",
+   "20261118 Lyon-Villeurbanne 81-115 Fenerbahce"
+  ],
+  "Dubai vs Hapoel Tel Aviv": [
+   "20251107 Hapoel Tel Aviv 109-97 Dubai",
+   "20260107 Dubai 60-85 Hapoel Tel Aviv",
+   "20261031 Hapoel Tel Aviv 83-97 Dubai"
+  ],
+  "Baskonia vs Virtus Bologna": [
+   "20251107 Virtus Bologna 76-87 Baskonia",
+   "20260411 Baskonia 82-72 Virtus Bologna",
+   "20261017 Baskonia 78-86 Virtus Bologna"
+  ],
+  "Maccabi Tel Aviv vs Monaco": [
+   "20251107 Monaco 112-107 Maccabi Tel Aviv (OT)",
+   "20260227 Maccabi Tel Aviv 91-86 Monaco"
+  ],
+  "Bayern vs Paris": [
+   "20251107 Bayern 86-82 Paris",
+   "20260204 Paris 75-81 Bayern",
+   "20261204 Paris 87-77 Bayern"
+  ],
+  "Anadolu Efes vs Olimpia Milano": [
+   "20251108 Olimpia Milano 97-93 Anadolu Efes (OT)",
+   "20260110 Anadolu Efes 74-87 Olimpia Milano"
+  ],
+  "Valencia vs Zalgiris Kaunas": [
+   "20251108 Valencia 77-86 Zalgiris Kaunas",
+   "20260306 Zalgiris Kaunas 87-91 Valencia"
+  ],
+  "Olympiacos vs Partizan Mozzart Bet": [
+   "20251108 Partizan Mozzart Bet 71-80 Olympiacos",
+   "20260115 Olympiacos 104-66 Partizan Mozzart Bet"
+  ],
+  "Barcelona vs Real Madrid": [
+   "20251108 Real Madrid 101-92 Barcelona",
+   "20260117 Barcelona 61-80 Real Madrid",
+   "20261204 Barcelona 77-89 Real Madrid"
+  ],
+  "Crvena Zvezda Meridianbet vs Dubai": [
+   "20251112 Crvena Zvezda Meridianbet 86-102 Dubai",
+   "20260131 Dubai 92-95 Crvena Zvezda Meridianbet",
+   "20261009 Crvena Zvezda Meridianbet 77-58 Dubai"
+  ],
+  "Fenerbahce vs Maccabi Tel Aviv": [
+   "20251112 Maccabi Tel Aviv 75-84 Fenerbahce",
+   "20260325 Fenerbahce 89-94 Maccabi Tel Aviv"
+  ],
+  "Baskonia vs Hapoel Tel Aviv": [
+   "20251112 Baskonia 89-114 Hapoel Tel Aviv",
+   "20260328 Hapoel Tel Aviv 109-118 Baskonia",
+   "20261118 Hapoel Tel Aviv 85-82 Baskonia"
+  ],
+  "Monaco vs Partizan Mozzart Bet": [
+   "20251112 Monaco 76-78 Partizan Mozzart Bet",
+   "20260107 Partizan Mozzart Bet 84-101 Monaco"
+  ],
+  "Real Madrid vs Valencia": [
+   "20251112 Real Madrid 76-89 Valencia",
+   "20260313 Valencia 79-96 Real Madrid",
+   "20260523 Real Madrid 105-90 Valencia [FINAL]"
+  ],
+  "Anadolu Efes vs Virtus Bologna": [
+   "20251112 Anadolu Efes 89-99 Virtus Bologna",
+   "20260213 Virtus Bologna 60-91 Anadolu Efes",
+   "20261114 Virtus Bologna 91-103 Anadolu Efes"
+  ],
+  "Panathinaikos vs Paris": [
+   "20251112 Panathinaikos 101-95 Paris",
+   "20260227 Paris 104-99 Panathinaikos",
+   "20260925 Paris 72-91 Panathinaikos"
+  ],
+  "Olympiacos vs Zalgiris Kaunas": [
+   "20251113 Zalgiris Kaunas 78-95 Olympiacos",
+   "20260226 Olympiacos 94-99 Zalgiris Kaunas (OT)",
+   "20260930 Olympiacos 93-91 Zalgiris Kaunas"
+  ],
+  "Barcelona vs Bayern": [
+   "20251113 Barcelona 75-74 Bayern",
+   "20260418 Bayern 69-95 Barcelona",
+   "20261028 Barcelona 88-84 Bayern"
+  ],
+  "Lyon-Villeurbanne vs Olimpia Milano": [
+   "20251113 Lyon-Villeurbanne 72-80 Olimpia Milano",
+   "20260207 Olimpia Milano 77-76 Lyon-Villeurbanne",
+   "20261125 Olimpia Milano 95-91 Lyon-Villeurbanne"
+  ],
+  "Crvena Zvezda Meridianbet vs Monaco": [
+   "20251114 Monaco 79-91 Crvena Zvezda Meridianbet",
+   "20260121 Crvena Zvezda Meridianbet 100-96 Monaco (OT)"
+  ],
+  "Fenerbahce vs Hapoel Tel Aviv": [
+   "20251114 Hapoel Tel Aviv 68-74 Fenerbahce",
+   "20260408 Fenerbahce 80-95 Hapoel Tel Aviv"
+  ],
+  "Paris vs Valencia": [
+   "20251114 Valencia 86-90 Paris",
+   "20260121 Paris 84-98 Valencia",
+   "20261024 Valencia 104-93 Paris"
+  ],
+  "Panathinaikos vs Real Madrid": [
+   "20251114 Panathinaikos 87-77 Real Madrid",
+   "20260204 Real Madrid 81-82 Panathinaikos",
+   "20261105 Panathinaikos 115-112 Real Madrid (OT)"
+  ],
+  "Baskonia vs Maccabi Tel Aviv": [
+   "20251114 Baskonia 83-89 Maccabi Tel Aviv",
+   "20260408 Maccabi Tel Aviv 98-101 Baskonia",
+   "20261204 Maccabi Tel Aviv 64-89 Baskonia"
+  ],
+  "Dubai vs Zalgiris Kaunas": [
+   "20251115 Zalgiris Kaunas 89-95 Dubai",
+   "20260408 Dubai 77-65 Zalgiris Kaunas",
+   "20261205 Dubai 109-90 Zalgiris Kaunas"
+  ],
+  "Anadolu Efes vs Bayern": [
+   "20251115 Bayern 72-74 Anadolu Efes",
+   "20260313 Anadolu Efes 81-80 Bayern",
+   "20261015 Bayern 101-93 Anadolu Efes"
+  ],
+  "Lyon-Villeurbanne vs Partizan Mozzart Bet": [
+   "20251115 Partizan Mozzart Bet 87-88 Lyon-Villeurbanne",
+   "20260325 Lyon-Villeurbanne 78-79 Partizan Mozzart Bet",
+   "20261029 Partizan Mozzart Bet 75-82 Lyon-Villeurbanne"
+  ],
+  "Barcelona vs Virtus Bologna": [
+   "20251115 Virtus Bologna 81-88 Barcelona",
+   "20260226 Barcelona 80-85 Virtus Bologna"
+  ],
+  "Olimpia Milano vs Olympiacos": [
+   "20251115 Olympiacos 87-88 Olimpia Milano",
+   "20260417 Olimpia Milano 76-85 Olympiacos",
+   "20261031 Olimpia Milano 78-84 Olympiacos"
+  ],
+  "Lyon-Villeurbanne vs Monaco": [
+   "20251120 Monaco 84-52 Lyon-Villeurbanne",
+   "20260409 Lyon-Villeurbanne 76-81 Monaco"
+  ],
+  "Anadolu Efes vs Barcelona": [
+   "20251121 Barcelona 73-74 Anadolu Efes",
+   "20260325 Anadolu Efes 71-78 Barcelona",
+   "20260925 Anadolu Efes 82-89 Barcelona"
+  ],
+  "Dubai vs Panathinaikos": [
+   "20251121 Dubai 82-103 Panathinaikos",
+   "20260325 Panathinaikos 107-104 Dubai"
+  ],
+  "Hapoel Tel Aviv vs Olimpia Milano": [
+   "20251121 Hapoel Tel Aviv 105-83 Olimpia Milano",
+   "20260227 Olimpia Milano 86-92 Hapoel Tel Aviv",
+   "20261204 Olimpia Milano 83-74 Hapoel Tel Aviv"
+  ],
+  "Real Madrid vs Zalgiris Kaunas": [
+   "20251121 Zalgiris Kaunas 99-100 Real Madrid",
+   "20260321 Real Madrid 85-87 Zalgiris Kaunas",
+   "20261126 Zalgiris Kaunas 93-108 Real Madrid"
+  ],
+  "Olympiacos vs Paris": [
+   "20251122 Paris 86-98 Olympiacos",
+   "20260311 Olympiacos 104-87 Paris"
+  ],
+  "Baskonia vs Bayern": [
+   "20251122 Bayern 73-95 Baskonia",
+   "20260108 Baskonia 89-96 Bayern",
+   "20261120 Baskonia 81-100 Bayern"
+  ],
+  "Fenerbahce vs Partizan Mozzart Bet": [
+   "20251122 Fenerbahce 99-87 Partizan Mozzart Bet",
+   "20260226 Partizan Mozzart Bet 78-81 Fenerbahce",
+   "20261016 Partizan Mozzart Bet 65-74 Fenerbahce"
+  ],
+  "Maccabi Tel Aviv vs Virtus Bologna": [
+   "20251122 Maccabi Tel Aviv 89-99 Virtus Bologna",
+   "20260417 Virtus Bologna 89-85 Maccabi Tel Aviv",
+   "20261212 Maccabi Tel Aviv 87-100 Virtus Bologna"
+  ],
+  "Crvena Zvezda Meridianbet vs Valencia": [
+   "20251122 Crvena Zvezda Meridianbet 73-76 Valencia",
+   "20260107 Valencia 106-89 Crvena Zvezda Meridianbet",
+   "20261211 Crvena Zvezda Meridianbet 117-104 Valencia"
+  ],
+  "Dubai vs Paris": [
+   "20251126 Paris 89-90 Dubai",
+   "20260123 Dubai 99-79 Paris",
+   "20261028 Paris 99-93 Dubai"
+  ],
+  "Fenerbahce vs Virtus Bologna": [
+   "20251126 Virtus Bologna 64-66 Fenerbahce",
+   "20260122 Fenerbahce 85-80 Virtus Bologna",
+   "20260926 Virtus Bologna 68-78 Fenerbahce"
+  ],
+  "Hapoel Tel Aviv vs Real Madrid": [
+   "20260430 Hapoel Tel Aviv 82-86 Real Madrid [PO]",
+   "20260502 Hapoel Tel Aviv 75-102 Real Madrid [PO]",
+   "20260506 Real Madrid 69-76 Hapoel Tel Aviv [PO]",
+   "20260508 Real Madrid 87-81 Hapoel Tel Aviv [PO]",
+   "20261002 Real Madrid 98-102 Hapoel Tel Aviv"
+  ],
+  "Baskonia vs Zalgiris Kaunas": [
+   "20251126 Baskonia 67-82 Zalgiris Kaunas",
+   "20260131 Zalgiris Kaunas 91-102 Baskonia",
+   "20261211 Baskonia 107-93 Zalgiris Kaunas"
+  ],
+  "Panathinaikos vs Partizan Mozzart Bet": [
+   "20251126 Partizan Mozzart Bet 69-91 Panathinaikos",
+   "20260206 Panathinaikos 62-78 Partizan Mozzart Bet",
+   "20261014 Panathinaikos 72-55 Partizan Mozzart Bet"
+  ],
+  "Bayern vs Valencia": [
+   "20251126 Bayern 64-90 Valencia",
+   "20260123 Valencia 89-93 Bayern",
+   "20261113 Bayern 87-102 Valencia"
+  ],
+  "Maccabi Tel Aviv vs Olimpia Milano": [
+   "20251127 Olimpia Milano 102-88 Maccabi Tel Aviv",
+   "20260314 Maccabi Tel Aviv 87-96 Olimpia Milano",
+   "20261009 Olimpia Milano 79-97 Maccabi Tel Aviv"
+  ],
+  "Crvena Zvezda Meridianbet vs Olympiacos": [
+   "20251127 Olympiacos 80-91 Crvena Zvezda Meridianbet",
+   "20260213 Crvena Zvezda Meridianbet 86-92 Olympiacos",
+   "20261107 Crvena Zvezda Meridianbet 62-57 Olympiacos"
+  ],
+  "Anadolu Efes vs Monaco": [
+   "20251127 Anadolu Efes 66-102 Monaco",
+   "20260320 Monaco 98-93 Anadolu Efes"
+  ],
+  "Barcelona vs Lyon-Villeurbanne": [
+   "20251127 Lyon-Villeurbanne 78-88 Barcelona",
+   "20260124 Barcelona 98-91 Lyon-Villeurbanne"
+  ],
+  "Anadolu Efes vs Real Madrid": [
+   "20251205 Real Madrid 81-75 Anadolu Efes",
+   "20260327 Anadolu Efes 71-82 Real Madrid",
+   "20260930 Real Madrid 84-94 Anadolu Efes"
+  ],
+  "Maccabi Tel Aviv vs Zalgiris Kaunas": [
+   "20251205 Maccabi Tel Aviv 83-65 Zalgiris Kaunas",
+   "20260116 Zalgiris Kaunas 97-100 Maccabi Tel Aviv"
+  ],
+  "Monaco vs Paris": [
+   "20251205 Paris 104-125 Monaco",
+   "20260116 Monaco 95-87 Paris"
+  ],
+  "Hapoel Tel Aviv vs Lyon-Villeurbanne": [
+   "20251205 Lyon-Villeurbanne 80-87 Hapoel Tel Aviv",
+   "20260117 Hapoel Tel Aviv 81-73 Lyon-Villeurbanne",
+   "20261211 Lyon-Villeurbanne 81-110 Hapoel Tel Aviv"
+  ],
+  "Bayern vs Partizan Mozzart Bet": [
+   "20251205 Bayern 85-92 Partizan Mozzart Bet",
+   "20260121 Partizan Mozzart Bet 67-63 Bayern",
+   "20261003 Partizan Mozzart Bet 86-84 Bayern"
+  ],
+  "Barcelona vs Crvena Zvezda Meridianbet": [
+   "20251206 Barcelona 89-79 Crvena Zvezda Meridianbet",
+   "20260328 Crvena Zvezda Meridianbet 88-92 Barcelona (OT)",
+   "20260422 Crvena Zvezda Meridianbet 72-80 Barcelona",
+   "20261121 Crvena Zvezda Meridianbet 103-100 Barcelona (OT)"
+  ],
+  "Panathinaikos vs Valencia": [
+   "20260501 Panathinaikos 107-105 Valencia (OT) [PO]",
+   "20260507 Valencia 91-87 Panathinaikos [PO]",
+   "20260509 Valencia 89-86 Panathinaikos [PO]",
+   "20260514 Panathinaikos 64-81 Valencia [PO]",
+   "20261125 Panathinaikos 86-83 Valencia"
+  ],
+  "Baskonia vs Olimpia Milano": [
+   "20251206 Olimpia Milano 78-88 Baskonia",
+   "20260204 Baskonia 89-109 Olimpia Milano",
+   "20261003 Olimpia Milano 76-86 Baskonia"
+  ],
+  "Dubai vs Virtus Bologna": [
+   "20251206 Dubai 78-79 Virtus Bologna",
+   "20260116 Virtus Bologna 80-72 Dubai",
+   "20261107 Dubai 93-75 Virtus Bologna"
+  ],
+  "Lyon-Villeurbanne vs Maccabi Tel Aviv": [
+   "20251212 Lyon-Villeurbanne 84-92 Maccabi Tel Aviv",
+   "20260321 Maccabi Tel Aviv 89-85 Lyon-Villeurbanne",
+   "20260925 Maccabi Tel Aviv 74-84 Lyon-Villeurbanne"
+  ],
+  "Olimpia Milano vs Panathinaikos": [
+   "20251212 Panathinaikos 89-96 Olimpia Milano",
+   "20260107 Olimpia Milano 87-74 Panathinaikos",
+   "20261028 Olimpia Milano 75-80 Panathinaikos"
+  ],
+  "Anadolu Efes vs Valencia": [
+   "20251212 Anadolu Efes 82-94 Valencia",
+   "20260204 Valencia 90-107 Anadolu Efes",
+   "20261204 Valencia 79-78 Anadolu Efes"
+  ],
+  "Paris vs Zalgiris Kaunas": [
+   "20251212 Zalgiris Kaunas 108-105 Paris",
+   "20260418 Paris 79-85 Zalgiris Kaunas",
+   "20261002 Zalgiris Kaunas 78-82 Paris"
+  ],
+  "Baskonia vs Real Madrid": [
+   "20251212 Baskonia 87-94 Real Madrid",
+   "20260404 Real Madrid 96-98 Baskonia",
+   "20261028 Real Madrid 104-86 Baskonia"
+  ],
+  "Bayern vs Dubai": [
+   "20251213 Bayern 88-89 Dubai",
+   "20260320 Dubai 87-74 Bayern",
+   "20261023 Dubai 107-91 Bayern"
+  ],
+  "Fenerbahce vs Monaco": [
+   "20251213 Fenerbahce 92-86 Monaco",
+   "20260306 Monaco 70-88 Fenerbahce"
+  ],
+  "Barcelona vs Olympiacos": [
+   "20251213 Olympiacos 85-98 Barcelona",
+   "20260130 Barcelona 75-87 Olympiacos",
+   "20261017 Olympiacos 105-100 Barcelona (OT)"
+  ],
+  "Crvena Zvezda Meridianbet vs Partizan Mozzart Bet": [
+   "20251213 Crvena Zvezda Meridianbet 76-79 Partizan Mozzart Bet",
+   "20260403 Partizan Mozzart Bet 89-82 Crvena Zvezda Meridianbet",
+   "20261023 Crvena Zvezda Meridianbet 82-85 Partizan Mozzart Bet (OT)"
+  ],
+  "Hapoel Tel Aviv vs Virtus Bologna": [
+   "20251213 Hapoel Tel Aviv 79-74 Virtus Bologna",
+   "20260320 Virtus Bologna 91-109 Hapoel Tel Aviv",
+   "20261022 Virtus Bologna 81-90 Hapoel Tel Aviv"
+  ],
+  "Dubai vs Maccabi Tel Aviv": [
+   "20251217 Maccabi Tel Aviv 97-95 Dubai",
+   "20260327 Dubai 100-104 Maccabi Tel Aviv (OT)",
+   "20261120 Dubai 80-74 Maccabi Tel Aviv"
+  ],
+  "Fenerbahce vs Panathinaikos": [
+   "20251217 Panathinaikos 81-77 Fenerbahce",
+   "20260214 Fenerbahce 85-83 Panathinaikos",
+   "20261009 Fenerbahce 74-92 Panathinaikos"
+  ],
+  "Crvena Zvezda Meridianbet vs Hapoel Tel Aviv": [
+   "20251217 Crvena Zvezda Meridianbet 78-84 Hapoel Tel Aviv",
+   "20260204 Hapoel Tel Aviv 75-87 Crvena Zvezda Meridianbet",
+   "20260930 Hapoel Tel Aviv 81-80 Crvena Zvezda Meridianbet"
+  ],
+  "Olympiacos vs Valencia": [
+   "20251217 Valencia 99-92 Olympiacos",
+   "20260325 Olympiacos 84-85 Valencia",
+   "20261014 Olympiacos 102-97 Valencia (OT)"
+  ],
+  "Olimpia Milano vs Real Madrid": [
+   "20251217 Real Madrid 82-89 Olimpia Milano",
+   "20260121 Olimpia Milano 77-106 Real Madrid",
+   "20261014 Real Madrid 98-89 Olimpia Milano"
+  ],
+  "Barcelona vs Paris": [
+   "20251217 Barcelona 85-69 Paris",
+   "20260213 Paris 85-74 Barcelona",
+   "20261118 Paris 89-86 Barcelona"
+  ],
+  "Anadolu Efes vs Zalgiris Kaunas": [
+   "20251218 Anadolu Efes 87-64 Zalgiris Kaunas",
+   "20260207 Zalgiris Kaunas 82-92 Anadolu Efes",
+   "20261017 Anadolu Efes 85-70 Zalgiris Kaunas"
+  ],
+  "Bayern vs Lyon-Villeurbanne": [
+   "20251218 Bayern 74-76 Lyon-Villeurbanne",
+   "20260327 Lyon-Villeurbanne 83-93 Bayern",
+   "20261106 Bayern 99-95 Lyon-Villeurbanne"
+  ],
+  "Baskonia vs Monaco": [
+   "20251218 Monaco 73-85 Baskonia",
+   "20260214 Baskonia 92-102 Monaco"
+  ],
+  "Partizan Mozzart Bet vs Virtus Bologna": [
+   "20251218 Virtus Bologna 86-68 Partizan Mozzart Bet",
+   "20260312 Partizan Mozzart Bet 88-82 Virtus Bologna",
+   "20261204 Partizan Mozzart Bet 89-83 Virtus Bologna"
+  ],
+  "Maccabi Tel Aviv vs Valencia": [
+   "20251219 Valencia 82-85 Maccabi Tel Aviv",
+   "20260130 Maccabi Tel Aviv 83-94 Valencia",
+   "20261016 Maccabi Tel Aviv 91-88 Valencia"
+  ],
+  "Hapoel Tel Aviv vs Panathinaikos": [
+   "20251219 Hapoel Tel Aviv 82-93 Panathinaikos",
+   "20260403 Panathinaikos 88-92 Hapoel Tel Aviv",
+   "20261017 Hapoel Tel Aviv 91-81 Panathinaikos"
+  ],
+  "Fenerbahce vs Olimpia Milano": [
+   "20251219 Fenerbahce 87-72 Olimpia Milano",
+   "20260321 Olimpia Milano 75-79 Fenerbahce",
+   "20261120 Fenerbahce 70-78 Olimpia Milano"
+  ],
+  "Paris vs Real Madrid": [
+   "20251219 Paris 90-95 Real Madrid",
+   "20260128 Real Madrid 92-98 Paris",
+   "20261211 Real Madrid 75-80 Paris"
+  ],
+  "Anadolu Efes vs Dubai": [
+   "20251220 Dubai 80-76 Anadolu Efes",
+   "20260411 Anadolu Efes 85-69 Dubai",
+   "20261118 Anadolu Efes 75-80 Dubai"
+  ],
+  "Partizan Mozzart Bet vs Zalgiris Kaunas": [
+   "20251220 Partizan Mozzart Bet 68-109 Zalgiris Kaunas",
+   "20260411 Zalgiris Kaunas 83-74 Partizan Mozzart Bet",
+   "20261031 Partizan Mozzart Bet 80-87 Zalgiris Kaunas"
+  ],
+  "Bayern vs Monaco": [
+   "20251220 Bayern 77-103 Monaco",
+   "20260206 Monaco 82-91 Bayern"
+  ],
+  "Lyon-Villeurbanne vs Olympiacos": [
+   "20251220 Lyon-Villeurbanne 84-107 Olympiacos",
+   "20260404 Olympiacos 82-74 Lyon-Villeurbanne",
+   "20261205 Lyon-Villeurbanne 81-97 Olympiacos"
+  ],
+  "Barcelona vs Baskonia": [
+   "20251220 Baskonia 124-134 Barcelona (OT)",
+   "20260207 Barcelona 97-91 Baskonia"
+  ],
+  "Crvena Zvezda Meridianbet vs Virtus Bologna": [
+   "20251220 Virtus Bologna 89-90 Crvena Zvezda Meridianbet",
+   "20260124 Crvena Zvezda Meridianbet 102-93 Virtus Bologna",
+   "20261125 Virtus Bologna 108-84 Crvena Zvezda Meridianbet"
+  ],
+  "Dubai vs Olimpia Milano": [
+   "20251224 Olimpia Milano 92-99 Dubai",
+   "20260214 Dubai 96-78 Olimpia Milano",
+   "20261016 Dubai 101-97 Olimpia Milano"
+  ],
+  "Barcelona vs Fenerbahce": [
+   "20251224 Barcelona 71-72 Fenerbahce",
+   "20260204 Fenerbahce 82-78 Barcelona",
+   "20261125 Fenerbahce 83-77 Barcelona"
+  ],
+  "Panathinaikos vs Zalgiris Kaunas": [
+   "20251224 Panathinaikos 92-85 Zalgiris Kaunas",
+   "20260313 Zalgiris Kaunas 88-92 Panathinaikos",
+   "20261120 Panathinaikos 87-72 Zalgiris Kaunas"
+  ],
+  "Bayern vs Hapoel Tel Aviv": [
+   "20251224 Hapoel Tel Aviv 82-72 Bayern",
+   "20260130 Bayern 79-64 Hapoel Tel Aviv",
+   "20260925 Bayern 86-84 Hapoel Tel Aviv"
+  ],
+  "Baskonia vs Valencia": [
+   "20251224 Baskonia 81-91 Valencia",
+   "20260227 Valencia 108-79 Baskonia",
+   "20260930 Baskonia 88-111 Valencia"
+  ],
+  "Anadolu Efes vs Lyon-Villeurbanne": [
+   "20251224 Anadolu Efes 99-103 Lyon-Villeurbanne (OT)",
+   "20260307 Lyon-Villeurbanne 91-88 Anadolu Efes",
+   "20261121 Lyon-Villeurbanne 81-107 Anadolu Efes"
+  ],
+  "Crvena Zvezda Meridianbet vs Paris": [
+   "20251224 Crvena Zvezda Meridianbet 92-102 Paris",
+   "20260408 Paris 81-94 Crvena Zvezda Meridianbet",
+   "20261017 Paris 81-90 Crvena Zvezda Meridianbet"
+  ],
+  "Maccabi Tel Aviv vs Partizan Mozzart Bet": [
+   "20251227 Maccabi Tel Aviv 112-87 Partizan Mozzart Bet",
+   "20260204 Partizan Mozzart Bet 93-95 Maccabi Tel Aviv",
+   "20261107 Maccabi Tel Aviv 67-88 Partizan Mozzart Bet"
+  ],
+  "Monaco vs Real Madrid": [
+   "20251227 Real Madrid 95-100 Monaco",
+   "20260123 Monaco 78-90 Real Madrid"
+  ],
+  "Olympiacos vs Virtus Bologna": [
+   "20251227 Olympiacos 97-94 Virtus Bologna",
+   "20260207 Virtus Bologna 77-109 Olympiacos",
+   "20261002 Olympiacos 94-96 Virtus Bologna"
+  ],
+  "Hapoel Tel Aviv vs Zalgiris Kaunas": [
+   "20251231 Zalgiris Kaunas 93-80 Hapoel Tel Aviv",
+   "20260214 Hapoel Tel Aviv 82-93 Zalgiris Kaunas"
+  ],
+  "Lyon-Villeurbanne vs Paris": [
+   "20251231 Paris 89-94 Lyon-Villeurbanne",
+   "20260313 Lyon-Villeurbanne 81-90 Paris",
+   "20261008 Lyon-Villeurbanne 98-96 Paris"
+  ],
+  "Barcelona vs Monaco": [
+   "20251231 Monaco 90-74 Barcelona",
+   "20260411 Barcelona 86-93 Monaco",
+   "20260425 Barcelona 70-79 Monaco"
+  ],
+  "Partizan Mozzart Bet vs Valencia": [
+   "20251231 Partizan Mozzart Bet 73-86 Valencia",
+   "20260328 Valencia 104-110 Partizan Mozzart Bet (OT)",
+   "20261118 Valencia 76-64 Partizan Mozzart Bet"
+  ],
+  "Anadolu Efes vs Crvena Zvezda Meridianbet": [
+   "20260103 Crvena Zvezda Meridianbet 87-65 Anadolu Efes",
+   "20260226 Anadolu Efes 81-91 Crvena Zvezda Meridianbet",
+   "20261002 Anadolu Efes 72-77 Crvena Zvezda Meridianbet"
+  ],
+  "Baskonia vs Fenerbahce": [
+   "20260103 Fenerbahce 108-93 Baskonia",
+   "20260124 Baskonia 71-84 Fenerbahce",
+   "20261106 Baskonia 65-84 Fenerbahce"
+  ],
+  "Olympiacos vs Panathinaikos": [
+   "20260103 Olympiacos 87-82 Panathinaikos",
+   "20260307 Panathinaikos 80-86 Olympiacos",
+   "20261212 Olympiacos 76-83 Panathinaikos"
+  ],
+  "Olimpia Milano vs Virtus Bologna": [
+   "20260103 Olimpia Milano 85-97 Virtus Bologna",
+   "20260327 Virtus Bologna 87-103 Olimpia Milano",
+   "20260930 Virtus Bologna 85-87 Olimpia Milano"
+  ],
+  "Dubai vs Real Madrid": [
+   "20260103 Dubai 93-107 Real Madrid",
+   "20260206 Real Madrid 85-93 Dubai",
+   "20260925 Real Madrid 77-78 Dubai"
+  ],
+  "Bayern vs Maccabi Tel Aviv": [
+   "20260103 Maccabi Tel Aviv 71-95 Bayern",
+   "20260213 Bayern 106-111 Maccabi Tel Aviv (OT)",
+   "20261125 Maccabi Tel Aviv 87-79 Bayern"
+  ],
+  "Fenerbahce vs Olympiacos": [
+   "20260107 Olympiacos 80-88 Fenerbahce",
+   "20260318 Fenerbahce 87-104 Olympiacos",
+   "20260523 Fenerbahce 61-79 Olympiacos [FINAL]",
+   "20261024 Fenerbahce 64-61 Olympiacos"
+  ],
+  "Besiktas vs Valencia": [
+   "20260926 Valencia 96-94 Besiktas"
+  ],
+  "Besiktas vs Maccabi Tel Aviv": [
+   "20261001 Besiktas 109-93 Maccabi Tel Aviv"
+  ],
+  "Barcelona vs Besiktas": [
+   "20261003 Barcelona 95-82 Besiktas"
+  ],
+  "Baskonia vs Besiktas": [
+   "20261010 Besiktas 92-84 Baskonia"
+  ],
+  "Besiktas vs Hapoel Tel Aviv": [
+   "20261015 Besiktas 82-100 Hapoel Tel Aviv"
+  ],
+  "Bayern vs Besiktas": [
+   "20261017 Bayern 87-95 Besiktas"
+  ],
+  "Anadolu Efes vs Besiktas": [
+   "20261023 Besiktas 80-89 Anadolu Efes"
+  ],
+  "Besiktas vs Olympiacos": [
+   "20261029 Olympiacos 81-73 Besiktas"
+  ],
+  "Besiktas vs Virtus Bologna": [
+   "20261031 Besiktas 103-101 Virtus Bologna"
+  ],
+  "Besiktas vs Zalgiris Kaunas": [
+   "20261107 Zalgiris Kaunas 83-67 Besiktas"
+  ],
+  "Besiktas vs Lyon-Villeurbanne": [
+   "20261114 Besiktas 95-91 Lyon-Villeurbanne"
+  ],
+  "Besiktas vs Real Madrid": [
+   "20261119 Real Madrid 79-83 Besiktas"
+  ],
+  "Besiktas vs Partizan Mozzart Bet": [
+   "20261121 Besiktas 87-91 Partizan Mozzart Bet (OT)"
+  ],
+  "Besiktas vs Paris": [
+   "20261125 Paris 88-76 Besiktas"
+  ],
+  "Besiktas vs Panathinaikos": [
+   "20261205 Panathinaikos 84-72 Besiktas"
+  ],
+  "Besiktas vs Dubai": [
+   "20261212 Besiktas 82-103 Dubai"
+  ]
+ }
+}

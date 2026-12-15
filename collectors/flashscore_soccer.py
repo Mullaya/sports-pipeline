@@ -48,6 +48,36 @@ SOCCER_LEAGUES = {
     # 네덜란드 에레디비시 (2026-12-12 추가, country는 결과 페이지에서 다시 추출)
     "EREDIVISIE": {"path": "football/netherlands/eredivisie", "country": "139", "tournament": None,
                    "tz": "Europe/Amsterdam", "calendar": "split"},
+    # 2026-12-15 추가 8개 리그 (country는 결과 페이지에서 다시 추출, alt_paths는 리그명 변경 대비)
+    "ALEAGUE": {"path": "football/australia/a-league", "country": "24", "tournament": None,
+                "tz": "Australia/Sydney", "calendar": "split"},
+    "ISL": {"path": "football/india/isl", "alt_paths": ["football/india/indian-super-league", "football/india/super-league"],
+            "country": "96", "tournament": None, "tz": "Asia/Kolkata", "calendar": "split"},
+    "THAI1": {"path": "football/thailand/thai-league-1", "alt_paths": ["football/thailand/thai-league"],
+              "country": "189", "tournament": None, "tz": "Asia/Bangkok", "calendar": "split"},
+    "INDO1": {"path": "football/indonesia/super-league", "alt_paths": ["football/indonesia/liga-1"],
+              "country": "97", "tournament": None, "tz": "Asia/Jakarta", "calendar": "split"},
+    "SAUDI": {"path": "football/saudi-arabia/saudi-professional-league", "alt_paths": ["football/saudi-arabia/roshn-saudi-league"],
+              "country": "165", "tournament": None, "tz": "Asia/Riyadh", "calendar": "split"},
+    "EGYPT": {"path": "football/egypt/premier-league", "country": "69", "tournament": None,
+              "tz": "Africa/Cairo", "calendar": "split"},
+    "TURKEY": {"path": "football/turkey/super-lig", "country": "195", "tournament": None,
+               "tz": "Europe/Istanbul", "calendar": "split"},
+    "SWISS": {"path": "football/switzerland/super-league", "country": "182", "tournament": None,
+              "tz": "Europe/Zurich", "calendar": "split"},
+    # 2026-12-15 추가 2차 6개 리그
+    "PORTUGAL": {"path": "football/portugal/liga-portugal", "alt_paths": ["football/portugal/liga-portugal-betclic", "football/portugal/primeira-liga"],
+                 "country": "155", "tournament": None, "tz": "Europe/Lisbon", "calendar": "split"},
+    "BULGARIA": {"path": "football/bulgaria/efbet-liga", "alt_paths": ["football/bulgaria/parva-liga", "football/bulgaria/first-professional-league"],
+                 "country": "33", "tournament": None, "tz": "Europe/Sofia", "calendar": "split"},
+    "SCOTLAND": {"path": "football/scotland/premiership", "country": "199", "tournament": None,
+                 "tz": "Europe/London", "calendar": "split"},
+    "BRAZIL": {"path": "football/brazil/serie-a-betano", "alt_paths": ["football/brazil/serie-a"],
+               "country": "39", "tournament": None, "tz": "America/Sao_Paulo", "calendar": "year"},
+    "COLOMBIA": {"path": "football/colombia/primera-a", "alt_paths": ["football/colombia/liga-betplay"],
+                 "country": "51", "tournament": None, "tz": "America/Bogota", "calendar": "year"},
+    "ARGENTINA": {"path": "football/argentina/liga-profesional", "alt_paths": ["football/argentina/torneo-betano", "football/argentina/primera-division"],
+                  "country": "22", "tournament": None, "tz": "America/Argentina/Buenos_Aires", "calendar": "year"},
 }
 for _k, _v in SOCCER_LEAGUES.items():
     LEAGUES.setdefault(f"{_k}_FS", _v)
@@ -108,14 +138,19 @@ class FlashscoreSoccer(FlashscoreHockeyCollector):
         cands = [f"-{y1}-{y2}", f"-{y1}"] if y1 != y2 else [f"-{y1}", f"-{y1}-{y1 + 1}"]
         cands.append("")
         html, sid, used = None, None, None
-        for suf in cands:
-            try:
-                page = self._get(f"{SITE}/{self.cfg['path']}{suf}/results/", retries=1)
-            except Exception:
-                continue
-            m = re.search(r"seasonId:\s*(\d+)", page)
-            if m:
-                html, sid, used = page, m.group(1), suf
+        for path in [self.cfg["path"], *self.cfg.get("alt_paths", [])]:
+            for suf in cands:
+                try:
+                    page = self._get(f"{SITE}/{path}{suf}/results/", retries=1)
+                except Exception:
+                    continue
+                m = re.search(r"seasonId:\s*(\d+)", page)
+                if m:
+                    html, sid, used = page, m.group(1), suf
+                    break
+            if html:
+                if path != self.cfg["path"]:
+                    print(f"  [{self.soccer_league}] 대체 경로 사용: {path}")
                 break
         if not html:
             raise RuntimeError(f"{self.soccer_league} {y1}-{y2} 시즌 페이지를 찾지 못함")

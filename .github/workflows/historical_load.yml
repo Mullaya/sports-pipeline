@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       league:
-        description: '리그 (MLB/KBO/NPB/NHL/NFL/KHL/NBA/NBL/ABL/KBL/WKBL/BLEAGUE/CBA/KOVO/WKOVO/DEL/CZE/LIIGA/SHL/AHL/OHL/ALH/J1/J2/J3/K1/K2/EPL/LALIGA/BUNDESLIGA/SERIEA/LIGUE1/EREDIVISIE, KHL 지난 시즌은 KHL_FS)'
+        description: '리그 (MLB/KBO/NPB/NHL/NFL/KHL/NBA/NBL/ABL/KBL/WKBL/BLEAGUE/CBA/EUROLEAGUE/EUROCUP/FIBAEC/BCL/SBL/BNXT/KOVO/WKOVO/DEL/CZE/LIIGA/SHL/AHL/OHL/ALH/J1/J2/J3/K1/K2/EPL/LALIGA/BUNDESLIGA/SERIEA/LIGUE1/EREDIVISIE/ALEAGUE/ISL/THAI1/INDO1/SAUDI/EGYPT/TURKEY/SWISS/PORTUGAL/BULGARIA/SCOTLAND/BRAZIL/COLOMBIA/ARGENTINA, KHL 지난 시즌은 KHL_FS)'
         required: true
         default: 'MLB'
       start_date:
@@ -43,11 +43,25 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           SKIP_EXISTING: ${{ github.event.inputs.skip_existing }}
+          LOCAL_COMMIT: '1'
         run: |
           python historical/load_history.py \
             ${{ github.event.inputs.league }} \
             ${{ github.event.inputs.start_date }} \
             ${{ github.event.inputs.end_date }}
+
+      - name: 적재 데이터 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "새 데이터 없음"; exit 0; fi
+          git commit -q -m "[${{ github.event.inputs.league }}] 초기적재 ${{ github.event.inputs.start_date }}~${{ github.event.inputs.end_date }}"
+          for i in $(seq 1 10); do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
 
       - name: 적재 후 통계 집계 (농구·축구 리그)
         env:
@@ -57,7 +71,7 @@ jobs:
           git pull --ff-only origin main || git pull origin main
           LG="${{ github.event.inputs.league }}"
           case "$LG" in
-            KBL|WKBL|BLEAGUE|CBA|NBA) python analytics/build_kbl_stats.py "$LG" ;;
-            J1|J2|J3|K1|K2|EPL|LALIGA|BUNDESLIGA|SERIEA|LIGUE1|EREDIVISIE) python analytics/build_soccer_stats.py "$LG" ;;
+            KBL|WKBL|BLEAGUE|CBA|NBA|EUROLEAGUE|EUROCUP|FIBAEC|BCL|SBL|BNXT) python analytics/build_kbl_stats.py "$LG" ;;
+            J1|J2|J3|K1|K2|EPL|LALIGA|BUNDESLIGA|SERIEA|LIGUE1|EREDIVISIE|ALEAGUE|ISL|THAI1|INDO1|SAUDI|EGYPT|TURKEY|SWISS|PORTUGAL|BULGARIA|SCOTLAND|BRAZIL|COLOMBIA|ARGENTINA) python analytics/build_soccer_stats.py "$LG" ;;
             *) echo "통계 집계 대상 아님: $LG" ;;
           esac
