@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_kst": "2026-12-16 02:18",
+  "generated_kst": "2026-12-16 11:38",
   "league": "LIIGA",
   "season_start": "20260801",
-  "games": 265,
-  "last_game_date": "20261214",
+  "games": 267,
+  "last_game_date": "20261215",
   "points_rule": {
    "reg_win": 3,
    "ot_win": 2,
@@ -12,13 +12,13 @@
   },
   "league_avg": {
    "avg_reg_total": 5.11,
-   "reg_draw_rate": 0.211,
-   "home_win_rate": 0.574,
+   "reg_draw_rate": 0.21,
+   "home_win_rate": 0.573,
    "home_reg_win_rate": 0.449,
    "over_rate_reg": {
-    "4.5": 0.555,
+    "4.5": 0.554,
     "5.5": 0.408,
-    "6.5": 0.268
+    "6.5": 0.266
    }
   },
   "notes": "reg_* = 정규시간(60분) 기준 (하키 언오버 사이트 정산 기준) / w = 정규승+연장승 / shot_share = 유효슈팅 점유율 / rank_pts = 전체 승점 순위"
@@ -123,54 +123,54 @@
    "rank_pts": 1
   },
   "Ilves": {
-   "gp": 32,
+   "gp": 33,
    "w": 23,
    "reg_wins": 18,
    "ot_wins": 5,
    "otl": 2,
-   "l": 7,
+   "l": 8,
    "pts": 66,
    "reg_w": 18,
    "reg_d": 7,
-   "reg_l": 7,
-   "gf_pg": 2.97,
-   "ga_pg": 1.94,
-   "avg_reg_total": 4.69,
+   "reg_l": 8,
+   "gf_pg": 2.94,
+   "ga_pg": 2.0,
+   "avg_reg_total": 4.73,
    "sf_pg": 26.6,
    "sa_pg": 23.8,
-   "shot_share": 0.529,
-   "sh_pct": 0.112,
-   "sv_pct": 0.919,
-   "pdo": 103.1,
-   "pp_pct": 0.189,
-   "pk_pct": 0.89,
-   "xg_gp": 30,
-   "xgf_pg": 2.85,
+   "shot_share": 0.528,
+   "sh_pct": 0.11,
+   "sv_pct": 0.917,
+   "pdo": 102.7,
+   "pp_pct": 0.187,
+   "pk_pct": 0.894,
+   "xg_gp": 31,
+   "xgf_pg": 2.84,
    "xga_pg": 2.29,
-   "xg_share": 0.555,
-   "xg_share_last10": 0.607,
-   "gf_minus_xg_pg": -0.05,
-   "ga_minus_xga_pg": -0.36,
-   "reg_draw_rate": 0.219,
+   "xg_share": 0.553,
+   "xg_share_last10": 0.612,
+   "gf_minus_xg_pg": -0.07,
+   "ga_minus_xga_pg": -0.29,
+   "reg_draw_rate": 0.212,
    "over_rate_reg": {
-    "4.5": 0.469,
-    "5.5": 0.375,
-    "6.5": 0.188
+    "4.5": 0.485,
+    "5.5": 0.394,
+    "6.5": 0.182
    },
    "home": {
-    "gp": 14,
+    "gp": 15,
     "w": 12,
     "reg_wins": 11,
     "ot_wins": 1,
     "otl": 1,
-    "l": 1,
+    "l": 2,
     "pts": 36,
     "reg_w": 11,
     "reg_d": 2,
-    "reg_l": 1,
-    "gf_pg": 3.43,
-    "ga_pg": 1.86,
-    "avg_reg_total": 5.14
+    "reg_l": 2,
+    "gf_pg": 3.33,
+    "ga_pg": 2.0,
+    "avg_reg_total": 5.2
    },
    "away": {
     "gp": 18,
@@ -189,21 +189,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 9,
-    "reg_wins": 7,
+    "w": 8,
+    "reg_wins": 6,
     "ot_wins": 2,
     "otl": 1,
-    "l": 0,
-    "pts": 26,
-    "reg_w": 7,
+    "l": 1,
+    "pts": 23,
+    "reg_w": 6,
     "reg_d": 3,
-    "reg_l": 0,
-    "gf_pg": 3.6,
-    "ga_pg": 1.8,
-    "avg_reg_total": 5.1
+    "reg_l": 1,
+    "gf_pg": 3.5,
+    "ga_pg": 2.1,
+    "avg_reg_total": 5.3
    },
    "last10_log": [
-    "20261115 vs SaiPa 3-1 W",
     "20261118 @ Kiekko-Espoo 5-2 W",
     "20261120 vs Tappara 6-2 W",
     "20261124 vs Assat 4-2 W",
@@ -212,11 +211,12 @@
     "20261202 vs Karpat 3-1 W",
     "20261205 @ JYP 2-3 OTL",
     "20261209 @ Pelicans 2-0 W",
-    "20261212 @ KooKoo 5-4 OTW"
+    "20261212 @ KooKoo 5-4 OTW",
+    "20261215 vs Hameenlinna 2-4 L"
    ],
-   "streak": "W2",
-   "last_game_date": "20261212",
-   "days_since_last": 4,
+   "streak": "L1",
+   "last_game_date": "20261215",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 2
   },
@@ -808,6 +808,104 @@
    "last_was_b2b": true,
    "rank_pts": 8
   },
+  "Hameenlinna": {
+   "gp": 32,
+   "w": 17,
+   "reg_wins": 13,
+   "ot_wins": 4,
+   "otl": 0,
+   "l": 15,
+   "pts": 47,
+   "reg_w": 13,
+   "reg_d": 4,
+   "reg_l": 15,
+   "gf_pg": 2.44,
+   "ga_pg": 2.5,
+   "avg_reg_total": 4.81,
+   "sf_pg": 21.0,
+   "sa_pg": 26.0,
+   "shot_share": 0.447,
+   "sh_pct": 0.116,
+   "sv_pct": 0.904,
+   "pdo": 102.0,
+   "pp_pct": 0.105,
+   "pk_pct": 0.817,
+   "xg_gp": 31,
+   "xgf_pg": 2.28,
+   "xga_pg": 2.9,
+   "xg_share": 0.44,
+   "xg_share_last10": 0.483,
+   "gf_minus_xg_pg": 0.17,
+   "ga_minus_xga_pg": -0.35,
+   "reg_draw_rate": 0.125,
+   "over_rate_reg": {
+    "4.5": 0.5,
+    "5.5": 0.281,
+    "6.5": 0.219
+   },
+   "home": {
+    "gp": 15,
+    "w": 10,
+    "reg_wins": 7,
+    "ot_wins": 3,
+    "otl": 0,
+    "l": 5,
+    "pts": 27,
+    "reg_w": 7,
+    "reg_d": 3,
+    "reg_l": 5,
+    "gf_pg": 2.4,
+    "ga_pg": 2.4,
+    "avg_reg_total": 4.6
+   },
+   "away": {
+    "gp": 17,
+    "w": 7,
+    "reg_wins": 6,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 10,
+    "pts": 20,
+    "reg_w": 6,
+    "reg_d": 1,
+    "reg_l": 10,
+    "gf_pg": 2.47,
+    "ga_pg": 2.59,
+    "avg_reg_total": 5.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "reg_wins": 6,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 3,
+    "pts": 20,
+    "reg_w": 6,
+    "reg_d": 1,
+    "reg_l": 3,
+    "gf_pg": 3.1,
+    "ga_pg": 2.0,
+    "avg_reg_total": 5.0
+   },
+   "last10_log": [
+    "20261120 vs Jokerit 2-1 W",
+    "20261121 @ Lukko 3-4 L",
+    "20261127 @ KooKoo 4-1 W",
+    "20261201 @ Jukurit 2-4 L",
+    "20261202 @ KalPa 4-5 L",
+    "20261205 vs Tappara 3-1 W",
+    "20261209 @ Kiekko-Espoo 3-0 W",
+    "20261211 @ Pelicans 4-1 W",
+    "20261212 vs JYP 2-1 OTW",
+    "20261215 @ Ilves 4-2 W"
+   ],
+   "streak": "W5",
+   "last_game_date": "20261215",
+   "days_since_last": 1,
+   "last_was_b2b": false,
+   "rank_pts": 9
+  },
   "Karpat": {
    "gp": 32,
    "w": 15,
@@ -904,7 +1002,7 @@
    "last_game_date": "20261212",
    "days_since_last": 4,
    "last_was_b2b": false,
-   "rank_pts": 9
+   "rank_pts": 10
   },
   "IFK Helsinki": {
    "gp": 30,
@@ -1002,7 +1100,7 @@
    "last_game_date": "20261212",
    "days_since_last": 4,
    "last_was_b2b": false,
-   "rank_pts": 10
+   "rank_pts": 11
   },
   "Tappara": {
    "gp": 30,
@@ -1100,140 +1198,42 @@
    "last_game_date": "20261212",
    "days_since_last": 4,
    "last_was_b2b": true,
-   "rank_pts": 11
-  },
-  "Hameenlinna": {
-   "gp": 31,
-   "w": 16,
-   "reg_wins": 12,
-   "ot_wins": 4,
-   "otl": 0,
-   "l": 15,
-   "pts": 44,
-   "reg_w": 12,
-   "reg_d": 4,
-   "reg_l": 15,
-   "gf_pg": 2.39,
-   "ga_pg": 2.52,
-   "avg_reg_total": 4.77,
-   "sf_pg": 20.9,
-   "sa_pg": 26.0,
-   "shot_share": 0.446,
-   "sh_pct": 0.114,
-   "sv_pct": 0.903,
-   "pdo": 101.7,
-   "pp_pct": 0.11,
-   "pk_pct": 0.815,
-   "xg_gp": 30,
-   "xgf_pg": 2.28,
-   "xga_pg": 2.91,
-   "xg_share": 0.439,
-   "xg_share_last10": 0.465,
-   "gf_minus_xg_pg": 0.12,
-   "ga_minus_xga_pg": -0.34,
-   "reg_draw_rate": 0.129,
-   "over_rate_reg": {
-    "4.5": 0.484,
-    "5.5": 0.258,
-    "6.5": 0.226
-   },
-   "home": {
-    "gp": 15,
-    "w": 10,
-    "reg_wins": 7,
-    "ot_wins": 3,
-    "otl": 0,
-    "l": 5,
-    "pts": 27,
-    "reg_w": 7,
-    "reg_d": 3,
-    "reg_l": 5,
-    "gf_pg": 2.4,
-    "ga_pg": 2.4,
-    "avg_reg_total": 4.6
-   },
-   "away": {
-    "gp": 16,
-    "w": 6,
-    "reg_wins": 5,
-    "ot_wins": 1,
-    "otl": 0,
-    "l": 10,
-    "pts": 17,
-    "reg_w": 5,
-    "reg_d": 1,
-    "reg_l": 10,
-    "gf_pg": 2.38,
-    "ga_pg": 2.62,
-    "avg_reg_total": 4.94
-   },
-   "last10": {
-    "gp": 10,
-    "w": 6,
-    "reg_wins": 5,
-    "ot_wins": 1,
-    "otl": 0,
-    "l": 4,
-    "pts": 17,
-    "reg_w": 5,
-    "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 2.9,
-    "ga_pg": 2.1,
-    "avg_reg_total": 4.9
-   },
-   "last10_log": [
-    "20261114 @ Vaasan Sport 2-3 L",
-    "20261120 vs Jokerit 2-1 W",
-    "20261121 @ Lukko 3-4 L",
-    "20261127 @ KooKoo 4-1 W",
-    "20261201 @ Jukurit 2-4 L",
-    "20261202 @ KalPa 4-5 L",
-    "20261205 vs Tappara 3-1 W",
-    "20261209 @ Kiekko-Espoo 3-0 W",
-    "20261211 @ Pelicans 4-1 W",
-    "20261212 vs JYP 2-1 OTW"
-   ],
-   "streak": "W4",
-   "last_game_date": "20261212",
-   "days_since_last": 4,
-   "last_was_b2b": true,
    "rank_pts": 12
   },
   "KalPa": {
-   "gp": 31,
+   "gp": 32,
    "w": 13,
    "reg_wins": 12,
    "ot_wins": 1,
    "otl": 4,
-   "l": 14,
+   "l": 15,
    "pts": 42,
    "reg_w": 12,
    "reg_d": 5,
-   "reg_l": 14,
-   "gf_pg": 2.55,
-   "ga_pg": 2.71,
-   "avg_reg_total": 5.1,
-   "sf_pg": 21.8,
-   "sa_pg": 24.0,
-   "shot_share": 0.475,
-   "sh_pct": 0.117,
-   "sv_pct": 0.894,
-   "pdo": 101.1,
-   "pp_pct": 0.168,
-   "pk_pct": 0.848,
-   "xg_gp": 30,
-   "xgf_pg": 2.35,
-   "xga_pg": 2.71,
-   "xg_share": 0.465,
-   "xg_share_last10": 0.478,
-   "gf_minus_xg_pg": 0.18,
-   "ga_minus_xga_pg": -0.15,
-   "reg_draw_rate": 0.161,
+   "reg_l": 15,
+   "gf_pg": 2.5,
+   "ga_pg": 2.72,
+   "avg_reg_total": 5.06,
+   "sf_pg": 21.7,
+   "sa_pg": 23.9,
+   "shot_share": 0.476,
+   "sh_pct": 0.115,
+   "sv_pct": 0.893,
+   "pdo": 100.8,
+   "pp_pct": 0.165,
+   "pk_pct": 0.835,
+   "xg_gp": 31,
+   "xgf_pg": 2.34,
+   "xga_pg": 2.72,
+   "xg_share": 0.462,
+   "xg_share_last10": 0.45,
+   "gf_minus_xg_pg": 0.15,
+   "ga_minus_xga_pg": -0.14,
+   "reg_draw_rate": 0.156,
    "over_rate_reg": {
-    "4.5": 0.581,
-    "5.5": 0.419,
-    "6.5": 0.323
+    "4.5": 0.562,
+    "5.5": 0.406,
+    "6.5": 0.312
    },
    "home": {
     "gp": 17,
@@ -1251,19 +1251,19 @@
     "avg_reg_total": 5.12
    },
    "away": {
-    "gp": 14,
+    "gp": 15,
     "w": 4,
     "reg_wins": 4,
     "ot_wins": 0,
     "otl": 3,
-    "l": 7,
+    "l": 8,
     "pts": 15,
     "reg_w": 4,
     "reg_d": 3,
-    "reg_l": 7,
-    "gf_pg": 2.07,
-    "ga_pg": 3.21,
-    "avg_reg_total": 5.07
+    "reg_l": 8,
+    "gf_pg": 2.0,
+    "ga_pg": 3.2,
+    "avg_reg_total": 5.0
    },
    "last10": {
     "gp": 10,
@@ -1276,12 +1276,11 @@
     "reg_w": 4,
     "reg_d": 3,
     "reg_l": 3,
-    "gf_pg": 2.9,
-    "ga_pg": 3.2,
-    "avg_reg_total": 5.8
+    "gf_pg": 2.7,
+    "ga_pg": 2.8,
+    "avg_reg_total": 5.2
    },
    "last10_log": [
-    "20261118 vs Lukko 3-7 L",
     "20261121 vs IFK Helsinki 2-3 OTL",
     "20261127 vs JYP 0-3 L",
     "20261128 @ JYP 4-2 W",
@@ -1290,12 +1289,13 @@
     "20261205 @ Assat 4-3 W",
     "20261209 vs TPS Turku 6-2 W",
     "20261211 @ SaiPa 1-4 L",
-    "20261212 vs Jokerit 2-1 OTW"
+    "20261212 vs Jokerit 2-1 OTW",
+    "20261215 @ KooKoo 1-3 L"
    ],
-   "streak": "W1",
-   "last_game_date": "20261212",
-   "days_since_last": 4,
-   "last_was_b2b": true,
+   "streak": "L1",
+   "last_game_date": "20261215",
+   "days_since_last": 1,
+   "last_was_b2b": false,
    "rank_pts": 13
   },
   "Pelicans": {
@@ -1593,54 +1593,54 @@
    "rank_pts": 16
   },
   "KooKoo": {
-   "gp": 31,
-   "w": 5,
-   "reg_wins": 3,
+   "gp": 32,
+   "w": 6,
+   "reg_wins": 4,
    "ot_wins": 2,
    "otl": 3,
    "l": 23,
-   "pts": 16,
-   "reg_w": 3,
+   "pts": 19,
+   "reg_w": 4,
    "reg_d": 5,
    "reg_l": 23,
-   "gf_pg": 2.19,
-   "ga_pg": 4.1,
-   "avg_reg_total": 6.13,
-   "sf_pg": 24.3,
-   "sa_pg": 28.0,
-   "shot_share": 0.465,
-   "sh_pct": 0.09,
-   "sv_pct": 0.855,
-   "pdo": 94.5,
-   "pp_pct": 0.121,
-   "pk_pct": 0.7,
-   "xg_gp": 30,
-   "xgf_pg": 2.47,
-   "xga_pg": 3.28,
-   "xg_share": 0.429,
-   "xg_share_last10": 0.429,
-   "gf_minus_xg_pg": -0.37,
-   "ga_minus_xga_pg": 0.82,
-   "reg_draw_rate": 0.161,
+   "gf_pg": 2.22,
+   "ga_pg": 4.0,
+   "avg_reg_total": 6.06,
+   "sf_pg": 24.2,
+   "sa_pg": 27.8,
+   "shot_share": 0.466,
+   "sh_pct": 0.092,
+   "sv_pct": 0.857,
+   "pdo": 94.9,
+   "pp_pct": 0.137,
+   "pk_pct": 0.705,
+   "xg_gp": 31,
+   "xgf_pg": 2.48,
+   "xga_pg": 3.23,
+   "xg_share": 0.434,
+   "xg_share_last10": 0.441,
+   "gf_minus_xg_pg": -0.35,
+   "ga_minus_xga_pg": 0.77,
+   "reg_draw_rate": 0.156,
    "over_rate_reg": {
-    "4.5": 0.742,
-    "5.5": 0.613,
-    "6.5": 0.484
+    "4.5": 0.719,
+    "5.5": 0.594,
+    "6.5": 0.469
    },
    "home": {
-    "gp": 16,
-    "w": 4,
-    "reg_wins": 2,
+    "gp": 17,
+    "w": 5,
+    "reg_wins": 3,
     "ot_wins": 2,
     "otl": 1,
     "l": 11,
-    "pts": 11,
-    "reg_w": 2,
+    "pts": 14,
+    "reg_w": 3,
     "reg_d": 3,
     "reg_l": 11,
-    "gf_pg": 2.62,
-    "ga_pg": 3.94,
-    "avg_reg_total": 6.38
+    "gf_pg": 2.65,
+    "ga_pg": 3.76,
+    "avg_reg_total": 6.24
    },
    "away": {
     "gp": 15,
@@ -1659,21 +1659,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 2,
-    "reg_wins": 1,
+    "w": 3,
+    "reg_wins": 2,
     "ot_wins": 1,
     "otl": 1,
-    "l": 7,
-    "pts": 6,
-    "reg_w": 1,
+    "l": 6,
+    "pts": 9,
+    "reg_w": 2,
     "reg_d": 2,
-    "reg_l": 7,
-    "gf_pg": 2.2,
-    "ga_pg": 4.5,
-    "avg_reg_total": 6.5
+    "reg_l": 6,
+    "gf_pg": 2.3,
+    "ga_pg": 4.0,
+    "avg_reg_total": 6.1
    },
    "last10_log": [
-    "20261114 @ Jukurit 2-6 L",
     "20261120 vs Karpat 5-4 OTW",
     "20261125 @ Jokerit 4-3 W",
     "20261127 vs Hameenlinna 1-4 L",
@@ -1682,11 +1681,12 @@
     "20261204 @ IFK Helsinki 0-4 L",
     "20261205 vs Kiekko-Espoo 1-4 L",
     "20261209 @ Assat 2-3 L",
-    "20261212 vs Ilves 4-5 OTL"
+    "20261212 vs Ilves 4-5 OTL",
+    "20261215 vs KalPa 3-1 W"
    ],
-   "streak": "L7",
-   "last_game_date": "20261212",
-   "days_since_last": 4,
+   "streak": "W1",
+   "last_game_date": "20261215",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 17
   }
@@ -1759,15 +1759,15 @@
   "Hameenlinna|liiga:40107053": {
    "name": "Saarinen K.",
    "team": "Hameenlinna",
-   "starts": 20,
-   "w": 11,
-   "gp_with_sv": 20,
-   "sv_pct": 0.907,
-   "gaa": 2.35,
+   "starts": 21,
+   "w": 12,
+   "gp_with_sv": 21,
+   "sv_pct": 0.908,
+   "gaa": 2.33,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.904,
-    "gaa": 2.2
+    "sv_pct": 0.92,
+    "gaa": 1.8
    },
    "home": {
     "gp_with_sv": 10,
@@ -1775,17 +1775,17 @@
     "gaa": 2.6
    },
    "away": {
-    "gp_with_sv": 10,
-    "sv_pct": 0.914,
-    "gaa": 2.1
+    "gp_with_sv": 11,
+    "sv_pct": 0.915,
+    "gaa": 2.09
    },
-   "last_start_date": "20261211",
+   "last_start_date": "20261215",
    "log": [
-    "20261121 @ Lukko 25/29 L",
     "20261202 @ KalPa 18/23 L",
     "20261205 vs Tappara 17/18 W",
     "20261209 @ Kiekko-Espoo 22/22 W",
-    "20261211 @ Pelicans 22/23 W"
+    "20261211 @ Pelicans 22/23 W",
+    "20261215 @ Ilves 25/27 W"
    ]
   },
   "Hameenlinna|liiga:61073586": {
@@ -1980,33 +1980,33 @@
   "Ilves|liiga:61073605": {
    "name": "Rifalk C.",
    "team": "Ilves",
-   "starts": 9,
+   "starts": 10,
    "w": 4,
-   "gp_with_sv": 9,
-   "sv_pct": 0.869,
-   "gaa": 3.11,
+   "gp_with_sv": 10,
+   "sv_pct": 0.866,
+   "gaa": 3.2,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.867,
-    "gaa": 3.2
+    "sv_pct": 0.877,
+    "gaa": 3.0
    },
    "home": {
-    "gp_with_sv": 4,
-    "sv_pct": 0.882,
-    "gaa": 3.0
+    "gp_with_sv": 5,
+    "sv_pct": 0.875,
+    "gaa": 3.2
    },
    "away": {
     "gp_with_sv": 5,
     "sv_pct": 0.856,
     "gaa": 3.2
    },
-   "last_start_date": "20261126",
+   "last_start_date": "20261215",
    "log": [
-    "20261009 vs Lukko 19/24 L",
     "20261020 @ TPS Turku 17/21 L",
     "20261024 vs Jukurit 27/28 L",
     "20261113 @ SaiPa 16/20 L",
-    "20261126 @ Vaasan Sport 25/27 W"
+    "20261126 @ Vaasan Sport 25/27 W",
+    "20261215 vs Hameenlinna 22/26 L"
    ]
   },
   "JYP|liiga:23249408": {
@@ -2233,15 +2233,15 @@
   "KalPa|liiga:60760868": {
    "name": "Lekkas S.",
    "team": "KalPa",
-   "starts": 17,
+   "starts": 18,
    "w": 9,
-   "gp_with_sv": 17,
-   "sv_pct": 0.886,
+   "gp_with_sv": 18,
+   "sv_pct": 0.885,
    "gaa": 2.94,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.909,
-    "gaa": 2.4
+    "sv_pct": 0.893,
+    "gaa": 2.6
    },
    "home": {
     "gp_with_sv": 9,
@@ -2249,17 +2249,17 @@
     "gaa": 2.22
    },
    "away": {
-    "gp_with_sv": 8,
-    "sv_pct": 0.869,
-    "gaa": 3.75
+    "gp_with_sv": 9,
+    "sv_pct": 0.868,
+    "gaa": 3.67
    },
-   "last_start_date": "20261212",
+   "last_start_date": "20261215",
    "log": [
-    "20261128 @ JYP 30/32 W",
     "20261202 vs Hameenlinna 23/27 W",
     "20261205 @ Assat 25/28 W",
     "20261209 vs TPS Turku 22/24 W",
-    "20261212 vs Jokerit 20/21 W"
+    "20261212 vs Jokerit 20/21 W",
+    "20261215 @ KooKoo 18/21 L"
    ]
   },
   "KalPa|liiga:32581335": {
@@ -2425,33 +2425,33 @@
   "KooKoo|liiga:31267715": {
    "name": "Randelin E.",
    "team": "KooKoo",
-   "starts": 23,
-   "w": 5,
-   "gp_with_sv": 23,
-   "sv_pct": 0.859,
-   "gaa": 3.91,
+   "starts": 24,
+   "w": 6,
+   "gp_with_sv": 24,
+   "sv_pct": 0.862,
+   "gaa": 3.79,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.858,
-    "gaa": 4.2
+    "sv_pct": 0.886,
+    "gaa": 3.4
    },
    "home": {
-    "gp_with_sv": 14,
-    "sv_pct": 0.854,
-    "gaa": 3.86
+    "gp_with_sv": 15,
+    "sv_pct": 0.859,
+    "gaa": 3.67
    },
    "away": {
     "gp_with_sv": 9,
     "sv_pct": 0.866,
     "gaa": 4.0
    },
-   "last_start_date": "20261212",
+   "last_start_date": "20261215",
    "log": [
-    "20261202 vs Lukko 14/19 L",
     "20261204 @ IFK Helsinki 28/32 L",
     "20261205 vs Kiekko-Espoo 28/32 L",
     "20261209 @ Assat 23/26 L",
-    "20261212 vs Ilves 34/39 L"
+    "20261212 vs Ilves 34/39 L",
+    "20261215 vs KalPa 19/20 W"
    ]
   },
   "KooKoo|liiga:29933802": {
@@ -3020,22 +3020,22 @@
  "leaders": {
   "Hameenlinna": [
    {
+    "name": "Ranford B.",
+    "g": 1,
+    "a": 19,
+    "pts": 20
+   },
+   {
     "name": "Paivarinta S.",
     "g": 8,
     "a": 11,
     "pts": 19
    },
    {
-    "name": "Ranford B.",
-    "g": 1,
-    "a": 18,
-    "pts": 19
-   },
-   {
     "name": "Jokirinne V.",
-    "g": 5,
-    "a": 11,
-    "pts": 16
+    "g": 6,
+    "a": 12,
+    "pts": 18
    },
    {
     "name": "Korhonen O.",
@@ -3051,9 +3051,9 @@
    },
    {
     "name": "Vesterinen R.",
-    "g": 7,
+    "g": 8,
     "a": 6,
-    "pts": 13
+    "pts": 14
    }
   ],
   "Jukurit": [
@@ -3212,14 +3212,14 @@
    {
     "name": "Kapanen K.",
     "g": 6,
-    "a": 15,
-    "pts": 21
+    "a": 16,
+    "pts": 22
    },
    {
     "name": "Saarelainen J.",
-    "g": 12,
+    "g": 13,
     "a": 5,
-    "pts": 17
+    "pts": 18
    },
    {
     "name": "Ruotsalainen V.",
@@ -3230,8 +3230,8 @@
    {
     "name": "Hartikainen T.",
     "g": 6,
-    "a": 8,
-    "pts": 14
+    "a": 9,
+    "pts": 15
    },
    {
     "name": "Piitulainen J.",
@@ -3250,8 +3250,8 @@
    {
     "name": "Henman L.",
     "g": 17,
-    "a": 24,
-    "pts": 41
+    "a": 25,
+    "pts": 42
    },
    {
     "name": "Jasek L.",
@@ -3267,15 +3267,15 @@
    },
    {
     "name": "Haatanen A.",
-    "g": 4,
+    "g": 5,
     "a": 18,
-    "pts": 22
+    "pts": 23
    },
    {
     "name": "Sund T.",
     "g": 4,
-    "a": 13,
-    "pts": 17
+    "a": 14,
+    "pts": 18
    },
    {
     "name": "Torok M.",
@@ -3408,14 +3408,14 @@
    {
     "name": "Siikonen M.",
     "g": 3,
-    "a": 12,
-    "pts": 15
+    "a": 13,
+    "pts": 16
    },
    {
     "name": "Meskanen V.",
-    "g": 6,
+    "g": 8,
     "a": 7,
-    "pts": 13
+    "pts": 15
    },
    {
     "name": "Davidsson M.",
@@ -3424,15 +3424,15 @@
     "pts": 11
    },
    {
+    "name": "Gallo V.",
+    "g": 4,
+    "a": 7,
+    "pts": 11
+   },
+   {
     "name": "Rooba R.",
     "g": 5,
     "a": 5,
-    "pts": 10
-   },
-   {
-    "name": "Jaakola O.",
-    "g": 4,
-    "a": 6,
     "pts": 10
    }
   ],
@@ -5611,11 +5611,11 @@
    "20261030 IFK Helsinki 2-3 Assat"
   ],
   "KalPa | KooKoo": [
-   "20251018 KooKoo 2-4 KalPa",
    "20251210 KalPa 2-5 KooKoo",
    "20251219 KooKoo 6-2 KalPa",
    "20251220 KalPa 1-2 KooKoo (OT)",
-   "20260923 KalPa 5-4 KooKoo"
+   "20260923 KalPa 5-4 KooKoo",
+   "20261215 KalPa 1-3 KooKoo"
   ],
   "Assat | SaiPa": [
    "20260408 Assat 5-1 SaiPa",
@@ -5744,11 +5744,11 @@
    "20261212 IFK Helsinki 2-4 Karpat"
   ],
   "Hameenlinna | Ilves": [
-   "20251204 Hameenlinna 2-3 Ilves",
    "20251226 Ilves 8-3 Hameenlinna",
    "20260310 Hameenlinna 1-3 Ilves",
    "20260908 Ilves 4-0 Hameenlinna",
-   "20261016 Ilves 1-3 Hameenlinna"
+   "20261016 Ilves 1-3 Hameenlinna",
+   "20261215 Hameenlinna 4-2 Ilves"
   ],
   "Kiekko-Espoo | KooKoo": [
    "20260116 KooKoo 2-4 Kiekko-Espoo",
