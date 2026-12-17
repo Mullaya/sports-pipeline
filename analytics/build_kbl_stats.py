@@ -358,8 +358,18 @@ def build_teams(games):
     return dict(sorted(out.items(), key=lambda kv: -(kv[1].get("win_pct") or 0)))
 
 
-def build_leaders(games, teams):
-    agg = defaultdict(lambda: {"gp": 0, "min": 0.0, "pts": 0, "reb": 0, "ast": 0, "fg3m": 0, "starts": 0})
+def load_trades() -> list:
+    f = os.path.join(ROOT, "data", LEAGUE, "transactions.json")
+    if not os.path.exists(f):
+        return []
+    with open(f, encoding="utf-8") as fh:
+        return json.load(fh).get("trades", [])
+
+
+def build_leaders(games, teams, trades=()):
+    """선수별로 합산하고 소속은 마지막 출전 팀 → 그 이후 트레이드가 있으면 새 팀으로 옮김.
+    traded_in = 트레이드 날짜, games_with_team = 새 팀에서 뛴 경기 수(0이면 아직 데뷔 전)."""
+    agg = defaultdict(lambda: {"gp": 0, "min": 0.0, "pts": 0, "reb": 0, "ast": 0, "fg3m": 0, "starts": 0, "team_gp": defaultdict(int)})
     last_date = {}
     for g in games:
         for side in ("home", "away"):
@@ -368,24 +378,51 @@ def build_leaders(games, teams):
             for p in g.get(f"{side}_players", []):
                 if p.get("dnp"):
                     continue
-                a = agg[(team, p.get("player_id") or p.get("name"))]
-                a.update(name=p.get("name"), pos=p.get("pos"))
+                a = agg[p.get("player_id") or p.get("name")]
+                a.update(name=p.get("name"), pos=p.get("pos"), team=team)
                 a["gp"] += 1
+                a["team_gp"][team] += 1
                 a["starts"] += bool(p.get("starter"))
                 a["last_played"] = g["date"]
                 for k in ("min", "pts", "reb", "ast", "fg3m"):
                     a[k] += p.get(k, 0)
+    moves = sorted(((t["date"], m) for t in trades for m in t.get("moves", [])), key=lambda x: x[0])
+    norm = lambda x: (x or "").lower().replace(".", "").strip()
     by_team = defaultdict(list)
-    for (team, _), a in agg.items():
+    for a in agg.values():
+        team, traded_in, traded_from = a["team"], None, None
+        for d, m in moves:
+            if norm(m["player"]) == norm(a["name"]) and m["from"] == team and d >= a["last_played"]:
+                team, traded_in, traded_from = m["to"], d, m["from"]
+            elif norm(m["player"]) == norm(a["name"]) and m["to"] == team:
+                traded_in, traded_from = d, m["from"]
         gp = a["gp"]
         row = {"name": a["name"], "pos": a["pos"], "gp": gp, "starts": a["starts"],
                "last_played": a["last_played"],
                "missed_last_game": a["last_played"] != last_date.get(team)}
+        if traded_in:
+            row.update(traded_in=traded_in, traded_from=traded_from, games_with_team=a["team_gp"].get(team, 0))
+            if row["games_with_team"] == 0:
+                row["missed_last_game"] = False
         for k in ("min", "pts", "reb", "ast", "fg3m"):
             row[f"{k}_pg"] = round(a[k] / gp, 1)
         by_team[team].append(row)
-    return {t: sorted(v, key=lambda x: -x["min_pg"] * x["gp"])[:7]
+    return {t: sorted(v, key=lambda x: -x["min_pg"] * x["gp"])[:8]
             for t, v in by_team.items() if t in teams}
+
+
+def build_transactions(trades, teams, since_days=45):
+    cutoff = (kst_now() - timedelta(days=since_days)).strftime("%Y%m%d")
+    out = defaultdict(lambda: {"in": [], "out": []})
+    for t in trades:
+        if t["date"] < cutoff:
+            continue
+        for m in t.get("moves", []):
+            if m["to"] in teams:
+                out[m["to"]]["in"].append(f'{t["date"]} {m["player"]} ({m["from"]})')
+            if m["from"] in teams:
+                out[m["from"]]["out"].append(f'{t["date"]} {m["player"]} ({m["to"]})')
+    return dict(out)
 
 
 def build_h2h(games):
@@ -488,7 +525,8 @@ def main():
         },
         "teams": teams,
         "last_season": build_teams(last_reg),
-        "leaders": build_leaders(season, teams),
+        "leaders": build_leaders(season, teams, load_trades()),
+        "transactions": build_transactions(load_trades(), teams),
         "h2h": build_h2h(past + season),
     }
     upload(json.dumps(out, ensure_ascii=False, indent=1), OUT_PATH)
