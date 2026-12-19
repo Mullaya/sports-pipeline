@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-18 22:06",
+  "generated_kst": "2026-12-19 21:37",
   "league": "TURKEY",
   "season_start": "20260701",
-  "games": 135,
-  "last_game_date": "20261214",
+  "games": 137,
+  "last_game_date": "20261218",
   "league_avg": {
-   "games": 135,
+   "games": 137,
    "home_win": 0.467,
-   "draw": 0.17,
-   "away_win": 0.363,
-   "goals_pg": 3.05,
+   "draw": 0.175,
+   "away_win": 0.358,
+   "goals_pg": 3.03,
    "home_gf_pg": 1.67,
-   "away_gf_pg": 1.38,
+   "away_gf_pg": 1.36,
    "over": {
-    "1.5": 0.793,
-    "2.5": 0.607,
-    "3.5": 0.348
+    "1.5": 0.788,
+    "2.5": 0.606,
+    "3.5": 0.343
    },
-   "btts": 0.496
+   "btts": 0.489
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -133,7 +133,7 @@
     "20261212 A Eyupspor 4-0 (xG 2.06-0.04)"
    ],
    "last_game_date": "20261212",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 1,
    "points": 38
   },
@@ -247,9 +247,123 @@
     "20261213 A Fenerbahce 1-3 (xG 0.93-3.04)"
    ],
    "last_game_date": "20261213",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 2,
    "points": 34
+  },
+  "Amedspor": {
+   "season": {
+    "gp": 16,
+    "w": 10,
+    "d": 3,
+    "l": 3,
+    "gf_pg": 2.38,
+    "ga_pg": 1.19,
+    "total_pg": 3.56,
+    "over": {
+     "1.5": 0.938,
+     "2.5": 0.75,
+     "3.5": 0.438
+    },
+    "btts": 0.562,
+    "clean_sheet": 0.312,
+    "failed_to_score": 0.125,
+    "ppg": 2.06,
+    "xg_pg": 1.9,
+    "xga_pg": 0.97,
+    "xg_n": 16,
+    "g_minus_xg": 0.47,
+    "ga_minus_xga": 0.22,
+    "sot_pg": 5.5,
+    "sota_pg": 4.2
+   },
+   "home": {
+    "gp": 9,
+    "w": 7,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 2.56,
+    "ga_pg": 0.78,
+    "total_pg": 3.33,
+    "over": {
+     "1.5": 0.889,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.444,
+    "clean_sheet": 0.444,
+    "failed_to_score": 0.111,
+    "ppg": 2.44,
+    "xg_pg": 2.21,
+    "xga_pg": 0.8,
+    "xg_n": 9,
+    "g_minus_xg": 0.35,
+    "ga_minus_xga": -0.03,
+    "sot_pg": 6.1,
+    "sota_pg": 3.6
+   },
+   "away": {
+    "gp": 7,
+    "w": 3,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 2.14,
+    "ga_pg": 1.71,
+    "total_pg": 3.86,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.857,
+     "3.5": 0.571
+    },
+    "btts": 0.714,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.143,
+    "ppg": 1.57,
+    "xg_pg": 1.51,
+    "xga_pg": 1.18,
+    "xg_n": 7,
+    "g_minus_xg": 0.63,
+    "ga_minus_xga": 0.54,
+    "sot_pg": 4.7,
+    "sota_pg": 5.0
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 2.17,
+    "ga_pg": 1.33,
+    "total_pg": 3.5,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.167,
+    "ppg": 1.67,
+    "xg_pg": 1.35,
+    "xga_pg": 1.13,
+    "xg_n": 6,
+    "g_minus_xg": 0.81,
+    "ga_minus_xga": 0.2,
+    "sot_pg": 5.8,
+    "sota_pg": 5.3
+   },
+   "last6_log": [
+    "20261107 A Galatasaray 3-4 (xG 1.39-1.73)",
+    "20261121 H Rizespor 0-2 (xG 0.56-1.2)",
+    "20261128 A Gaziantep 2-1 (xG 1.34-1.83)",
+    "20261205 H Alanyaspor 1-1 (xG 1.31-0.78)",
+    "20261211 A Corum 4-0 (xG 2.38-0.76)",
+    "20261218 H Goztepe 3-0 (xG 1.14-0.48)"
+   ],
+   "last_game_date": "20261218",
+   "rest_days": 0,
+   "rank": 3,
+   "points": 33
   },
   "Besiktas": {
    "season": {
@@ -361,149 +475,35 @@
     "20261214 A Gaziantep 3-1 (xG 2.47-1.21)"
    ],
    "last_game_date": "20261214",
-   "rest_days": 3,
-   "rank": 3,
-   "points": 32
-  },
-  "Amedspor": {
-   "season": {
-    "gp": 15,
-    "w": 9,
-    "d": 3,
-    "l": 3,
-    "gf_pg": 2.33,
-    "ga_pg": 1.27,
-    "total_pg": 3.6,
-    "over": {
-     "1.5": 0.933,
-     "2.5": 0.733,
-     "3.5": 0.467
-    },
-    "btts": 0.6,
-    "clean_sheet": 0.267,
-    "failed_to_score": 0.133,
-    "ppg": 2.0,
-    "xg_pg": 1.95,
-    "xga_pg": 1.0,
-    "xg_n": 15,
-    "g_minus_xg": 0.38,
-    "ga_minus_xga": 0.27,
-    "sot_pg": 5.3,
-    "sota_pg": 4.1
-   },
-   "home": {
-    "gp": 8,
-    "w": 6,
-    "d": 1,
-    "l": 1,
-    "gf_pg": 2.5,
-    "ga_pg": 0.88,
-    "total_pg": 3.38,
-    "over": {
-     "1.5": 0.875,
-     "2.5": 0.625,
-     "3.5": 0.375
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.375,
-    "failed_to_score": 0.125,
-    "ppg": 2.38,
-    "xg_pg": 2.34,
-    "xga_pg": 0.84,
-    "xg_n": 8,
-    "g_minus_xg": 0.16,
-    "ga_minus_xga": 0.03,
-    "sot_pg": 5.8,
-    "sota_pg": 3.4
-   },
-   "away": {
-    "gp": 7,
-    "w": 3,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 2.14,
-    "ga_pg": 1.71,
-    "total_pg": 3.86,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.857,
-     "3.5": 0.571
-    },
-    "btts": 0.714,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.143,
-    "ppg": 1.57,
-    "xg_pg": 1.51,
-    "xga_pg": 1.18,
-    "xg_n": 7,
-    "g_minus_xg": 0.63,
-    "ga_minus_xga": 0.54,
-    "sot_pg": 4.7,
-    "sota_pg": 5.0
-   },
-   "last6": {
-    "gp": 6,
-    "w": 3,
-    "d": 1,
-    "l": 2,
-    "gf_pg": 2.5,
-    "ga_pg": 1.5,
-    "total_pg": 4.0,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.667,
-     "3.5": 0.5
-    },
-    "btts": 0.667,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.167,
-    "ppg": 1.67,
-    "xg_pg": 2.03,
-    "xga_pg": 1.2,
-    "xg_n": 6,
-    "g_minus_xg": 0.47,
-    "ga_minus_xga": 0.3,
-    "sot_pg": 5.5,
-    "sota_pg": 4.8
-   },
-   "last6_log": [
-    "20261101 H Eyupspor 5-1 (xG 5.19-0.92)",
-    "20261107 A Galatasaray 3-4 (xG 1.39-1.73)",
-    "20261121 H Rizespor 0-2 (xG 0.56-1.2)",
-    "20261128 A Gaziantep 2-1 (xG 1.34-1.83)",
-    "20261205 H Alanyaspor 1-1 (xG 1.31-0.78)",
-    "20261211 A Corum 4-0 (xG 2.38-0.76)"
-   ],
-   "last_game_date": "20261211",
-   "rest_days": 6,
+   "rest_days": 4,
    "rank": 4,
-   "points": 30
+   "points": 32
   },
   "Fenerbahce": {
    "season": {
-    "gp": 15,
+    "gp": 16,
     "w": 8,
-    "d": 3,
+    "d": 4,
     "l": 4,
-    "gf_pg": 2.6,
-    "ga_pg": 1.0,
-    "total_pg": 3.6,
+    "gf_pg": 2.44,
+    "ga_pg": 0.94,
+    "total_pg": 3.38,
     "over": {
-     "1.5": 0.933,
-     "2.5": 0.867,
-     "3.5": 0.4
+     "1.5": 0.875,
+     "2.5": 0.812,
+     "3.5": 0.375
     },
-    "btts": 0.533,
-    "clean_sheet": 0.467,
-    "failed_to_score": 0.067,
-    "ppg": 1.8,
-    "xg_pg": 2.14,
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.125,
+    "ppg": 1.75,
+    "xg_pg": 2.13,
     "xga_pg": 1.3,
-    "xg_n": 15,
-    "g_minus_xg": 0.46,
-    "ga_minus_xga": -0.3,
-    "sot_pg": 7.1,
-    "sota_pg": 4.7
+    "xg_n": 16,
+    "g_minus_xg": 0.31,
+    "ga_minus_xga": -0.36,
+    "sot_pg": 6.9,
+    "sota_pg": 4.6
    },
    "home": {
     "gp": 7,
@@ -531,118 +531,118 @@
     "sota_pg": 4.9
    },
    "away": {
-    "gp": 8,
+    "gp": 9,
     "w": 3,
-    "d": 3,
+    "d": 4,
     "l": 2,
-    "gf_pg": 2.0,
-    "ga_pg": 1.0,
-    "total_pg": 3.0,
+    "gf_pg": 1.78,
+    "ga_pg": 0.89,
+    "total_pg": 2.67,
     "over": {
-     "1.5": 0.875,
-     "2.5": 0.75,
-     "3.5": 0.375
+     "1.5": 0.778,
+     "2.5": 0.667,
+     "3.5": 0.333
     },
-    "btts": 0.5,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.125,
-    "ppg": 1.5,
-    "xg_pg": 1.51,
-    "xga_pg": 1.45,
-    "xg_n": 8,
-    "g_minus_xg": 0.49,
-    "ga_minus_xga": -0.45,
-    "sot_pg": 6.5,
-    "sota_pg": 4.5
+    "btts": 0.444,
+    "clean_sheet": 0.556,
+    "failed_to_score": 0.222,
+    "ppg": 1.44,
+    "xg_pg": 1.57,
+    "xga_pg": 1.42,
+    "xg_n": 9,
+    "g_minus_xg": 0.21,
+    "ga_minus_xga": -0.53,
+    "sot_pg": 6.1,
+    "sota_pg": 4.3
    },
    "last6": {
     "gp": 6,
     "w": 3,
-    "d": 2,
-    "l": 1,
-    "gf_pg": 2.67,
-    "ga_pg": 1.17,
-    "total_pg": 3.83,
+    "d": 3,
+    "l": 0,
+    "gf_pg": 2.5,
+    "ga_pg": 0.83,
+    "total_pg": 3.33,
     "over": {
-     "1.5": 1.0,
-     "2.5": 1.0,
+     "1.5": 0.833,
+     "2.5": 0.833,
      "3.5": 0.667
     },
-    "btts": 0.667,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.0,
-    "ppg": 1.83,
-    "xg_pg": 2.18,
-    "xga_pg": 1.34,
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.167,
+    "ppg": 2.0,
+    "xg_pg": 2.27,
+    "xga_pg": 1.31,
     "xg_n": 6,
-    "g_minus_xg": 0.49,
-    "ga_minus_xga": -0.18,
-    "sot_pg": 7.7,
-    "sota_pg": 4.8
+    "g_minus_xg": 0.24,
+    "ga_minus_xga": -0.47,
+    "sot_pg": 7.2,
+    "sota_pg": 4.3
    },
    "last6_log": [
-    "20261031 H Goztepe 1-2 (xG 1.51-1.4)",
     "20261108 A Corum 5-0 (xG 1.17-2.26)",
     "20261121 A Kocaelispor 2-2 (xG 0.58-1.39)",
     "20261129 H Erzurumspor 3-0 (xG 3.49-0.08)",
     "20261205 A Basaksehir 2-2 (xG 3.27-1.99)",
-    "20261213 H Trabzonspor 3-1 (xG 3.04-0.93)"
+    "20261213 H Trabzonspor 3-1 (xG 3.04-0.93)",
+    "20261218 A Kasimpasa 0-0 (xG 2.04-1.2)"
    ],
-   "last_game_date": "20261213",
-   "rest_days": 4,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 5,
-   "points": 27
+   "points": 28
   },
   "Kasimpasa": {
    "season": {
-    "gp": 15,
+    "gp": 16,
     "w": 7,
-    "d": 6,
+    "d": 7,
     "l": 2,
-    "gf_pg": 1.53,
-    "ga_pg": 1.07,
-    "total_pg": 2.6,
+    "gf_pg": 1.44,
+    "ga_pg": 1.0,
+    "total_pg": 2.44,
     "over": {
-     "1.5": 0.733,
-     "2.5": 0.467,
-     "3.5": 0.333
+     "1.5": 0.688,
+     "2.5": 0.438,
+     "3.5": 0.312
     },
-    "btts": 0.667,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.067,
-    "ppg": 1.8,
-    "xg_pg": 1.22,
-    "xga_pg": 1.28,
-    "xg_n": 15,
-    "g_minus_xg": 0.32,
-    "ga_minus_xga": -0.21,
-    "sot_pg": 4.3,
-    "sota_pg": 4.4
+    "btts": 0.625,
+    "clean_sheet": 0.375,
+    "failed_to_score": 0.125,
+    "ppg": 1.75,
+    "xg_pg": 1.21,
+    "xga_pg": 1.33,
+    "xg_n": 16,
+    "g_minus_xg": 0.22,
+    "ga_minus_xga": -0.33,
+    "sot_pg": 4.2,
+    "sota_pg": 4.3
    },
    "home": {
-    "gp": 7,
+    "gp": 8,
     "w": 2,
-    "d": 5,
+    "d": 6,
     "l": 0,
-    "gf_pg": 1.71,
-    "ga_pg": 1.14,
-    "total_pg": 2.86,
+    "gf_pg": 1.5,
+    "ga_pg": 1.0,
+    "total_pg": 2.5,
     "over": {
-     "1.5": 0.857,
-     "2.5": 0.571,
-     "3.5": 0.429
+     "1.5": 0.75,
+     "2.5": 0.5,
+     "3.5": 0.375
     },
-    "btts": 0.857,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.143,
-    "ppg": 1.57,
-    "xg_pg": 1.41,
-    "xga_pg": 1.17,
-    "xg_n": 7,
-    "g_minus_xg": 0.3,
-    "ga_minus_xga": -0.03,
-    "sot_pg": 5.1,
-    "sota_pg": 3.7
+    "btts": 0.75,
+    "clean_sheet": 0.25,
+    "failed_to_score": 0.25,
+    "ppg": 1.5,
+    "xg_pg": 1.39,
+    "xga_pg": 1.28,
+    "xg_n": 8,
+    "g_minus_xg": 0.11,
+    "ga_minus_xga": -0.28,
+    "sot_pg": 4.9,
+    "sota_pg": 3.6
    },
    "away": {
     "gp": 8,
@@ -674,38 +674,38 @@
     "w": 3,
     "d": 2,
     "l": 1,
-    "gf_pg": 1.67,
-    "ga_pg": 1.17,
-    "total_pg": 2.83,
+    "gf_pg": 1.33,
+    "ga_pg": 0.83,
+    "total_pg": 2.17,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.5,
-     "3.5": 0.333
+     "1.5": 0.667,
+     "2.5": 0.333,
+     "3.5": 0.167
     },
-    "btts": 0.667,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.0,
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.167,
     "ppg": 1.83,
-    "xg_pg": 1.32,
-    "xga_pg": 1.49,
+    "xg_pg": 1.3,
+    "xga_pg": 1.62,
     "xg_n": 6,
-    "g_minus_xg": 0.34,
-    "ga_minus_xga": -0.32,
-    "sot_pg": 4.8,
-    "sota_pg": 4.2
+    "g_minus_xg": 0.03,
+    "ga_minus_xga": -0.79,
+    "sot_pg": 4.3,
+    "sota_pg": 4.0
    },
    "last6_log": [
-    "20261101 H Besiktas 2-2 (xG 1.34-1.26)",
     "20261106 A Gaziantep 2-0 (xG 1.95-0.88)",
     "20261122 H Alanyaspor 2-1 (xG 2.01-1.26)",
     "20261127 A Rizespor 2-3 (xG 1.3-2.19)",
     "20261207 H Goztepe 1-1 (xG 0.64-1.41)",
-    "20261212 A Erzurumspor 1-0 (xG 0.7-1.94)"
+    "20261212 A Erzurumspor 1-0 (xG 0.7-1.94)",
+    "20261218 H Fenerbahce 0-0 (xG 1.2-2.04)"
    ],
-   "last_game_date": "20261212",
-   "rest_days": 5,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 6,
-   "points": 27
+   "points": 28
   },
   "Kocaelispor": {
    "season": {
@@ -817,7 +817,7 @@
     "20261213 H Genclerbirligi 2-1 (xG 2.5-1.14)"
    ],
    "last_game_date": "20261213",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 7,
    "points": 27
   },
@@ -931,7 +931,7 @@
     "20261213 A Rizespor 0-2 (xG 0.45-3.02)"
    ],
    "last_game_date": "20261213",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 8,
    "points": 24
   },
@@ -1045,35 +1045,35 @@
     "20261213 H Basaksehir 2-0 (xG 3.02-0.45)"
    ],
    "last_game_date": "20261213",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 9,
    "points": 23
   },
   "Goztepe": {
    "season": {
-    "gp": 15,
+    "gp": 16,
     "w": 6,
     "d": 4,
-    "l": 5,
-    "gf_pg": 1.8,
-    "ga_pg": 1.47,
-    "total_pg": 3.27,
+    "l": 6,
+    "gf_pg": 1.69,
+    "ga_pg": 1.56,
+    "total_pg": 3.25,
     "over": {
-     "1.5": 0.8,
-     "2.5": 0.667,
-     "3.5": 0.467
+     "1.5": 0.812,
+     "2.5": 0.688,
+     "3.5": 0.438
     },
-    "btts": 0.667,
-    "clean_sheet": 0.2,
-    "failed_to_score": 0.133,
-    "ppg": 1.47,
-    "xg_pg": 1.8,
-    "xga_pg": 1.42,
-    "xg_n": 15,
-    "g_minus_xg": -0.0,
-    "ga_minus_xga": 0.05,
+    "btts": 0.625,
+    "clean_sheet": 0.188,
+    "failed_to_score": 0.188,
+    "ppg": 1.38,
+    "xg_pg": 1.72,
+    "xga_pg": 1.4,
+    "xg_n": 16,
+    "g_minus_xg": -0.03,
+    "ga_minus_xga": 0.16,
     "sot_pg": 5.3,
-    "sota_pg": 4.7
+    "sota_pg": 5.0
    },
    "home": {
     "gp": 7,
@@ -1101,65 +1101,65 @@
     "sota_pg": 4.3
    },
    "away": {
-    "gp": 8,
+    "gp": 9,
     "w": 4,
     "d": 3,
-    "l": 1,
-    "gf_pg": 2.12,
-    "ga_pg": 1.38,
-    "total_pg": 3.5,
+    "l": 2,
+    "gf_pg": 1.89,
+    "ga_pg": 1.56,
+    "total_pg": 3.44,
     "over": {
-     "1.5": 0.875,
-     "2.5": 0.75,
-     "3.5": 0.5
+     "1.5": 0.889,
+     "2.5": 0.778,
+     "3.5": 0.444
     },
-    "btts": 0.75,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.0,
-    "ppg": 1.88,
-    "xg_pg": 1.62,
-    "xga_pg": 1.68,
-    "xg_n": 8,
-    "g_minus_xg": 0.51,
-    "ga_minus_xga": -0.3,
+    "btts": 0.667,
+    "clean_sheet": 0.222,
+    "failed_to_score": 0.111,
+    "ppg": 1.67,
+    "xg_pg": 1.49,
+    "xga_pg": 1.62,
+    "xg_n": 9,
+    "g_minus_xg": 0.4,
+    "ga_minus_xga": -0.06,
     "sot_pg": 4.8,
-    "sota_pg": 5.1
+    "sota_pg": 5.6
    },
    "last6": {
     "gp": 6,
-    "w": 3,
+    "w": 2,
     "d": 1,
-    "l": 2,
-    "gf_pg": 1.33,
-    "ga_pg": 1.0,
+    "l": 3,
+    "gf_pg": 1.0,
+    "ga_pg": 1.33,
     "total_pg": 2.33,
     "over": {
      "1.5": 0.667,
      "2.5": 0.5,
      "3.5": 0.167
     },
-    "btts": 0.667,
+    "btts": 0.5,
     "clean_sheet": 0.167,
-    "failed_to_score": 0.167,
-    "ppg": 1.67,
-    "xg_pg": 1.5,
-    "xga_pg": 1.03,
+    "failed_to_score": 0.333,
+    "ppg": 1.17,
+    "xg_pg": 1.34,
+    "xga_pg": 0.97,
     "xg_n": 6,
-    "g_minus_xg": -0.16,
-    "ga_minus_xga": -0.03,
-    "sot_pg": 4.7,
-    "sota_pg": 4.7
+    "g_minus_xg": -0.34,
+    "ga_minus_xga": 0.36,
+    "sot_pg": 4.5,
+    "sota_pg": 5.2
    },
    "last6_log": [
-    "20261031 A Fenerbahce 2-1 (xG 1.4-1.51)",
     "20261107 H Basaksehir 1-2 (xG 1.53-1.4)",
     "20261122 A Erzurumspor 1-0 (xG 2.02-0.95)",
     "20261130 H Trabzonspor 0-1 (xG 1.33-0.8)",
     "20261207 A Kasimpasa 1-1 (xG 1.41-0.64)",
-    "20261213 H Konyaspor 3-1 (xG 1.29-0.91)"
+    "20261213 H Konyaspor 3-1 (xG 1.29-0.91)",
+    "20261218 A Amedspor 0-3 (xG 0.48-1.14)"
    ],
-   "last_game_date": "20261213",
-   "rest_days": 4,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 10,
    "points": 22
   },
@@ -1273,7 +1273,7 @@
     "20261211 H Amedspor 0-4 (xG 0.76-2.38)"
    ],
    "last_game_date": "20261211",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 11,
    "points": 16
   },
@@ -1387,7 +1387,7 @@
     "20261213 A Kocaelispor 1-2 (xG 1.14-2.5)"
    ],
    "last_game_date": "20261213",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 12,
    "points": 15
   },
@@ -1501,7 +1501,7 @@
     "20261212 H Kasimpasa 0-1 (xG 1.94-0.7)"
    ],
    "last_game_date": "20261212",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 13,
    "points": 15
   },
@@ -1615,7 +1615,7 @@
     "20261213 A Goztepe 1-3 (xG 0.91-1.29)"
    ],
    "last_game_date": "20261213",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 14,
    "points": 14
   },
@@ -1729,7 +1729,7 @@
     "20261212 H Samsunspor 1-2 (xG 1.29-1.7)"
    ],
    "last_game_date": "20261212",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 15,
    "points": 13
   },
@@ -1843,7 +1843,7 @@
     "20261212 A Alanyaspor 2-1 (xG 1.7-1.29)"
    ],
    "last_game_date": "20261212",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 16,
    "points": 13
   },
@@ -1957,7 +1957,7 @@
     "20261214 H Besiktas 1-3 (xG 1.21-2.47)"
    ],
    "last_game_date": "20261214",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 17,
    "points": 8
   },
@@ -2071,7 +2071,7 @@
     "20261212 H Galatasaray 0-4 (xG 0.04-2.06)"
    ],
    "last_game_date": "20261212",
-   "rest_days": 5,
+   "rest_days": 6,
    "rank": 18,
    "points": 4
   }
@@ -2243,7 +2243,8 @@
   ],
   "Fenerbahce vs Kasimpasa": [
    "20250921 Kasimpasa 1-1 Fenerbahce",
-   "20260223 Fenerbahce 1-1 Kasimpasa"
+   "20260223 Fenerbahce 1-1 Kasimpasa",
+   "20261218 Kasimpasa 0-0 Fenerbahce"
   ],
   "Galatasaray vs Konyaspor": [
    "20250922 Galatasaray 3-1 Konyaspor",
@@ -2715,6 +2716,9 @@
   ],
   "Erzurumspor vs Kasimpasa": [
    "20261212 Erzurumspor 0-1 Kasimpasa"
+  ],
+  "Amedspor vs Goztepe": [
+   "20261218 Amedspor 3-0 Goztepe"
   ]
  }
 }

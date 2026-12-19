@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-18 22:06",
+  "generated_kst": "2026-12-19 21:37",
   "league": "INDO1",
   "season_start": "20260701",
-  "games": 128,
-  "last_game_date": "20261217",
+  "games": 132,
+  "last_game_date": "20261218",
   "league_avg": {
-   "games": 128,
-   "home_win": 0.516,
-   "draw": 0.227,
-   "away_win": 0.258,
+   "games": 132,
+   "home_win": 0.53,
+   "draw": 0.22,
+   "away_win": 0.25,
    "goals_pg": 2.89,
-   "home_gf_pg": 1.67,
-   "away_gf_pg": 1.22,
+   "home_gf_pg": 1.68,
+   "away_gf_pg": 1.21,
    "over": {
     "1.5": 0.773,
-    "2.5": 0.57,
-    "3.5": 0.32
+    "2.5": 0.576,
+    "3.5": 0.318
    },
-   "btts": 0.57
+   "btts": 0.576
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -113,7 +113,7 @@
     "20261217 H Isenmulang Kalteng 2-1"
    ],
    "last_game_date": "20261217",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 1,
    "points": 33
   },
@@ -207,50 +207,50 @@
     "20261216 H Madura United 1-0"
    ],
    "last_game_date": "20261216",
-   "rest_days": 1,
+   "rest_days": 2,
    "rank": 2,
    "points": 32
   },
   "Persita": {
    "season": {
-    "gp": 14,
-    "w": 8,
+    "gp": 15,
+    "w": 9,
     "d": 4,
     "l": 2,
-    "gf_pg": 2.07,
-    "ga_pg": 1.29,
-    "total_pg": 3.36,
+    "gf_pg": 2.0,
+    "ga_pg": 1.2,
+    "total_pg": 3.2,
     "over": {
-     "1.5": 0.857,
-     "2.5": 0.643,
-     "3.5": 0.429
+     "1.5": 0.8,
+     "2.5": 0.6,
+     "3.5": 0.4
     },
-    "btts": 0.786,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.071,
-    "ppg": 2.0,
-    "sot_pg": 4.6,
-    "sota_pg": 3.5
+    "btts": 0.733,
+    "clean_sheet": 0.2,
+    "failed_to_score": 0.067,
+    "ppg": 2.07,
+    "sot_pg": 4.7,
+    "sota_pg": 3.9
    },
    "home": {
-    "gp": 7,
-    "w": 4,
+    "gp": 8,
+    "w": 5,
     "d": 2,
     "l": 1,
-    "gf_pg": 1.71,
-    "ga_pg": 1.29,
-    "total_pg": 3.0,
+    "gf_pg": 1.62,
+    "ga_pg": 1.12,
+    "total_pg": 2.75,
     "over": {
-     "1.5": 0.857,
-     "2.5": 0.571,
-     "3.5": 0.286
+     "1.5": 0.75,
+     "2.5": 0.5,
+     "3.5": 0.25
     },
-    "btts": 0.857,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.143,
-    "ppg": 2.0,
-    "sot_pg": 5.3,
-    "sota_pg": 3.9
+    "btts": 0.75,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.125,
+    "ppg": 2.12,
+    "sot_pg": 5.2,
+    "sota_pg": 4.5
    },
    "away": {
     "gp": 7,
@@ -289,21 +289,115 @@
     "clean_sheet": 0.333,
     "failed_to_score": 0.0,
     "ppg": 2.17,
-    "sot_pg": 5.5,
-    "sota_pg": 3.5
+    "sot_pg": 5.7,
+    "sota_pg": 4.5
    },
    "last6_log": [
-    "20261120 A Dewa United 1-0",
     "20261126 A Borneo 3-2",
     "20261129 H Persib Bandung 2-1",
     "20261206 A PSS Sleman 2-3",
     "20261210 A Persijap Jepara 3-0",
-    "20261214 H FC Bhayangkara 1-1"
+    "20261214 H FC Bhayangkara 1-1",
+    "20261218 H Persebaya 1-0"
    ],
-   "last_game_date": "20261214",
-   "rest_days": 3,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 3,
-   "points": 28
+   "points": 31
+  },
+  "Bali United": {
+   "season": {
+    "gp": 15,
+    "w": 8,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 2.33,
+    "ga_pg": 1.27,
+    "total_pg": 3.6,
+    "over": {
+     "1.5": 0.933,
+     "2.5": 0.733,
+     "3.5": 0.467
+    },
+    "btts": 0.6,
+    "clean_sheet": 0.2,
+    "failed_to_score": 0.2,
+    "ppg": 1.73,
+    "sot_pg": 4.8,
+    "sota_pg": 4.5
+   },
+   "home": {
+    "gp": 8,
+    "w": 7,
+    "d": 1,
+    "l": 0,
+    "gf_pg": 3.5,
+    "ga_pg": 0.75,
+    "total_pg": 4.25,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.875,
+     "3.5": 0.625
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.375,
+    "failed_to_score": 0.0,
+    "ppg": 2.75,
+    "sot_pg": 6.6,
+    "sota_pg": 2.9
+   },
+   "away": {
+    "gp": 7,
+    "w": 1,
+    "d": 1,
+    "l": 5,
+    "gf_pg": 1.0,
+    "ga_pg": 1.86,
+    "total_pg": 2.86,
+    "over": {
+     "1.5": 0.857,
+     "2.5": 0.571,
+     "3.5": 0.286
+    },
+    "btts": 0.571,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.429,
+    "ppg": 0.57,
+    "sot_pg": 2.7,
+    "sota_pg": 6.3
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.5,
+    "ga_pg": 1.67,
+    "total_pg": 3.17,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 1.17,
+    "sot_pg": 3.8,
+    "sota_pg": 5.2
+   },
+   "last6_log": [
+    "20261122 A Persib Bandung 1-2",
+    "20261128 H FC Bhayangkara 4-0",
+    "20261204 H PSM Makassar 1-1",
+    "20261208 A Madura United 0-2",
+    "20261212 A Persija Jakarta 0-3",
+    "20261218 H PSIM Yogyakarta 3-2"
+   ],
+   "last_game_date": "20261218",
+   "rest_days": 0,
+   "rank": 4,
+   "points": 26
   },
   "Persib Bandung": {
    "season": {
@@ -395,8 +489,8 @@
     "20261214 H PSS Sleman 4-2"
    ],
    "last_game_date": "20261214",
-   "rest_days": 3,
-   "rank": 4,
+   "rest_days": 4,
+   "rank": 5,
    "points": 25
   },
   "Madura United": {
@@ -489,123 +583,29 @@
     "20261216 A Persija Jakarta 0-1"
    ],
    "last_game_date": "20261216",
-   "rest_days": 1,
-   "rank": 5,
-   "points": 24
-  },
-  "Bali United": {
-   "season": {
-    "gp": 14,
-    "w": 7,
-    "d": 2,
-    "l": 5,
-    "gf_pg": 2.29,
-    "ga_pg": 1.21,
-    "total_pg": 3.5,
-    "over": {
-     "1.5": 0.929,
-     "2.5": 0.714,
-     "3.5": 0.429
-    },
-    "btts": 0.571,
-    "clean_sheet": 0.214,
-    "failed_to_score": 0.214,
-    "ppg": 1.64,
-    "sot_pg": 4.8,
-    "sota_pg": 4.5
-   },
-   "home": {
-    "gp": 7,
-    "w": 6,
-    "d": 1,
-    "l": 0,
-    "gf_pg": 3.57,
-    "ga_pg": 0.57,
-    "total_pg": 4.14,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.857,
-     "3.5": 0.571
-    },
-    "btts": 0.571,
-    "clean_sheet": 0.429,
-    "failed_to_score": 0.0,
-    "ppg": 2.71,
-    "sot_pg": 6.9,
-    "sota_pg": 2.7
-   },
-   "away": {
-    "gp": 7,
-    "w": 1,
-    "d": 1,
-    "l": 5,
-    "gf_pg": 1.0,
-    "ga_pg": 1.86,
-    "total_pg": 2.86,
-    "over": {
-     "1.5": 0.857,
-     "2.5": 0.571,
-     "3.5": 0.286
-    },
-    "btts": 0.571,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.429,
-    "ppg": 0.57,
-    "sot_pg": 2.7,
-    "sota_pg": 6.3
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 1,
-    "l": 3,
-    "gf_pg": 1.5,
-    "ga_pg": 1.33,
-    "total_pg": 2.83,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.667,
-     "3.5": 0.167
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 1.17,
-    "sot_pg": 3.7,
-    "sota_pg": 4.7
-   },
-   "last6_log": [
-    "20261108 H Persik Kediri 3-0",
-    "20261122 A Persib Bandung 1-2",
-    "20261128 H FC Bhayangkara 4-0",
-    "20261204 H PSM Makassar 1-1",
-    "20261208 A Madura United 0-2",
-    "20261212 A Persija Jakarta 0-3"
-   ],
-   "last_game_date": "20261212",
-   "rest_days": 5,
+   "rest_days": 2,
    "rank": 6,
-   "points": 23
+   "points": 24
   },
   "Java United": {
    "season": {
-    "gp": 14,
+    "gp": 15,
     "w": 6,
     "d": 5,
-    "l": 3,
-    "gf_pg": 1.5,
-    "ga_pg": 1.07,
-    "total_pg": 2.57,
+    "l": 4,
+    "gf_pg": 1.47,
+    "ga_pg": 1.13,
+    "total_pg": 2.6,
     "over": {
-     "1.5": 0.786,
-     "2.5": 0.429,
-     "3.5": 0.214
+     "1.5": 0.8,
+     "2.5": 0.467,
+     "3.5": 0.2
     },
-    "btts": 0.643,
-    "clean_sheet": 0.214,
-    "failed_to_score": 0.143,
-    "ppg": 1.64,
-    "sot_pg": 5.0,
+    "btts": 0.667,
+    "clean_sheet": 0.2,
+    "failed_to_score": 0.133,
+    "ppg": 1.53,
+    "sot_pg": 4.7,
     "sota_pg": 4.1
    },
    "home": {
@@ -629,32 +629,32 @@
     "sota_pg": 3.7
    },
    "away": {
-    "gp": 7,
+    "gp": 8,
     "w": 1,
     "d": 4,
-    "l": 2,
-    "gf_pg": 1.43,
-    "ga_pg": 1.29,
-    "total_pg": 2.71,
+    "l": 3,
+    "gf_pg": 1.38,
+    "ga_pg": 1.38,
+    "total_pg": 2.75,
     "over": {
-     "1.5": 0.857,
-     "2.5": 0.429,
-     "3.5": 0.286
+     "1.5": 0.875,
+     "2.5": 0.5,
+     "3.5": 0.25
     },
-    "btts": 0.714,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.143,
-    "ppg": 1.0,
-    "sot_pg": 5.7,
-    "sota_pg": 4.4
+    "btts": 0.75,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.125,
+    "ppg": 0.88,
+    "sot_pg": 5.1,
+    "sota_pg": 4.5
    },
    "last6": {
     "gp": 6,
-    "w": 3,
+    "w": 2,
     "d": 2,
-    "l": 1,
-    "gf_pg": 1.5,
-    "ga_pg": 0.83,
+    "l": 2,
+    "gf_pg": 1.33,
+    "ga_pg": 1.0,
     "total_pg": 2.33,
     "over": {
      "1.5": 0.667,
@@ -664,20 +664,20 @@
     "btts": 0.5,
     "clean_sheet": 0.333,
     "failed_to_score": 0.167,
-    "ppg": 1.83,
-    "sot_pg": 4.3,
-    "sota_pg": 4.0
+    "ppg": 1.33,
+    "sot_pg": 3.8,
+    "sota_pg": 2.8
    },
    "last6_log": [
-    "20261108 H Persib Bandung 2-1",
     "20261121 A Persebaya 1-1",
     "20261128 A Madura United 2-2",
     "20261205 H PSIM Yogyakarta 1-0",
     "20261209 A Arema FC 3-0",
-    "20261213 H PSM Makassar 0-1"
+    "20261213 H PSM Makassar 0-1",
+    "20261218 A Persik Kediri 1-2"
    ],
-   "last_game_date": "20261213",
-   "rest_days": 4,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 7,
    "points": 23
   },
@@ -771,7 +771,7 @@
     "20261213 H Persebaya 1-0"
    ],
    "last_game_date": "20261213",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 8,
    "points": 20
   },
@@ -865,8 +865,102 @@
     "20261214 A Persita 1-1"
    ],
    "last_game_date": "20261214",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 9,
+   "points": 20
+  },
+  "Persik Kediri": {
+   "season": {
+    "gp": 15,
+    "w": 6,
+    "d": 2,
+    "l": 7,
+    "gf_pg": 1.6,
+    "ga_pg": 1.67,
+    "total_pg": 3.27,
+    "over": {
+     "1.5": 0.867,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.667,
+    "clean_sheet": 0.133,
+    "failed_to_score": 0.2,
+    "ppg": 1.33,
+    "sot_pg": 3.7,
+    "sota_pg": 3.5
+   },
+   "home": {
+    "gp": 8,
+    "w": 5,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 2.12,
+    "ga_pg": 1.62,
+    "total_pg": 3.75,
+    "over": {
+     "1.5": 0.875,
+     "2.5": 0.75,
+     "3.5": 0.5
+    },
+    "btts": 0.75,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.125,
+    "ppg": 2.0,
+    "sot_pg": 4.8,
+    "sota_pg": 3.4
+   },
+   "away": {
+    "gp": 7,
+    "w": 1,
+    "d": 1,
+    "l": 5,
+    "gf_pg": 1.0,
+    "ga_pg": 1.71,
+    "total_pg": 2.71,
+    "over": {
+     "1.5": 0.857,
+     "2.5": 0.571,
+     "3.5": 0.143
+    },
+    "btts": 0.571,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.286,
+    "ppg": 0.57,
+    "sot_pg": 2.4,
+    "sota_pg": 3.7
+   },
+   "last6": {
+    "gp": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 2.5,
+    "ga_pg": 1.83,
+    "total_pg": 4.33,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.667
+    },
+    "btts": 1.0,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.0,
+    "ppg": 1.67,
+    "sot_pg": 4.7,
+    "sota_pg": 3.3
+   },
+   "last6_log": [
+    "20261121 H PSIM Yogyakarta 2-2",
+    "20261129 A Borneo 2-3",
+    "20261204 H Isenmulang Kalteng 4-2",
+    "20261208 A PSM Makassar 1-2",
+    "20261214 H Persijap Jepara 4-1",
+    "20261218 H Java United 2-1"
+   ],
+   "last_game_date": "20261218",
+   "rest_days": 0,
+   "rank": 10,
    "points": 20
   },
   "Arema FC": {
@@ -959,8 +1053,8 @@
     "20261214 A PSIM Yogyakarta 0-2"
    ],
    "last_game_date": "20261214",
-   "rest_days": 3,
-   "rank": 10,
+   "rest_days": 4,
+   "rank": 11,
    "points": 18
   },
   "PSM Makassar": {
@@ -1053,8 +1147,8 @@
     "20261217 H Garudayaksa 2-3"
    ],
    "last_game_date": "20261217",
-   "rest_days": 0,
-   "rank": 11,
+   "rest_days": 1,
+   "rank": 12,
    "points": 18
   },
   "Isenmulang Kalteng": {
@@ -1147,103 +1241,9 @@
     "20261217 A Dewa United 1-2"
    ],
    "last_game_date": "20261217",
-   "rest_days": 0,
-   "rank": 12,
-   "points": 18
-  },
-  "Persik Kediri": {
-   "season": {
-    "gp": 14,
-    "w": 5,
-    "d": 2,
-    "l": 7,
-    "gf_pg": 1.57,
-    "ga_pg": 1.71,
-    "total_pg": 3.29,
-    "over": {
-     "1.5": 0.857,
-     "2.5": 0.643,
-     "3.5": 0.357
-    },
-    "btts": 0.643,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.214,
-    "ppg": 1.21,
-    "sot_pg": 3.6,
-    "sota_pg": 3.7
-   },
-   "home": {
-    "gp": 7,
-    "w": 4,
-    "d": 1,
-    "l": 2,
-    "gf_pg": 2.14,
-    "ga_pg": 1.71,
-    "total_pg": 3.86,
-    "over": {
-     "1.5": 0.857,
-     "2.5": 0.714,
-     "3.5": 0.571
-    },
-    "btts": 0.714,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.143,
-    "ppg": 1.86,
-    "sot_pg": 4.7,
-    "sota_pg": 3.7
-   },
-   "away": {
-    "gp": 7,
-    "w": 1,
-    "d": 1,
-    "l": 5,
-    "gf_pg": 1.0,
-    "ga_pg": 1.71,
-    "total_pg": 2.71,
-    "over": {
-     "1.5": 0.857,
-     "2.5": 0.571,
-     "3.5": 0.143
-    },
-    "btts": 0.571,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.286,
-    "ppg": 0.57,
-    "sot_pg": 2.4,
-    "sota_pg": 3.7
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 1,
-    "l": 3,
-    "gf_pg": 2.17,
-    "ga_pg": 2.17,
-    "total_pg": 4.33,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 1.0,
-     "3.5": 0.667
-    },
-    "btts": 0.833,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.167,
-    "ppg": 1.17,
-    "sot_pg": 4.0,
-    "sota_pg": 3.8
-   },
-   "last6_log": [
-    "20261108 A Bali United 0-3",
-    "20261121 H PSIM Yogyakarta 2-2",
-    "20261129 A Borneo 2-3",
-    "20261204 H Isenmulang Kalteng 4-2",
-    "20261208 A PSM Makassar 1-2",
-    "20261214 H Persijap Jepara 4-1"
-   ],
-   "last_game_date": "20261214",
-   "rest_days": 3,
+   "rest_days": 1,
    "rank": 13,
-   "points": 17
+   "points": 18
   },
   "Garudayaksa": {
    "season": {
@@ -1335,29 +1335,29 @@
     "20261217 A PSM Makassar 3-2"
    ],
    "last_game_date": "20261217",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 14,
    "points": 17
   },
   "PSIM Yogyakarta": {
    "season": {
-    "gp": 14,
+    "gp": 15,
     "w": 4,
     "d": 3,
-    "l": 7,
-    "gf_pg": 1.0,
-    "ga_pg": 1.36,
-    "total_pg": 2.36,
+    "l": 8,
+    "gf_pg": 1.07,
+    "ga_pg": 1.47,
+    "total_pg": 2.53,
     "over": {
-     "1.5": 0.714,
-     "2.5": 0.571,
-     "3.5": 0.143
+     "1.5": 0.733,
+     "2.5": 0.6,
+     "3.5": 0.2
     },
-    "btts": 0.571,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.357,
-    "ppg": 1.07,
-    "sot_pg": 3.4,
+    "btts": 0.6,
+    "clean_sheet": 0.133,
+    "failed_to_score": 0.333,
+    "ppg": 1.0,
+    "sot_pg": 3.5,
     "sota_pg": 4.4
    },
    "home": {
@@ -1381,78 +1381,78 @@
     "sota_pg": 3.2
    },
    "away": {
-    "gp": 6,
+    "gp": 7,
     "w": 0,
     "d": 2,
-    "l": 4,
-    "gf_pg": 0.5,
-    "ga_pg": 1.17,
-    "total_pg": 1.67,
+    "l": 5,
+    "gf_pg": 0.71,
+    "ga_pg": 1.43,
+    "total_pg": 2.14,
     "over": {
-     "1.5": 0.333,
-     "2.5": 0.333,
-     "3.5": 0.167
+     "1.5": 0.429,
+     "2.5": 0.429,
+     "3.5": 0.286
     },
-    "btts": 0.333,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.667,
-    "ppg": 0.33,
-    "sot_pg": 3.3,
-    "sota_pg": 5.8
+    "btts": 0.429,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.571,
+    "ppg": 0.29,
+    "sot_pg": 3.4,
+    "sota_pg": 5.7
    },
    "last6": {
     "gp": 6,
     "w": 3,
     "d": 1,
     "l": 2,
-    "gf_pg": 1.5,
-    "ga_pg": 1.17,
-    "total_pg": 2.67,
+    "gf_pg": 1.67,
+    "ga_pg": 1.33,
+    "total_pg": 3.0,
     "over": {
      "1.5": 0.833,
      "2.5": 0.667,
-     "3.5": 0.167
+     "3.5": 0.333
     },
     "btts": 0.667,
     "clean_sheet": 0.167,
     "failed_to_score": 0.167,
     "ppg": 1.67,
-    "sot_pg": 3.0,
-    "sota_pg": 3.0
+    "sot_pg": 3.3,
+    "sota_pg": 3.3
    },
    "last6_log": [
-    "20261106 H Dewa United 1-2",
     "20261121 A Persik Kediri 2-2",
     "20261128 H Persijap Jepara 2-1",
     "20261205 A Java United 0-1",
     "20261209 H PSS Sleman 2-1",
-    "20261214 H Arema FC 2-0"
+    "20261214 H Arema FC 2-0",
+    "20261218 A Bali United 2-3"
    ],
-   "last_game_date": "20261214",
-   "rest_days": 3,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 15,
    "points": 15
   },
   "Persebaya": {
    "season": {
-    "gp": 14,
+    "gp": 15,
     "w": 3,
     "d": 5,
-    "l": 6,
-    "gf_pg": 0.86,
-    "ga_pg": 1.21,
-    "total_pg": 2.07,
+    "l": 7,
+    "gf_pg": 0.8,
+    "ga_pg": 1.2,
+    "total_pg": 2.0,
     "over": {
-     "1.5": 0.571,
-     "2.5": 0.286,
-     "3.5": 0.214
+     "1.5": 0.533,
+     "2.5": 0.267,
+     "3.5": 0.2
     },
-    "btts": 0.5,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.357,
-    "ppg": 1.0,
-    "sot_pg": 3.8,
-    "sota_pg": 3.2
+    "btts": 0.467,
+    "clean_sheet": 0.133,
+    "failed_to_score": 0.4,
+    "ppg": 0.93,
+    "sot_pg": 4.1,
+    "sota_pg": 3.4
    },
    "home": {
     "gp": 8,
@@ -1475,24 +1475,24 @@
     "sota_pg": 3.9
    },
    "away": {
-    "gp": 6,
+    "gp": 7,
     "w": 1,
     "d": 1,
-    "l": 4,
-    "gf_pg": 0.33,
-    "ga_pg": 0.83,
-    "total_pg": 1.17,
+    "l": 5,
+    "gf_pg": 0.29,
+    "ga_pg": 0.86,
+    "total_pg": 1.14,
     "over": {
-     "1.5": 0.167,
+     "1.5": 0.143,
      "2.5": 0.0,
      "3.5": 0.0
     },
-    "btts": 0.167,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.667,
-    "ppg": 0.67,
-    "sot_pg": 3.0,
-    "sota_pg": 2.5
+    "btts": 0.143,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.714,
+    "ppg": 0.57,
+    "sot_pg": 3.9,
+    "sota_pg": 2.9
    },
    "last6": {
     "gp": 6,
@@ -1511,61 +1511,61 @@
     "clean_sheet": 0.0,
     "failed_to_score": 0.667,
     "ppg": 0.17,
-    "sot_pg": 2.8,
-    "sota_pg": 4.0
+    "sot_pg": 4.2,
+    "sota_pg": 5.0
    },
    "last6_log": [
-    "20261107 A Persija Jakarta 0-1",
     "20261121 H Java United 1-1",
     "20261129 A Arema FC 0-1",
     "20261206 H Persib Bandung 1-3",
     "20261209 H Dewa United 0-3",
-    "20261213 A Borneo 0-1"
+    "20261213 A Borneo 0-1",
+    "20261218 A Persita 0-1"
    ],
-   "last_game_date": "20261213",
-   "rest_days": 4,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 16,
    "points": 14
   },
   "PSS Sleman": {
    "season": {
-    "gp": 14,
-    "w": 2,
+    "gp": 15,
+    "w": 3,
     "d": 2,
     "l": 10,
-    "gf_pg": 1.43,
-    "ga_pg": 2.29,
-    "total_pg": 3.71,
+    "gf_pg": 1.47,
+    "ga_pg": 2.2,
+    "total_pg": 3.67,
     "over": {
      "1.5": 1.0,
-     "2.5": 0.929,
-     "3.5": 0.429
+     "2.5": 0.933,
+     "3.5": 0.4
     },
-    "btts": 0.857,
-    "clean_sheet": 0.071,
-    "failed_to_score": 0.071,
-    "ppg": 0.57,
+    "btts": 0.867,
+    "clean_sheet": 0.067,
+    "failed_to_score": 0.067,
+    "ppg": 0.73,
     "sot_pg": 4.1,
-    "sota_pg": 5.8
+    "sota_pg": 5.7
    },
    "home": {
-    "gp": 6,
-    "w": 2,
+    "gp": 7,
+    "w": 3,
     "d": 1,
     "l": 3,
-    "gf_pg": 1.5,
-    "ga_pg": 1.83,
-    "total_pg": 3.33,
+    "gf_pg": 1.57,
+    "ga_pg": 1.71,
+    "total_pg": 3.29,
     "over": {
      "1.5": 1.0,
-     "2.5": 0.833,
-     "3.5": 0.333
+     "2.5": 0.857,
+     "3.5": 0.286
     },
-    "btts": 0.667,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.167,
-    "ppg": 1.17,
-    "sot_pg": 4.8,
+    "btts": 0.714,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.143,
+    "ppg": 1.43,
+    "sot_pg": 4.9,
     "sota_pg": 4.0
    },
    "away": {
@@ -1590,57 +1590,57 @@
    },
    "last6": {
     "gp": 6,
-    "w": 1,
-    "d": 1,
+    "w": 2,
+    "d": 0,
     "l": 4,
-    "gf_pg": 1.5,
+    "gf_pg": 1.67,
     "ga_pg": 2.67,
-    "total_pg": 4.17,
+    "total_pg": 4.33,
     "over": {
      "1.5": 1.0,
-     "2.5": 0.833,
+     "2.5": 1.0,
      "3.5": 0.5
     },
     "btts": 0.833,
     "clean_sheet": 0.0,
     "failed_to_score": 0.167,
-    "ppg": 0.67,
-    "sot_pg": 4.8,
+    "ppg": 1.0,
+    "sot_pg": 5.0,
     "sota_pg": 6.3
    },
    "last6_log": [
-    "20261108 H FC Bhayangkara 1-1",
     "20261120 H Arema FC 0-3",
     "20261128 A Isenmulang Kalteng 2-4",
     "20261206 H Persita 3-2",
     "20261209 A PSIM Yogyakarta 1-2",
-    "20261214 A Persib Bandung 2-4"
+    "20261214 A Persib Bandung 2-4",
+    "20261218 H Persijap Jepara 2-1"
    ],
-   "last_game_date": "20261214",
-   "rest_days": 3,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 17,
-   "points": 8
+   "points": 11
   },
   "Persijap Jepara": {
    "season": {
-    "gp": 14,
+    "gp": 15,
     "w": 0,
     "d": 2,
-    "l": 12,
-    "gf_pg": 0.64,
-    "ga_pg": 2.29,
+    "l": 13,
+    "gf_pg": 0.67,
+    "ga_pg": 2.27,
     "total_pg": 2.93,
     "over": {
-     "1.5": 0.786,
-     "2.5": 0.5,
-     "3.5": 0.214
+     "1.5": 0.8,
+     "2.5": 0.533,
+     "3.5": 0.2
     },
-    "btts": 0.571,
+    "btts": 0.6,
     "clean_sheet": 0.0,
-    "failed_to_score": 0.429,
-    "ppg": 0.14,
-    "sot_pg": 3.1,
-    "sota_pg": 6.0
+    "failed_to_score": 0.4,
+    "ppg": 0.13,
+    "sot_pg": 3.2,
+    "sota_pg": 5.9
    },
    "home": {
     "gp": 7,
@@ -1663,24 +1663,24 @@
     "sota_pg": 5.7
    },
    "away": {
-    "gp": 7,
+    "gp": 8,
     "w": 0,
     "d": 1,
-    "l": 6,
-    "gf_pg": 0.57,
-    "ga_pg": 2.57,
-    "total_pg": 3.14,
+    "l": 7,
+    "gf_pg": 0.62,
+    "ga_pg": 2.5,
+    "total_pg": 3.12,
     "over": {
-     "1.5": 0.857,
-     "2.5": 0.429,
-     "3.5": 0.286
+     "1.5": 0.875,
+     "2.5": 0.5,
+     "3.5": 0.25
     },
-    "btts": 0.571,
+    "btts": 0.625,
     "clean_sheet": 0.0,
-    "failed_to_score": 0.429,
-    "ppg": 0.14,
-    "sot_pg": 2.6,
-    "sota_pg": 6.3
+    "failed_to_score": 0.375,
+    "ppg": 0.12,
+    "sot_pg": 2.8,
+    "sota_pg": 6.1
    },
    "last6": {
     "gp": 6,
@@ -1699,19 +1699,19 @@
     "clean_sheet": 0.0,
     "failed_to_score": 0.333,
     "ppg": 0.0,
-    "sot_pg": 2.5,
-    "sota_pg": 5.5
+    "sot_pg": 2.7,
+    "sota_pg": 5.3
    },
    "last6_log": [
-    "20261107 H Garudayaksa 1-2",
     "20261121 A FC Bhayangkara 0-1",
     "20261128 A PSIM Yogyakarta 1-2",
     "20261205 H Arema FC 2-4",
     "20261210 H Persita 0-3",
-    "20261214 A Persik Kediri 1-4"
+    "20261214 A Persik Kediri 1-4",
+    "20261218 A PSS Sleman 1-2"
    ],
-   "last_game_date": "20261214",
-   "rest_days": 3,
+   "last_game_date": "20261218",
+   "rest_days": 0,
    "rank": 18,
    "points": 2
   }
@@ -1761,7 +1761,8 @@
   ],
   "Persebaya vs Persita": [
    "20250816 Persita 0-1 Persebaya",
-   "20260404 Persebaya 1-0 Persita"
+   "20260404 Persebaya 1-0 Persita",
+   "20261218 Persita 1-0 Persebaya"
   ],
   "Arema FC vs PSIM Yogyakarta": [
    "20250816 PSIM Yogyakarta 1-1 Arema FC",
@@ -1837,7 +1838,8 @@
   ],
   "Java United vs Persik Kediri": [
    "20250912 Persik Kediri 2-1 Java United",
-   "20260124 Java United 4-0 Persik Kediri"
+   "20260124 Java United 4-0 Persik Kediri",
+   "20261218 Persik Kediri 2-1 Java United"
   ],
   "FC Bhayangkara vs Madura United": [
    "20250912 Madura United 0-0 FC Bhayangkara",
@@ -1870,7 +1872,8 @@
   ],
   "Bali United vs PSIM Yogyakarta": [
    "20250920 Bali United 1-3 PSIM Yogyakarta",
-   "20260223 PSIM Yogyakarta 3-3 Bali United"
+   "20260223 PSIM Yogyakarta 3-3 Bali United",
+   "20261218 Bali United 3-2 PSIM Yogyakarta"
   ],
   "Persijap Jepara vs Persita": [
    "20250921 Persijap Jepara 1-2 Persita",
@@ -2348,6 +2351,9 @@
   ],
   "Dewa United vs Isenmulang Kalteng": [
    "20261217 Dewa United 2-1 Isenmulang Kalteng"
+  ],
+  "PSS Sleman vs Persijap Jepara": [
+   "20261218 PSS Sleman 2-1 Persijap Jepara"
   ]
  }
 }
