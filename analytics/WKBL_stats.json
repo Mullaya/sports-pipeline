@@ -1,21 +1,21 @@
 {
  "meta": {
-  "generated_kst": "2026-12-21 11:53",
+  "generated_kst": "2026-12-22 00:53",
   "season_start": "20261015",
-  "games": 43,
-  "last_game_date": "20261220",
+  "games": 44,
+  "last_game_date": "20261221",
   "league_avg": {
-   "games": 43,
-   "home_win_pct": 0.488,
-   "avg_total": 133.4,
-   "avg_reg_total": 132.9,
+   "games": 44,
+   "home_win_pct": 0.477,
+   "avg_total": 133.1,
+   "avg_reg_total": 132.6,
    "ot_rate": 0.023,
    "over_rate_reg": {
-    "120.5": 0.814,
-    "125.5": 0.698,
-    "130.5": 0.605,
-    "135.5": 0.419,
-    "140.5": 0.279
+    "120.5": 0.795,
+    "125.5": 0.682,
+    "130.5": 0.591,
+    "135.5": 0.409,
+    "140.5": 0.273
    }
   },
   "league_avg_last_season": {
@@ -35,6 +35,79 @@
   "notes": "reg_* = 4쿼터까지(연장 제외) / pace = 40분당 포제션 / ortg·drtg = 100포제션당 득·실점 / 컵대회·올스타 제외 / last_rest_days 0 = 연전"
  },
  "teams": {
+  "인천 신한은행": {
+   "gp": 15,
+   "w": 9,
+   "l": 6,
+   "win_pct": 0.6,
+   "pf_pg": 68.3,
+   "pa_pg": 64.7,
+   "margin_pg": 3.5,
+   "avg_reg_total": 133.0,
+   "ot_rate": 0.0,
+   "over_rate_reg": {
+    "120.5": 0.867,
+    "125.5": 0.667,
+    "130.5": 0.467,
+    "135.5": 0.333,
+    "140.5": 0.267
+   },
+   "home": {
+    "gp": 8,
+    "w": 4,
+    "l": 4,
+    "win_pct": 0.5,
+    "pf_pg": 65.6,
+    "pa_pg": 64.0,
+    "margin_pg": 1.6,
+    "avg_reg_total": 129.6
+   },
+   "away": {
+    "gp": 7,
+    "w": 5,
+    "l": 2,
+    "win_pct": 0.714,
+    "pf_pg": 71.3,
+    "pa_pg": 65.6,
+    "margin_pg": 5.7,
+    "avg_reg_total": 136.9
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "l": 5,
+    "win_pct": 0.5,
+    "pf_pg": 69.1,
+    "pa_pg": 66.6,
+    "margin_pg": 2.5,
+    "avg_reg_total": 135.7
+   },
+   "last10_log": [
+    "20261121 @ KB 84-69 W",
+    "20261123 vs 하나은행 63-59 W",
+    "20261127 @ 삼성생명 64-74 L",
+    "20261130 @ 우리은행 51-78 L",
+    "20261205 vs BNK 74-56 W",
+    "20261206 vs 삼성생명 69-73 L",
+    "20261212 vs BNK 64-71 L",
+    "20261216 @ 우리은행 73-59 W",
+    "20261219 vs KB 77-80 L",
+    "20261221 @ 하나은행 72-47 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261221",
+   "last_rest_days": 1,
+   "b2b": {
+    "gp": 1,
+    "w": 0,
+    "l": 1,
+    "win_pct": 0.0,
+    "pf_pg": 69.0,
+    "pa_pg": 73.0,
+    "margin_pg": -4.0,
+    "avg_reg_total": 142.0
+   }
+  },
   "청주 KB스타즈": {
    "gp": 14,
    "w": 8,
@@ -106,79 +179,6 @@
     "pa_pg": 44.0,
     "margin_pg": 26.0,
     "avg_reg_total": 114.0
-   }
-  },
-  "인천 신한은행": {
-   "gp": 14,
-   "w": 8,
-   "l": 6,
-   "win_pct": 0.571,
-   "pf_pg": 68.0,
-   "pa_pg": 66.0,
-   "margin_pg": 2.0,
-   "avg_reg_total": 134.0,
-   "ot_rate": 0.0,
-   "over_rate_reg": {
-    "120.5": 0.929,
-    "125.5": 0.714,
-    "130.5": 0.5,
-    "135.5": 0.357,
-    "140.5": 0.286
-   },
-   "home": {
-    "gp": 8,
-    "w": 4,
-    "l": 4,
-    "win_pct": 0.5,
-    "pf_pg": 65.6,
-    "pa_pg": 64.0,
-    "margin_pg": 1.6,
-    "avg_reg_total": 129.6
-   },
-   "away": {
-    "gp": 6,
-    "w": 4,
-    "l": 2,
-    "win_pct": 0.667,
-    "pf_pg": 71.2,
-    "pa_pg": 68.7,
-    "margin_pg": 2.5,
-    "avg_reg_total": 139.8
-   },
-   "last10": {
-    "gp": 10,
-    "w": 5,
-    "l": 5,
-    "win_pct": 0.5,
-    "pf_pg": 68.1,
-    "pa_pg": 68.0,
-    "margin_pg": 0.1,
-    "avg_reg_total": 136.1
-   },
-   "last10_log": [
-    "20261118 vs KB 62-61 W",
-    "20261121 @ KB 84-69 W",
-    "20261123 vs 하나은행 63-59 W",
-    "20261127 @ 삼성생명 64-74 L",
-    "20261130 @ 우리은행 51-78 L",
-    "20261205 vs BNK 74-56 W",
-    "20261206 vs 삼성생명 69-73 L",
-    "20261212 vs BNK 64-71 L",
-    "20261216 @ 우리은행 73-59 W",
-    "20261219 vs KB 77-80 L"
-   ],
-   "streak": "L1",
-   "last_game_date": "20261219",
-   "last_rest_days": 2,
-   "b2b": {
-    "gp": 1,
-    "w": 0,
-    "l": 1,
-    "win_pct": 0.0,
-    "pf_pg": 69.0,
-    "pa_pg": 73.0,
-    "margin_pg": -4.0,
-    "avg_reg_total": 142.0
    }
   },
   "용인 삼성생명": {
@@ -401,31 +401,31 @@
    }
   },
   "부천 하나은행": {
-   "gp": 14,
+   "gp": 15,
    "w": 5,
-   "l": 9,
-   "win_pct": 0.357,
-   "pf_pg": 67.7,
-   "pa_pg": 70.2,
-   "margin_pg": -2.5,
-   "avg_reg_total": 136.4,
-   "ot_rate": 0.071,
+   "l": 10,
+   "win_pct": 0.333,
+   "pf_pg": 66.3,
+   "pa_pg": 70.3,
+   "margin_pg": -4.0,
+   "avg_reg_total": 135.3,
+   "ot_rate": 0.067,
    "over_rate_reg": {
-    "120.5": 0.929,
-    "125.5": 0.714,
-    "130.5": 0.714,
-    "135.5": 0.571,
-    "140.5": 0.357
+    "120.5": 0.867,
+    "125.5": 0.667,
+    "130.5": 0.667,
+    "135.5": 0.533,
+    "140.5": 0.333
    },
    "home": {
-    "gp": 7,
+    "gp": 8,
     "w": 2,
-    "l": 5,
-    "win_pct": 0.286,
-    "pf_pg": 67.3,
+    "l": 6,
+    "win_pct": 0.25,
+    "pf_pg": 64.8,
     "pa_pg": 71.6,
-    "margin_pg": -4.3,
-    "avg_reg_total": 138.9
+    "margin_pg": -6.9,
+    "avg_reg_total": 136.4
    },
    "away": {
     "gp": 7,
@@ -439,16 +439,15 @@
    },
    "last10": {
     "gp": 10,
-    "w": 5,
-    "l": 5,
-    "win_pct": 0.5,
-    "pf_pg": 67.5,
-    "pa_pg": 66.5,
-    "margin_pg": 1.0,
-    "avg_reg_total": 131.9
+    "w": 4,
+    "l": 6,
+    "win_pct": 0.4,
+    "pf_pg": 65.4,
+    "pa_pg": 67.0,
+    "margin_pg": -1.6,
+    "avg_reg_total": 130.3
    },
    "last10_log": [
-    "20261116 vs 우리은행 68-67 W",
     "20261120 vs 삼성생명 57-75 L",
     "20261123 @ 신한은행 59-63 L",
     "20261128 @ 우리은행 73-65 W",
@@ -457,11 +456,12 @@
     "20261209 @ BNK 69-53 W",
     "20261212 vs 우리은행 54-63 L",
     "20261213 vs KB 83-62 W",
-    "20261218 @ 삼성생명 86-81 W (OT)"
+    "20261218 @ 삼성생명 86-81 W (OT)",
+    "20261221 vs 신한은행 47-72 L"
    ],
-   "streak": "W2",
-   "last_game_date": "20261218",
-   "last_rest_days": 4,
+   "streak": "L1",
+   "last_game_date": "20261221",
+   "last_rest_days": 2,
    "b2b": {
     "gp": 1,
     "w": 1,
@@ -1237,67 +1237,93 @@
    {
     "name": "정현",
     "pos": "F",
-    "gp": 13,
+    "gp": 14,
     "starts": 0,
-    "last_played": "20261218",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 36.3,
-    "pts_pg": 13.8,
-    "reb_pg": 5.2,
+    "min_pg": 36.4,
+    "pts_pg": 14.0,
+    "reb_pg": 5.1,
     "ast_pg": 1.9,
     "fg3m_pg": 2.5
    },
    {
     "name": "이이지마 사키",
     "pos": "F",
-    "gp": 13,
+    "gp": 14,
     "starts": 0,
-    "last_played": "20261218",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 35.5,
-    "pts_pg": 16.2,
-    "reb_pg": 7.5,
-    "ast_pg": 3.6,
-    "fg3m_pg": 2.1
+    "min_pg": 35.2,
+    "pts_pg": 15.4,
+    "reb_pg": 7.4,
+    "ast_pg": 3.5,
+    "fg3m_pg": 1.9
    },
    {
     "name": "진안",
     "pos": "C",
-    "gp": 11,
+    "gp": 12,
     "starts": 0,
-    "last_played": "20261218",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 34.4,
-    "pts_pg": 13.8,
-    "reb_pg": 9.9,
+    "min_pg": 33.8,
+    "pts_pg": 13.3,
+    "reb_pg": 9.8,
     "ast_pg": 4.7,
     "fg3m_pg": 0.0
    },
    {
     "name": "고서연",
     "pos": "G",
-    "gp": 12,
+    "gp": 13,
     "starts": 0,
-    "last_played": "20261218",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 19.7,
-    "pts_pg": 4.8,
+    "min_pg": 19.5,
+    "pts_pg": 4.5,
     "reb_pg": 2.2,
-    "ast_pg": 1.3,
-    "fg3m_pg": 1.0
+    "ast_pg": 1.2,
+    "fg3m_pg": 0.9
    },
    {
     "name": "정예림",
     "pos": "G",
-    "gp": 9,
+    "gp": 10,
     "starts": 0,
-    "last_played": "20261218",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 24.5,
-    "pts_pg": 4.4,
+    "min_pg": 24.0,
+    "pts_pg": 4.2,
     "reb_pg": 3.4,
     "ast_pg": 1.3,
-    "fg3m_pg": 0.9
+    "fg3m_pg": 0.8
+   },
+   {
+    "name": "허유정",
+    "pos": "G",
+    "gp": 13,
+    "starts": 0,
+    "last_played": "20261221",
+    "missed_last_game": false,
+    "min_pg": 14.5,
+    "pts_pg": 5.3,
+    "reb_pg": 1.5,
+    "ast_pg": 1.1,
+    "fg3m_pg": 0.8
+   },
+   {
+    "name": "양인영",
+    "pos": "C",
+    "gp": 13,
+    "starts": 0,
+    "last_played": "20261221",
+    "missed_last_game": false,
+    "min_pg": 14.1,
+    "pts_pg": 4.4,
+    "reb_pg": 3.0,
+    "ast_pg": 1.2,
+    "fg3m_pg": 0.0
    },
    {
     "name": "스나가와 나츠키",
@@ -1311,98 +1337,72 @@
     "reb_pg": 2.7,
     "ast_pg": 1.1,
     "fg3m_pg": 0.5
-   },
-   {
-    "name": "양인영",
-    "pos": "C",
-    "gp": 12,
-    "starts": 0,
-    "last_played": "20261218",
-    "missed_last_game": false,
-    "min_pg": 14.5,
-    "pts_pg": 4.4,
-    "reb_pg": 3.2,
-    "ast_pg": 1.1,
-    "fg3m_pg": 0.0
-   },
-   {
-    "name": "허유정",
-    "pos": "G",
-    "gp": 12,
-    "starts": 0,
-    "last_played": "20261218",
-    "missed_last_game": false,
-    "min_pg": 13.8,
-    "pts_pg": 5.2,
-    "reb_pg": 1.2,
-    "ast_pg": 1.1,
-    "fg3m_pg": 0.9
    }
   ],
   "인천 신한은행": [
    {
     "name": "김지영",
     "pos": "G",
-    "gp": 13,
+    "gp": 14,
     "starts": 0,
-    "last_played": "20261219",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 36.7,
-    "pts_pg": 12.1,
-    "reb_pg": 4.7,
-    "ast_pg": 6.2,
-    "fg3m_pg": 1.8
+    "min_pg": 36.5,
+    "pts_pg": 12.3,
+    "reb_pg": 4.4,
+    "ast_pg": 6.4,
+    "fg3m_pg": 1.7
    },
    {
     "name": "홍유순",
     "pos": "F",
-    "gp": 13,
+    "gp": 14,
     "starts": 0,
-    "last_played": "20261219",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 34.3,
-    "pts_pg": 11.4,
-    "reb_pg": 7.2,
-    "ast_pg": 2.6,
-    "fg3m_pg": 1.0
-   },
-   {
-    "name": "노구치 사쿠라",
-    "pos": "F",
-    "gp": 12,
-    "starts": 0,
-    "last_played": "20261219",
-    "missed_last_game": false,
-    "min_pg": 35.9,
-    "pts_pg": 14.2,
-    "reb_pg": 10.3,
-    "ast_pg": 2.2,
-    "fg3m_pg": 0.8
+    "min_pg": 34.0,
+    "pts_pg": 11.3,
+    "reb_pg": 7.1,
+    "ast_pg": 2.7,
+    "fg3m_pg": 1.1
    },
    {
     "name": "박진영",
     "pos": "F",
+    "gp": 14,
+    "starts": 0,
+    "last_played": "20261221",
+    "missed_last_game": false,
+    "min_pg": 33.3,
+    "pts_pg": 9.9,
+    "reb_pg": 4.1,
+    "ast_pg": 2.1,
+    "fg3m_pg": 0.6
+   },
+   {
+    "name": "노구치 사쿠라",
+    "pos": "F",
     "gp": 13,
     "starts": 0,
-    "last_played": "20261219",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 33.0,
-    "pts_pg": 10.0,
-    "reb_pg": 3.9,
-    "ast_pg": 2.2,
-    "fg3m_pg": 0.6
+    "min_pg": 35.5,
+    "pts_pg": 14.0,
+    "reb_pg": 10.0,
+    "ast_pg": 2.1,
+    "fg3m_pg": 0.8
    },
    {
     "name": "신지현",
     "pos": "G",
-    "gp": 13,
+    "gp": 14,
     "starts": 0,
-    "last_played": "20261219",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 25.0,
-    "pts_pg": 10.5,
-    "reb_pg": 2.6,
-    "ast_pg": 3.0,
+    "min_pg": 25.2,
+    "pts_pg": 10.4,
+    "reb_pg": 2.9,
+    "ast_pg": 2.9,
     "fg3m_pg": 1.3
    },
    {
@@ -1421,12 +1421,12 @@
    {
     "name": "이두나",
     "pos": "F",
-    "gp": 11,
+    "gp": 12,
     "starts": 0,
-    "last_played": "20261219",
+    "last_played": "20261221",
     "missed_last_game": false,
-    "min_pg": 6.9,
-    "pts_pg": 2.8,
+    "min_pg": 6.7,
+    "pts_pg": 2.6,
     "reb_pg": 1.8,
     "ast_pg": 0.1,
     "fg3m_pg": 0.2
@@ -1569,11 +1569,11 @@
    "20261211 KB 78-66 삼성생명"
   ],
   "부천 하나은행 vs 인천 신한은행": [
-   "20260201 하나은행 76-43 신한은행",
    "20260220 신한은행 52-37 하나은행",
    "20260401 하나은행 53-77 신한은행",
    "20261114 신한은행 87-73 하나은행",
-   "20261123 하나은행 59-63 신한은행"
+   "20261123 하나은행 59-63 신한은행",
+   "20261221 신한은행 72-47 하나은행"
   ],
   "아산 우리은행 vs 용인 삼성생명": [
    "20260215 삼성생명 58-56 우리은행",
