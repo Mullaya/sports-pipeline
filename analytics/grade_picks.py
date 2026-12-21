@@ -326,6 +326,43 @@ def main():
         print(f"[경고 같은 경기 복수 픽 {len(dup)}경기] 결과가 연동되면 1개만 남길 것")
         for (d, lg, h, a), ps in dup.items():
             print(f"  {d} {lg} {a} @ {h}: " + ", ".join(f"{q['id']} {q['market']} {q['side']} {q.get('line')}" for q in ps))
+    # 파리레이 복기 — 조합 적중률과 실패 원인(어떤 다리가 깨졌는지)
+    pars = [q for q in log.get("parlays", []) if q.get("result") in ("WIN", "LOSS")]
+    if pars:
+        print("[파리레이 복기]")
+        agg = defaultdict(lambda: [0, 0])
+        for q in pars:
+            k = 0 if q["result"] == "WIN" else 1
+            agg["전체"][k] += 1
+            agg[f"{len(q['legs'])}폴더"][k] += 1
+            ps = [by_id[i] for i in q["legs"] if i in by_id]
+            # 다리 구성(마켓 조합) — 예: ML+TOTAL
+            agg["구성:" + "+".join(sorted({"ML" if p["market"] in ("ML","ML3W","ML_REG") else "HDP" if p["market"] in ("HDP","AH") else "OU" if p["market"] in ("TOTAL","OU","F5_TOTAL") else "기타" for p in ps}))][k] += 1
+            # 추정 동시 적중률 대비 실제 (est_prob 있으면)
+            if q.get("est_prob") is not None:
+                band = "추정60%+" if q["est_prob"] >= .6 else "추정45~60%" if q["est_prob"] >= .45 else "추정45%미만"
+                agg[band][k] += 1
+        for key in sorted(agg, key=str):
+            w, l = agg[key]
+            print(f"  {key}: {w}승 {l}패 ({w / (w + l) * 100:.0f}%)")
+        # 실패 조합에서 깨진 다리의 마켓·리그·별점 분포 → 어떤 다리를 빼야 적중률이 오르는지
+        bust = defaultdict(int)
+        legs_total = defaultdict(int)
+        for q in pars:
+            for i in q["legs"]:
+                p = by_id.get(i)
+                if not p or p.get("result") not in ("WIN", "LOSS"):
+                    continue
+                for tag in (f"마켓:{p['market']}", f"리그:{p['league']}", f"★{p.get('stars')}",
+                            f"방향:{str(p.get('side')).upper()}" if p["market"] in ("TOTAL", "OU") else None):
+                    if tag:
+                        legs_total[tag] += 1
+                        if p["result"] == "LOSS":
+                            bust[tag] += 1
+        print("  [조합 다리 실패율] (높을수록 조합에서 빼야 할 유형)")
+        for tag in sorted(legs_total, key=lambda t: -bust[t] / legs_total[t]):
+            if legs_total[tag] >= 2:
+                print(f"    {tag}: {bust[tag]}/{legs_total[tag]} 실패 ({bust[tag] / legs_total[tag] * 100:.0f}%)")
     if manual:
         print(f"[수동 채점 필요 {len(manual)}건] result/actual 직접 입력")
         for p in manual:
