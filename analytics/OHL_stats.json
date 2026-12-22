@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_kst": "2026-12-21 11:54",
+  "generated_kst": "2026-12-22 23:28",
   "league": "OHL",
   "season_start": "20260901",
-  "games": 323,
-  "last_game_date": "20261219",
+  "games": 324,
+  "last_game_date": "20261220",
   "points_rule": {
    "reg_win": 2,
    "ot_win": 2,
@@ -12,13 +12,13 @@
   },
   "league_avg": {
    "avg_reg_total": 6.77,
-   "reg_draw_rate": 0.214,
-   "home_win_rate": 0.576,
-   "home_reg_win_rate": 0.455,
+   "reg_draw_rate": 0.213,
+   "home_win_rate": 0.574,
+   "home_reg_win_rate": 0.454,
    "over_rate_reg": {
-    "4.5": 0.817,
-    "5.5": 0.715,
-    "6.5": 0.511
+    "4.5": 0.818,
+    "5.5": 0.716,
+    "6.5": 0.509
    }
   },
   "notes": "reg_* = 정규시간(60분) 기준 (하키 언오버 사이트 정산 기준) / w = 정규승+연장승 / shot_share = 유효슈팅 점유율 / rank_pts = 전체 승점 순위"
@@ -111,7 +111,7 @@
    ],
    "streak": "W1",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": false,
    "rank_pts": 1
   },
@@ -202,7 +202,7 @@
    ],
    "streak": "L2",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 2
   },
@@ -293,7 +293,7 @@
    ],
    "streak": "W6",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": false,
    "rank_pts": 3
   },
@@ -384,9 +384,100 @@
    ],
    "streak": "W2",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 4
+  },
+  "Peterborough Petes": {
+   "gp": 33,
+   "w": 21,
+   "reg_wins": 14,
+   "ot_wins": 7,
+   "otl": 1,
+   "l": 11,
+   "pts": 43,
+   "reg_w": 14,
+   "reg_d": 8,
+   "reg_l": 11,
+   "gf_pg": 3.85,
+   "ga_pg": 3.15,
+   "avg_reg_total": 6.76,
+   "sf_pg": null,
+   "sa_pg": null,
+   "shot_share": null,
+   "sh_pct": null,
+   "sv_pct": 0.901,
+   "pdo": null,
+   "pp_pct": null,
+   "pk_pct": null,
+   "reg_draw_rate": 0.242,
+   "over_rate_reg": {
+    "4.5": 0.818,
+    "5.5": 0.727,
+    "6.5": 0.485
+   },
+   "home": {
+    "gp": 16,
+    "w": 13,
+    "reg_wins": 9,
+    "ot_wins": 4,
+    "otl": 0,
+    "l": 3,
+    "pts": 26,
+    "reg_w": 9,
+    "reg_d": 4,
+    "reg_l": 3,
+    "gf_pg": 4.19,
+    "ga_pg": 2.56,
+    "avg_reg_total": 6.5
+   },
+   "away": {
+    "gp": 17,
+    "w": 8,
+    "reg_wins": 5,
+    "ot_wins": 3,
+    "otl": 1,
+    "l": 8,
+    "pts": 17,
+    "reg_w": 5,
+    "reg_d": 4,
+    "reg_l": 8,
+    "gf_pg": 3.53,
+    "ga_pg": 3.71,
+    "avg_reg_total": 7.0
+   },
+   "last10": {
+    "gp": 10,
+    "w": 7,
+    "reg_wins": 4,
+    "ot_wins": 3,
+    "otl": 1,
+    "l": 2,
+    "pts": 15,
+    "reg_w": 4,
+    "reg_d": 4,
+    "reg_l": 2,
+    "gf_pg": 3.8,
+    "ga_pg": 3.3,
+    "avg_reg_total": 6.7
+   },
+   "last10_log": [
+    "20261126 vs Guelph Storm 6-3 W",
+    "20261127 @ Kingston Frontenacs 3-7 L",
+    "20261203 vs Flint Firebirds 1-5 L",
+    "20261204 @ Brampton Steelheads 5-3 W",
+    "20261210 vs Oshawa Generals 2-1 OTW",
+    "20261211 @ Brantford Bulldogs 4-5 OTL",
+    "20261213 vs Brampton Steelheads 4-2 W",
+    "20261217 vs Niagara IceDogs 4-3 OTW",
+    "20261219 @ Ottawa 67s 4-3 OTW",
+    "20261220 @ Oshawa Generals 5-1 W"
+   ],
+   "streak": "W4",
+   "last_game_date": "20261220",
+   "days_since_last": 2,
+   "last_was_b2b": true,
+   "rank_pts": 5
   },
   "Sudbury Wolves": {
    "gp": 31,
@@ -475,99 +566,8 @@
    ],
    "streak": "W4",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
-   "rank_pts": 5
-  },
-  "Peterborough Petes": {
-   "gp": 32,
-   "w": 20,
-   "reg_wins": 13,
-   "ot_wins": 7,
-   "otl": 1,
-   "l": 11,
-   "pts": 41,
-   "reg_w": 13,
-   "reg_d": 8,
-   "reg_l": 11,
-   "gf_pg": 3.81,
-   "ga_pg": 3.22,
-   "avg_reg_total": 6.78,
-   "sf_pg": null,
-   "sa_pg": null,
-   "shot_share": null,
-   "sh_pct": null,
-   "sv_pct": 0.899,
-   "pdo": null,
-   "pp_pct": null,
-   "pk_pct": null,
-   "reg_draw_rate": 0.25,
-   "over_rate_reg": {
-    "4.5": 0.812,
-    "5.5": 0.719,
-    "6.5": 0.5
-   },
-   "home": {
-    "gp": 16,
-    "w": 13,
-    "reg_wins": 9,
-    "ot_wins": 4,
-    "otl": 0,
-    "l": 3,
-    "pts": 26,
-    "reg_w": 9,
-    "reg_d": 4,
-    "reg_l": 3,
-    "gf_pg": 4.19,
-    "ga_pg": 2.56,
-    "avg_reg_total": 6.5
-   },
-   "away": {
-    "gp": 16,
-    "w": 7,
-    "reg_wins": 4,
-    "ot_wins": 3,
-    "otl": 1,
-    "l": 8,
-    "pts": 15,
-    "reg_w": 4,
-    "reg_d": 4,
-    "reg_l": 8,
-    "gf_pg": 3.44,
-    "ga_pg": 3.88,
-    "avg_reg_total": 7.06
-   },
-   "last10": {
-    "gp": 10,
-    "w": 7,
-    "reg_wins": 4,
-    "ot_wins": 3,
-    "otl": 1,
-    "l": 2,
-    "pts": 15,
-    "reg_w": 4,
-    "reg_d": 4,
-    "reg_l": 2,
-    "gf_pg": 3.8,
-    "ga_pg": 3.2,
-    "avg_reg_total": 6.6
-   },
-   "last10_log": [
-    "20261122 @ London Knights 5-0 W",
-    "20261126 vs Guelph Storm 6-3 W",
-    "20261127 @ Kingston Frontenacs 3-7 L",
-    "20261203 vs Flint Firebirds 1-5 L",
-    "20261204 @ Brampton Steelheads 5-3 W",
-    "20261210 vs Oshawa Generals 2-1 OTW",
-    "20261211 @ Brantford Bulldogs 4-5 OTL",
-    "20261213 vs Brampton Steelheads 4-2 W",
-    "20261217 vs Niagara IceDogs 4-3 OTW",
-    "20261219 @ Ottawa 67s 4-3 OTW"
-   ],
-   "streak": "W3",
-   "last_game_date": "20261219",
-   "days_since_last": 2,
-   "last_was_b2b": false,
    "rank_pts": 6
   },
   "Brantford Bulldogs": {
@@ -657,7 +657,7 @@
    ],
    "streak": "L2",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 7
   },
@@ -748,7 +748,7 @@
    ],
    "streak": "W3",
    "last_game_date": "20261218",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": true,
    "rank_pts": 8
   },
@@ -839,7 +839,7 @@
    ],
    "streak": "L3",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": false,
    "rank_pts": 9
   },
@@ -930,7 +930,7 @@
    ],
    "streak": "L1",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 10
   },
@@ -1021,7 +1021,7 @@
    ],
    "streak": "L2",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 11
   },
@@ -1112,7 +1112,7 @@
    ],
    "streak": "L1",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 12
   },
@@ -1203,7 +1203,7 @@
    ],
    "streak": "L2",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 13
   },
@@ -1294,7 +1294,7 @@
    ],
    "streak": "L1",
    "last_game_date": "20261218",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": true,
    "rank_pts": 14
   },
@@ -1385,7 +1385,7 @@
    ],
    "streak": "W1",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": false,
    "rank_pts": 15
   },
@@ -1476,7 +1476,7 @@
    ],
    "streak": "L1",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": false,
    "rank_pts": 16
   },
@@ -1567,7 +1567,7 @@
    ],
    "streak": "W2",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 17
   },
@@ -1658,24 +1658,24 @@
    ],
    "streak": "W1",
    "last_game_date": "20261219",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": true,
    "rank_pts": 18
   },
   "Oshawa Generals": {
-   "gp": 31,
+   "gp": 32,
    "w": 8,
    "reg_wins": 7,
    "ot_wins": 1,
    "otl": 6,
-   "l": 17,
+   "l": 18,
    "pts": 22,
    "reg_w": 7,
    "reg_d": 7,
-   "reg_l": 17,
-   "gf_pg": 2.81,
-   "ga_pg": 3.94,
-   "avg_reg_total": 6.52,
+   "reg_l": 18,
+   "gf_pg": 2.75,
+   "ga_pg": 3.97,
+   "avg_reg_total": 6.5,
    "sf_pg": null,
    "sa_pg": null,
    "shot_share": null,
@@ -1684,26 +1684,26 @@
    "pdo": null,
    "pp_pct": null,
    "pk_pct": null,
-   "reg_draw_rate": 0.226,
+   "reg_draw_rate": 0.219,
    "over_rate_reg": {
-    "4.5": 0.742,
-    "5.5": 0.645,
-    "6.5": 0.516
+    "4.5": 0.75,
+    "5.5": 0.656,
+    "6.5": 0.5
    },
    "home": {
-    "gp": 14,
+    "gp": 15,
     "w": 5,
     "reg_wins": 4,
     "ot_wins": 1,
     "otl": 2,
-    "l": 7,
+    "l": 8,
     "pts": 12,
     "reg_w": 4,
     "reg_d": 3,
-    "reg_l": 7,
-    "gf_pg": 3.29,
-    "ga_pg": 3.79,
-    "avg_reg_total": 6.86
+    "reg_l": 8,
+    "gf_pg": 3.13,
+    "ga_pg": 3.87,
+    "avg_reg_total": 6.8
    },
    "away": {
     "gp": 17,
@@ -1731,12 +1731,11 @@
     "reg_w": 2,
     "reg_d": 1,
     "reg_l": 7,
-    "gf_pg": 2.3,
+    "gf_pg": 2.1,
     "ga_pg": 4.0,
-    "avg_reg_total": 6.2
+    "avg_reg_total": 6.0
    },
    "last10_log": [
-    "20261120 @ Kingston Frontenacs 3-5 L",
     "20261122 vs Flint Firebirds 4-3 W",
     "20261127 @ Soo Greyhounds 3-5 L",
     "20261128 @ Sudbury Wolves 0-4 L",
@@ -1745,11 +1744,12 @@
     "20261206 vs Erie Otters 5-4 W",
     "20261210 @ Peterborough Petes 1-2 OTL",
     "20261211 @ Kitchener Rangers 1-4 L",
-    "20261218 @ Ottawa 67s 1-3 L"
+    "20261218 @ Ottawa 67s 1-3 L",
+    "20261220 vs Peterborough Petes 1-5 L"
    ],
-   "streak": "L3",
-   "last_game_date": "20261218",
-   "days_since_last": 3,
+   "streak": "L4",
+   "last_game_date": "20261220",
+   "days_since_last": 2,
    "last_was_b2b": false,
    "rank_pts": 19
   },
@@ -1840,7 +1840,7 @@
    ],
    "streak": "W1",
    "last_game_date": "20261218",
-   "days_since_last": 3,
+   "days_since_last": 4,
    "last_was_b2b": true,
    "rank_pts": 20
   },
@@ -1923,7 +1923,7 @@
    ],
    "streak": "W2",
    "last_game_date": "20261122",
-   "days_since_last": 29,
+   "days_since_last": 30,
    "last_was_b2b": false,
    "rank_pts": 21
   },
@@ -1993,7 +1993,7 @@
    ],
    "streak": "W1",
    "last_game_date": "20261101",
-   "days_since_last": 50,
+   "days_since_last": 51,
    "last_was_b2b": false,
    "rank_pts": 22
   },
@@ -2063,7 +2063,7 @@
    ],
    "streak": "W1",
    "last_game_date": "20261122",
-   "days_since_last": 29,
+   "days_since_last": 30,
    "last_was_b2b": false,
    "rank_pts": 23
   },
@@ -2133,7 +2133,7 @@
    ],
    "streak": "W1",
    "last_game_date": "20261101",
-   "days_since_last": 50,
+   "days_since_last": 51,
    "last_was_b2b": false,
    "rank_pts": 24
   }
@@ -2965,33 +2965,33 @@
   "Oshawa Generals|ohl:9145": {
    "name": "Humphries M.",
    "team": "Oshawa Generals",
-   "starts": 15,
+   "starts": 16,
    "w": 5,
-   "gp_with_sv": 15,
-   "sv_pct": 0.882,
-   "gaa": 3.55,
+   "gp_with_sv": 16,
+   "sv_pct": 0.881,
+   "gaa": 3.65,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.843,
-    "gaa": 4.98
+    "sv_pct": 0.856,
+    "gaa": 4.63
    },
    "home": {
-    "gp_with_sv": 8,
-    "sv_pct": 0.868,
-    "gaa": 3.67
+    "gp_with_sv": 9,
+    "sv_pct": 0.867,
+    "gaa": 3.85
    },
    "away": {
     "gp_with_sv": 7,
     "sv_pct": 0.894,
     "gaa": 3.42
    },
-   "last_start_date": "20261211",
+   "last_start_date": "20261220",
    "log": [
-    "20261113 vs Peterborough Petes 19/24 L",
     "20261115 vs Kingston Frontenacs 26/29 W",
     "20261120 @ Kingston Frontenacs 32/37 L",
     "20261204 vs Soo Greyhounds 8/12 L",
-    "20261211 @ Kitchener Rangers 28/32 L"
+    "20261211 @ Kitchener Rangers 28/32 L",
+    "20261220 vs Peterborough Petes 31/36 L"
    ]
   },
   "Oshawa Generals|ohl:9445": {
@@ -3215,15 +3215,15 @@
   "Peterborough Petes|ohl:9087": {
    "name": "Koprowski M.",
    "team": "Peterborough Petes",
-   "starts": 15,
-   "w": 9,
-   "gp_with_sv": 15,
-   "sv_pct": 0.89,
-   "gaa": 3.19,
+   "starts": 16,
+   "w": 10,
+   "gp_with_sv": 16,
+   "sv_pct": 0.895,
+   "gaa": 3.05,
    "last5_starts": {
     "gp_with_sv": 5,
-    "sv_pct": 0.878,
-    "gaa": 3.41
+    "sv_pct": 0.899,
+    "gaa": 2.8
    },
    "home": {
     "gp_with_sv": 6,
@@ -3231,17 +3231,17 @@
     "gaa": 2.49
    },
    "away": {
-    "gp_with_sv": 9,
-    "sv_pct": 0.881,
-    "gaa": 3.67
+    "gp_with_sv": 10,
+    "sv_pct": 0.889,
+    "gaa": 3.4
    },
-   "last_start_date": "20261213",
+   "last_start_date": "20261220",
    "log": [
-    "20261105 vs Windsor Spitfires 25/29 L",
     "20261113 @ Oshawa Generals 33/37 W",
     "20261122 @ London Knights 20/20 W",
     "20261127 @ Kingston Frontenacs 23/30 L",
-    "20261213 vs Brampton Steelheads 21/23 W"
+    "20261213 vs Brampton Steelheads 21/23 W",
+    "20261220 @ Oshawa Generals 27/28 W"
    ]
   },
   "Peterborough Petes|ohl:8983": {
@@ -3865,9 +3865,9 @@
    },
    {
     "name": "Hedley R.",
-    "g": 9,
+    "g": 10,
     "a": 13,
-    "pts": 22
+    "pts": 23
    },
    {
     "name": "Kalto O.",
@@ -4011,21 +4011,21 @@
    },
    {
     "name": "Dennis C.",
-    "g": 15,
+    "g": 16,
     "a": 22,
-    "pts": 37
+    "pts": 38
    },
    {
     "name": "Levac A.",
     "g": 14,
-    "a": 23,
-    "pts": 37
+    "a": 24,
+    "pts": 38
    },
    {
     "name": "Kolarik L.",
     "g": 12,
-    "a": 14,
-    "pts": 26
+    "a": 15,
+    "pts": 27
    },
    {
     "name": "Young A.",
@@ -6828,11 +6828,11 @@
    "20261112 Sarnia Sting 0-2 North Bay Battalion"
   ],
   "Oshawa Generals | Peterborough Petes": [
-   "20260322 Peterborough Petes 7-3 Oshawa Generals",
    "20261022 Oshawa Generals 4-5 Peterborough Petes (OT)",
    "20261023 Peterborough Petes 0-5 Oshawa Generals",
    "20261113 Peterborough Petes 6-4 Oshawa Generals",
-   "20261210 Oshawa Generals 1-2 Peterborough Petes (OT)"
+   "20261210 Oshawa Generals 1-2 Peterborough Petes (OT)",
+   "20261220 Peterborough Petes 5-1 Oshawa Generals"
   ],
   "Brampton Steelheads | Ottawa 67s": [
    "20251029 Brampton Steelheads 2-3 Ottawa 67s (OT)",

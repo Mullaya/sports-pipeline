@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-21 11:53",
+  "generated_kst": "2026-12-22 23:27",
   "league": "ISL",
   "season_start": "20260701",
-  "games": 59,
-  "last_game_date": "20261220",
+  "games": 60,
+  "last_game_date": "20261221",
   "league_avg": {
-   "games": 59,
-   "home_win": 0.288,
-   "draw": 0.305,
-   "away_win": 0.407,
-   "goals_pg": 2.85,
-   "home_gf_pg": 1.36,
-   "away_gf_pg": 1.49,
+   "games": 60,
+   "home_win": 0.3,
+   "draw": 0.3,
+   "away_win": 0.4,
+   "goals_pg": 2.82,
+   "home_gf_pg": 1.35,
+   "away_gf_pg": 1.47,
    "over": {
-    "1.5": 0.78,
-    "2.5": 0.508,
-    "3.5": 0.322
+    "1.5": 0.767,
+    "2.5": 0.5,
+    "3.5": 0.317
    },
-   "btts": 0.559
+   "btts": 0.55
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -133,7 +133,7 @@
     "20261217 H East Bengal 3-3 (xG 0.97-1.01)"
    ],
    "last_game_date": "20261217",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 1,
    "points": 20
   },
@@ -247,7 +247,7 @@
     "20261217 A Mumbai City 2-2 (xG 0.84-0.89)"
    ],
    "last_game_date": "20261217",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 2,
    "points": 20
   },
@@ -361,7 +361,7 @@
     "20261212 A Inter Kashi 4-0 (xG 2.71-0.42)"
    ],
    "last_game_date": "20261212",
-   "rest_days": 8,
+   "rest_days": 9,
    "rank": 3,
    "points": 18
   },
@@ -475,7 +475,7 @@
     "20261216 H Inter Kashi 2-0 (xG 2.26-0.12)"
    ],
    "last_game_date": "20261216",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 4,
    "points": 18
   },
@@ -589,7 +589,7 @@
     "20261213 A Churchill Brothers 2-2 (xG 1.15-0.63)"
    ],
    "last_game_date": "20261213",
-   "rest_days": 7,
+   "rest_days": 8,
    "rank": 5,
    "points": 15
   },
@@ -703,7 +703,7 @@
     "20261220 A Odisha FC 0-0 (xG 0.71-1.34)"
    ],
    "last_game_date": "20261220",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 6,
    "points": 14
   },
@@ -817,7 +817,7 @@
     "20261220 H Churchill Brothers 1-2 (xG 1.08-1.65)"
    ],
    "last_game_date": "20261220",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 7,
    "points": 13
   },
@@ -931,7 +931,7 @@
     "20261214 A Kerala Blasters 0-0 (xG 0.25-0.65)"
    ],
    "last_game_date": "20261214",
-   "rest_days": 6,
+   "rest_days": 7,
    "rank": 8,
    "points": 12
   },
@@ -1045,7 +1045,7 @@
     "20261217 A Bengaluru FC 3-3 (xG 1.01-0.97)"
    ],
    "last_game_date": "20261217",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 9,
    "points": 11
   },
@@ -1159,9 +1159,123 @@
     "20261220 A SC Delhi 2-1 (xG 1.65-1.08)"
    ],
    "last_game_date": "20261220",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 10,
    "points": 10
+  },
+  "Mumbai City": {
+   "season": {
+    "gp": 10,
+    "w": 1,
+    "d": 3,
+    "l": 6,
+    "gf_pg": 0.7,
+    "ga_pg": 1.6,
+    "total_pg": 2.3,
+    "over": {
+     "1.5": 0.8,
+     "2.5": 0.3,
+     "3.5": 0.2
+    },
+    "btts": 0.4,
+    "clean_sheet": 0.2,
+    "failed_to_score": 0.5,
+    "ppg": 0.6,
+    "xg_pg": 1.13,
+    "xga_pg": 1.39,
+    "xg_n": 10,
+    "g_minus_xg": -0.43,
+    "ga_minus_xga": 0.21,
+    "sot_pg": 4.7,
+    "sota_pg": 4.9
+   },
+   "home": {
+    "gp": 4,
+    "w": 1,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 1.25,
+    "ga_pg": 1.75,
+    "total_pg": 3.0,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.5,
+     "3.5": 0.5
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.25,
+    "failed_to_score": 0.25,
+    "ppg": 1.0,
+    "xg_pg": 1.21,
+    "xga_pg": 1.4,
+    "xg_n": 4,
+    "g_minus_xg": 0.04,
+    "ga_minus_xga": 0.35,
+    "sot_pg": 5.5,
+    "sota_pg": 5.2
+   },
+   "away": {
+    "gp": 6,
+    "w": 0,
+    "d": 2,
+    "l": 4,
+    "gf_pg": 0.33,
+    "ga_pg": 1.5,
+    "total_pg": 1.83,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.167,
+     "3.5": 0.0
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.667,
+    "ppg": 0.33,
+    "xg_pg": 1.07,
+    "xga_pg": 1.38,
+    "xg_n": 6,
+    "g_minus_xg": -0.74,
+    "ga_minus_xga": 0.12,
+    "sot_pg": 4.2,
+    "sota_pg": 4.7
+   },
+   "last6": {
+    "gp": 6,
+    "w": 1,
+    "d": 1,
+    "l": 4,
+    "gf_pg": 0.5,
+    "ga_pg": 1.67,
+    "total_pg": 2.17,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.167,
+     "3.5": 0.167
+    },
+    "btts": 0.167,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.667,
+    "ppg": 0.67,
+    "xg_pg": 0.89,
+    "xga_pg": 1.57,
+    "xg_n": 6,
+    "g_minus_xg": -0.39,
+    "ga_minus_xga": 0.1,
+    "sot_pg": 4.5,
+    "sota_pg": 4.5
+   },
+   "last6_log": [
+    "20261120 A Bengaluru FC 0-2 (xG 1.2-1.56)",
+    "20261128 A Chennaiyin 0-2 (xG 0.53-2.4)",
+    "20261205 A Goa 0-2 (xG 0.9-1.95)",
+    "20261213 H East Bengal 0-2 (xG 1.16-1.41)",
+    "20261217 H Mohun Bagan 2-2 (xG 0.89-0.84)",
+    "20261221 H Inter Kashi 1-0 (xG 0.66-1.24)"
+   ],
+   "last_game_date": "20261221",
+   "rest_days": 0,
+   "rank": 11,
+   "points": 6
   },
   "Odisha FC": {
    "season": {
@@ -1273,149 +1387,35 @@
     "20261220 H Kerala Blasters 0-0 (xG 1.34-0.71)"
    ],
    "last_game_date": "20261220",
-   "rest_days": 0,
-   "rank": 11,
-   "points": 3
-  },
-  "Mumbai City": {
-   "season": {
-    "gp": 9,
-    "w": 0,
-    "d": 3,
-    "l": 6,
-    "gf_pg": 0.67,
-    "ga_pg": 1.78,
-    "total_pg": 2.44,
-    "over": {
-     "1.5": 0.889,
-     "2.5": 0.333,
-     "3.5": 0.222
-    },
-    "btts": 0.444,
-    "clean_sheet": 0.111,
-    "failed_to_score": 0.556,
-    "ppg": 0.33,
-    "xg_pg": 1.18,
-    "xga_pg": 1.41,
-    "xg_n": 9,
-    "g_minus_xg": -0.51,
-    "ga_minus_xga": 0.37,
-    "sot_pg": 4.8,
-    "sota_pg": 5.3
-   },
-   "home": {
-    "gp": 3,
-    "w": 0,
-    "d": 1,
-    "l": 2,
-    "gf_pg": 1.33,
-    "ga_pg": 2.33,
-    "total_pg": 3.67,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.667,
-     "3.5": 0.667
-    },
-    "btts": 0.667,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.333,
-    "ppg": 0.33,
-    "xg_pg": 1.39,
-    "xga_pg": 1.45,
-    "xg_n": 3,
-    "g_minus_xg": -0.06,
-    "ga_minus_xga": 0.88,
-    "sot_pg": 6.0,
-    "sota_pg": 6.7
-   },
-   "away": {
-    "gp": 6,
-    "w": 0,
-    "d": 2,
-    "l": 4,
-    "gf_pg": 0.33,
-    "ga_pg": 1.5,
-    "total_pg": 1.83,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.167,
-     "3.5": 0.0
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.667,
-    "ppg": 0.33,
-    "xg_pg": 1.07,
-    "xga_pg": 1.38,
-    "xg_n": 6,
-    "g_minus_xg": -0.74,
-    "ga_minus_xga": 0.12,
-    "sot_pg": 4.2,
-    "sota_pg": 4.7
-   },
-   "last6": {
-    "gp": 6,
-    "w": 0,
-    "d": 1,
-    "l": 5,
-    "gf_pg": 0.67,
-    "ga_pg": 2.17,
-    "total_pg": 2.83,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.333,
-     "3.5": 0.333
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.667,
-    "ppg": 0.17,
-    "xg_pg": 1.14,
-    "xga_pg": 1.71,
-    "xg_n": 6,
-    "g_minus_xg": -0.47,
-    "ga_minus_xga": 0.46,
-    "sot_pg": 5.2,
-    "sota_pg": 6.2
-   },
-   "last6_log": [
-    "20261101 H SC Delhi 2-3 (xG 2.13-2.1)",
-    "20261120 A Bengaluru FC 0-2 (xG 1.2-1.56)",
-    "20261128 A Chennaiyin 0-2 (xG 0.53-2.4)",
-    "20261205 A Goa 0-2 (xG 0.9-1.95)",
-    "20261213 H East Bengal 0-2 (xG 1.16-1.41)",
-    "20261217 H Mohun Bagan 2-2 (xG 0.89-0.84)"
-   ],
-   "last_game_date": "20261217",
-   "rest_days": 3,
+   "rest_days": 1,
    "rank": 12,
    "points": 3
   },
   "Inter Kashi": {
    "season": {
-    "gp": 9,
+    "gp": 10,
     "w": 0,
     "d": 2,
-    "l": 7,
-    "gf_pg": 0.56,
-    "ga_pg": 2.44,
-    "total_pg": 3.0,
+    "l": 8,
+    "gf_pg": 0.5,
+    "ga_pg": 2.3,
+    "total_pg": 2.8,
     "over": {
-     "1.5": 0.889,
-     "2.5": 0.556,
-     "3.5": 0.333
+     "1.5": 0.8,
+     "2.5": 0.5,
+     "3.5": 0.3
     },
-    "btts": 0.444,
+    "btts": 0.4,
     "clean_sheet": 0.0,
-    "failed_to_score": 0.556,
-    "ppg": 0.22,
-    "xg_pg": 0.34,
-    "xga_pg": 1.89,
-    "xg_n": 9,
-    "g_minus_xg": 0.22,
-    "ga_minus_xga": 0.56,
-    "sot_pg": 1.7,
-    "sota_pg": 5.9
+    "failed_to_score": 0.6,
+    "ppg": 0.2,
+    "xg_pg": 0.43,
+    "xga_pg": 1.77,
+    "xg_n": 10,
+    "g_minus_xg": 0.07,
+    "ga_minus_xga": 0.53,
+    "sot_pg": 1.6,
+    "sota_pg": 5.7
    },
    "home": {
     "gp": 8,
@@ -1443,15 +1443,15 @@
     "sota_pg": 5.8
    },
    "away": {
-    "gp": 1,
+    "gp": 2,
     "w": 0,
     "d": 0,
-    "l": 1,
+    "l": 2,
     "gf_pg": 0.0,
-    "ga_pg": 2.0,
-    "total_pg": 2.0,
+    "ga_pg": 1.5,
+    "total_pg": 1.5,
     "over": {
-     "1.5": 1.0,
+     "1.5": 0.5,
      "2.5": 0.0,
      "3.5": 0.0
     },
@@ -1459,49 +1459,49 @@
     "clean_sheet": 0.0,
     "failed_to_score": 1.0,
     "ppg": 0.0,
-    "xg_pg": 0.12,
-    "xga_pg": 2.26,
-    "xg_n": 1,
-    "g_minus_xg": -0.12,
-    "ga_minus_xga": -0.26,
+    "xg_pg": 0.68,
+    "xga_pg": 1.46,
+    "xg_n": 2,
+    "g_minus_xg": -0.68,
+    "ga_minus_xga": 0.04,
     "sot_pg": 1.0,
-    "sota_pg": 7.0
+    "sota_pg": 5.5
    },
    "last6": {
     "gp": 6,
     "w": 0,
     "d": 1,
     "l": 5,
-    "gf_pg": 0.5,
-    "ga_pg": 2.33,
-    "total_pg": 2.83,
+    "gf_pg": 0.33,
+    "ga_pg": 2.17,
+    "total_pg": 2.5,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.667,
+     "1.5": 0.667,
+     "2.5": 0.5,
      "3.5": 0.333
     },
-    "btts": 0.333,
+    "btts": 0.167,
     "clean_sheet": 0.0,
-    "failed_to_score": 0.667,
+    "failed_to_score": 0.833,
     "ppg": 0.17,
-    "xg_pg": 0.38,
-    "xga_pg": 1.83,
+    "xg_pg": 0.54,
+    "xga_pg": 1.57,
     "xg_n": 6,
-    "g_minus_xg": 0.12,
-    "ga_minus_xga": 0.5,
+    "g_minus_xg": -0.21,
+    "ga_minus_xga": 0.6,
     "sot_pg": 1.8,
-    "sota_pg": 6.3
+    "sota_pg": 6.0
    },
    "last6_log": [
-    "20261101 H Goa 1-2 (xG 0.24-2.23)",
     "20261107 H SC Delhi 0-3 (xG 1.06-2.18)",
     "20261127 H Churchill Brothers 0-1 (xG 0.16-0.28)",
     "20261205 H Mohun Bagan 2-2 (xG 0.27-1.32)",
     "20261212 H North East Utd 0-4 (xG 0.42-2.71)",
-    "20261216 A Chennaiyin 0-2 (xG 0.12-2.26)"
+    "20261216 A Chennaiyin 0-2 (xG 0.12-2.26)",
+    "20261221 A Mumbai City 0-1 (xG 1.24-0.66)"
    ],
-   "last_game_date": "20261216",
-   "rest_days": 4,
+   "last_game_date": "20261221",
+   "rest_days": 0,
    "rank": 13,
    "points": 2
   }
@@ -1589,7 +1589,8 @@
    "20261209 Mohun Bagan 0-1 Bengaluru FC"
   ],
   "Inter Kashi vs Mumbai City": [
-   "20260315 Inter Kashi 1-2 Mumbai City"
+   "20260315 Inter Kashi 1-2 Mumbai City",
+   "20261221 Mumbai City 1-0 Inter Kashi"
   ],
   "Goa vs Punjab": [
    "20260316 Punjab 1-1 Goa"
