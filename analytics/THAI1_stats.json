@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-24 23:09",
+  "generated_kst": "2026-12-25 12:34",
   "league": "THAI1",
   "season_start": "20260701",
-  "games": 103,
-  "last_game_date": "20261223",
+  "games": 105,
+  "last_game_date": "20261224",
   "league_avg": {
-   "games": 103,
-   "home_win": 0.398,
-   "draw": 0.243,
-   "away_win": 0.359,
-   "goals_pg": 2.98,
+   "games": 105,
+   "home_win": 0.39,
+   "draw": 0.248,
+   "away_win": 0.362,
+   "goals_pg": 2.99,
    "home_gf_pg": 1.57,
-   "away_gf_pg": 1.41,
+   "away_gf_pg": 1.42,
    "over": {
-    "1.5": 0.796,
-    "2.5": 0.573,
-    "3.5": 0.34
+    "1.5": 0.8,
+    "2.5": 0.571,
+    "3.5": 0.343
    },
-   "btts": 0.612
+   "btts": 0.619
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -133,7 +133,7 @@
     "20261223 A Rasisalai Utd 0-2 (xG 2.53-0.82)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 1,
    "points": 27
   },
@@ -247,7 +247,7 @@
     "20261223 A Uthai Thani 1-1 (xG 0.6-1.49)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 2,
    "points": 25
   },
@@ -361,7 +361,7 @@
     "20261222 H Chiangrai Utd 0-1 (xG 0.91-0.93)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 1,
+   "rest_days": 2,
    "rank": 3,
    "points": 23
   },
@@ -475,7 +475,7 @@
     "20261222 H Sisaket United 4-1 (xG 1.65-0.75)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 1,
+   "rest_days": 2,
    "rank": 4,
    "points": 22
   },
@@ -589,9 +589,123 @@
     "20261212 H Ratchaburi 2-0 (xG 0.48-1.78)"
    ],
    "last_game_date": "20261212",
-   "rest_days": 11,
+   "rest_days": 12,
    "rank": 5,
    "points": 21
+  },
+  "Ratchaburi": {
+   "season": {
+    "gp": 13,
+    "w": 6,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 1.92,
+    "ga_pg": 1.31,
+    "total_pg": 3.23,
+    "over": {
+     "1.5": 0.846,
+     "2.5": 0.615,
+     "3.5": 0.308
+    },
+    "btts": 0.615,
+    "clean_sheet": 0.231,
+    "failed_to_score": 0.154,
+    "ppg": 1.54,
+    "xg_pg": 1.55,
+    "xga_pg": 1.19,
+    "xg_n": 13,
+    "g_minus_xg": 0.38,
+    "ga_minus_xga": 0.12,
+    "sot_pg": 5.9,
+    "sota_pg": 4.4
+   },
+   "home": {
+    "gp": 7,
+    "w": 3,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.86,
+    "ga_pg": 1.0,
+    "total_pg": 2.86,
+    "over": {
+     "1.5": 0.714,
+     "2.5": 0.571,
+     "3.5": 0.286
+    },
+    "btts": 0.429,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.143,
+    "ppg": 1.43,
+    "xg_pg": 1.54,
+    "xga_pg": 0.87,
+    "xg_n": 7,
+    "g_minus_xg": 0.32,
+    "ga_minus_xga": 0.13,
+    "sot_pg": 5.9,
+    "sota_pg": 3.1
+   },
+   "away": {
+    "gp": 6,
+    "w": 3,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 2.0,
+    "ga_pg": 1.67,
+    "total_pg": 3.67,
+    "over": {
+     "1.5": 1.0,
+     "2.5": 0.667,
+     "3.5": 0.333
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.0,
+    "failed_to_score": 0.167,
+    "ppg": 1.67,
+    "xg_pg": 1.56,
+    "xga_pg": 1.56,
+    "xg_n": 6,
+    "g_minus_xg": 0.44,
+    "ga_minus_xga": 0.11,
+    "sot_pg": 6.0,
+    "sota_pg": 5.8
+   },
+   "last6": {
+    "gp": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3,
+    "gf_pg": 1.33,
+    "ga_pg": 1.5,
+    "total_pg": 2.83,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.5,
+     "3.5": 0.333
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 1.17,
+    "xg_pg": 1.81,
+    "xga_pg": 1.06,
+    "xg_n": 6,
+    "g_minus_xg": -0.48,
+    "ga_minus_xga": 0.44,
+    "sot_pg": 5.8,
+    "sota_pg": 3.5
+   },
+   "last6_log": [
+    "20261108 H Buriram 1-2 (xG 1.48-0.79)",
+    "20261121 H Prachuap 0-1 (xG 1.59-0.37)",
+    "20261206 H Uthai Thani 2-2 (xG 1.81-2.24)",
+    "20261212 A Port FC 0-2 (xG 1.78-0.48)",
+    "20261220 H Pattani 2-0 (xG 2.74-0.52)",
+    "20261224 A Lamphun Warrior 3-2 (xG 1.46-1.98)"
+   ],
+   "last_game_date": "20261224",
+   "rest_days": 0,
+   "rank": 6,
+   "points": 20
   },
   "Ayutthaya Utd": {
    "season": {
@@ -703,8 +817,8 @@
     "20261220 A Chonburi 1-1 (xG 1.59-1.46)"
    ],
    "last_game_date": "20261220",
-   "rest_days": 3,
-   "rank": 6,
+   "rest_days": 4,
+   "rank": 7,
    "points": 20
   },
   "Pathum United": {
@@ -817,8 +931,8 @@
     "20261223 A Sukhothai 1-0 (xG 0.48-0.74)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 0,
-   "rank": 7,
+   "rest_days": 1,
+   "rank": 8,
    "points": 19
   },
   "Sisaket United": {
@@ -931,123 +1045,9 @@
     "20261222 A Rayong FC 1-4 (xG 0.75-1.65)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 1,
-   "rank": 8,
-   "points": 18
-  },
-  "Ratchaburi": {
-   "season": {
-    "gp": 12,
-    "w": 5,
-    "d": 2,
-    "l": 5,
-    "gf_pg": 1.83,
-    "ga_pg": 1.25,
-    "total_pg": 3.08,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.583,
-     "3.5": 0.25
-    },
-    "btts": 0.583,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.167,
-    "ppg": 1.42,
-    "xg_pg": 1.56,
-    "xga_pg": 1.12,
-    "xg_n": 12,
-    "g_minus_xg": 0.28,
-    "ga_minus_xga": 0.13,
-    "sot_pg": 6.1,
-    "sota_pg": 4.2
-   },
-   "home": {
-    "gp": 7,
-    "w": 3,
-    "d": 1,
-    "l": 3,
-    "gf_pg": 1.86,
-    "ga_pg": 1.0,
-    "total_pg": 2.86,
-    "over": {
-     "1.5": 0.714,
-     "2.5": 0.571,
-     "3.5": 0.286
-    },
-    "btts": 0.429,
-    "clean_sheet": 0.429,
-    "failed_to_score": 0.143,
-    "ppg": 1.43,
-    "xg_pg": 1.54,
-    "xga_pg": 0.87,
-    "xg_n": 7,
-    "g_minus_xg": 0.32,
-    "ga_minus_xga": 0.13,
-    "sot_pg": 5.9,
-    "sota_pg": 3.1
-   },
-   "away": {
-    "gp": 5,
-    "w": 2,
-    "d": 1,
-    "l": 2,
-    "gf_pg": 1.8,
-    "ga_pg": 1.6,
-    "total_pg": 3.4,
-    "over": {
-     "1.5": 1.0,
-     "2.5": 0.6,
-     "3.5": 0.2
-    },
-    "btts": 0.8,
-    "clean_sheet": 0.0,
-    "failed_to_score": 0.2,
-    "ppg": 1.4,
-    "xg_pg": 1.58,
-    "xga_pg": 1.48,
-    "xg_n": 5,
-    "g_minus_xg": 0.22,
-    "ga_minus_xga": 0.12,
-    "sot_pg": 6.4,
-    "sota_pg": 5.8
-   },
-   "last6": {
-    "gp": 6,
-    "w": 2,
-    "d": 1,
-    "l": 3,
-    "gf_pg": 1.67,
-    "ga_pg": 1.5,
-    "total_pg": 3.17,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.5,
-     "3.5": 0.333
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.333,
-    "ppg": 1.17,
-    "xg_pg": 2.08,
-    "xga_pg": 0.92,
-    "xg_n": 6,
-    "g_minus_xg": -0.41,
-    "ga_minus_xga": 0.58,
-    "sot_pg": 6.7,
-    "sota_pg": 3.7
-   },
-   "last6_log": [
-    "20261030 A Sisaket United 5-2 (xG 3.08-1.13)",
-    "20261108 H Buriram 1-2 (xG 1.48-0.79)",
-    "20261121 H Prachuap 0-1 (xG 1.59-0.37)",
-    "20261206 H Uthai Thani 2-2 (xG 1.81-2.24)",
-    "20261212 A Port FC 0-2 (xG 1.78-0.48)",
-    "20261220 H Pattani 2-0 (xG 2.74-0.52)"
-   ],
-   "last_game_date": "20261220",
-   "rest_days": 3,
+   "rest_days": 2,
    "rank": 9,
-   "points": 17
+   "points": 18
   },
   "Uthai Thani": {
    "season": {
@@ -1159,7 +1159,7 @@
     "20261223 H Buriram 1-1 (xG 1.49-0.6)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 10,
    "points": 17
   },
@@ -1273,7 +1273,7 @@
     "20261222 A Bangkok Utd 1-0 (xG 0.93-0.91)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 1,
+   "rest_days": 2,
    "rank": 11,
    "points": 16
   },
@@ -1387,35 +1387,35 @@
     "20261223 H Pathum United 0-1 (xG 0.74-0.48)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 12,
    "points": 16
   },
   "Chonburi": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 4,
-    "d": 2,
+    "d": 3,
     "l": 7,
-    "gf_pg": 1.23,
-    "ga_pg": 1.46,
-    "total_pg": 2.69,
+    "gf_pg": 1.21,
+    "ga_pg": 1.43,
+    "total_pg": 2.64,
     "over": {
-     "1.5": 0.769,
-     "2.5": 0.538,
-     "3.5": 0.154
+     "1.5": 0.786,
+     "2.5": 0.5,
+     "3.5": 0.143
     },
-    "btts": 0.615,
-    "clean_sheet": 0.154,
-    "failed_to_score": 0.231,
-    "ppg": 1.08,
+    "btts": 0.643,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.214,
+    "ppg": 1.07,
     "xg_pg": 1.25,
-    "xga_pg": 1.18,
-    "xg_n": 13,
-    "g_minus_xg": -0.02,
+    "xga_pg": 1.15,
+    "xg_n": 14,
+    "g_minus_xg": -0.04,
     "ga_minus_xga": 0.28,
     "sot_pg": 4.5,
-    "sota_pg": 4.8
+    "sota_pg": 4.6
    },
    "home": {
     "gp": 7,
@@ -1443,29 +1443,29 @@
     "sota_pg": 4.4
    },
    "away": {
-    "gp": 6,
+    "gp": 7,
     "w": 2,
-    "d": 1,
+    "d": 2,
     "l": 3,
     "gf_pg": 1.0,
-    "ga_pg": 1.33,
-    "total_pg": 2.33,
+    "ga_pg": 1.29,
+    "total_pg": 2.29,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.5,
+     "1.5": 0.857,
+     "2.5": 0.429,
      "3.5": 0.0
     },
-    "btts": 0.5,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.333,
-    "ppg": 1.17,
-    "xg_pg": 0.63,
-    "xga_pg": 1.26,
-    "xg_n": 6,
-    "g_minus_xg": 0.37,
-    "ga_minus_xga": 0.07,
-    "sot_pg": 3.2,
-    "sota_pg": 5.2
+    "btts": 0.571,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.286,
+    "ppg": 1.14,
+    "xg_pg": 0.72,
+    "xga_pg": 1.18,
+    "xg_n": 7,
+    "g_minus_xg": 0.28,
+    "ga_minus_xga": 0.11,
+    "sot_pg": 3.4,
+    "sota_pg": 4.9
    },
    "last6": {
     "gp": 6,
@@ -1484,76 +1484,76 @@
     "clean_sheet": 0.167,
     "failed_to_score": 0.167,
     "ppg": 1.33,
-    "xg_pg": 1.35,
-    "xga_pg": 1.57,
+    "xg_pg": 1.51,
+    "xga_pg": 1.41,
     "xg_n": 6,
-    "g_minus_xg": 0.15,
-    "ga_minus_xga": -0.07,
-    "sot_pg": 5.0,
-    "sota_pg": 5.5
+    "g_minus_xg": -0.01,
+    "ga_minus_xga": 0.09,
+    "sot_pg": 5.5,
+    "sota_pg": 5.0
    },
    "last6_log": [
-    "20261107 A Port FC 1-1 (xG 0.35-1.6)",
     "20261121 H Uthai Thani 1-2 (xG 2.61-1.25)",
     "20261128 A Lamphun Warrior 0-3 (xG 0.64-2.46)",
     "20261205 H Rasisalai Utd 4-2 (xG 2.58-1.43)",
     "20261213 A Bangkok Utd 2-0 (xG 0.49-1.06)",
-    "20261220 H Ayutthaya Utd 1-1 (xG 1.46-1.59)"
+    "20261220 H Ayutthaya Utd 1-1 (xG 1.46-1.59)",
+    "20261224 A Pattani 1-1 (xG 1.26-0.66)"
    ],
-   "last_game_date": "20261220",
-   "rest_days": 3,
+   "last_game_date": "20261224",
+   "rest_days": 0,
    "rank": 13,
-   "points": 14
+   "points": 15
   },
   "Lamphun Warrior": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 4,
     "d": 2,
-    "l": 7,
-    "gf_pg": 1.46,
-    "ga_pg": 2.0,
-    "total_pg": 3.46,
+    "l": 8,
+    "gf_pg": 1.5,
+    "ga_pg": 2.07,
+    "total_pg": 3.57,
     "over": {
-     "1.5": 0.923,
-     "2.5": 0.692,
-     "3.5": 0.538
+     "1.5": 0.929,
+     "2.5": 0.714,
+     "3.5": 0.571
     },
-    "btts": 0.538,
-    "clean_sheet": 0.308,
-    "failed_to_score": 0.231,
-    "ppg": 1.08,
-    "xg_pg": 1.43,
+    "btts": 0.571,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.214,
+    "ppg": 1.0,
+    "xg_pg": 1.47,
     "xga_pg": 1.5,
-    "xg_n": 13,
+    "xg_n": 14,
     "g_minus_xg": 0.03,
-    "ga_minus_xga": 0.5,
+    "ga_minus_xga": 0.58,
     "sot_pg": 5.8,
-    "sota_pg": 5.2
+    "sota_pg": 5.1
    },
    "home": {
-    "gp": 6,
+    "gp": 7,
     "w": 2,
     "d": 1,
-    "l": 3,
-    "gf_pg": 1.5,
-    "ga_pg": 1.67,
-    "total_pg": 3.17,
+    "l": 4,
+    "gf_pg": 1.57,
+    "ga_pg": 1.86,
+    "total_pg": 3.43,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.667,
-     "3.5": 0.5
+     "1.5": 0.857,
+     "2.5": 0.714,
+     "3.5": 0.571
     },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 1.17,
-    "xg_pg": 1.79,
-    "xga_pg": 1.08,
-    "xg_n": 6,
-    "g_minus_xg": -0.29,
-    "ga_minus_xga": 0.59,
-    "sot_pg": 7.0,
+    "btts": 0.571,
+    "clean_sheet": 0.286,
+    "failed_to_score": 0.286,
+    "ppg": 1.0,
+    "xg_pg": 1.82,
+    "xga_pg": 1.13,
+    "xg_n": 7,
+    "g_minus_xg": -0.25,
+    "ga_minus_xga": 0.72,
+    "sot_pg": 6.9,
     "sota_pg": 4.3
    },
    "away": {
@@ -1584,91 +1584,91 @@
    "last6": {
     "gp": 6,
     "w": 1,
-    "d": 1,
-    "l": 4,
-    "gf_pg": 1.17,
-    "ga_pg": 2.67,
-    "total_pg": 3.83,
+    "d": 0,
+    "l": 5,
+    "gf_pg": 1.5,
+    "ga_pg": 3.17,
+    "total_pg": 4.67,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.833,
-     "3.5": 0.667
+     "1.5": 1.0,
+     "2.5": 1.0,
+     "3.5": 0.833
     },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.333,
-    "ppg": 0.67,
-    "xg_pg": 1.08,
-    "xga_pg": 1.89,
+    "btts": 0.667,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 0.5,
+    "xg_pg": 1.33,
+    "xga_pg": 2.1,
     "xg_n": 6,
-    "g_minus_xg": 0.09,
-    "ga_minus_xga": 0.78,
-    "sot_pg": 4.7,
-    "sota_pg": 6.2
+    "g_minus_xg": 0.17,
+    "ga_minus_xga": 1.07,
+    "sot_pg": 5.0,
+    "sota_pg": 6.8
    },
    "last6_log": [
-    "20261106 H Sukhothai 0-0 (xG 0.47-0.21)",
     "20261122 A Chiangrai Utd 0-5 (xG 0.59-2.79)",
     "20261128 H Chonburi 3-0 (xG 2.46-0.64)",
     "20261205 A Sisaket United 1-3 (xG 0.97-2.39)",
     "20261212 H Prachuap 2-3 (xG 1.52-2.35)",
-    "20261220 A Buriram 1-5 (xG 0.47-2.95)"
+    "20261220 A Buriram 1-5 (xG 0.47-2.95)",
+    "20261224 H Ratchaburi 2-3 (xG 1.98-1.46)"
    ],
-   "last_game_date": "20261220",
-   "rest_days": 3,
+   "last_game_date": "20261224",
+   "rest_days": 0,
    "rank": 14,
    "points": 14
   },
   "Pattani": {
    "season": {
-    "gp": 13,
+    "gp": 14,
     "w": 2,
-    "d": 2,
+    "d": 3,
     "l": 9,
-    "gf_pg": 0.92,
-    "ga_pg": 2.46,
-    "total_pg": 3.38,
-    "over": {
-     "1.5": 0.846,
-     "2.5": 0.769,
-     "3.5": 0.462
-    },
-    "btts": 0.615,
-    "clean_sheet": 0.077,
-    "failed_to_score": 0.385,
-    "ppg": 0.62,
-    "xg_pg": 0.91,
-    "xga_pg": 1.76,
-    "xg_n": 13,
-    "g_minus_xg": 0.01,
-    "ga_minus_xga": 0.7,
-    "sot_pg": 3.8,
-    "sota_pg": 6.8
-   },
-   "home": {
-    "gp": 7,
-    "w": 1,
-    "d": 2,
-    "l": 4,
-    "gf_pg": 0.86,
-    "ga_pg": 2.43,
+    "gf_pg": 0.93,
+    "ga_pg": 2.36,
     "total_pg": 3.29,
     "over": {
-     "1.5": 0.714,
+     "1.5": 0.857,
      "2.5": 0.714,
      "3.5": 0.429
     },
-    "btts": 0.571,
-    "clean_sheet": 0.143,
-    "failed_to_score": 0.429,
-    "ppg": 0.71,
-    "xg_pg": 1.01,
-    "xga_pg": 1.67,
-    "xg_n": 7,
-    "g_minus_xg": -0.16,
-    "ga_minus_xga": 0.76,
-    "sot_pg": 4.1,
-    "sota_pg": 6.1
+    "btts": 0.643,
+    "clean_sheet": 0.071,
+    "failed_to_score": 0.357,
+    "ppg": 0.64,
+    "xg_pg": 0.89,
+    "xga_pg": 1.72,
+    "xg_n": 14,
+    "g_minus_xg": 0.04,
+    "ga_minus_xga": 0.63,
+    "sot_pg": 3.8,
+    "sota_pg": 6.6
+   },
+   "home": {
+    "gp": 8,
+    "w": 1,
+    "d": 3,
+    "l": 4,
+    "gf_pg": 0.88,
+    "ga_pg": 2.25,
+    "total_pg": 3.12,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.625,
+     "3.5": 0.375
+    },
+    "btts": 0.625,
+    "clean_sheet": 0.125,
+    "failed_to_score": 0.375,
+    "ppg": 0.75,
+    "xg_pg": 0.97,
+    "xga_pg": 1.62,
+    "xg_n": 8,
+    "g_minus_xg": -0.1,
+    "ga_minus_xga": 0.63,
+    "sot_pg": 4.0,
+    "sota_pg": 6.0
    },
    "away": {
     "gp": 6,
@@ -1698,40 +1698,40 @@
    "last6": {
     "gp": 6,
     "w": 0,
-    "d": 1,
-    "l": 5,
+    "d": 2,
+    "l": 4,
     "gf_pg": 0.83,
-    "ga_pg": 3.33,
-    "total_pg": 4.17,
+    "ga_pg": 3.17,
+    "total_pg": 4.0,
     "over": {
      "1.5": 1.0,
-     "2.5": 0.833,
+     "2.5": 0.667,
      "3.5": 0.667
     },
     "btts": 0.667,
     "clean_sheet": 0.0,
     "failed_to_score": 0.333,
-    "ppg": 0.17,
-    "xg_pg": 0.89,
-    "xga_pg": 1.93,
+    "ppg": 0.33,
+    "xg_pg": 0.93,
+    "xga_pg": 1.99,
     "xg_n": 6,
-    "g_minus_xg": -0.06,
-    "ga_minus_xga": 1.41,
-    "sot_pg": 4.5,
+    "g_minus_xg": -0.1,
+    "ga_minus_xga": 1.18,
+    "sot_pg": 4.3,
     "sota_pg": 7.2
    },
    "last6_log": [
-    "20261107 A Ayutthaya Utd 1-2 (xG 0.42-0.88)",
     "20261121 H Sukhothai 1-5 (xG 1.95-2.56)",
     "20261128 H Chiangrai Utd 1-5 (xG 0.58-1.72)",
     "20261205 A Bangkok Utd 0-4 (xG 0.32-2.96)",
     "20261213 H Rayong FC 2-2 (xG 1.58-0.7)",
-    "20261220 A Ratchaburi 0-2 (xG 0.52-2.74)"
+    "20261220 A Ratchaburi 0-2 (xG 0.52-2.74)",
+    "20261224 H Chonburi 1-1 (xG 0.66-1.26)"
    ],
-   "last_game_date": "20261220",
-   "rest_days": 3,
+   "last_game_date": "20261224",
+   "rest_days": 0,
    "rank": 15,
-   "points": 8
+   "points": 9
   },
   "Rasisalai Utd": {
    "season": {
@@ -1843,7 +1843,7 @@
     "20261223 H Prachuap 2-0 (xG 0.82-2.53)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 16,
    "points": 7
   }
@@ -2034,7 +2034,8 @@
   ],
   "Lamphun Warrior vs Ratchaburi": [
    "20251018 Ratchaburi 5-0 Lamphun Warrior",
-   "20260411 Lamphun Warrior 1-2 Ratchaburi"
+   "20260411 Lamphun Warrior 1-2 Ratchaburi",
+   "20261224 Lamphun Warrior 2-3 Ratchaburi"
   ],
   "Ayutthaya Utd vs Pathum United": [
    "20251018 Pathum United 1-0 Ayutthaya Utd",
@@ -2339,6 +2340,9 @@
   ],
   "Prachuap vs Rasisalai Utd": [
    "20261223 Rasisalai Utd 2-0 Prachuap"
+  ],
+  "Chonburi vs Pattani": [
+   "20261224 Pattani 1-1 Chonburi"
   ]
  }
 }
