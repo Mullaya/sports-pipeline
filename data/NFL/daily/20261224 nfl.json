@@ -1,0 +1,958 @@
+{
+  "date": "20261224",
+  "league": "NFL",
+  "games": [
+    {
+      "game_id": "401873140",
+      "game_type": "REG",
+      "season": 2026,
+      "week": 16,
+      "start_utc": "2026-12-25T01:15Z",
+      "venue": "Lincoln Financial Field",
+      "indoor": false,
+      "neutral_site": false,
+      "weather": null,
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "home_abbrev": "PHI",
+      "away_abbrev": "HOU",
+      "home_score": 13,
+      "away_score": 17,
+      "total_points": 30,
+      "overtime": false,
+      "winner": "HOU",
+      "home_record": "4-11",
+      "away_record": "6-9",
+      "quarter_scores": {
+        "home": [
+          0,
+          7,
+          3,
+          3
+        ],
+        "away": [
+          7,
+          3,
+          0,
+          7
+        ]
+      },
+      "closing_line": {
+        "provider": "DraftKings",
+        "details": "HOU -6.5",
+        "home_spread": 6.5,
+        "total": 35.5,
+        "home_ml": 244,
+        "away_ml": -300
+      },
+      "ats_winner": "PHI",
+      "ou_result": "UNDER",
+      "home_stats": {
+        "firstDowns": "13",
+        "firstDownsPassing": "7",
+        "firstDownsRushing": "5",
+        "firstDownsPenalty": "1",
+        "thirdDownEff": "2-14",
+        "fourthDownEff": "1-2",
+        "totalOffensivePlays": "57",
+        "totalYards": "217",
+        "yardsPerPlay": "3.8",
+        "totalDrives": "13",
+        "netPassingYards": "101",
+        "completionAttempts": "14/26",
+        "yardsPerPass": "3.5",
+        "interceptions": "0",
+        "sacksYardsLost": "3-18",
+        "rushingYards": "116",
+        "rushingAttempts": "28",
+        "yardsPerRushAttempt": "4.1",
+        "redZoneAttempts": "1-2",
+        "totalPenaltiesYards": "5-50",
+        "turnovers": "1",
+        "fumblesLost": "1",
+        "defensiveTouchdowns": "0",
+        "possessionTime": "26:45"
+      },
+      "away_stats": {
+        "firstDowns": "17",
+        "firstDownsPassing": "7",
+        "firstDownsRushing": "8",
+        "firstDownsPenalty": "2",
+        "thirdDownEff": "6-17",
+        "fourthDownEff": "0-0",
+        "totalOffensivePlays": "65",
+        "totalYards": "256",
+        "yardsPerPlay": "3.9",
+        "totalDrives": "14",
+        "netPassingYards": "114",
+        "completionAttempts": "16/28",
+        "yardsPerPass": "4.1",
+        "interceptions": "0",
+        "sacksYardsLost": "0-0",
+        "rushingYards": "142",
+        "rushingAttempts": "37",
+        "yardsPerRushAttempt": "3.8",
+        "redZoneAttempts": "1-1",
+        "totalPenaltiesYards": "7-54",
+        "turnovers": "0",
+        "fumblesLost": "0",
+        "defensiveTouchdowns": "0",
+        "possessionTime": "33:15"
+      },
+      "home_players": {
+        "passing": [
+          {
+            "id": "4685201",
+            "name": "Tanner McKee",
+            "completions/passingAttempts": "14/26",
+            "passingYards": "119",
+            "yardsPerPassAttempt": "4.6",
+            "passingTouchdowns": "0",
+            "interceptions": "0",
+            "sacks-sackYardsLost": "3-18",
+            "adjQBR": "21.2",
+            "QBRating": "66.0"
+          }
+        ],
+        "rushing": [
+          {
+            "id": "4429013",
+            "name": "Tank Bigsby",
+            "rushingAttempts": "12",
+            "rushingYards": "69",
+            "yardsPerRushAttempt": "5.8",
+            "rushingTouchdowns": "1",
+            "longRushing": "19"
+          },
+          {
+            "id": "4239934",
+            "name": "AJ Dillon",
+            "rushingAttempts": "14",
+            "rushingYards": "44",
+            "yardsPerRushAttempt": "3.1",
+            "rushingTouchdowns": "0",
+            "longRushing": "9"
+          },
+          {
+            "id": "4685201",
+            "name": "Tanner McKee",
+            "rushingAttempts": "1",
+            "rushingYards": "5",
+            "yardsPerRushAttempt": "5.0",
+            "rushingTouchdowns": "0",
+            "longRushing": "5"
+          },
+          {
+            "id": "4372414",
+            "name": "Elijah Moore",
+            "rushingAttempts": "1",
+            "rushingYards": "-2",
+            "yardsPerRushAttempt": "-2.0",
+            "rushingTouchdowns": "0",
+            "longRushing": "-2"
+          }
+        ],
+        "receiving": [
+          {
+            "id": "4241478",
+            "name": "DeVonta Smith",
+            "receptions": "3",
+            "receivingYards": "44",
+            "yardsPerReception": "14.7",
+            "receivingTouchdowns": "0",
+            "longReception": "31",
+            "receivingTargets": "7"
+          },
+          {
+            "id": "3121023",
+            "name": "Dallas Goedert",
+            "receptions": "3",
+            "receivingYards": "39",
+            "yardsPerReception": "13.0",
+            "receivingTouchdowns": "0",
+            "longReception": "18",
+            "receivingTargets": "3"
+          },
+          {
+            "id": "4870795",
+            "name": "Makai Lemon",
+            "receptions": "4",
+            "receivingYards": "34",
+            "yardsPerReception": "8.5",
+            "receivingTouchdowns": "0",
+            "longReception": "19",
+            "receivingTargets": "7"
+          },
+          {
+            "id": "4239934",
+            "name": "AJ Dillon",
+            "receptions": "2",
+            "receivingYards": "14",
+            "yardsPerReception": "7.0",
+            "receivingTouchdowns": "0",
+            "longReception": "12",
+            "receivingTargets": "4"
+          },
+          {
+            "id": "4431574",
+            "name": "Eli Stowers",
+            "receptions": "0",
+            "receivingYards": "0",
+            "yardsPerReception": "0.0",
+            "receivingTouchdowns": "0",
+            "longReception": "0",
+            "receivingTargets": "1"
+          },
+          {
+            "id": "4429013",
+            "name": "Tank Bigsby",
+            "receptions": "2",
+            "receivingYards": "-12",
+            "yardsPerReception": "-6.0",
+            "receivingTouchdowns": "0",
+            "longReception": "-6",
+            "receivingTargets": "2"
+          }
+        ],
+        "fumbles": [
+          {
+            "id": "3926231",
+            "name": "Britain Covey",
+            "fumbles": "1",
+            "fumblesLost": "1",
+            "fumblesRecovered": "0"
+          }
+        ],
+        "defensive": [
+          {
+            "id": "4602197",
+            "name": "Andrew Mukuba",
+            "totalTackles": "10",
+            "soloTackles": "5",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4431573",
+            "name": "Smael Mondon Jr.",
+            "totalTackles": "10",
+            "soloTackles": "4",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4682618",
+            "name": "Cooper DeJean",
+            "totalTackles": "10",
+            "soloTackles": "4",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "1",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4689651",
+            "name": "Mac McWilliams",
+            "totalTackles": "6",
+            "soloTackles": "3",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "3139368",
+            "name": "Marcus Epps",
+            "totalTackles": "5",
+            "soloTackles": "4",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4685759",
+            "name": "Jalen Carter",
+            "totalTackles": "5",
+            "soloTackles": "4",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4257591",
+            "name": "Arnold Ebiketie",
+            "totalTackles": "5",
+            "soloTackles": "2",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4685287",
+            "name": "Jihaad Campbell",
+            "totalTackles": "5",
+            "soloTackles": "2",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "1",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4362116",
+            "name": "Moro Ojomo",
+            "totalTackles": "3",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4429731",
+            "name": "Gabe Hall",
+            "totalTackles": "3",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4428992",
+            "name": "Kelee Ringo",
+            "totalTackles": "2",
+            "soloTackles": "2",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4432777",
+            "name": "Jeremiah Trotter Jr.",
+            "totalTackles": "2",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4686273",
+            "name": "Quinyon Mitchell",
+            "totalTackles": "2",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4426331",
+            "name": "Nolan Smith Jr.",
+            "totalTackles": "2",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "5165139",
+            "name": "Keyshawn James-Newby",
+            "totalTackles": "2",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4218312",
+            "name": "Kenny Moore II",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4239934",
+            "name": "AJ Dillon",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4569586",
+            "name": "Ty Robinson",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4714365",
+            "name": "Carson Steele",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4240456",
+            "name": "Michael Carter II",
+            "totalTackles": "1",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4240585",
+            "name": "A.J. Epenesa",
+            "totalTackles": "1",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4691903",
+            "name": "Mason Reiger",
+            "totalTackles": "1",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4693345",
+            "name": "Cole Wisniewski",
+            "totalTackles": "1",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          }
+        ],
+        "kickReturns": [
+          {
+            "id": "3926231",
+            "name": "Britain Covey",
+            "kickReturns": "2",
+            "kickReturnYards": "44",
+            "yardsPerKickReturn": "22.0",
+            "longKickReturn": "25",
+            "kickReturnTouchdowns": "0"
+          }
+        ],
+        "puntReturns": [
+          {
+            "id": "3926231",
+            "name": "Britain Covey",
+            "puntReturns": "4",
+            "puntReturnYards": "51",
+            "yardsPerPuntReturn": "12.8",
+            "longPuntReturn": "16",
+            "puntReturnTouchdowns": "0"
+          }
+        ],
+        "kicking": [
+          {
+            "id": "3050478",
+            "name": "Jake Elliott",
+            "fieldGoalsMade/fieldGoalAttempts": "2/2",
+            "fieldGoalPct": "100.0",
+            "longFieldGoalMade": "45",
+            "extraPointsMade/extraPointAttempts": "1/1",
+            "totalKickingPoints": "7"
+          }
+        ],
+        "punting": [
+          {
+            "id": "4035239",
+            "name": "Braden Mann",
+            "punts": "8",
+            "puntYards": "408",
+            "grossAvgPuntYards": "51.0",
+            "touchbacks": "0",
+            "puntsInside20": "4",
+            "longPunt": "62"
+          }
+        ]
+      },
+      "away_players": {
+        "passing": [
+          {
+            "id": "4432577",
+            "name": "C.J. Stroud",
+            "completions/passingAttempts": "16/28",
+            "passingYards": "114",
+            "yardsPerPassAttempt": "4.1",
+            "passingTouchdowns": "2",
+            "interceptions": "0",
+            "sacks-sackYardsLost": "0-0",
+            "adjQBR": "49.0",
+            "QBRating": "90.5"
+          }
+        ],
+        "rushing": [
+          {
+            "id": "4429059",
+            "name": "Woody Marks",
+            "rushingAttempts": "17",
+            "rushingYards": "68",
+            "yardsPerRushAttempt": "4.0",
+            "rushingTouchdowns": "0",
+            "longRushing": "10"
+          },
+          {
+            "id": "4362478",
+            "name": "Emari Demercado",
+            "rushingAttempts": "14",
+            "rushingYards": "54",
+            "yardsPerRushAttempt": "3.9",
+            "rushingTouchdowns": "0",
+            "longRushing": "14"
+          },
+          {
+            "id": "4432577",
+            "name": "C.J. Stroud",
+            "rushingAttempts": "5",
+            "rushingYards": "15",
+            "yardsPerRushAttempt": "3.0",
+            "rushingTouchdowns": "0",
+            "longRushing": "6"
+          },
+          {
+            "id": "4258173",
+            "name": "Nico Collins",
+            "rushingAttempts": "1",
+            "rushingYards": "5",
+            "yardsPerRushAttempt": "5.0",
+            "rushingTouchdowns": "0",
+            "longRushing": "5"
+          }
+        ],
+        "receiving": [
+          {
+            "id": "4432708",
+            "name": "Marvin Harrison Jr.",
+            "receptions": "6",
+            "receivingYards": "66",
+            "yardsPerReception": "11.0",
+            "receivingTouchdowns": "1",
+            "longReception": "29",
+            "receivingTargets": "8"
+          },
+          {
+            "id": "3843945",
+            "name": "Foster Moreau",
+            "receptions": "1",
+            "receivingYards": "16",
+            "yardsPerReception": "16.0",
+            "receivingTouchdowns": "1",
+            "longReception": "16",
+            "receivingTargets": "1"
+          },
+          {
+            "id": "4429059",
+            "name": "Woody Marks",
+            "receptions": "2",
+            "receivingYards": "11",
+            "yardsPerReception": "5.5",
+            "receivingTouchdowns": "0",
+            "longReception": "9",
+            "receivingTargets": "2"
+          },
+          {
+            "id": "4362478",
+            "name": "Emari Demercado",
+            "receptions": "1",
+            "receivingYards": "8",
+            "yardsPerReception": "8.0",
+            "receivingTouchdowns": "0",
+            "longReception": "8",
+            "receivingTargets": "2"
+          },
+          {
+            "id": "4258173",
+            "name": "Nico Collins",
+            "receptions": "3",
+            "receivingYards": "8",
+            "yardsPerReception": "2.7",
+            "receivingTouchdowns": "0",
+            "longReception": "3",
+            "receivingTargets": "5"
+          },
+          {
+            "id": "4686422",
+            "name": "Xavier Hutchinson",
+            "receptions": "3",
+            "receivingYards": "5",
+            "yardsPerReception": "1.7",
+            "receivingTouchdowns": "0",
+            "longReception": "4",
+            "receivingTargets": "6"
+          },
+          {
+            "id": "3117256",
+            "name": "Dalton Schultz",
+            "receptions": "0",
+            "receivingYards": "0",
+            "yardsPerReception": "0.0",
+            "receivingTouchdowns": "0",
+            "longReception": "0",
+            "receivingTargets": "1"
+          }
+        ],
+        "fumbles": [
+          {
+            "id": "3134448",
+            "name": "Tremon Smith",
+            "fumbles": "1",
+            "fumblesLost": "0",
+            "fumblesRecovered": "0"
+          },
+          {
+            "id": "4594277",
+            "name": "Jaylin Smith",
+            "fumbles": "0",
+            "fumblesLost": "0",
+            "fumblesRecovered": "1"
+          }
+        ],
+        "defensive": [
+          {
+            "id": "4033812",
+            "name": "Jake Hansen",
+            "totalTackles": "9",
+            "soloTackles": "5",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4602699",
+            "name": "Kamari Lassiter",
+            "totalTackles": "8",
+            "soloTackles": "6",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "1",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4243956",
+            "name": "Reed Blankenship",
+            "totalTackles": "7",
+            "soloTackles": "4",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "1",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4837286",
+            "name": "Wade Woodaz",
+            "totalTackles": "7",
+            "soloTackles": "4",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4241223",
+            "name": "Jalen Pitre",
+            "totalTackles": "4",
+            "soloTackles": "2",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4046716",
+            "name": "Naquan Jones",
+            "totalTackles": "4",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4870893",
+            "name": "Kayden McDonald",
+            "totalTackles": "4",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "2970204",
+            "name": "Sheldon Rankins",
+            "totalTackles": "3",
+            "soloTackles": "2",
+            "sacks": "1",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4685724",
+            "name": "Will Anderson Jr.",
+            "totalTackles": "3",
+            "soloTackles": "2",
+            "sacks": "1",
+            "tacklesForLoss": "2",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "16734",
+            "name": "Jadeveon Clowney",
+            "totalTackles": "2",
+            "soloTackles": "2",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4426434",
+            "name": "Derek Stingley Jr.",
+            "totalTackles": "2",
+            "soloTackles": "2",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "1",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4431517",
+            "name": "Calen Bullock",
+            "totalTackles": "2",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "1",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "2976560",
+            "name": "Danielle Hunter",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "1",
+            "tacklesForLoss": "1",
+            "passesDefended": "0",
+            "QBHits": "1",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "3134448",
+            "name": "Tremon Smith",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "3843945",
+            "name": "Foster Moreau",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4362504",
+            "name": "Brevin Jordan",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4426496",
+            "name": "Cade Stover",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4690999",
+            "name": "Austin Brinkman",
+            "totalTackles": "1",
+            "soloTackles": "1",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4360189",
+            "name": "Logan Hall",
+            "totalTackles": "1",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4361707",
+            "name": "Chad Muma",
+            "totalTackles": "1",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          },
+          {
+            "id": "4699802",
+            "name": "Sabastian Harsh",
+            "totalTackles": "1",
+            "soloTackles": "0",
+            "sacks": "0",
+            "tacklesForLoss": "0",
+            "passesDefended": "0",
+            "QBHits": "0",
+            "defensiveTouchdowns": "0"
+          }
+        ],
+        "kickReturns": [
+          {
+            "id": "3134448",
+            "name": "Tremon Smith",
+            "kickReturns": "3",
+            "kickReturnYards": "71",
+            "yardsPerKickReturn": "23.7",
+            "longKickReturn": "26",
+            "kickReturnTouchdowns": "0"
+          },
+          {
+            "id": "4372716",
+            "name": "Nikko Remigio",
+            "kickReturns": "1",
+            "kickReturnYards": "23",
+            "yardsPerKickReturn": "23.0",
+            "longKickReturn": "23",
+            "kickReturnTouchdowns": "0"
+          }
+        ],
+        "puntReturns": [
+          {
+            "id": "4372716",
+            "name": "Nikko Remigio",
+            "puntReturns": "4",
+            "puntReturnYards": "67",
+            "yardsPerPuntReturn": "16.8",
+            "longPuntReturn": "27",
+            "puntReturnTouchdowns": "0"
+          }
+        ],
+        "kicking": [
+          {
+            "id": "2971573",
+            "name": "Ka'imi Fairbairn",
+            "fieldGoalsMade/fieldGoalAttempts": "1/3",
+            "fieldGoalPct": "33.3",
+            "longFieldGoalMade": "42",
+            "extraPointsMade/extraPointAttempts": "2/2",
+            "totalKickingPoints": "5"
+          }
+        ],
+        "punting": [
+          {
+            "id": "4570033",
+            "name": "Kai Kroeger",
+            "punts": "9",
+            "puntYards": "443",
+            "grossAvgPuntYards": "49.2",
+            "touchbacks": "2",
+            "puntsInside20": "2",
+            "longPunt": "63"
+          }
+        ]
+      }
+    }
+  ]
+}
