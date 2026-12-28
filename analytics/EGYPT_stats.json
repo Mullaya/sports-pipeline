@@ -1,78 +1,78 @@
 {
  "meta": {
-  "generated_kst": "2026-12-27 22:42",
+  "generated_kst": "2026-12-28 12:38",
   "league": "EGYPT",
   "season_start": "20260701",
-  "games": 120,
-  "last_game_date": "20261224",
+  "games": 122,
+  "last_game_date": "20261227",
   "league_avg": {
-   "games": 120,
-   "home_win": 0.367,
-   "draw": 0.308,
-   "away_win": 0.325,
-   "goals_pg": 2.29,
-   "home_gf_pg": 1.17,
-   "away_gf_pg": 1.12,
+   "games": 122,
+   "home_win": 0.377,
+   "draw": 0.303,
+   "away_win": 0.32,
+   "goals_pg": 2.27,
+   "home_gf_pg": 1.16,
+   "away_gf_pg": 1.11,
    "over": {
-    "1.5": 0.717,
-    "2.5": 0.367,
-    "3.5": 0.175
+    "1.5": 0.705,
+    "2.5": 0.361,
+    "3.5": 0.172
    },
-   "btts": 0.483
+   "btts": 0.475
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
  "teams": {
   "Pyramids": {
    "season": {
-    "gp": 12,
-    "w": 11,
+    "gp": 13,
+    "w": 12,
     "d": 1,
     "l": 0,
-    "gf_pg": 2.08,
-    "ga_pg": 0.33,
-    "total_pg": 2.42,
+    "gf_pg": 2.0,
+    "ga_pg": 0.31,
+    "total_pg": 2.31,
     "over": {
-     "1.5": 0.75,
-     "2.5": 0.417,
+     "1.5": 0.692,
+     "2.5": 0.385,
+     "3.5": 0.154
+    },
+    "btts": 0.308,
+    "clean_sheet": 0.692,
+    "failed_to_score": 0.077,
+    "ppg": 2.85,
+    "xg_pg": 1.43,
+    "xga_pg": 0.78,
+    "xg_n": 13,
+    "g_minus_xg": 0.57,
+    "ga_minus_xga": -0.47,
+    "sot_pg": 4.7,
+    "sota_pg": 2.5
+   },
+   "home": {
+    "gp": 6,
+    "w": 6,
+    "d": 0,
+    "l": 0,
+    "gf_pg": 2.0,
+    "ga_pg": 0.33,
+    "total_pg": 2.33,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.333,
      "3.5": 0.167
     },
     "btts": 0.333,
     "clean_sheet": 0.667,
-    "failed_to_score": 0.083,
-    "ppg": 2.83,
-    "xg_pg": 1.45,
-    "xga_pg": 0.74,
-    "xg_n": 12,
-    "g_minus_xg": 0.63,
-    "ga_minus_xga": -0.41,
-    "sot_pg": 4.9,
-    "sota_pg": 2.5
-   },
-   "home": {
-    "gp": 5,
-    "w": 5,
-    "d": 0,
-    "l": 0,
-    "gf_pg": 2.2,
-    "ga_pg": 0.4,
-    "total_pg": 2.6,
-    "over": {
-     "1.5": 0.8,
-     "2.5": 0.4,
-     "3.5": 0.2
-    },
-    "btts": 0.4,
-    "clean_sheet": 0.6,
     "failed_to_score": 0.0,
     "ppg": 3.0,
-    "xg_pg": 1.55,
-    "xga_pg": 0.67,
-    "xg_n": 5,
-    "g_minus_xg": 0.65,
-    "ga_minus_xga": -0.27,
-    "sot_pg": 5.2,
-    "sota_pg": 2.2
+    "xg_pg": 1.48,
+    "xga_pg": 0.75,
+    "xg_n": 6,
+    "g_minus_xg": 0.52,
+    "ga_minus_xga": -0.42,
+    "sot_pg": 4.7,
+    "sota_pg": 2.3
    },
    "away": {
     "gp": 7,
@@ -104,38 +104,38 @@
     "w": 5,
     "d": 1,
     "l": 0,
-    "gf_pg": 2.0,
-    "ga_pg": 0.33,
-    "total_pg": 2.33,
+    "gf_pg": 1.5,
+    "ga_pg": 0.17,
+    "total_pg": 1.67,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.333,
-     "3.5": 0.167
+     "1.5": 0.667,
+     "2.5": 0.167,
+     "3.5": 0.0
     },
-    "btts": 0.333,
-    "clean_sheet": 0.667,
+    "btts": 0.167,
+    "clean_sheet": 0.833,
     "failed_to_score": 0.167,
     "ppg": 2.67,
-    "xg_pg": 1.46,
+    "xg_pg": 1.25,
     "xga_pg": 0.96,
     "xg_n": 6,
-    "g_minus_xg": 0.54,
-    "ga_minus_xga": -0.63,
-    "sot_pg": 5.0,
+    "g_minus_xg": 0.25,
+    "ga_minus_xga": -0.8,
+    "sot_pg": 4.0,
     "sota_pg": 2.5
    },
    "last6_log": [
-    "20261020 A El Gaish 4-1 (xG 2.42-1.17)",
     "20261029 H Wadi Degla 2-1 (xG 1.89-1.3)",
     "20261123 A Al Ahly 2-0 (xG 1.2-1.04)",
     "20261210 A Petrojet 2-0 (xG 1.04-0.57)",
     "20261214 H National Bank Egypt 2-0 (xG 1.26-1.12)",
-    "20261223 A Smouha 0-0 (xG 0.94-0.58)"
+    "20261223 A Smouha 0-0 (xG 0.94-0.58)",
+    "20261227 H Zamalek 1-0 (xG 1.17-1.18)"
    ],
-   "last_game_date": "20261223",
-   "rest_days": 3,
+   "last_game_date": "20261227",
+   "rest_days": 0,
    "rank": 1,
-   "points": 34
+   "points": 37
   },
   "Al Ahly": {
    "season": {
@@ -247,35 +247,35 @@
     "20261224 A Ceramica Cleopatra 2-2 (xG 2.07-0.72)"
    ],
    "last_game_date": "20261224",
-   "rest_days": 2,
+   "rest_days": 3,
    "rank": 2,
    "points": 27
   },
   "Zamalek": {
    "season": {
-    "gp": 12,
+    "gp": 13,
     "w": 8,
     "d": 2,
-    "l": 2,
-    "gf_pg": 1.25,
-    "ga_pg": 0.58,
-    "total_pg": 1.83,
+    "l": 3,
+    "gf_pg": 1.15,
+    "ga_pg": 0.62,
+    "total_pg": 1.77,
     "over": {
-     "1.5": 0.583,
-     "2.5": 0.333,
+     "1.5": 0.538,
+     "2.5": 0.308,
      "3.5": 0.0
     },
-    "btts": 0.333,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.25,
-    "ppg": 2.17,
-    "xg_pg": 1.04,
-    "xga_pg": 1.21,
-    "xg_n": 12,
-    "g_minus_xg": 0.21,
-    "ga_minus_xga": -0.62,
+    "btts": 0.308,
+    "clean_sheet": 0.462,
+    "failed_to_score": 0.308,
+    "ppg": 2.0,
+    "xg_pg": 1.05,
+    "xga_pg": 1.2,
+    "xg_n": 13,
+    "g_minus_xg": 0.1,
+    "ga_minus_xga": -0.59,
     "sot_pg": 4.2,
-    "sota_pg": 3.4
+    "sota_pg": 3.3
    },
    "home": {
     "gp": 7,
@@ -303,37 +303,37 @@
     "sota_pg": 3.4
    },
    "away": {
-    "gp": 5,
+    "gp": 6,
     "w": 4,
     "d": 0,
-    "l": 1,
-    "gf_pg": 1.4,
-    "ga_pg": 0.4,
-    "total_pg": 1.8,
+    "l": 2,
+    "gf_pg": 1.17,
+    "ga_pg": 0.5,
+    "total_pg": 1.67,
     "over": {
-     "1.5": 0.4,
-     "2.5": 0.4,
+     "1.5": 0.333,
+     "2.5": 0.333,
      "3.5": 0.0
     },
-    "btts": 0.2,
-    "clean_sheet": 0.6,
-    "failed_to_score": 0.2,
-    "ppg": 2.4,
-    "xg_pg": 1.23,
-    "xga_pg": 0.97,
-    "xg_n": 5,
-    "g_minus_xg": 0.17,
-    "ga_minus_xga": -0.57,
-    "sot_pg": 4.8,
-    "sota_pg": 3.4
+    "btts": 0.167,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.333,
+    "ppg": 2.0,
+    "xg_pg": 1.22,
+    "xga_pg": 1.0,
+    "xg_n": 6,
+    "g_minus_xg": -0.06,
+    "ga_minus_xga": -0.5,
+    "sot_pg": 4.5,
+    "sota_pg": 3.2
    },
    "last6": {
     "gp": 6,
-    "w": 4,
+    "w": 3,
     "d": 1,
-    "l": 1,
-    "gf_pg": 1.17,
-    "ga_pg": 0.67,
+    "l": 2,
+    "gf_pg": 1.0,
+    "ga_pg": 0.83,
     "total_pg": 1.83,
     "over": {
      "1.5": 0.5,
@@ -341,27 +341,27 @@
      "3.5": 0.0
     },
     "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.167,
-    "ppg": 2.17,
-    "xg_pg": 1.22,
-    "xga_pg": 1.11,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.333,
+    "ppg": 1.67,
+    "xg_pg": 1.2,
+    "xga_pg": 1.15,
     "xg_n": 6,
-    "g_minus_xg": -0.05,
-    "ga_minus_xga": -0.44,
-    "sot_pg": 5.0,
+    "g_minus_xg": -0.2,
+    "ga_minus_xga": -0.32,
+    "sot_pg": 4.5,
     "sota_pg": 3.3
    },
    "last6_log": [
-    "20261020 A Asyut Petroleum 1-0 (xG 1.3-0.93)",
     "20261028 H Arab Contractors 2-1 (xG 1.01-1.94)",
     "20261123 A El Gouna 2-1 (xG 1.28-1.41)",
     "20261209 H Al Masry 1-1 (xG 0.79-0.58)",
     "20261214 A Smouha 0-1 (xG 1.63-0.24)",
-    "20261223 H El Gaish 1-0 (xG 1.31-1.56)"
+    "20261223 H El Gaish 1-0 (xG 1.31-1.56)",
+    "20261227 A Pyramids 0-1 (xG 1.18-1.17)"
    ],
-   "last_game_date": "20261223",
-   "rest_days": 3,
+   "last_game_date": "20261227",
+   "rest_days": 0,
    "rank": 3,
    "points": 26
   },
@@ -475,7 +475,7 @@
     "20261224 H ZED 2-0 (xG 0.32-0.85)"
    ],
    "last_game_date": "20261224",
-   "rest_days": 2,
+   "rest_days": 3,
    "rank": 4,
    "points": 22
   },
@@ -589,7 +589,7 @@
     "20261224 H Al Ahly 2-2 (xG 0.72-2.07)"
    ],
    "last_game_date": "20261224",
-   "rest_days": 2,
+   "rest_days": 3,
    "rank": 5,
    "points": 21
   },
@@ -703,9 +703,123 @@
     "20261224 A Petrojet 1-0 (xG 0.63-1.03)"
    ],
    "last_game_date": "20261224",
-   "rest_days": 2,
+   "rest_days": 3,
    "rank": 6,
    "points": 21
+  },
+  "Enppi": {
+   "season": {
+    "gp": 13,
+    "w": 6,
+    "d": 2,
+    "l": 5,
+    "gf_pg": 1.38,
+    "ga_pg": 1.46,
+    "total_pg": 2.85,
+    "over": {
+     "1.5": 0.692,
+     "2.5": 0.692,
+     "3.5": 0.385
+    },
+    "btts": 0.615,
+    "clean_sheet": 0.308,
+    "failed_to_score": 0.154,
+    "ppg": 1.54,
+    "xg_pg": 1.32,
+    "xga_pg": 1.3,
+    "xg_n": 13,
+    "g_minus_xg": 0.06,
+    "ga_minus_xga": 0.16,
+    "sot_pg": 3.6,
+    "sota_pg": 4.1
+   },
+   "home": {
+    "gp": 7,
+    "w": 4,
+    "d": 0,
+    "l": 3,
+    "gf_pg": 1.0,
+    "ga_pg": 1.29,
+    "total_pg": 2.29,
+    "over": {
+     "1.5": 0.571,
+     "2.5": 0.571,
+     "3.5": 0.143
+    },
+    "btts": 0.429,
+    "clean_sheet": 0.429,
+    "failed_to_score": 0.143,
+    "ppg": 1.71,
+    "xg_pg": 1.21,
+    "xga_pg": 1.38,
+    "xg_n": 7,
+    "g_minus_xg": -0.21,
+    "ga_minus_xga": -0.09,
+    "sot_pg": 2.9,
+    "sota_pg": 3.9
+   },
+   "away": {
+    "gp": 6,
+    "w": 2,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 1.83,
+    "ga_pg": 1.67,
+    "total_pg": 3.5,
+    "over": {
+     "1.5": 0.833,
+     "2.5": 0.833,
+     "3.5": 0.667
+    },
+    "btts": 0.833,
+    "clean_sheet": 0.167,
+    "failed_to_score": 0.167,
+    "ppg": 1.33,
+    "xg_pg": 1.45,
+    "xga_pg": 1.2,
+    "xg_n": 6,
+    "g_minus_xg": 0.38,
+    "ga_minus_xga": 0.46,
+    "sot_pg": 4.5,
+    "sota_pg": 4.3
+   },
+   "last6": {
+    "gp": 6,
+    "w": 5,
+    "d": 1,
+    "l": 0,
+    "gf_pg": 1.67,
+    "ga_pg": 0.67,
+    "total_pg": 2.33,
+    "over": {
+     "1.5": 0.5,
+     "2.5": 0.5,
+     "3.5": 0.333
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.0,
+    "ppg": 2.67,
+    "xg_pg": 1.33,
+    "xga_pg": 0.91,
+    "xg_n": 6,
+    "g_minus_xg": 0.34,
+    "ga_minus_xga": -0.24,
+    "sot_pg": 4.0,
+    "sota_pg": 3.3
+   },
+   "last6_log": [
+    "20261030 A Al Qanah 3-1 (xG 2.28-1.7)",
+    "20261125 H Ceramica Cleopatra 1-0 (xG 0.44-0.77)",
+    "20261208 A Al Ittihad 2-2 (xG 2.28-0.5)",
+    "20261216 H El Gaish 1-0 (xG 0.41-1.09)",
+    "20261222 A Asyut Petroleum 2-1 (xG 1.47-0.35)",
+    "20261227 H National Bank Egypt 1-0 (xG 1.1-1.05)"
+   ],
+   "last_game_date": "20261227",
+   "rest_days": 0,
+   "rank": 7,
+   "points": 20
   },
   "ZED": {
    "season": {
@@ -817,8 +931,8 @@
     "20261224 A Al Ittihad 0-2 (xG 0.85-0.32)"
    ],
    "last_game_date": "20261224",
-   "rest_days": 2,
-   "rank": 7,
+   "rest_days": 3,
+   "rank": 8,
    "points": 18
   },
   "Al Masry": {
@@ -931,120 +1045,6 @@
     "20261223 H El Gouna 5-2 (xG 1.79-0.78)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 3,
-   "rank": 8,
-   "points": 17
-  },
-  "Enppi": {
-   "season": {
-    "gp": 12,
-    "w": 5,
-    "d": 2,
-    "l": 5,
-    "gf_pg": 1.42,
-    "ga_pg": 1.58,
-    "total_pg": 3.0,
-    "over": {
-     "1.5": 0.75,
-     "2.5": 0.75,
-     "3.5": 0.417
-    },
-    "btts": 0.667,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.167,
-    "ppg": 1.42,
-    "xg_pg": 1.34,
-    "xga_pg": 1.32,
-    "xg_n": 12,
-    "g_minus_xg": 0.07,
-    "ga_minus_xga": 0.26,
-    "sot_pg": 3.8,
-    "sota_pg": 4.3
-   },
-   "home": {
-    "gp": 6,
-    "w": 3,
-    "d": 0,
-    "l": 3,
-    "gf_pg": 1.0,
-    "ga_pg": 1.5,
-    "total_pg": 2.5,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.667,
-     "3.5": 0.167
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.167,
-    "ppg": 1.5,
-    "xg_pg": 1.23,
-    "xga_pg": 1.43,
-    "xg_n": 6,
-    "g_minus_xg": -0.23,
-    "ga_minus_xga": 0.07,
-    "sot_pg": 3.0,
-    "sota_pg": 4.3
-   },
-   "away": {
-    "gp": 6,
-    "w": 2,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 1.83,
-    "ga_pg": 1.67,
-    "total_pg": 3.5,
-    "over": {
-     "1.5": 0.833,
-     "2.5": 0.833,
-     "3.5": 0.667
-    },
-    "btts": 0.833,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.167,
-    "ppg": 1.33,
-    "xg_pg": 1.45,
-    "xga_pg": 1.2,
-    "xg_n": 6,
-    "g_minus_xg": 0.38,
-    "ga_minus_xga": 0.46,
-    "sot_pg": 4.5,
-    "sota_pg": 4.3
-   },
-   "last6": {
-    "gp": 6,
-    "w": 4,
-    "d": 1,
-    "l": 1,
-    "gf_pg": 1.5,
-    "ga_pg": 1.17,
-    "total_pg": 2.67,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.667,
-     "3.5": 0.333
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.333,
-    "failed_to_score": 0.167,
-    "ppg": 2.17,
-    "xg_pg": 1.36,
-    "xga_pg": 0.87,
-    "xg_n": 6,
-    "g_minus_xg": 0.14,
-    "ga_minus_xga": 0.29,
-    "sot_pg": 3.8,
-    "sota_pg": 3.8
-   },
-   "last6_log": [
-    "20261019 H Arab Contractors 0-3 (xG 1.27-0.83)",
-    "20261030 A Al Qanah 3-1 (xG 2.28-1.7)",
-    "20261125 H Ceramica Cleopatra 1-0 (xG 0.44-0.77)",
-    "20261208 A Al Ittihad 2-2 (xG 2.28-0.5)",
-    "20261216 H El Gaish 1-0 (xG 0.41-1.09)",
-    "20261222 A Asyut Petroleum 2-1 (xG 1.47-0.35)"
-   ],
-   "last_game_date": "20261222",
    "rest_days": 4,
    "rank": 9,
    "points": 17
@@ -1159,35 +1159,35 @@
     "20261222 A Ghazl El Mahallah 1-1 (xG 0.83-0.85)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 10,
    "points": 16
   },
   "National Bank Egypt": {
    "season": {
-    "gp": 12,
+    "gp": 13,
     "w": 4,
     "d": 4,
-    "l": 4,
-    "gf_pg": 1.25,
-    "ga_pg": 1.17,
-    "total_pg": 2.42,
+    "l": 5,
+    "gf_pg": 1.15,
+    "ga_pg": 1.15,
+    "total_pg": 2.31,
     "over": {
-     "1.5": 0.833,
-     "2.5": 0.417,
-     "3.5": 0.167
+     "1.5": 0.769,
+     "2.5": 0.385,
+     "3.5": 0.154
     },
-    "btts": 0.417,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.333,
-    "ppg": 1.33,
-    "xg_pg": 1.35,
-    "xga_pg": 0.92,
-    "xg_n": 12,
-    "g_minus_xg": -0.1,
-    "ga_minus_xga": 0.25,
-    "sot_pg": 4.9,
-    "sota_pg": 3.5
+    "btts": 0.385,
+    "clean_sheet": 0.231,
+    "failed_to_score": 0.385,
+    "ppg": 1.23,
+    "xg_pg": 1.33,
+    "xga_pg": 0.93,
+    "xg_n": 13,
+    "g_minus_xg": -0.17,
+    "ga_minus_xga": 0.22,
+    "sot_pg": 4.6,
+    "sota_pg": 3.4
    },
    "home": {
     "gp": 6,
@@ -1215,65 +1215,65 @@
     "sota_pg": 4.0
    },
    "away": {
-    "gp": 6,
+    "gp": 7,
     "w": 1,
     "d": 2,
-    "l": 3,
-    "gf_pg": 0.5,
-    "ga_pg": 1.17,
-    "total_pg": 1.67,
+    "l": 4,
+    "gf_pg": 0.43,
+    "ga_pg": 1.14,
+    "total_pg": 1.57,
     "over": {
-     "1.5": 0.667,
+     "1.5": 0.571,
      "2.5": 0.0,
      "3.5": 0.0
     },
-    "btts": 0.333,
-    "clean_sheet": 0.167,
-    "failed_to_score": 0.5,
-    "ppg": 0.83,
-    "xg_pg": 1.26,
-    "xga_pg": 0.73,
-    "xg_n": 6,
-    "g_minus_xg": -0.76,
-    "ga_minus_xga": 0.43,
-    "sot_pg": 5.2,
-    "sota_pg": 3.0
+    "btts": 0.286,
+    "clean_sheet": 0.143,
+    "failed_to_score": 0.571,
+    "ppg": 0.71,
+    "xg_pg": 1.23,
+    "xga_pg": 0.79,
+    "xg_n": 7,
+    "g_minus_xg": -0.8,
+    "ga_minus_xga": 0.36,
+    "sot_pg": 4.6,
+    "sota_pg": 2.9
    },
    "last6": {
     "gp": 6,
     "w": 1,
-    "d": 4,
-    "l": 1,
-    "gf_pg": 1.33,
+    "d": 3,
+    "l": 2,
+    "gf_pg": 1.17,
     "ga_pg": 1.17,
-    "total_pg": 2.5,
+    "total_pg": 2.33,
     "over": {
-     "1.5": 1.0,
+     "1.5": 0.833,
      "2.5": 0.333,
      "3.5": 0.167
     },
-    "btts": 0.667,
+    "btts": 0.5,
     "clean_sheet": 0.167,
-    "failed_to_score": 0.167,
-    "ppg": 1.17,
-    "xg_pg": 1.57,
-    "xga_pg": 1.1,
+    "failed_to_score": 0.333,
+    "ppg": 1.0,
+    "xg_pg": 1.41,
+    "xga_pg": 1.19,
     "xg_n": 6,
-    "g_minus_xg": -0.23,
-    "ga_minus_xga": 0.07,
-    "sot_pg": 5.3,
-    "sota_pg": 3.3
+    "g_minus_xg": -0.24,
+    "ga_minus_xga": -0.03,
+    "sot_pg": 3.7,
+    "sota_pg": 3.5
    },
    "last6_log": [
-    "20261020 A Wadi Degla 1-1 (xG 1.98-0.53)",
     "20261028 H Al Masry 1-1 (xG 1.78-1.0)",
     "20261124 A Smouha 1-1 (xG 1.28-1.15)",
     "20261208 H El Gouna 3-0 (xG 1.44-0.8)",
     "20261214 A Pyramids 0-2 (xG 1.12-1.26)",
-    "20261222 H Al Qanah 2-2 (xG 1.79-1.85)"
+    "20261222 H Al Qanah 2-2 (xG 1.79-1.85)",
+    "20261227 A Enppi 0-1 (xG 1.05-1.1)"
    ],
-   "last_game_date": "20261222",
-   "rest_days": 4,
+   "last_game_date": "20261227",
+   "rest_days": 0,
    "rank": 11,
    "points": 16
   },
@@ -1387,7 +1387,7 @@
     "20261223 H Pyramids 0-0 (xG 0.58-0.94)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 12,
    "points": 16
   },
@@ -1501,7 +1501,7 @@
     "20261222 H Arab Contractors 1-1 (xG 0.85-0.83)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 13,
    "points": 12
   },
@@ -1615,7 +1615,7 @@
     "20261222 A Abu Qir Semad 0-0 (xG 0.44-0.57)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 14,
    "points": 11
   },
@@ -1729,7 +1729,7 @@
     "20261222 A National Bank Egypt 2-2 (xG 1.85-1.79)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 15,
    "points": 10
   },
@@ -1843,7 +1843,7 @@
     "20261222 H Wadi Degla 0-0 (xG 0.57-0.44)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 16,
    "points": 10
   },
@@ -1957,7 +1957,7 @@
     "20261223 A Zamalek 0-1 (xG 1.56-1.31)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 17,
    "points": 10
   },
@@ -2071,7 +2071,7 @@
     "20261224 H Modern Sport 0-1 (xG 1.03-0.63)"
    ],
    "last_game_date": "20261224",
-   "rest_days": 2,
+   "rest_days": 3,
    "rank": 18,
    "points": 9
   },
@@ -2185,7 +2185,7 @@
     "20261222 H Enppi 1-2 (xG 0.35-1.47)"
    ],
    "last_game_date": "20261222",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 19,
    "points": 6
   },
@@ -2299,7 +2299,7 @@
     "20261223 A Al Masry 2-5 (xG 0.78-1.79)"
    ],
    "last_game_date": "20261223",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 20,
    "points": 4
   }
@@ -2695,7 +2695,8 @@
    "20260216 Al Ittihad 1-0 Smouha"
   ],
   "Enppi vs National Bank Egypt": [
-   "20260216 Enppi 0-0 National Bank Egypt"
+   "20260216 Enppi 0-0 National Bank Egypt",
+   "20261227 Enppi 1-0 National Bank Egypt"
   ],
   "Al Ahly vs El Gouna": [
    "20260219 Al Ahly 1-0 El Gouna"
@@ -2752,7 +2753,8 @@
    "20261124 Smouha 1-1 National Bank Egypt"
   ],
   "Pyramids vs Zamalek": [
-   "20260301 Pyramids 0-1 Zamalek"
+   "20260301 Pyramids 0-1 Zamalek",
+   "20261227 Pyramids 1-0 Zamalek"
   ],
   "Al Ittihad vs Ghazl El Mahallah": [
    "20260302 Al Ittihad 2-0 Ghazl El Mahallah",
