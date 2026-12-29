@@ -29851,8 +29851,8 @@
    "date": "20261229",
    "stage": "2차(경기 전 별 철회, 기록전용)",
    "units": 0,
-   "result": null,
-   "actual": null,
+   "result": "WIN",
+   "actual": "LG 74 @ 정관장 76",
    "line": null,
    "market": "ML",
    "id": "20261229-X-03",
@@ -29880,6 +29880,91 @@
    "stars": 0,
    "rank": 4,
    "note": "해제모드 승 .765 @1.25 EV.96"
+  },
+  {
+   "date": "20261229",
+   "stage": "해제모드(기록전용)",
+   "units": 0,
+   "result": null,
+   "actual": null,
+   "line": null,
+   "id": "20261229-Y-01",
+   "league": "NBA",
+   "home": "IND",
+   "away": "LAC",
+   "market": "ML",
+   "side": "home",
+   "stars": 1,
+   "rank": 1,
+   "note": "마진+17 모델 .85~.92, 시아캄 퀘스쳔 감산 ~.78 vs .70 @1.37 EV~1.07(1.30 미만 패스). LAC 5-25"
+  },
+  {
+   "date": "20261229",
+   "stage": "해제모드(기록전용)",
+   "units": 0,
+   "result": null,
+   "actual": null,
+   "line": null,
+   "id": "20261229-Y-02",
+   "league": "NBA",
+   "home": "OKC",
+   "away": "MIL",
+   "market": "ML",
+   "side": "home",
+   "stars": 1,
+   "rank": 2,
+   "note": "모델 .91~.96 보정 ~.88 vs .83 @1.16 EV~1.02. SGA 결장명단 제외, MIL 쿠즈마·터너·하케스 결장"
+  },
+  {
+   "date": "20261229",
+   "stage": "해제모드(기록전용)",
+   "units": 0,
+   "result": null,
+   "actual": null,
+   "line": null,
+   "id": "20261229-Y-03",
+   "league": "NBA",
+   "home": "DAL",
+   "away": "MIA",
+   "market": "ML",
+   "side": "home",
+   "stars": 0,
+   "rank": 3,
+   "note": "모델 .63~.76 vs .48 @2.01, 점수차 괴리 ~10점 경고. DAL 어빙·워싱턴·라이블리 결장, MIA 결장 없음"
+  },
+  {
+   "date": "20261229",
+   "stage": "해제모드(기록전용)",
+   "units": 0,
+   "result": null,
+   "actual": null,
+   "line": null,
+   "id": "20261229-Y-04",
+   "league": "NBA",
+   "home": "LAL",
+   "away": "HOU",
+   "market": "ML",
+   "side": "away",
+   "stars": 0,
+   "rank": 4,
+   "note": "모델 .57~.60 vs .57 @1.67 EV~.98, 돈치치 퀘스쳔"
+  },
+  {
+   "date": "20261229",
+   "stage": "해제모드(기록전용)",
+   "units": 0,
+   "result": null,
+   "actual": null,
+   "line": null,
+   "id": "20261229-Y-05",
+   "league": "NHL",
+   "home": "PIT",
+   "away": "CAR",
+   "market": "ML3",
+   "side": "away",
+   "stars": 0,
+   "rank": 5,
+   "note": "정규 .60 vs .55 @1.76 EV1.06 골리 미확정"
   }
  ],
  "parlays": [
@@ -30765,6 +30850,19 @@
    "odds": 1.56,
    "note": "대한항공+선전 ML",
    "result": "LOSS"
+  },
+  {
+   "id": "20261229-P-2",
+   "date": "20261229",
+   "tier": "기록용2",
+   "legs": [
+    "20261229-Y-01",
+    "20261229-Y-02"
+   ],
+   "est_prob": 0.68,
+   "odds": 1.59,
+   "note": "IND+OKC ML",
+   "result": null
   }
  ]
 }
