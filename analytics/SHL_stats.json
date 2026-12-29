@@ -1,56 +1,56 @@
 {
  "meta": {
-  "generated_kst": "2026-12-28 12:38",
+  "generated_kst": "2026-12-29 14:10",
   "league": "SHL",
   "season_start": "20260801",
-  "games": 177,
-  "last_game_date": "20261226",
+  "games": 183,
+  "last_game_date": "20261228",
   "points_rule": {
    "reg_win": 3,
    "ot_win": 2,
    "ot_loss": 1
   },
   "league_avg": {
-   "avg_reg_total": 5.11,
-   "reg_draw_rate": 0.209,
-   "home_win_rate": 0.638,
-   "home_reg_win_rate": 0.503,
+   "avg_reg_total": 5.15,
+   "reg_draw_rate": 0.208,
+   "home_win_rate": 0.628,
+   "home_reg_win_rate": 0.492,
    "over_rate_reg": {
-    "4.5": 0.588,
-    "5.5": 0.356,
-    "6.5": 0.186
+    "4.5": 0.59,
+    "5.5": 0.361,
+    "6.5": 0.197
    }
   },
   "notes": "reg_* = 정규시간(60분) 기준 (하키 언오버 사이트 정산 기준) / w = 정규승+연장승 / shot_share = 유효슈팅 점유율 / rank_pts = 전체 승점 순위"
  },
  "teams": {
   "Farjestad": {
-   "gp": 25,
+   "gp": 26,
    "w": 21,
    "reg_wins": 17,
    "ot_wins": 4,
-   "otl": 1,
+   "otl": 2,
    "l": 3,
-   "pts": 60,
+   "pts": 61,
    "reg_w": 17,
-   "reg_d": 5,
+   "reg_d": 6,
    "reg_l": 3,
-   "gf_pg": 3.76,
-   "ga_pg": 1.76,
-   "avg_reg_total": 5.32,
-   "sf_pg": 29.8,
-   "sa_pg": 24.0,
-   "shot_share": 0.553,
-   "sh_pct": 0.126,
-   "sv_pct": 0.95,
-   "pdo": 107.6,
-   "pp_pct": 0.189,
-   "pk_pct": 0.894,
-   "reg_draw_rate": 0.2,
+   "gf_pg": 3.69,
+   "ga_pg": 1.81,
+   "avg_reg_total": 5.27,
+   "sf_pg": 29.6,
+   "sa_pg": 24.1,
+   "shot_share": 0.551,
+   "sh_pct": 0.125,
+   "sv_pct": 0.946,
+   "pdo": 107.1,
+   "pp_pct": 0.191,
+   "pk_pct": 0.89,
+   "reg_draw_rate": 0.231,
    "over_rate_reg": {
-    "4.5": 0.56,
-    "5.5": 0.48,
-    "6.5": 0.28
+    "4.5": 0.538,
+    "5.5": 0.462,
+    "6.5": 0.269
    },
    "home": {
     "gp": 12,
@@ -68,37 +68,36 @@
     "avg_reg_total": 4.58
    },
    "away": {
-    "gp": 13,
+    "gp": 14,
     "w": 10,
     "reg_wins": 9,
     "ot_wins": 1,
-    "otl": 1,
+    "otl": 2,
     "l": 2,
-    "pts": 30,
+    "pts": 31,
     "reg_w": 9,
-    "reg_d": 2,
+    "reg_d": 3,
     "reg_l": 2,
-    "gf_pg": 4.0,
-    "ga_pg": 2.15,
-    "avg_reg_total": 6.0
+    "gf_pg": 3.86,
+    "ga_pg": 2.21,
+    "avg_reg_total": 5.86
    },
    "last10": {
     "gp": 10,
-    "w": 7,
-    "reg_wins": 4,
+    "w": 6,
+    "reg_wins": 3,
     "ot_wins": 3,
-    "otl": 0,
+    "otl": 1,
     "l": 3,
-    "pts": 18,
-    "reg_w": 4,
-    "reg_d": 3,
+    "pts": 16,
+    "reg_w": 3,
+    "reg_d": 4,
     "reg_l": 3,
-    "gf_pg": 3.3,
-    "ga_pg": 2.6,
+    "gf_pg": 3.2,
+    "ga_pg": 2.8,
     "avg_reg_total": 5.6
    },
    "last10_log": [
-    "20261114 @ Lulea 3-1 W",
     "20261119 vs Frolunda 3-2 OTW",
     "20261121 vs Malmo 0-3 L",
     "20261126 @ Timra 5-4 OTW",
@@ -107,13 +106,105 @@
     "20261205 vs HV 71 5-2 W",
     "20261217 vs Orebro 5-1 W",
     "20261219 @ Brynas 2-4 L",
-    "20261226 vs IF Bjorkloven 2-1 OTW"
+    "20261226 vs IF Bjorkloven 2-1 OTW",
+    "20261228 @ Rogle 2-3 OTL"
    ],
-   "streak": "W1",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "L1",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 1
+  },
+  "Skelleftea": {
+   "gp": 26,
+   "w": 17,
+   "reg_wins": 15,
+   "ot_wins": 2,
+   "otl": 2,
+   "l": 7,
+   "pts": 51,
+   "reg_w": 15,
+   "reg_d": 4,
+   "reg_l": 7,
+   "gf_pg": 3.54,
+   "ga_pg": 2.65,
+   "avg_reg_total": 6.04,
+   "sf_pg": 31.8,
+   "sa_pg": 22.3,
+   "shot_share": 0.587,
+   "sh_pct": 0.111,
+   "sv_pct": 0.904,
+   "pdo": 101.5,
+   "pp_pct": 0.223,
+   "pk_pct": 0.853,
+   "reg_draw_rate": 0.154,
+   "over_rate_reg": {
+    "4.5": 0.731,
+    "5.5": 0.462,
+    "6.5": 0.308
+   },
+   "home": {
+    "gp": 14,
+    "w": 10,
+    "reg_wins": 9,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 4,
+    "pts": 29,
+    "reg_w": 9,
+    "reg_d": 1,
+    "reg_l": 4,
+    "gf_pg": 3.57,
+    "ga_pg": 2.64,
+    "avg_reg_total": 6.14
+   },
+   "away": {
+    "gp": 12,
+    "w": 7,
+    "reg_wins": 6,
+    "ot_wins": 1,
+    "otl": 2,
+    "l": 3,
+    "pts": 22,
+    "reg_w": 6,
+    "reg_d": 3,
+    "reg_l": 3,
+    "gf_pg": 3.5,
+    "ga_pg": 2.67,
+    "avg_reg_total": 5.92
+   },
+   "last10": {
+    "gp": 10,
+    "w": 6,
+    "reg_wins": 5,
+    "ot_wins": 1,
+    "otl": 0,
+    "l": 4,
+    "pts": 17,
+    "reg_w": 5,
+    "reg_d": 1,
+    "reg_l": 4,
+    "gf_pg": 3.1,
+    "ga_pg": 2.6,
+    "avg_reg_total": 5.6
+   },
+   "last10_log": [
+    "20261119 @ Djurgarden 4-1 W",
+    "20261121 @ Orebro 2-3 L",
+    "20261126 vs Rogle 1-4 L",
+    "20261128 vs Farjestad 3-6 L",
+    "20261203 @ HV 71 3-2 OTW",
+    "20261205 vs Frolunda 3-2 W",
+    "20261217 vs Vaxjo 4-2 W",
+    "20261219 @ Malmo 4-0 W",
+    "20261226 vs Lulea 1-3 L",
+    "20261228 @ Timra 6-3 W"
+   ],
+   "streak": "W1",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
+   "last_was_b2b": false,
+   "rank_pts": 2
   },
   "Frolunda": {
    "gp": 27,
@@ -202,98 +293,7 @@
    ],
    "streak": "L3",
    "last_game_date": "20261219",
-   "days_since_last": 9,
-   "last_was_b2b": false,
-   "rank_pts": 2
-  },
-  "Skelleftea": {
-   "gp": 25,
-   "w": 16,
-   "reg_wins": 14,
-   "ot_wins": 2,
-   "otl": 2,
-   "l": 7,
-   "pts": 48,
-   "reg_w": 14,
-   "reg_d": 4,
-   "reg_l": 7,
-   "gf_pg": 3.44,
-   "ga_pg": 2.64,
-   "avg_reg_total": 5.92,
-   "sf_pg": 32.0,
-   "sa_pg": 22.1,
-   "shot_share": 0.592,
-   "sh_pct": 0.107,
-   "sv_pct": 0.905,
-   "pdo": 101.2,
-   "pp_pct": 0.225,
-   "pk_pct": 0.848,
-   "reg_draw_rate": 0.16,
-   "over_rate_reg": {
-    "4.5": 0.72,
-    "5.5": 0.44,
-    "6.5": 0.28
-   },
-   "home": {
-    "gp": 14,
-    "w": 10,
-    "reg_wins": 9,
-    "ot_wins": 1,
-    "otl": 0,
-    "l": 4,
-    "pts": 29,
-    "reg_w": 9,
-    "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 3.57,
-    "ga_pg": 2.64,
-    "avg_reg_total": 6.14
-   },
-   "away": {
-    "gp": 11,
-    "w": 6,
-    "reg_wins": 5,
-    "ot_wins": 1,
-    "otl": 2,
-    "l": 3,
-    "pts": 19,
-    "reg_w": 5,
-    "reg_d": 3,
-    "reg_l": 3,
-    "gf_pg": 3.27,
-    "ga_pg": 2.64,
-    "avg_reg_total": 5.64
-   },
-   "last10": {
-    "gp": 10,
-    "w": 6,
-    "reg_wins": 5,
-    "ot_wins": 1,
-    "otl": 0,
-    "l": 4,
-    "pts": 17,
-    "reg_w": 5,
-    "reg_d": 1,
-    "reg_l": 4,
-    "gf_pg": 3.0,
-    "ga_pg": 2.5,
-    "avg_reg_total": 5.4
-   },
-   "last10_log": [
-    "20261114 vs Linkoping 5-2 W",
-    "20261119 @ Djurgarden 4-1 W",
-    "20261121 @ Orebro 2-3 L",
-    "20261126 vs Rogle 1-4 L",
-    "20261128 vs Farjestad 3-6 L",
-    "20261203 @ HV 71 3-2 OTW",
-    "20261205 vs Frolunda 3-2 W",
-    "20261217 vs Vaxjo 4-2 W",
-    "20261219 @ Malmo 4-0 W",
-    "20261226 vs Lulea 1-3 L"
-   ],
-   "streak": "L1",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "days_since_last": 10,
    "last_was_b2b": false,
    "rank_pts": 3
   },
@@ -384,37 +384,37 @@
    ],
    "streak": "W2",
    "last_game_date": "20261226",
-   "days_since_last": 2,
+   "days_since_last": 3,
    "last_was_b2b": false,
    "rank_pts": 4
   },
   "Brynas": {
-   "gp": 25,
-   "w": 14,
-   "reg_wins": 12,
+   "gp": 26,
+   "w": 15,
+   "reg_wins": 13,
    "ot_wins": 2,
    "otl": 1,
    "l": 10,
-   "pts": 41,
-   "reg_w": 12,
+   "pts": 44,
+   "reg_w": 13,
    "reg_d": 3,
    "reg_l": 10,
-   "gf_pg": 3.24,
-   "ga_pg": 2.32,
-   "avg_reg_total": 5.44,
-   "sf_pg": 26.9,
-   "sa_pg": 23.4,
-   "shot_share": 0.535,
+   "gf_pg": 3.23,
+   "ga_pg": 2.31,
+   "avg_reg_total": 5.42,
+   "sf_pg": 26.7,
+   "sa_pg": 23.0,
+   "shot_share": 0.537,
    "sh_pct": 0.121,
    "sv_pct": 0.896,
    "pdo": 101.7,
-   "pp_pct": 0.186,
-   "pk_pct": 0.795,
-   "reg_draw_rate": 0.12,
+   "pp_pct": 0.182,
+   "pk_pct": 0.803,
+   "reg_draw_rate": 0.115,
    "over_rate_reg": {
-    "4.5": 0.72,
-    "5.5": 0.36,
-    "6.5": 0.2
+    "4.5": 0.731,
+    "5.5": 0.346,
+    "6.5": 0.192
    },
    "home": {
     "gp": 12,
@@ -432,19 +432,19 @@
     "avg_reg_total": 6.08
    },
    "away": {
-    "gp": 13,
-    "w": 5,
-    "reg_wins": 4,
+    "gp": 14,
+    "w": 6,
+    "reg_wins": 5,
     "ot_wins": 1,
     "otl": 0,
     "l": 8,
-    "pts": 14,
-    "reg_w": 4,
+    "pts": 17,
+    "reg_w": 5,
     "reg_d": 1,
     "reg_l": 8,
-    "gf_pg": 2.54,
-    "ga_pg": 2.38,
-    "avg_reg_total": 4.85
+    "gf_pg": 2.57,
+    "ga_pg": 2.36,
+    "avg_reg_total": 4.86
    },
    "last10": {
     "gp": 10,
@@ -457,12 +457,11 @@
     "reg_w": 7,
     "reg_d": 1,
     "reg_l": 2,
-    "gf_pg": 3.1,
-    "ga_pg": 1.5,
+    "gf_pg": 3.0,
+    "ga_pg": 1.6,
     "avg_reg_total": 4.5
    },
    "last10_log": [
-    "20261114 @ IF Bjorkloven 4-1 W",
     "20261119 vs Lulea 4-2 W",
     "20261121 @ Frolunda 0-2 L",
     "20261126 @ Linkoping 4-1 W",
@@ -471,41 +470,42 @@
     "20261205 @ Rogle 1-4 L",
     "20261217 @ HV 71 4-1 W",
     "20261219 vs Farjestad 4-2 W",
-    "20261226 vs Timra 5-1 W"
+    "20261226 vs Timra 5-1 W",
+    "20261228 @ Vaxjo 3-2 W"
    ],
-   "streak": "W3",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "W4",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 5
   },
   "Malmo": {
-   "gp": 25,
-   "w": 13,
-   "reg_wins": 8,
+   "gp": 26,
+   "w": 14,
+   "reg_wins": 9,
    "ot_wins": 5,
    "otl": 4,
    "l": 8,
-   "pts": 38,
-   "reg_w": 8,
+   "pts": 41,
+   "reg_w": 9,
    "reg_d": 9,
    "reg_l": 8,
-   "gf_pg": 2.56,
-   "ga_pg": 2.2,
-   "avg_reg_total": 4.4,
-   "sf_pg": 28.7,
-   "sa_pg": 27.0,
-   "shot_share": 0.515,
-   "sh_pct": 0.089,
-   "sv_pct": 0.92,
-   "pdo": 100.9,
-   "pp_pct": 0.163,
-   "pk_pct": 0.778,
-   "reg_draw_rate": 0.36,
+   "gf_pg": 2.65,
+   "ga_pg": 2.23,
+   "avg_reg_total": 4.54,
+   "sf_pg": 29.0,
+   "sa_pg": 27.2,
+   "shot_share": 0.516,
+   "sh_pct": 0.092,
+   "sv_pct": 0.919,
+   "pdo": 101.1,
+   "pp_pct": 0.16,
+   "pk_pct": 0.773,
+   "reg_draw_rate": 0.346,
    "over_rate_reg": {
-    "4.5": 0.4,
-    "5.5": 0.28,
-    "6.5": 0.12
+    "4.5": 0.423,
+    "5.5": 0.308,
+    "6.5": 0.154
    },
    "home": {
     "gp": 12,
@@ -523,37 +523,36 @@
     "avg_reg_total": 3.75
    },
    "away": {
-    "gp": 13,
-    "w": 7,
-    "reg_wins": 4,
+    "gp": 14,
+    "w": 8,
+    "reg_wins": 5,
     "ot_wins": 3,
     "otl": 3,
     "l": 3,
-    "pts": 21,
-    "reg_w": 4,
+    "pts": 24,
+    "reg_w": 5,
     "reg_d": 6,
     "reg_l": 3,
-    "gf_pg": 2.77,
-    "ga_pg": 2.69,
-    "avg_reg_total": 5.0
+    "gf_pg": 2.93,
+    "ga_pg": 2.71,
+    "avg_reg_total": 5.21
    },
    "last10": {
     "gp": 10,
-    "w": 5,
-    "reg_wins": 2,
+    "w": 6,
+    "reg_wins": 3,
     "ot_wins": 3,
     "otl": 1,
-    "l": 4,
-    "pts": 13,
-    "reg_w": 2,
+    "l": 3,
+    "pts": 16,
+    "reg_w": 3,
     "reg_d": 4,
-    "reg_l": 4,
-    "gf_pg": 1.8,
-    "ga_pg": 1.8,
-    "avg_reg_total": 3.2
+    "reg_l": 3,
+    "gf_pg": 2.2,
+    "ga_pg": 1.9,
+    "avg_reg_total": 3.7
    },
    "last10_log": [
-    "20261114 vs Vaxjo 1-2 L",
     "20261119 vs Rogle 3-2 OTW",
     "20261121 @ Farjestad 3-0 W",
     "20261124 @ Lulea 3-2 OTW",
@@ -562,41 +561,42 @@
     "20261205 @ Orebro 2-1 OTW",
     "20261217 @ Timra 2-3 L",
     "20261219 vs Skelleftea 0-4 L",
-    "20261226 vs Linkoping 2-0 W"
+    "20261226 vs Linkoping 2-0 W",
+    "20261228 @ IF Bjorkloven 5-3 W"
    ],
-   "streak": "W1",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "W2",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 6
   },
   "Lulea": {
-   "gp": 25,
-   "w": 11,
-   "reg_wins": 10,
+   "gp": 26,
+   "w": 12,
+   "reg_wins": 11,
    "ot_wins": 1,
    "otl": 5,
    "l": 9,
-   "pts": 37,
-   "reg_w": 10,
+   "pts": 40,
+   "reg_w": 11,
    "reg_d": 6,
    "reg_l": 9,
-   "gf_pg": 2.64,
-   "ga_pg": 2.72,
-   "avg_reg_total": 5.12,
-   "sf_pg": 21.6,
-   "sa_pg": 25.8,
+   "gf_pg": 2.65,
+   "ga_pg": 2.62,
+   "avg_reg_total": 5.04,
+   "sf_pg": 21.7,
+   "sa_pg": 25.7,
    "shot_share": 0.457,
    "sh_pct": 0.122,
-   "sv_pct": 0.902,
-   "pdo": 102.4,
-   "pp_pct": 0.167,
-   "pk_pct": 0.879,
-   "reg_draw_rate": 0.24,
+   "sv_pct": 0.907,
+   "pdo": 102.9,
+   "pp_pct": 0.159,
+   "pk_pct": 0.885,
+   "reg_draw_rate": 0.231,
    "over_rate_reg": {
-    "4.5": 0.56,
-    "5.5": 0.4,
-    "6.5": 0.2
+    "4.5": 0.538,
+    "5.5": 0.385,
+    "6.5": 0.192
    },
    "home": {
     "gp": 12,
@@ -614,37 +614,36 @@
     "avg_reg_total": 5.58
    },
    "away": {
-    "gp": 13,
-    "w": 6,
-    "reg_wins": 5,
+    "gp": 14,
+    "w": 7,
+    "reg_wins": 6,
     "ot_wins": 1,
     "otl": 2,
     "l": 5,
-    "pts": 19,
-    "reg_w": 5,
+    "pts": 22,
+    "reg_w": 6,
     "reg_d": 3,
     "reg_l": 5,
-    "gf_pg": 2.38,
-    "ga_pg": 2.54,
-    "avg_reg_total": 4.69
+    "gf_pg": 2.43,
+    "ga_pg": 2.36,
+    "avg_reg_total": 4.57
    },
    "last10": {
     "gp": 10,
-    "w": 4,
-    "reg_wins": 4,
+    "w": 5,
+    "reg_wins": 5,
     "ot_wins": 0,
     "otl": 2,
-    "l": 4,
-    "pts": 14,
-    "reg_w": 4,
+    "l": 3,
+    "pts": 17,
+    "reg_w": 5,
     "reg_d": 2,
-    "reg_l": 4,
-    "gf_pg": 2.6,
-    "ga_pg": 2.9,
-    "avg_reg_total": 5.3
+    "reg_l": 3,
+    "gf_pg": 2.8,
+    "ga_pg": 2.6,
+    "avg_reg_total": 5.2
    },
    "last10_log": [
-    "20261114 vs Farjestad 1-3 L",
     "20261119 @ Brynas 2-4 L",
     "20261121 @ Djurgarden 4-1 W",
     "20261124 vs Malmo 2-3 OTL",
@@ -653,56 +652,57 @@
     "20261205 @ IF Bjorkloven 1-2 OTL",
     "20261217 vs Frolunda 3-2 W",
     "20261219 vs Vaxjo 4-2 W",
-    "20261226 @ Skelleftea 3-1 W"
+    "20261226 @ Skelleftea 3-1 W",
+    "20261228 @ Linkoping 3-0 W"
    ],
-   "streak": "W3",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "W4",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 7
   },
   "Rogle": {
-   "gp": 26,
-   "w": 12,
+   "gp": 27,
+   "w": 13,
    "reg_wins": 10,
-   "ot_wins": 2,
+   "ot_wins": 3,
    "otl": 2,
    "l": 12,
-   "pts": 36,
+   "pts": 38,
    "reg_w": 10,
-   "reg_d": 4,
+   "reg_d": 5,
    "reg_l": 12,
-   "gf_pg": 2.62,
-   "ga_pg": 2.77,
-   "avg_reg_total": 5.23,
+   "gf_pg": 2.63,
+   "ga_pg": 2.74,
+   "avg_reg_total": 5.19,
    "sf_pg": 27.9,
-   "sa_pg": 24.2,
-   "shot_share": 0.535,
+   "sa_pg": 24.3,
+   "shot_share": 0.534,
    "sh_pct": 0.094,
-   "sv_pct": 0.901,
-   "pdo": 99.5,
-   "pp_pct": 0.127,
-   "pk_pct": 0.815,
-   "reg_draw_rate": 0.154,
+   "sv_pct": 0.902,
+   "pdo": 99.6,
+   "pp_pct": 0.131,
+   "pk_pct": 0.812,
+   "reg_draw_rate": 0.185,
    "over_rate_reg": {
-    "4.5": 0.615,
-    "5.5": 0.269,
-    "6.5": 0.192
+    "4.5": 0.593,
+    "5.5": 0.259,
+    "6.5": 0.185
    },
    "home": {
-    "gp": 11,
-    "w": 6,
+    "gp": 12,
+    "w": 7,
     "reg_wins": 5,
-    "ot_wins": 1,
+    "ot_wins": 2,
     "otl": 0,
     "l": 5,
-    "pts": 17,
+    "pts": 19,
     "reg_w": 5,
-    "reg_d": 1,
+    "reg_d": 2,
     "reg_l": 5,
-    "gf_pg": 2.27,
-    "ga_pg": 2.09,
-    "avg_reg_total": 4.27
+    "gf_pg": 2.33,
+    "ga_pg": 2.08,
+    "avg_reg_total": 4.25
    },
    "away": {
     "gp": 15,
@@ -721,21 +721,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 4,
+    "w": 5,
     "reg_wins": 4,
-    "ot_wins": 0,
+    "ot_wins": 1,
     "otl": 1,
-    "l": 5,
-    "pts": 13,
+    "l": 4,
+    "pts": 15,
     "reg_w": 4,
-    "reg_d": 1,
-    "reg_l": 5,
-    "gf_pg": 2.5,
-    "ga_pg": 2.7,
+    "reg_d": 2,
+    "reg_l": 4,
+    "gf_pg": 2.8,
+    "ga_pg": 2.5,
     "avg_reg_total": 5.1
    },
    "last10_log": [
-    "20261114 vs Frolunda 0-4 L",
     "20261119 @ Malmo 2-3 OTL",
     "20261121 vs Timra 2-3 L",
     "20261126 @ Skelleftea 4-1 W",
@@ -744,55 +743,147 @@
     "20261205 vs Brynas 4-1 W",
     "20261217 @ IF Bjorkloven 2-3 L",
     "20261219 @ Djurgarden 2-4 L",
-    "20261226 @ HV 71 3-2 W"
+    "20261226 @ HV 71 3-2 W",
+    "20261228 vs Farjestad 3-2 OTW"
    ],
-   "streak": "W1",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "W2",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 8
   },
+  "Djurgarden": {
+   "gp": 26,
+   "w": 12,
+   "reg_wins": 9,
+   "ot_wins": 3,
+   "otl": 3,
+   "l": 11,
+   "pts": 36,
+   "reg_w": 9,
+   "reg_d": 6,
+   "reg_l": 11,
+   "gf_pg": 2.19,
+   "ga_pg": 2.73,
+   "avg_reg_total": 4.69,
+   "sf_pg": 25.1,
+   "sa_pg": 29.9,
+   "shot_share": 0.456,
+   "sh_pct": 0.087,
+   "sv_pct": 0.917,
+   "pdo": 100.4,
+   "pp_pct": 0.112,
+   "pk_pct": 0.85,
+   "reg_draw_rate": 0.231,
+   "over_rate_reg": {
+    "4.5": 0.5,
+    "5.5": 0.269,
+    "6.5": 0.077
+   },
+   "home": {
+    "gp": 13,
+    "w": 9,
+    "reg_wins": 7,
+    "ot_wins": 2,
+    "otl": 0,
+    "l": 4,
+    "pts": 25,
+    "reg_w": 7,
+    "reg_d": 2,
+    "reg_l": 4,
+    "gf_pg": 2.62,
+    "ga_pg": 2.23,
+    "avg_reg_total": 4.69
+   },
+   "away": {
+    "gp": 13,
+    "w": 3,
+    "reg_wins": 2,
+    "ot_wins": 1,
+    "otl": 3,
+    "l": 7,
+    "pts": 11,
+    "reg_w": 2,
+    "reg_d": 4,
+    "reg_l": 7,
+    "gf_pg": 1.77,
+    "ga_pg": 3.23,
+    "avg_reg_total": 4.69
+   },
+   "last10": {
+    "gp": 10,
+    "w": 5,
+    "reg_wins": 5,
+    "ot_wins": 0,
+    "otl": 1,
+    "l": 4,
+    "pts": 16,
+    "reg_w": 5,
+    "reg_d": 1,
+    "reg_l": 4,
+    "gf_pg": 2.3,
+    "ga_pg": 2.7,
+    "avg_reg_total": 4.9
+   },
+   "last10_log": [
+    "20261114 @ Orebro 1-4 L",
+    "20261119 vs Skelleftea 1-4 L",
+    "20261121 vs Lulea 1-4 L",
+    "20261126 @ Vaxjo 1-4 L",
+    "20261128 @ Malmo 2-1 W",
+    "20261203 @ IF Bjorkloven 3-4 OTL",
+    "20261205 vs Timra 2-1 W",
+    "20261217 @ Linkoping 2-1 W",
+    "20261219 vs Rogle 4-2 W",
+    "20261228 vs HV 71 6-2 W"
+   ],
+   "streak": "W4",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
+   "last_was_b2b": false,
+   "rank_pts": 9
+  },
   "Vaxjo": {
-   "gp": 25,
+   "gp": 26,
    "w": 12,
    "reg_wins": 9,
    "ot_wins": 3,
    "otl": 1,
-   "l": 12,
+   "l": 13,
    "pts": 34,
    "reg_w": 9,
    "reg_d": 4,
-   "reg_l": 12,
-   "gf_pg": 2.44,
-   "ga_pg": 2.76,
+   "reg_l": 13,
+   "gf_pg": 2.42,
+   "ga_pg": 2.77,
    "avg_reg_total": 5.04,
-   "sf_pg": 23.0,
-   "sa_pg": 26.5,
-   "shot_share": 0.464,
-   "sh_pct": 0.106,
-   "sv_pct": 0.87,
-   "pdo": 97.6,
-   "pp_pct": 0.206,
-   "pk_pct": 0.814,
-   "reg_draw_rate": 0.16,
+   "sf_pg": 22.6,
+   "sa_pg": 26.3,
+   "shot_share": 0.462,
+   "sh_pct": 0.107,
+   "sv_pct": 0.871,
+   "pdo": 97.8,
+   "pp_pct": 0.197,
+   "pk_pct": 0.819,
+   "reg_draw_rate": 0.154,
    "over_rate_reg": {
-    "4.5": 0.6,
-    "5.5": 0.4,
-    "6.5": 0.08
+    "4.5": 0.615,
+    "5.5": 0.385,
+    "6.5": 0.077
    },
    "home": {
-    "gp": 12,
+    "gp": 13,
     "w": 9,
     "reg_wins": 6,
     "ot_wins": 3,
     "otl": 0,
-    "l": 3,
+    "l": 4,
     "pts": 24,
     "reg_w": 6,
     "reg_d": 3,
-    "reg_l": 3,
-    "gf_pg": 3.0,
-    "ga_pg": 2.25,
+    "reg_l": 4,
+    "gf_pg": 2.92,
+    "ga_pg": 2.31,
     "avg_reg_total": 5.0
    },
    "away": {
@@ -812,21 +903,20 @@
    },
    "last10": {
     "gp": 10,
-    "w": 6,
-    "reg_wins": 4,
+    "w": 5,
+    "reg_wins": 3,
     "ot_wins": 2,
     "otl": 0,
-    "l": 4,
-    "pts": 16,
-    "reg_w": 4,
+    "l": 5,
+    "pts": 13,
+    "reg_w": 3,
     "reg_d": 2,
-    "reg_l": 4,
+    "reg_l": 5,
     "gf_pg": 2.3,
-    "ga_pg": 2.2,
-    "avg_reg_total": 4.3
+    "ga_pg": 2.4,
+    "avg_reg_total": 4.5
    },
    "last10_log": [
-    "20261114 @ Malmo 2-1 W",
     "20261119 vs IF Bjorkloven 3-1 W",
     "20261121 @ HV 71 1-3 L",
     "20261126 vs Djurgarden 4-1 W",
@@ -835,147 +925,57 @@
     "20261205 vs Linkoping 4-3 OTW",
     "20261217 @ Skelleftea 2-4 L",
     "20261219 @ Lulea 2-4 L",
-    "20261226 @ Orebro 0-3 L"
+    "20261226 @ Orebro 0-3 L",
+    "20261228 vs Brynas 2-3 L"
    ],
-   "streak": "L3",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
-   "last_was_b2b": false,
-   "rank_pts": 9
-  },
-  "Djurgarden": {
-   "gp": 25,
-   "w": 11,
-   "reg_wins": 8,
-   "ot_wins": 3,
-   "otl": 3,
-   "l": 11,
-   "pts": 33,
-   "reg_w": 8,
-   "reg_d": 6,
-   "reg_l": 11,
-   "gf_pg": 2.04,
-   "ga_pg": 2.76,
-   "avg_reg_total": 4.56,
-   "sf_pg": 25.2,
-   "sa_pg": 30.0,
-   "shot_share": 0.457,
-   "sh_pct": 0.081,
-   "sv_pct": 0.916,
-   "pdo": 99.7,
-   "pp_pct": 0.106,
-   "pk_pct": 0.846,
-   "reg_draw_rate": 0.24,
-   "over_rate_reg": {
-    "4.5": 0.48,
-    "5.5": 0.24,
-    "6.5": 0.04
-   },
-   "home": {
-    "gp": 12,
-    "w": 8,
-    "reg_wins": 6,
-    "ot_wins": 2,
-    "otl": 0,
-    "l": 4,
-    "pts": 22,
-    "reg_w": 6,
-    "reg_d": 2,
-    "reg_l": 4,
-    "gf_pg": 2.33,
-    "ga_pg": 2.25,
-    "avg_reg_total": 4.42
-   },
-   "away": {
-    "gp": 13,
-    "w": 3,
-    "reg_wins": 2,
-    "ot_wins": 1,
-    "otl": 3,
-    "l": 7,
-    "pts": 11,
-    "reg_w": 2,
-    "reg_d": 4,
-    "reg_l": 7,
-    "gf_pg": 1.77,
-    "ga_pg": 3.23,
-    "avg_reg_total": 4.69
-   },
-   "last10": {
-    "gp": 10,
-    "w": 4,
-    "reg_wins": 4,
-    "ot_wins": 0,
-    "otl": 1,
-    "l": 5,
-    "pts": 13,
-    "reg_w": 4,
-    "reg_d": 1,
-    "reg_l": 5,
-    "gf_pg": 1.8,
-    "ga_pg": 2.8,
-    "avg_reg_total": 4.5
-   },
-   "last10_log": [
-    "20261112 @ Farjestad 1-3 L",
-    "20261114 @ Orebro 1-4 L",
-    "20261119 vs Skelleftea 1-4 L",
-    "20261121 vs Lulea 1-4 L",
-    "20261126 @ Vaxjo 1-4 L",
-    "20261128 @ Malmo 2-1 W",
-    "20261203 @ IF Bjorkloven 3-4 OTL",
-    "20261205 vs Timra 2-1 W",
-    "20261217 @ Linkoping 2-1 W",
-    "20261219 vs Rogle 4-2 W"
-   ],
-   "streak": "W3",
-   "last_game_date": "20261219",
-   "days_since_last": 9,
+   "streak": "L4",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 10
   },
   "Timra": {
-   "gp": 25,
+   "gp": 26,
    "w": 11,
    "reg_wins": 8,
    "ot_wins": 3,
    "otl": 2,
-   "l": 12,
+   "l": 13,
    "pts": 32,
    "reg_w": 8,
    "reg_d": 5,
-   "reg_l": 12,
-   "gf_pg": 2.4,
-   "ga_pg": 2.72,
-   "avg_reg_total": 4.92,
+   "reg_l": 13,
+   "gf_pg": 2.42,
+   "ga_pg": 2.85,
+   "avg_reg_total": 5.08,
    "sf_pg": 28.8,
-   "sa_pg": 23.5,
-   "shot_share": 0.551,
-   "sh_pct": 0.083,
-   "sv_pct": 0.897,
-   "pdo": 98.0,
-   "pp_pct": 0.174,
-   "pk_pct": 0.786,
-   "reg_draw_rate": 0.2,
+   "sa_pg": 23.6,
+   "shot_share": 0.55,
+   "sh_pct": 0.084,
+   "sv_pct": 0.891,
+   "pdo": 97.5,
+   "pp_pct": 0.168,
+   "pk_pct": 0.789,
+   "reg_draw_rate": 0.192,
    "over_rate_reg": {
-    "4.5": 0.6,
-    "5.5": 0.28,
-    "6.5": 0.16
+    "4.5": 0.615,
+    "5.5": 0.308,
+    "6.5": 0.192
    },
    "home": {
-    "gp": 14,
+    "gp": 15,
     "w": 8,
     "reg_wins": 6,
     "ot_wins": 2,
     "otl": 2,
-    "l": 4,
+    "l": 5,
     "pts": 24,
     "reg_w": 6,
     "reg_d": 4,
-    "reg_l": 4,
+    "reg_l": 5,
     "gf_pg": 3.07,
-    "ga_pg": 2.5,
-    "avg_reg_total": 5.29
+    "ga_pg": 2.73,
+    "avg_reg_total": 5.53
    },
    "away": {
     "gp": 11,
@@ -1004,11 +1004,10 @@
     "reg_d": 1,
     "reg_l": 5,
     "gf_pg": 3.3,
-    "ga_pg": 3.2,
-    "avg_reg_total": 6.4
+    "ga_pg": 3.4,
+    "avg_reg_total": 6.6
    },
    "last10_log": [
-    "20261114 @ HV 71 3-4 L",
     "20261119 vs Orebro 8-2 W",
     "20261121 @ Rogle 3-2 W",
     "20261126 vs Farjestad 4-5 OTL",
@@ -1017,56 +1016,57 @@
     "20261205 @ Djurgarden 1-2 L",
     "20261217 vs Malmo 3-2 W",
     "20261219 vs IF Bjorkloven 3-6 L",
-    "20261226 @ Brynas 1-5 L"
+    "20261226 @ Brynas 1-5 L",
+    "20261228 vs Skelleftea 3-6 L"
    ],
-   "streak": "L2",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "L3",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 11
   },
   "IF Bjorkloven": {
-   "gp": 25,
+   "gp": 26,
    "w": 11,
    "reg_wins": 7,
    "ot_wins": 4,
    "otl": 1,
-   "l": 13,
+   "l": 14,
    "pts": 30,
    "reg_w": 7,
    "reg_d": 5,
-   "reg_l": 13,
-   "gf_pg": 2.12,
-   "ga_pg": 3.04,
-   "avg_reg_total": 4.96,
-   "sf_pg": 23.5,
-   "sa_pg": 32.2,
-   "shot_share": 0.422,
-   "sh_pct": 0.09,
-   "sv_pct": 0.901,
+   "reg_l": 14,
+   "gf_pg": 2.15,
+   "ga_pg": 3.12,
+   "avg_reg_total": 5.08,
+   "sf_pg": 23.7,
+   "sa_pg": 32.3,
+   "shot_share": 0.423,
+   "sh_pct": 0.091,
+   "sv_pct": 0.9,
    "pdo": 99.1,
-   "pp_pct": 0.181,
-   "pk_pct": 0.841,
-   "reg_draw_rate": 0.2,
+   "pp_pct": 0.189,
+   "pk_pct": 0.845,
+   "reg_draw_rate": 0.192,
    "over_rate_reg": {
-    "4.5": 0.6,
-    "5.5": 0.36,
-    "6.5": 0.16
+    "4.5": 0.615,
+    "5.5": 0.385,
+    "6.5": 0.192
    },
    "home": {
-    "gp": 13,
+    "gp": 14,
     "w": 7,
     "reg_wins": 4,
     "ot_wins": 3,
     "otl": 0,
-    "l": 6,
+    "l": 7,
     "pts": 18,
     "reg_w": 4,
     "reg_d": 3,
-    "reg_l": 6,
-    "gf_pg": 2.15,
-    "ga_pg": 3.0,
-    "avg_reg_total": 4.92
+    "reg_l": 7,
+    "gf_pg": 2.21,
+    "ga_pg": 3.14,
+    "avg_reg_total": 5.14
    },
    "away": {
     "gp": 12,
@@ -1094,12 +1094,11 @@
     "reg_w": 2,
     "reg_d": 4,
     "reg_l": 4,
-    "gf_pg": 2.3,
-    "ga_pg": 2.7,
-    "avg_reg_total": 4.6
+    "gf_pg": 2.5,
+    "ga_pg": 2.8,
+    "avg_reg_total": 4.9
    },
    "last10_log": [
-    "20261114 vs Brynas 1-4 L",
     "20261119 @ Vaxjo 1-3 L",
     "20261121 vs Linkoping 2-1 OTW",
     "20261126 @ Frolunda 2-5 L",
@@ -1108,56 +1107,57 @@
     "20261205 vs Lulea 2-1 OTW",
     "20261217 vs Rogle 3-2 W",
     "20261219 @ Timra 6-3 W",
-    "20261226 @ Farjestad 1-2 OTL"
+    "20261226 @ Farjestad 1-2 OTL",
+    "20261228 vs Malmo 3-5 L"
    ],
-   "streak": "L1",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "L2",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 12
   },
   "Linkoping": {
-   "gp": 25,
+   "gp": 26,
    "w": 7,
    "reg_wins": 6,
    "ot_wins": 1,
    "otl": 4,
-   "l": 14,
+   "l": 15,
    "pts": 24,
    "reg_w": 6,
    "reg_d": 5,
-   "reg_l": 14,
-   "gf_pg": 2.2,
-   "ga_pg": 3.48,
-   "avg_reg_total": 5.48,
+   "reg_l": 15,
+   "gf_pg": 2.12,
+   "ga_pg": 3.46,
+   "avg_reg_total": 5.38,
    "sf_pg": 25.4,
-   "sa_pg": 29.7,
-   "shot_share": 0.461,
-   "sh_pct": 0.086,
-   "sv_pct": 0.877,
-   "pdo": 96.3,
-   "pp_pct": 0.178,
-   "pk_pct": 0.793,
-   "reg_draw_rate": 0.2,
+   "sa_pg": 29.5,
+   "shot_share": 0.463,
+   "sh_pct": 0.083,
+   "sv_pct": 0.878,
+   "pdo": 96.1,
+   "pp_pct": 0.167,
+   "pk_pct": 0.802,
+   "reg_draw_rate": 0.192,
    "over_rate_reg": {
-    "4.5": 0.6,
-    "5.5": 0.44,
-    "6.5": 0.24
+    "4.5": 0.577,
+    "5.5": 0.423,
+    "6.5": 0.231
    },
    "home": {
-    "gp": 13,
+    "gp": 14,
     "w": 5,
     "reg_wins": 5,
     "ot_wins": 0,
     "otl": 1,
-    "l": 7,
+    "l": 8,
     "pts": 16,
     "reg_w": 5,
     "reg_d": 1,
-    "reg_l": 7,
-    "gf_pg": 2.85,
-    "ga_pg": 3.38,
-    "avg_reg_total": 6.15
+    "reg_l": 8,
+    "gf_pg": 2.64,
+    "ga_pg": 3.36,
+    "avg_reg_total": 5.93
    },
    "away": {
     "gp": 12,
@@ -1185,12 +1185,11 @@
     "reg_w": 2,
     "reg_d": 3,
     "reg_l": 5,
-    "gf_pg": 1.9,
-    "ga_pg": 3.2,
-    "avg_reg_total": 4.8
+    "gf_pg": 1.7,
+    "ga_pg": 3.0,
+    "avg_reg_total": 4.4
    },
    "last10_log": [
-    "20261114 @ Skelleftea 2-5 L",
     "20261119 vs HV 71 3-1 W",
     "20261121 @ IF Bjorkloven 1-2 OTL",
     "20261126 vs Brynas 1-4 L",
@@ -1199,41 +1198,42 @@
     "20261205 @ Vaxjo 3-4 OTL",
     "20261217 vs Djurgarden 1-2 L",
     "20261219 vs Orebro 3-4 OTL",
-    "20261226 @ Malmo 0-2 L"
+    "20261226 @ Malmo 0-2 L",
+    "20261228 vs Lulea 0-3 L"
    ],
-   "streak": "L4",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "L5",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 13
   },
   "HV 71": {
-   "gp": 25,
+   "gp": 26,
    "w": 7,
    "reg_wins": 4,
    "ot_wins": 3,
    "otl": 5,
-   "l": 13,
+   "l": 14,
    "pts": 23,
    "reg_w": 4,
    "reg_d": 8,
-   "reg_l": 13,
-   "gf_pg": 2.2,
-   "ga_pg": 3.2,
-   "avg_reg_total": 5.08,
-   "sf_pg": 26.1,
-   "sa_pg": 27.0,
-   "shot_share": 0.491,
+   "reg_l": 14,
+   "gf_pg": 2.19,
+   "ga_pg": 3.31,
+   "avg_reg_total": 5.19,
+   "sf_pg": 26.2,
+   "sa_pg": 26.8,
+   "shot_share": 0.494,
    "sh_pct": 0.084,
-   "sv_pct": 0.881,
-   "pdo": 96.5,
-   "pp_pct": 0.122,
-   "pk_pct": 0.875,
-   "reg_draw_rate": 0.32,
+   "sv_pct": 0.874,
+   "pdo": 95.8,
+   "pp_pct": 0.117,
+   "pk_pct": 0.869,
+   "reg_draw_rate": 0.308,
    "over_rate_reg": {
-    "4.5": 0.52,
-    "5.5": 0.4,
-    "6.5": 0.28
+    "4.5": 0.538,
+    "5.5": 0.423,
+    "6.5": 0.308
    },
    "home": {
     "gp": 14,
@@ -1251,37 +1251,36 @@
     "avg_reg_total": 4.86
    },
    "away": {
-    "gp": 11,
+    "gp": 12,
     "w": 0,
     "reg_wins": 0,
     "ot_wins": 0,
     "otl": 2,
-    "l": 9,
+    "l": 10,
     "pts": 2,
     "reg_w": 0,
     "reg_d": 2,
-    "reg_l": 9,
-    "gf_pg": 1.82,
-    "ga_pg": 3.73,
-    "avg_reg_total": 5.36
+    "reg_l": 10,
+    "gf_pg": 1.83,
+    "ga_pg": 3.92,
+    "avg_reg_total": 5.58
    },
    "last10": {
     "gp": 10,
-    "w": 4,
-    "reg_wins": 3,
+    "w": 3,
+    "reg_wins": 2,
     "ot_wins": 1,
     "otl": 1,
-    "l": 5,
-    "pts": 12,
-    "reg_w": 3,
+    "l": 6,
+    "pts": 9,
+    "reg_w": 2,
     "reg_d": 2,
-    "reg_l": 5,
-    "gf_pg": 2.0,
-    "ga_pg": 2.5,
-    "avg_reg_total": 4.3
+    "reg_l": 6,
+    "gf_pg": 1.8,
+    "ga_pg": 2.8,
+    "avg_reg_total": 4.4
    },
    "last10_log": [
-    "20261114 vs Timra 4-3 W",
     "20261119 @ Linkoping 1-3 L",
     "20261121 vs Vaxjo 3-1 W",
     "20261126 @ Orebro 1-2 L",
@@ -1290,11 +1289,12 @@
     "20261205 @ Farjestad 2-5 L",
     "20261217 vs Brynas 1-4 L",
     "20261219 vs Frolunda 1-0 OTW",
-    "20261226 vs Rogle 2-3 L"
+    "20261226 vs Rogle 2-3 L",
+    "20261228 @ Djurgarden 2-6 L"
    ],
-   "streak": "L1",
-   "last_game_date": "20261226",
-   "days_since_last": 2,
+   "streak": "L2",
+   "last_game_date": "20261228",
+   "days_since_last": 1,
    "last_was_b2b": false,
    "rank_pts": 14
   }
@@ -1364,6 +1364,35 @@
     "20261029 vs Farjestad 19/24 L"
    ]
   },
+  "Brynas|Chrona M.": {
+   "name": "Chrona M.",
+   "team": "Brynas",
+   "starts": 2,
+   "w": 2,
+   "gp_with_sv": 2,
+   "sv_pct": 0.93,
+   "gaa": 1.5,
+   "last5_starts": {
+    "gp_with_sv": 2,
+    "sv_pct": 0.93,
+    "gaa": 1.5
+   },
+   "home": {
+    "gp_with_sv": 0,
+    "sv_pct": null,
+    "gaa": null
+   },
+   "away": {
+    "gp_with_sv": 2,
+    "sv_pct": 0.93,
+    "gaa": 1.5
+   },
+   "last_start_date": "20261228",
+   "log": [
+    "20261217 @ HV 71 24/25 W",
+    "20261228 @ Vaxjo 16/18 W"
+   ]
+  },
   "Brynas|Kallgren E.": {
    "name": "Kallgren E.",
    "team": "Brynas",
@@ -1391,34 +1420,6 @@
    "log": [
     "20261219 vs Farjestad 26/28 W",
     "20261226 vs Timra 26/27 W"
-   ]
-  },
-  "Brynas|Chrona M.": {
-   "name": "Chrona M.",
-   "team": "Brynas",
-   "starts": 1,
-   "w": 1,
-   "gp_with_sv": 1,
-   "sv_pct": 0.96,
-   "gaa": 1.0,
-   "last5_starts": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.96,
-    "gaa": 1.0
-   },
-   "home": {
-    "gp_with_sv": 0,
-    "sv_pct": null,
-    "gaa": null
-   },
-   "away": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.96,
-    "gaa": 1.0
-   },
-   "last_start_date": "20261217",
-   "log": [
-    "20261217 @ HV 71 24/25 W"
    ]
   },
   "Djurgarden|6X27NxtJ": {
@@ -1453,6 +1454,36 @@
     "20261031 vs Brynas 34/36 W"
    ]
   },
+  "Djurgarden|Hellberg M.": {
+   "name": "Hellberg M.",
+   "team": "Djurgarden",
+   "starts": 3,
+   "w": 3,
+   "gp_with_sv": 3,
+   "sv_pct": 0.933,
+   "gaa": 1.67,
+   "last5_starts": {
+    "gp_with_sv": 3,
+    "sv_pct": 0.933,
+    "gaa": 1.67
+   },
+   "home": {
+    "gp_with_sv": 2,
+    "sv_pct": 0.923,
+    "gaa": 2.0
+   },
+   "away": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.957,
+    "gaa": 1.0
+   },
+   "last_start_date": "20261228",
+   "log": [
+    "20261217 @ Linkoping 22/23 W",
+    "20261219 vs Rogle 21/23 W",
+    "20261228 vs HV 71 27/29 W"
+   ]
+  },
   "Djurgarden|hA80xgw3": {
    "name": "Marmenlind D.",
    "team": "Djurgarden",
@@ -1480,35 +1511,6 @@
    "log": [
     "20261003 @ Frolunda 21/25 L",
     "20261020 @ Frolunda 39/45 L"
-   ]
-  },
-  "Djurgarden|Hellberg M.": {
-   "name": "Hellberg M.",
-   "team": "Djurgarden",
-   "starts": 2,
-   "w": 2,
-   "gp_with_sv": 2,
-   "sv_pct": 0.935,
-   "gaa": 1.5,
-   "last5_starts": {
-    "gp_with_sv": 2,
-    "sv_pct": 0.935,
-    "gaa": 1.5
-   },
-   "home": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.913,
-    "gaa": 2.0
-   },
-   "away": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.957,
-    "gaa": 1.0
-   },
-   "last_start_date": "20261219",
-   "log": [
-    "20261217 @ Linkoping 22/23 W",
-    "20261219 vs Rogle 21/23 W"
    ]
   },
   "Farjestad|4pxPJXfc": {
@@ -1603,6 +1605,34 @@
     "20261217 vs Orebro 24/25 W",
     "20261219 @ Brynas 28/31 L",
     "20261226 vs IF Bjorkloven 23/24 W"
+   ]
+  },
+  "Farjestad|Larmi E.": {
+   "name": "Larmi E.",
+   "team": "Farjestad",
+   "starts": 1,
+   "w": 0,
+   "gp_with_sv": 1,
+   "sv_pct": 0.885,
+   "gaa": 3.0,
+   "last5_starts": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.885,
+    "gaa": 3.0
+   },
+   "home": {
+    "gp_with_sv": 0,
+    "sv_pct": null,
+    "gaa": null
+   },
+   "away": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.885,
+    "gaa": 3.0
+   },
+   "last_start_date": "20261228",
+   "log": [
+    "20261228 @ Rogle 23/26 L"
    ]
   },
   "Frolunda|2Z26JitS": {
@@ -1792,6 +1822,34 @@
     "20261226 vs Rogle 10/13 L"
    ]
   },
+  "HV 71|Sandstrom F.": {
+   "name": "Sandstrom F.",
+   "team": "HV 71",
+   "starts": 1,
+   "w": 0,
+   "gp_with_sv": 1,
+   "sv_pct": 0.739,
+   "gaa": 6.0,
+   "last5_starts": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.739,
+    "gaa": 6.0
+   },
+   "home": {
+    "gp_with_sv": 0,
+    "sv_pct": null,
+    "gaa": null
+   },
+   "away": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.739,
+    "gaa": 6.0
+   },
+   "last_start_date": "20261228",
+   "log": [
+    "20261228 @ Djurgarden 17/23 L"
+   ]
+  },
   "IF Bjorkloven|QoyhaPEr": {
    "name": "Tuohimaa F.",
    "team": "IF Bjorkloven",
@@ -1856,6 +1914,35 @@
     "20261024 vs Skelleftea 32/40 L"
    ]
   },
+  "IF Bjorkloven|Lehtinen L.": {
+   "name": "Lehtinen L.",
+   "team": "IF Bjorkloven",
+   "starts": 2,
+   "w": 1,
+   "gp_with_sv": 2,
+   "sv_pct": 0.898,
+   "gaa": 3.0,
+   "last5_starts": {
+    "gp_with_sv": 2,
+    "sv_pct": 0.898,
+    "gaa": 3.0
+   },
+   "home": {
+    "gp_with_sv": 2,
+    "sv_pct": 0.898,
+    "gaa": 3.0
+   },
+   "away": {
+    "gp_with_sv": 0,
+    "sv_pct": null,
+    "gaa": null
+   },
+   "last_start_date": "20261228",
+   "log": [
+    "20261217 vs Rogle 23/25 W",
+    "20261228 vs Malmo 30/34 L"
+   ]
+  },
   "IF Bjorkloven|Tuohimaa F.": {
    "name": "Tuohimaa F.",
    "team": "IF Bjorkloven",
@@ -1883,34 +1970,6 @@
    "log": [
     "20261219 @ Timra 31/34 W",
     "20261226 @ Farjestad 36/38 L"
-   ]
-  },
-  "IF Bjorkloven|Lehtinen L.": {
-   "name": "Lehtinen L.",
-   "team": "IF Bjorkloven",
-   "starts": 1,
-   "w": 1,
-   "gp_with_sv": 1,
-   "sv_pct": 0.92,
-   "gaa": 2.0,
-   "last5_starts": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.92,
-    "gaa": 2.0
-   },
-   "home": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.92,
-    "gaa": 2.0
-   },
-   "away": {
-    "gp_with_sv": 0,
-    "sv_pct": null,
-    "gaa": null
-   },
-   "last_start_date": "20261217",
-   "log": [
-    "20261217 vs Rogle 23/25 W"
    ]
   },
   "Linkoping|6o8Rnq4m": {
@@ -2009,29 +2068,30 @@
   "Linkoping|Hogberg M.": {
    "name": "Hogberg M.",
    "team": "Linkoping",
-   "starts": 1,
+   "starts": 2,
    "w": 0,
-   "gp_with_sv": 1,
-   "sv_pct": 0.92,
+   "gp_with_sv": 2,
+   "sv_pct": 0.915,
    "gaa": 2.0,
    "last5_starts": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.92,
+    "gp_with_sv": 2,
+    "sv_pct": 0.915,
     "gaa": 2.0
    },
    "home": {
-    "gp_with_sv": 0,
-    "sv_pct": null,
-    "gaa": null
+    "gp_with_sv": 1,
+    "sv_pct": 0.909,
+    "gaa": 2.0
    },
    "away": {
     "gp_with_sv": 1,
     "sv_pct": 0.92,
     "gaa": 2.0
    },
-   "last_start_date": "20261226",
+   "last_start_date": "20261228",
    "log": [
-    "20261226 @ Malmo 23/25 L"
+    "20261226 @ Malmo 23/25 L",
+    "20261228 vs Lulea 20/22 L"
    ]
   },
   "Lulea|xCPNfJXt": {
@@ -2100,15 +2160,15 @@
   "Lulea|Lassinantti J.": {
    "name": "Lassinantti J.",
    "team": "Lulea",
-   "starts": 3,
-   "w": 3,
-   "gp_with_sv": 3,
-   "sv_pct": 0.936,
-   "gaa": 1.67,
+   "starts": 4,
+   "w": 4,
+   "gp_with_sv": 4,
+   "sv_pct": 0.951,
+   "gaa": 1.25,
    "last5_starts": {
-    "gp_with_sv": 3,
-    "sv_pct": 0.936,
-    "gaa": 1.67
+    "gp_with_sv": 4,
+    "sv_pct": 0.951,
+    "gaa": 1.25
    },
    "home": {
     "gp_with_sv": 2,
@@ -2116,15 +2176,16 @@
     "gaa": 2.0
    },
    "away": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.97,
-    "gaa": 1.0
+    "gp_with_sv": 2,
+    "sv_pct": 0.983,
+    "gaa": 0.5
    },
-   "last_start_date": "20261226",
+   "last_start_date": "20261228",
    "log": [
     "20261217 vs Frolunda 24/26 W",
     "20261219 vs Vaxjo 17/19 W",
-    "20261226 @ Skelleftea 32/33 W"
+    "20261226 @ Skelleftea 32/33 W",
+    "20261228 @ Linkoping 25/25 W"
    ]
   },
   "Malmo|4jXL1QvS": {
@@ -2193,15 +2254,15 @@
   "Malmo|Langhamer M.": {
    "name": "Langhamer M.",
    "team": "Malmo",
-   "starts": 2,
-   "w": 1,
-   "gp_with_sv": 2,
-   "sv_pct": 0.95,
-   "gaa": 1.5,
+   "starts": 3,
+   "w": 2,
+   "gp_with_sv": 3,
+   "sv_pct": 0.933,
+   "gaa": 2.0,
    "last5_starts": {
-    "gp_with_sv": 2,
-    "sv_pct": 0.95,
-    "gaa": 1.5
+    "gp_with_sv": 3,
+    "sv_pct": 0.933,
+    "gaa": 2.0
    },
    "home": {
     "gp_with_sv": 1,
@@ -2209,14 +2270,15 @@
     "gaa": 0.0
    },
    "away": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.875,
+    "gp_with_sv": 2,
+    "sv_pct": 0.889,
     "gaa": 3.0
    },
-   "last_start_date": "20261226",
+   "last_start_date": "20261228",
    "log": [
     "20261217 @ Timra 21/24 L",
-    "20261226 vs Linkoping 36/36 W"
+    "20261226 vs Linkoping 36/36 W",
+    "20261228 @ IF Bjorkloven 27/30 W"
    ]
   },
   "Malmo|Blomgren O.": {
@@ -2464,29 +2526,30 @@
   "Rogle|Clang C.": {
    "name": "Clang C.",
    "team": "Rogle",
-   "starts": 1,
-   "w": 0,
-   "gp_with_sv": 1,
-   "sv_pct": 0.889,
-   "gaa": 3.0,
+   "starts": 2,
+   "w": 1,
+   "gp_with_sv": 2,
+   "sv_pct": 0.904,
+   "gaa": 2.5,
    "last5_starts": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.889,
-    "gaa": 3.0
+    "gp_with_sv": 2,
+    "sv_pct": 0.904,
+    "gaa": 2.5
    },
    "home": {
-    "gp_with_sv": 0,
-    "sv_pct": null,
-    "gaa": null
+    "gp_with_sv": 1,
+    "sv_pct": 0.92,
+    "gaa": 2.0
    },
    "away": {
     "gp_with_sv": 1,
     "sv_pct": 0.889,
     "gaa": 3.0
    },
-   "last_start_date": "20261219",
+   "last_start_date": "20261228",
    "log": [
-    "20261219 @ Djurgarden 24/27 L"
+    "20261219 @ Djurgarden 24/27 L",
+    "20261228 vs Farjestad 23/25 W"
    ]
   },
   "Skelleftea|GrPMFgFm": {
@@ -2580,6 +2643,34 @@
     "20261029 vs Linkoping 25/26 W"
    ]
   },
+  "Skelleftea|Lampinen J.": {
+   "name": "Lampinen J.",
+   "team": "Skelleftea",
+   "starts": 1,
+   "w": 1,
+   "gp_with_sv": 1,
+   "sv_pct": 0.897,
+   "gaa": 3.0,
+   "last5_starts": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.897,
+    "gaa": 3.0
+   },
+   "home": {
+    "gp_with_sv": 0,
+    "sv_pct": null,
+    "gaa": null
+   },
+   "away": {
+    "gp_with_sv": 1,
+    "sv_pct": 0.897,
+    "gaa": 3.0
+   },
+   "last_start_date": "20261228",
+   "log": [
+    "20261228 @ Timra 26/29 W"
+   ]
+  },
   "Timra|vZ4X93IB": {
    "name": "Johansson J.",
    "team": "Timra",
@@ -2615,30 +2706,31 @@
   "Timra|Johansson J.": {
    "name": "Johansson J.",
    "team": "Timra",
-   "starts": 2,
+   "starts": 3,
    "w": 1,
-   "gp_with_sv": 2,
-   "sv_pct": 0.873,
-   "gaa": 3.5,
+   "gp_with_sv": 3,
+   "sv_pct": 0.852,
+   "gaa": 4.0,
    "last5_starts": {
-    "gp_with_sv": 2,
-    "sv_pct": 0.873,
-    "gaa": 3.5
+    "gp_with_sv": 3,
+    "sv_pct": 0.852,
+    "gaa": 4.0
    },
    "home": {
-    "gp_with_sv": 2,
-    "sv_pct": 0.873,
-    "gaa": 3.5
+    "gp_with_sv": 3,
+    "sv_pct": 0.852,
+    "gaa": 4.0
    },
    "away": {
     "gp_with_sv": 0,
     "sv_pct": null,
     "gaa": null
    },
-   "last_start_date": "20261219",
+   "last_start_date": "20261228",
    "log": [
     "20261217 vs Malmo 30/32 W",
-    "20261219 vs IF Bjorkloven 18/23 L"
+    "20261219 vs IF Bjorkloven 18/23 L",
+    "20261228 vs Skelleftea 21/26 L"
    ]
   },
   "Timra|OWoCoaUH": {
@@ -2792,29 +2884,30 @@
   "Vaxjo|Persson L.": {
    "name": "Persson L.",
    "team": "Vaxjo",
-   "starts": 1,
+   "starts": 2,
    "w": 0,
-   "gp_with_sv": 1,
-   "sv_pct": 0.9,
+   "gp_with_sv": 2,
+   "sv_pct": 0.891,
    "gaa": 3.0,
    "last5_starts": {
-    "gp_with_sv": 1,
-    "sv_pct": 0.9,
+    "gp_with_sv": 2,
+    "sv_pct": 0.891,
     "gaa": 3.0
    },
    "home": {
-    "gp_with_sv": 0,
-    "sv_pct": null,
-    "gaa": null
+    "gp_with_sv": 1,
+    "sv_pct": 0.88,
+    "gaa": 3.0
    },
    "away": {
     "gp_with_sv": 1,
     "sv_pct": 0.9,
     "gaa": 3.0
    },
-   "last_start_date": "20261226",
+   "last_start_date": "20261228",
    "log": [
-    "20261226 @ Orebro 27/30 L"
+    "20261226 @ Orebro 27/30 L",
+    "20261228 vs Brynas 22/25 L"
    ]
   }
  },
@@ -2873,8 +2966,8 @@
    {
     "name": "Rafferty B.",
     "g": 2,
-    "a": 14,
-    "pts": 16
+    "a": 15,
+    "pts": 17
    },
    {
     "name": "Persson J.",
@@ -2891,16 +2984,16 @@
    {
     "name": "Suomi E.",
     "g": 5,
-    "a": 6,
-    "pts": 11
+    "a": 7,
+    "pts": 12
    }
   ],
   "HV 71": [
    {
     "name": "Regenda P.",
-    "g": 6,
+    "g": 7,
     "a": 10,
-    "pts": 16
+    "pts": 17
    },
    {
     "name": "Mysak J.",
@@ -2909,16 +3002,16 @@
     "pts": 15
    },
    {
+    "name": "Ang J.",
+    "g": 8,
+    "a": 7,
+    "pts": 15
+   },
+   {
     "name": "Fransson H.",
     "g": 1,
     "a": 14,
     "pts": 15
-   },
-   {
-    "name": "Ang J.",
-    "g": 8,
-    "a": 6,
-    "pts": 14
    },
    {
     "name": "Kloos J.",
@@ -2966,9 +3059,9 @@
    },
    {
     "name": "Eklind O.",
-    "g": 4,
+    "g": 5,
     "a": 7,
-    "pts": 11
+    "pts": 12
    }
   ],
   "Linkoping": [
@@ -3012,9 +3105,9 @@
   "Timra": [
    {
     "name": "McLaughlin D.",
-    "g": 9,
+    "g": 10,
     "a": 14,
-    "pts": 23
+    "pts": 24
    },
    {
     "name": "Genborg E.",
@@ -3025,8 +3118,8 @@
    {
     "name": "Heikkinen A.",
     "g": 7,
-    "a": 7,
-    "pts": 14
+    "a": 8,
+    "pts": 15
    },
    {
     "name": "Gardiner R.",
@@ -3051,20 +3144,20 @@
    {
     "name": "Lindberg O.",
     "g": 9,
-    "a": 23,
-    "pts": 32
+    "a": 24,
+    "pts": 33
    },
    {
     "name": "Pudas J.",
     "g": 3,
-    "a": 20,
-    "pts": 23
+    "a": 22,
+    "pts": 25
    },
    {
     "name": "Hugg R.",
     "g": 9,
-    "a": 13,
-    "pts": 22
+    "a": 15,
+    "pts": 24
    },
    {
     "name": "Lindholm P.",
@@ -3074,9 +3167,9 @@
    },
    {
     "name": "Aagaard M.",
-    "g": 11,
+    "g": 13,
     "a": 8,
-    "pts": 19
+    "pts": 21
    },
    {
     "name": "Johnson A.",
@@ -3086,6 +3179,12 @@
    }
   ],
   "Brynas": [
+   {
+    "name": "Anderson-Dolan J.",
+    "g": 6,
+    "a": 14,
+    "pts": 20
+   },
    {
     "name": "Bellows K.",
     "g": 12,
@@ -3097,12 +3196,6 @@
     "g": 5,
     "a": 14,
     "pts": 19
-   },
-   {
-    "name": "Anderson-Dolan J.",
-    "g": 6,
-    "a": 12,
-    "pts": 18
    },
    {
     "name": "Larsson J.",
@@ -3117,18 +3210,24 @@
     "pts": 17
    },
    {
-    "name": "Rodin A.",
-    "g": 2,
-    "a": 13,
+    "name": "Rindell A.",
+    "g": 6,
+    "a": 9,
     "pts": 15
    }
   ],
   "IF Bjorkloven": [
    {
     "name": "Kovacs R.",
-    "g": 9,
+    "g": 10,
     "a": 5,
-    "pts": 14
+    "pts": 15
+   },
+   {
+    "name": "Ekestahl-Jonsson L.",
+    "g": 3,
+    "a": 12,
+    "pts": 15
    },
    {
     "name": "Forsberg F.",
@@ -3137,7 +3236,7 @@
     "pts": 13
    },
    {
-    "name": "Ekestahl-Jonsson L.",
+    "name": "DiDomenico C.",
     "g": 3,
     "a": 10,
     "pts": 13
@@ -3149,36 +3248,30 @@
     "pts": 11
    },
    {
-    "name": "DiDomenico C.",
-    "g": 3,
-    "a": 8,
-    "pts": 11
-   },
-   {
-    "name": "Ottosson A.",
-    "g": 4,
-    "a": 5,
-    "pts": 9
+    "name": "Di Giuseppe P.",
+    "g": 7,
+    "a": 3,
+    "pts": 10
    }
   ],
   "Farjestad": [
    {
     "name": "Lodin V.",
-    "g": 13,
+    "g": 14,
     "a": 19,
-    "pts": 32
+    "pts": 33
+   },
+   {
+    "name": "Zohorna R.",
+    "g": 9,
+    "a": 13,
+    "pts": 22
    },
    {
     "name": "Roos F.",
     "g": 3,
     "a": 18,
     "pts": 21
-   },
-   {
-    "name": "Zohorna R.",
-    "g": 8,
-    "a": 12,
-    "pts": 20
    },
    {
     "name": "Berglund J.",
@@ -3202,21 +3295,21 @@
   "Rogle": [
    {
     "name": "Olofsson F.",
-    "g": 6,
+    "g": 8,
     "a": 16,
-    "pts": 22
+    "pts": 24
    },
    {
     "name": "Everberg D.",
     "g": 7,
-    "a": 13,
-    "pts": 20
+    "a": 14,
+    "pts": 21
    },
    {
     "name": "Horky L.",
     "g": 13,
-    "a": 5,
-    "pts": 18
+    "a": 6,
+    "pts": 19
    },
    {
     "name": "Kellman J.",
@@ -3239,16 +3332,16 @@
   ],
   "Lulea": [
    {
+    "name": "Koppanen J.",
+    "g": 11,
+    "a": 6,
+    "pts": 17
+   },
+   {
     "name": "Brome M.",
     "g": 6,
     "a": 10,
     "pts": 16
-   },
-   {
-    "name": "Koppanen J.",
-    "g": 10,
-    "a": 5,
-    "pts": 15
    },
    {
     "name": "Eriksson F.",
@@ -3258,29 +3351,35 @@
    },
    {
     "name": "Laaksonen O.",
-    "g": 2,
+    "g": 3,
     "a": 12,
-    "pts": 14
+    "pts": 15
+   },
+   {
+    "name": "Tardif B.",
+    "g": 5,
+    "a": 8,
+    "pts": 13
    },
    {
     "name": "Puustinen V.",
     "g": 6,
     "a": 6,
     "pts": 12
-   },
-   {
-    "name": "Tardif B.",
-    "g": 5,
-    "a": 6,
-    "pts": 11
    }
   ],
   "Djurgarden": [
    {
     "name": "Hudon Ch.",
     "g": 6,
-    "a": 9,
-    "pts": 15
+    "a": 10,
+    "pts": 16
+   },
+   {
+    "name": "Vejdemo L.",
+    "g": 4,
+    "a": 10,
+    "pts": 14
    },
    {
     "name": "Snively J.",
@@ -3289,28 +3388,22 @@
     "pts": 13
    },
    {
-    "name": "Vejdemo L.",
-    "g": 3,
-    "a": 8,
+    "name": "Wahlstrom O.",
+    "g": 5,
+    "a": 6,
     "pts": 11
+   },
+   {
+    "name": "Salsten H.",
+    "g": 4,
+    "a": 5,
+    "pts": 9
    },
    {
     "name": "Brouillard N.",
     "g": 3,
     "a": 6,
     "pts": 9
-   },
-   {
-    "name": "Wahlstrom O.",
-    "g": 4,
-    "a": 4,
-    "pts": 8
-   },
-   {
-    "name": "Stockselius T.",
-    "g": 3,
-    "a": 4,
-    "pts": 7
    }
   ],
   "Orebro": [
@@ -4434,11 +4527,11 @@
  },
  "h2h": {
   "Brynas | Vaxjo": [
-   "20260326 Brynas 4-6 Vaxjo",
    "20260328 Vaxjo 2-3 Brynas (OT)",
    "20260330 Vaxjo 3-2 Brynas",
    "20260401 Brynas 1-2 Vaxjo",
-   "20261017 Vaxjo 3-2 Brynas"
+   "20261017 Vaxjo 3-2 Brynas",
+   "20261228 Brynas 3-2 Vaxjo"
   ],
   "Djurgarden | Skelleftea": [
    "20251115 Djurgarden 0-4 Skelleftea",
@@ -4455,11 +4548,11 @@
    "20261031 Linkoping 1-4 Frolunda"
   ],
   "Farjestad | Rogle": [
-   "20260328 Rogle 0-2 Farjestad",
    "20260330 Rogle 2-1 Farjestad",
    "20260401 Farjestad 2-7 Rogle",
    "20260405 Farjestad 1-4 Rogle",
-   "20260924 Rogle 1-2 Farjestad"
+   "20260924 Rogle 1-2 Farjestad",
+   "20261228 Farjestad 2-3 Rogle (OT)"
   ],
   "HV 71 | Orebro": [
    "20251127 Orebro 5-1 HV 71",
@@ -4785,11 +4878,11 @@
    "20261205 HV 71 2-5 Farjestad"
   ],
   "Linkoping | Lulea": [
-   "20251002 Linkoping 2-0 Lulea",
    "20251023 Linkoping 1-4 Lulea",
    "20260124 Lulea 2-1 Linkoping",
    "20260310 Lulea 2-1 Linkoping",
-   "20261001 Lulea 2-0 Linkoping"
+   "20261001 Lulea 2-0 Linkoping",
+   "20261228 Lulea 3-0 Linkoping"
   ],
   "Malmo | Orebro": [
    "20251115 Malmo 5-0 Orebro",
@@ -4962,11 +5055,11 @@
    "20261114 Farjestad 3-1 Lulea"
   ],
   "Djurgarden | HV 71": [
-   "20251016 Djurgarden 3-7 HV 71",
    "20251030 HV 71 6-1 Djurgarden",
    "20251220 Djurgarden 2-5 HV 71",
    "20260226 HV 71 0-4 Djurgarden",
-   "20261029 HV 71 0-3 Djurgarden"
+   "20261029 HV 71 0-3 Djurgarden",
+   "20261228 HV 71 2-6 Djurgarden"
   ],
   "Malmo | Rogle": [
    "20251023 Malmo 3-5 Rogle",
@@ -4983,11 +5076,11 @@
    "20261219 Orebro 4-3 Linkoping (OT)"
   ],
   "Skelleftea | Timra": [
-   "20251016 Skelleftea 1-2 Timra (OT)",
    "20251113 Timra 0-5 Skelleftea",
    "20251218 Skelleftea 3-1 Timra",
    "20260129 Timra 4-7 Skelleftea",
-   "20261003 Skelleftea 4-1 Timra"
+   "20261003 Skelleftea 4-1 Timra",
+   "20261228 Skelleftea 6-3 Timra"
   ],
   "Brynas | Djurgarden": [
    "20251101 Brynas 2-4 Djurgarden",
@@ -5099,7 +5192,8 @@
    "20261219 IF Bjorkloven 6-3 Timra"
   ],
   "IF Bjorkloven | Malmo": [
-   "20261022 Malmo 4-2 IF Bjorkloven"
+   "20261022 Malmo 4-2 IF Bjorkloven",
+   "20261228 Malmo 5-3 IF Bjorkloven"
   ],
   "IF Bjorkloven | Skelleftea": [
    "20261024 Skelleftea 8-1 IF Bjorkloven",
