@@ -71,8 +71,43 @@
         "fo_won": 32,
         "en_goals": 0
       },
-      "home_goalies": [],
-      "away_goalies": [],
+      "home_goalies": [
+        {
+          "name": "Williams D.",
+          "raw_name": "Williams, Devin",
+          "jersey": "31",
+          "toi_sec": 3680,
+          "goals_against": 3,
+          "saves": 17,
+          "shots_against": 20,
+          "sv_pct": 0.85,
+          "starter": true
+        }
+      ],
+      "away_goalies": [
+        {
+          "name": "Jenike A.",
+          "raw_name": "Jenike, Andreas",
+          "jersey": "92",
+          "toi_sec": 3290,
+          "goals_against": 4,
+          "saves": 33,
+          "shots_against": 37,
+          "sv_pct": 0.892,
+          "starter": true
+        },
+        {
+          "name": "Hane H.",
+          "raw_name": "Hane, Hendrik",
+          "jersey": "32",
+          "toi_sec": 390,
+          "goals_against": 0,
+          "saves": 5,
+          "shots_against": 5,
+          "sv_pct": 1.0,
+          "starter": false
+        }
+      ],
       "goals": [
         {
           "period": "1st Period",
@@ -150,7 +185,8 @@
             "Sheen R."
           ]
         }
-      ]
+      ],
+      "goalie_source": "penny-del-table-diff"
     }
   ]
 }
