@@ -1,24 +1,24 @@
 {
  "meta": {
-  "generated_kst": "2026-12-31 23:51",
+  "generated_kst": "2027-01-01 13:13",
   "league": "ALEAGUE",
   "season_start": "20260701",
-  "games": 52,
-  "last_game_date": "20261230",
+  "games": 53,
+  "last_game_date": "20261231",
   "league_avg": {
-   "games": 52,
-   "home_win": 0.404,
-   "draw": 0.308,
-   "away_win": 0.288,
-   "goals_pg": 2.77,
-   "home_gf_pg": 1.5,
-   "away_gf_pg": 1.27,
+   "games": 53,
+   "home_win": 0.396,
+   "draw": 0.302,
+   "away_win": 0.302,
+   "goals_pg": 2.85,
+   "home_gf_pg": 1.51,
+   "away_gf_pg": 1.34,
    "over": {
-    "1.5": 0.769,
-    "2.5": 0.596,
-    "3.5": 0.269
+    "1.5": 0.774,
+    "2.5": 0.604,
+    "3.5": 0.283
    },
-   "btts": 0.635
+   "btts": 0.642
   },
   "notes": "REG만 집계 / over는 해당 기준점 초과 비율 / g_minus_xg +는 득점 과열(회귀 후보) / rest_days는 오늘(KST) 기준"
  },
@@ -133,9 +133,123 @@
     "20261229 A Melbourne Victory 2-1 (xG 1.09-3.99)"
    ],
    "last_game_date": "20261229",
-   "rest_days": 1,
+   "rest_days": 2,
    "rank": 1,
    "points": 19
+  },
+  "Melbourne City": {
+   "season": {
+    "gp": 9,
+    "w": 5,
+    "d": 2,
+    "l": 2,
+    "gf_pg": 1.67,
+    "ga_pg": 1.11,
+    "total_pg": 2.78,
+    "over": {
+     "1.5": 0.778,
+     "2.5": 0.556,
+     "3.5": 0.222
+    },
+    "btts": 0.556,
+    "clean_sheet": 0.333,
+    "failed_to_score": 0.222,
+    "ppg": 1.89,
+    "xg_pg": 1.47,
+    "xga_pg": 1.12,
+    "xg_n": 9,
+    "g_minus_xg": 0.2,
+    "ga_minus_xga": -0.01,
+    "sot_pg": 3.7,
+    "sota_pg": 4.3
+   },
+   "home": {
+    "gp": 4,
+    "w": 3,
+    "d": 1,
+    "l": 0,
+    "gf_pg": 1.75,
+    "ga_pg": 0.5,
+    "total_pg": 2.25,
+    "over": {
+     "1.5": 0.75,
+     "2.5": 0.75,
+     "3.5": 0.0
+    },
+    "btts": 0.5,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.25,
+    "ppg": 2.5,
+    "xg_pg": 1.47,
+    "xga_pg": 1.01,
+    "xg_n": 4,
+    "g_minus_xg": 0.28,
+    "ga_minus_xga": -0.51,
+    "sot_pg": 3.8,
+    "sota_pg": 3.8
+   },
+   "away": {
+    "gp": 5,
+    "w": 2,
+    "d": 1,
+    "l": 2,
+    "gf_pg": 1.6,
+    "ga_pg": 1.6,
+    "total_pg": 3.2,
+    "over": {
+     "1.5": 0.8,
+     "2.5": 0.4,
+     "3.5": 0.4
+    },
+    "btts": 0.6,
+    "clean_sheet": 0.2,
+    "failed_to_score": 0.2,
+    "ppg": 1.4,
+    "xg_pg": 1.47,
+    "xga_pg": 1.21,
+    "xg_n": 5,
+    "g_minus_xg": 0.13,
+    "ga_minus_xga": 0.39,
+    "sot_pg": 3.6,
+    "sota_pg": 4.8
+   },
+   "last6": {
+    "gp": 6,
+    "w": 4,
+    "d": 1,
+    "l": 1,
+    "gf_pg": 1.83,
+    "ga_pg": 0.83,
+    "total_pg": 2.67,
+    "over": {
+     "1.5": 0.667,
+     "2.5": 0.5,
+     "3.5": 0.167
+    },
+    "btts": 0.333,
+    "clean_sheet": 0.5,
+    "failed_to_score": 0.333,
+    "ppg": 2.17,
+    "xg_pg": 1.57,
+    "xga_pg": 1.37,
+    "xg_n": 6,
+    "g_minus_xg": 0.26,
+    "ga_minus_xga": -0.53,
+    "sot_pg": 3.3,
+    "sota_pg": 4.8
+   },
+   "last6_log": [
+    "20261107 H WS Wanderers 2-1 (xG 1.1-2.36)",
+    "20261127 A Macarthur FC 0-2 (xG 0.75-1.13)",
+    "20261211 A Perth Glory 1-0 (xG 1.05-1.49)",
+    "20261219 H Melbourne Victory 0-0 (xG 1.33-0.48)",
+    "20261227 H Auckland FC 3-0 (xG 2.0-0.68)",
+    "20261231 A Central Coast Mariners 5-2 (xG 3.19-2.07)"
+   ],
+   "last_game_date": "20261231",
+   "rest_days": 0,
+   "rank": 2,
+   "points": 17
   },
   "WS Wanderers": {
    "season": {
@@ -247,8 +361,8 @@
     "20261226 H Newcastle Jets 4-2 (xG 4.18-0.82)"
    ],
    "last_game_date": "20261226",
-   "rest_days": 4,
-   "rank": 2,
+   "rest_days": 5,
+   "rank": 3,
    "points": 17
   },
   "Sydney FC": {
@@ -361,8 +475,8 @@
     "20261228 H Macarthur FC 1-1 (xG 1.2-0.74)"
    ],
    "last_game_date": "20261228",
-   "rest_days": 2,
-   "rank": 3,
+   "rest_days": 3,
+   "rank": 4,
    "points": 16
   },
   "Macarthur FC": {
@@ -475,123 +589,9 @@
     "20261228 A Sydney FC 1-1 (xG 0.74-1.2)"
    ],
    "last_game_date": "20261228",
-   "rest_days": 2,
-   "rank": 4,
-   "points": 15
-  },
-  "Melbourne City": {
-   "season": {
-    "gp": 8,
-    "w": 4,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 1.25,
-    "ga_pg": 1.0,
-    "total_pg": 2.25,
-    "over": {
-     "1.5": 0.75,
-     "2.5": 0.5,
-     "3.5": 0.125
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.375,
-    "failed_to_score": 0.25,
-    "ppg": 1.75,
-    "xg_pg": 1.25,
-    "xga_pg": 1.0,
-    "xg_n": 8,
-    "g_minus_xg": -0.0,
-    "ga_minus_xga": -0.0,
-    "sot_pg": 3.2,
-    "sota_pg": 4.2
-   },
-   "home": {
-    "gp": 4,
-    "w": 3,
-    "d": 1,
-    "l": 0,
-    "gf_pg": 1.75,
-    "ga_pg": 0.5,
-    "total_pg": 2.25,
-    "over": {
-     "1.5": 0.75,
-     "2.5": 0.75,
-     "3.5": 0.0
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.25,
-    "ppg": 2.5,
-    "xg_pg": 1.47,
-    "xga_pg": 1.01,
-    "xg_n": 4,
-    "g_minus_xg": 0.28,
-    "ga_minus_xga": -0.51,
-    "sot_pg": 3.8,
-    "sota_pg": 3.8
-   },
-   "away": {
-    "gp": 4,
-    "w": 1,
-    "d": 1,
-    "l": 2,
-    "gf_pg": 0.75,
-    "ga_pg": 1.5,
-    "total_pg": 2.25,
-    "over": {
-     "1.5": 0.75,
-     "2.5": 0.25,
-     "3.5": 0.25
-    },
-    "btts": 0.5,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.25,
-    "ppg": 1.0,
-    "xg_pg": 1.04,
-    "xga_pg": 1.0,
-    "xg_n": 4,
-    "g_minus_xg": -0.29,
-    "ga_minus_xga": 0.5,
-    "sot_pg": 2.8,
-    "sota_pg": 4.8
-   },
-   "last6": {
-    "gp": 6,
-    "w": 4,
-    "d": 1,
-    "l": 1,
-    "gf_pg": 1.33,
-    "ga_pg": 0.67,
-    "total_pg": 2.0,
-    "over": {
-     "1.5": 0.667,
-     "2.5": 0.5,
-     "3.5": 0.0
-    },
-    "btts": 0.333,
-    "clean_sheet": 0.5,
-    "failed_to_score": 0.333,
-    "ppg": 2.17,
-    "xg_pg": 1.28,
-    "xga_pg": 1.11,
-    "xg_n": 6,
-    "g_minus_xg": 0.06,
-    "ga_minus_xga": -0.44,
-    "sot_pg": 3.0,
-    "sota_pg": 4.3
-   },
-   "last6_log": [
-    "20261031 H Sydney FC 2-1 (xG 1.44-0.52)",
-    "20261107 H WS Wanderers 2-1 (xG 1.1-2.36)",
-    "20261127 A Macarthur FC 0-2 (xG 0.75-1.13)",
-    "20261211 A Perth Glory 1-0 (xG 1.05-1.49)",
-    "20261219 H Melbourne Victory 0-0 (xG 1.33-0.48)",
-    "20261227 H Auckland FC 3-0 (xG 2.0-0.68)"
-   ],
-   "last_game_date": "20261227",
    "rest_days": 3,
    "rank": 5,
-   "points": 14
+   "points": 15
   },
   "Brisbane Roar": {
    "season": {
@@ -703,7 +703,7 @@
     "20261230 H Perth Glory 1-3 (xG 1.58-2.99)"
    ],
    "last_game_date": "20261230",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 6,
    "points": 14
   },
@@ -817,7 +817,7 @@
     "20261227 A Melbourne City 0-3 (xG 0.68-2.0)"
    ],
    "last_game_date": "20261227",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 7,
    "points": 12
   },
@@ -931,7 +931,7 @@
     "20261230 A Brisbane Roar 3-1 (xG 2.99-1.58)"
    ],
    "last_game_date": "20261230",
-   "rest_days": 0,
+   "rest_days": 1,
    "rank": 8,
    "points": 10
   },
@@ -1045,60 +1045,60 @@
     "20261229 H Wellington Phoenix 1-2 (xG 3.99-1.09)"
    ],
    "last_game_date": "20261229",
-   "rest_days": 1,
+   "rest_days": 2,
    "rank": 9,
    "points": 9
   },
   "Central Coast Mariners": {
    "season": {
-    "gp": 9,
+    "gp": 10,
     "w": 1,
     "d": 3,
-    "l": 5,
-    "gf_pg": 1.0,
-    "ga_pg": 2.0,
-    "total_pg": 3.0,
+    "l": 6,
+    "gf_pg": 1.1,
+    "ga_pg": 2.3,
+    "total_pg": 3.4,
     "over": {
-     "1.5": 0.778,
-     "2.5": 0.556,
-     "3.5": 0.444
-    },
-    "btts": 0.556,
-    "clean_sheet": 0.111,
-    "failed_to_score": 0.444,
-    "ppg": 0.67,
-    "xg_pg": 1.54,
-    "xga_pg": 1.74,
-    "xg_n": 9,
-    "g_minus_xg": -0.54,
-    "ga_minus_xga": 0.26,
-    "sot_pg": 3.8,
-    "sota_pg": 5.9
-   },
-   "home": {
-    "gp": 4,
-    "w": 0,
-    "d": 2,
-    "l": 2,
-    "gf_pg": 1.0,
-    "ga_pg": 1.5,
-    "total_pg": 2.5,
-    "over": {
-     "1.5": 0.5,
-     "2.5": 0.5,
+     "1.5": 0.8,
+     "2.5": 0.6,
      "3.5": 0.5
     },
-    "btts": 0.5,
-    "clean_sheet": 0.25,
-    "failed_to_score": 0.5,
-    "ppg": 0.5,
-    "xg_pg": 1.86,
-    "xga_pg": 1.44,
-    "xg_n": 4,
-    "g_minus_xg": -0.86,
-    "ga_minus_xga": 0.06,
-    "sot_pg": 3.5,
-    "sota_pg": 4.8
+    "btts": 0.6,
+    "clean_sheet": 0.1,
+    "failed_to_score": 0.4,
+    "ppg": 0.6,
+    "xg_pg": 1.6,
+    "xga_pg": 1.88,
+    "xg_n": 10,
+    "g_minus_xg": -0.5,
+    "ga_minus_xga": 0.42,
+    "sot_pg": 3.9,
+    "sota_pg": 6.0
+   },
+   "home": {
+    "gp": 5,
+    "w": 0,
+    "d": 2,
+    "l": 3,
+    "gf_pg": 1.2,
+    "ga_pg": 2.2,
+    "total_pg": 3.4,
+    "over": {
+     "1.5": 0.6,
+     "2.5": 0.6,
+     "3.5": 0.6
+    },
+    "btts": 0.6,
+    "clean_sheet": 0.2,
+    "failed_to_score": 0.4,
+    "ppg": 0.4,
+    "xg_pg": 1.91,
+    "xga_pg": 1.79,
+    "xg_n": 5,
+    "g_minus_xg": -0.71,
+    "ga_minus_xga": 0.41,
+    "sot_pg": 3.8,
+    "sota_pg": 5.2
    },
    "away": {
     "gp": 5,
@@ -1130,9 +1130,9 @@
     "w": 1,
     "d": 1,
     "l": 4,
-    "gf_pg": 1.0,
-    "ga_pg": 2.17,
-    "total_pg": 3.17,
+    "gf_pg": 1.17,
+    "ga_pg": 2.33,
+    "total_pg": 3.5,
     "over": {
      "1.5": 0.667,
      "2.5": 0.667,
@@ -1142,24 +1142,24 @@
     "clean_sheet": 0.167,
     "failed_to_score": 0.5,
     "ppg": 0.67,
-    "xg_pg": 1.55,
-    "xga_pg": 1.97,
+    "xg_pg": 1.43,
+    "xga_pg": 2.06,
     "xg_n": 6,
-    "g_minus_xg": -0.55,
-    "ga_minus_xga": 0.2,
+    "g_minus_xg": -0.26,
+    "ga_minus_xga": 0.28,
     "sot_pg": 3.3,
-    "sota_pg": 6.5
+    "sota_pg": 6.7
    },
    "last6_log": [
-    "20261106 A Sydney FC 1-4 (xG 2.78-2.66)",
     "20261121 H Perth Glory 0-0 (xG 1.15-0.84)",
     "20261128 H Auckland FC 2-3 (xG 2.25-1.64)",
     "20261212 H Brisbane Roar 0-1 (xG 0.77-1.48)",
     "20261221 A Macarthur FC 3-2 (xG 1.63-2.41)",
-    "20261227 A Adelaide United 0-3 (xG 0.72-2.79)"
+    "20261227 A Adelaide United 0-3 (xG 0.72-2.79)",
+    "20261231 H Melbourne City 2-5 (xG 2.07-3.19)"
    ],
-   "last_game_date": "20261227",
-   "rest_days": 3,
+   "last_game_date": "20261231",
+   "rest_days": 0,
    "rank": 10,
    "points": 6
   },
@@ -1273,7 +1273,7 @@
     "20261227 H Central Coast Mariners 3-0 (xG 2.79-0.72)"
    ],
    "last_game_date": "20261227",
-   "rest_days": 3,
+   "rest_days": 4,
    "rank": 11,
    "points": 5
   },
@@ -1387,7 +1387,7 @@
     "20261226 A WS Wanderers 2-4 (xG 0.82-4.18)"
    ],
    "last_game_date": "20261226",
-   "rest_days": 4,
+   "rest_days": 5,
    "rank": 12,
    "points": 3
   }
@@ -1561,7 +1561,8 @@
   ],
   "Central Coast Mariners vs Melbourne City": [
    "20251129 Central Coast Mariners 0-0 Melbourne City",
-   "20260407 Melbourne City 2-1 Central Coast Mariners"
+   "20260407 Melbourne City 2-1 Central Coast Mariners",
+   "20261231 Central Coast Mariners 2-5 Melbourne City"
   ],
   "Sydney FC vs WS Wanderers": [
    "20251129 WS Wanderers 1-0 Sydney FC",
